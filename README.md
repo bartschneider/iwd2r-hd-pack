@@ -10,6 +10,16 @@ An HD art pack for [iwd2r](https://github.com/thierbig/iwd2r), the source port o
 - **Separate from iwd2r.** iwd2r is code only and contains no game art. This pack is a separate, optional download; iwd2r's install wizard will offer it.
 - **Optional, with a fallback.** iwd2r loads HD assets from the pack where they exist and uses the original art everywhere else.
 
+## Visual target: Pillars of Eternity II
+
+The bar is Pillars of Eternity II: Deadfire's look, not just a sharper original. So the pack produces more than larger pixels:
+
+- **Upscaled art**: UI, portraits, area tiles and creature animations.
+- **Depth and normal maps** for the area art and the sprites, from AI depth and normal estimation touched up by hand. They are what let iwd2r's lighting (torches, spells, day and night, shadows) reach the scene and the characters the way Deadfire's does.
+- **Animated overlays** where scenery should move: water, foliage, fog.
+
+Characters stay 2D, lit through their normal maps; true 3D models are out of scope. The engine side is in iwd2r's [HD plan](https://github.com/thierbig/iwd2r/blob/main/docs/hd-plan.md#visual-target-pillars-of-eternity-ii).
+
 ## Layout
 
 - `pipeline/`: the tooling that produces the pack: extracting the original assets from the player's game, upscaling them, and rebuilding them in the formats the engine loads. The hard part is BAM handling: palettes, animation frames, shadows and colour-key transparency all have to survive the upscale.

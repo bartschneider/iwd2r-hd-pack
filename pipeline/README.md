@@ -12,6 +12,12 @@ review contact sheets in [`experiments/sheets/`](experiments/sheets/)).
 Contact sheets contain derived game art for review only; the MIT licence covers
 the pipeline code, not the art.
 
+**Scope vs the pack README target:** pilot 1 covers only the "Upscaled art"
+(sharp-art) layer for arms 1–2. The README's Pillars of Eternity II target also
+requires depth/normal maps for area art and sprites, animated overlays
+(water/foliage/fog), hand review and the pack contract; those are not
+implemented or measured by this pilot (see `experiments/pilot1.md` §1.1).
+
 ## Layout
 
 ```text

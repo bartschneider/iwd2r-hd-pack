@@ -97,6 +97,6 @@ Sample PNG indices hashes are per frame in `samples/meta.json` (`indices_sha256`
 
 ### Reports committed alongside
 
-- `pipeline/experiments/pilot1.md` — `4c82f4a2cf02b056aa8ffba6be1dfa039f4e1fd2bae261dd1fad12b0b55ac12d`
+- `pipeline/experiments/pilot1.md` — `b20a234e0563782a57b8de00b27858947afa6f000edac59ba54191050b492025`
 - `pipeline/experiments/pilot1-autosummary.md` — `34aa09cfed97659599d94d3e3e3839fae31af99dfd46f38d9099935248961937`
 - `pipeline/experiments/pilot1-inventory.json` — `b458b3dd2d0902149f5920171ed8850f7ad97d091d588fc19c036f58dc1c9798`

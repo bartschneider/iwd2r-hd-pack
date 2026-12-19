@@ -11,6 +11,7 @@
 - **Extractor works and is verified.** All five sample BAMs decode and re-encode to **byte-identical BAMC**, and the full KEY inventory round-trips: **11,366 BAM resources**, **11,160 byte-identical**, **206 byte-different but semantically identical** (non-canonical RLE run grouping or unreferenced trailing bytes in the source; decoded indices/palette/centres/cycles/LUT match exactly). No game directory writes.
 - **Sample set is READY** at `~/hd-exp/samples/` (PNG RGBA + `meta.json` + `README.txt`; `READY` written last for w19b).
 - **Arms 1–2 ran cleanly on M5 Max/MPS.** 80 images per arm (UI 12 frames, portrait, body+axe 10+10 cycle-0 frames, spell 30 entries, area animation 16 entries, one 512×512 AR1000 crop). Real-ESRGAN general x4 (FP32, MPS, tile 256 / overlap 16) took **6.8 s** for the whole sample set (including the 512×512 crop, 4 tiles in 1.16 s), peak MPS driver allocation **~2.28 GB** (torch allocated ~181 MB; process max RSS ~1.59 GB), weights hash verified and cross-checked against the official ncnn binary (corr 0.9915, MAE 3.9/255 on a UI frame).
+- **Scope vs the pack README:** this pilot measures only the **"Upscaled art" (sharp-art)** layer of the README's Pillars of Eternity II target; **depth/normal maps** for area art and sprites, **animated overlays** (water/foliage/fog), hand retouch, whole-area day/night/door variants and the `override/hd/` pack contract are not implemented yet (§1.1). No arm meets the Deadfire bar on its own; PST:EE Forever and BG2 HD Visual Project set the bar, SeedVR 7B (w19b) is the direct challenger to compare before choosing a model.
 - **Recommendation per class:**
   - **UI chrome (GBTNSTD):** **reject Real-ESRGAN**, keep nearest/xBRZ; Real-ESRGAN distorts borders/texture and shifts colours (MAE 8.8, SSIM 0.861 mean, worst SSIM 0.825; visible mottling, frame 004 recoloured).
   - **Portrait (HMF_L):** Real-ESRGAN is the strongest arm visually (smoother skin/armour, identity not obviously changed at pilot inspection; MAE 2.29, SSIM 0.954) but it is waxy/airbrushed and adds minor hair/cheek texture; treat as a candidate pending SeedVR2/PBRify and human identity review, never auto-accept.
@@ -18,6 +19,42 @@
   - **Spell (FIREBAX):** Real-ESRGAN is visually close (MAE 3.99, SSIM 0.957, no alpha blowout; IoU 1.0) with slight smoothing of flame filaments; acceptable as a baseline, but check additive blending and loop shimmer; controls are tighter on fidelity.
   - **Area crop (AR1000):** Real-ESRGAN is the only arm that adds convincing detail and is usable as an area baseline (MAE 7.96, SSIM 0.838 at 1×, good visual detail in zoom sheet). No elevated TIS-grid seam error measured for whole-crop or per-64px-tile inference on this crop (see §6); keep whole-area processing anyway.
   - **Area animation (1000MS1):** Real-ESRGAN OK (MAE 2.88, SSIM 0.976, temporal ratio 0.982), frames look clean on the tower context; the 1000MS1 index-1 pixels (574 total, scattered dark outline pixels) were treated as ordinary dark pixels (not shadow) — audit item.
+
+### 1.1 Alignment with the pack README (Deadfire visual target and prior art)
+
+Read `README.md` (upstream main, `thierbig/iwd2r-hd-pack@7fde69d`) before finalising this report. Its bar is **Pillars of Eternity II: Deadfire's look, not just a sharper original**:
+`Upscaled art` (UI, portraits, area tiles, creature animations), **depth and normal maps** for area art and sprites (AI depth/normal estimation touched up by hand, so iwd2r's lighting reaches the scene and characters), and **animated overlays** where scenery should move (water, foliage, fog). Characters stay 2D, lit through their normal maps; true 3D is out of scope. Its **Prior art** names PST:EE Forever (compare page, frame-by-frame raw sprites/effect pipeline, SeedVR 7B), BG2 HD Visual Project (4× maps, animated scenery, reworked sprites), and SeedVR 7B.
+
+**Scope caveat: pilot 1 covers only the first layer ("Upscaled art" / sharp-art baseline) of that target.** No arm here produces depth/normal maps, animated overlays, hand retouch, or an in-engine lighting replay. Nothing in arms 1–2 is a complete answer to the Deadfire bar; these are inputs (and negative results) for the larger pipeline.
+
+| README reference / target | What it sets as the bar | Where arms 1–2 stand against it |
+|---|---|---|
+| **Visual target — Upscaled art** | Sharper source art for UI, portraits, area tiles, creature animations; not the final look by itself | Real-ESRGAN is a conventional-SR baseline for this layer only; nearest/xBRZ/Scale2x are the fidelity/deterministic controls. UI and tiny characters do not reach even this layer cleanly. |
+| **Visual target — Depth and normal maps** | AI depth/normal estimation for area art **and sprites**, touched up by hand; what makes the Deadfire lighting work | **Not implemented, not measured.** The extractor preserves signed centres, cycles/LUT and fixed-anchor geometry (needed for frame-aligned maps) and emits neutral transparent PNGs, but no depth/normal estimator or map export exists yet. |
+| **Visual target — Animated overlays** | Living scenery: water, foliage, fog (engine/pack stage) | **Not implemented, not measured.** 1000MS1 is a BAM bell swing on the AR1000 tower, not a scenery overlay; upscaling existing BAMs does not create these layers. |
+| **Prior art — PST:EE Forever** | Vanilla-vs-mod compare page; SeedVR2 for areas/creatures/effects; frame-by-frame raw sprites; one latent per frame to avoid smearing, low-frequency colour correction, 128 px area overlap, separately rebuilt mattes, fixed cells/anchors | Our BAM/matte path matches the structural half: BAM/BAMC lossless round-trip, separate alpha/shadow masks, fixed-anchor cycle canvases, body+axe composite at original centres, BOX x2 for sprites. Arms 1–2 do **not** use SeedVR2 (that is w19b's arm 3, the direct PST-style challenger), have **no** temporal latent context and **no** PST low-frequency colour correction; Real-ESRGAN's tiny-sprite/UI results are clearly below what PST's compare page demonstrates. |
+| **Prior art — BG2 HD Visual Project** | SeedVR2 7B ×4 maps with 128 px overlapping crops, separate day/night/doors, per-frame RGB/alpha, custom runtime for recolourable sprites; x2+BOX selected for characters | Adopted: x4 masters + BOX-downsample to x2 for sprite comparison, original-centre body+axe composites, palette/index semantics retained in extraction. Missing: whole-area day/night/door variants (pilot has one 512×512 base-layer crop), runtime recolour/index+detail representation (b2 still to build), frame-by-frame human approval ledger. |
+| **Prior art — SeedVR 7B** | The open restoration model PST:EE Forever settled on for upscaling; runs locally on a GPU | **Not run in arms 1–2.** Real-ESRGAN general x4 is the measured conventional-SR baseline *under* that bar; arm 3 (w19b, same `~/hd-exp/samples/`) is the SeedVR2 evaluation. Do not pick a final model before that comparison, especially for portraits and areas. |
+
+Per-class standing against the README target:
+
+| Class | README target / reference used for judgement | Pilot 1 standing vs that bar |
+|---|---|---|
+| UI (`GBTNSTD`) | "Upscaled art" UI; exact chrome; text stays on scalable-text path | Real-ESRGAN below the bar (border/texture/colour drift); nearest/xBRZ usable for exact UI chrome only. No depth/normal maps expected for UI. |
+| Portrait (`HMF_L`) | Upscaled portrait sharp layer; PST/BG2HD portrait/compare quality | Real-ESRGAN is a clean baseline (SSIM 0.954) but waxy/airbrushed; not yet at the PST/BG2HD bar until SeedVR2/PBRify comparison and human identity review. |
+| Character + equipment (`CDMB1G11` + `WQLAXG1`) | "The hard part" in README: creature animations with palettes/shadows/transparency surviving; sprites stay 2D and are lit through normal maps; recolourable via runtime (BG2HD custom runtime, PST raw sprites) | Below the bar: RGB Real-ESRGAN plasticises tiny sprites and would destroy palette semantics. Extraction keeps indices/centres/cycles/shadow; still missing index+detail (b2), runtime palette tests, frame-aligned normal maps, and temporal stability. |
+| Spell (`FIREBAX`) | Upscaled effects sharp layer; PST effect-pipeline comparison | Plausible baseline (SSIM 0.957, alpha IoU 1.0); additive/blend modes and loop review against a PST-style reference are still open. |
+| Area animation (`1000MS1`) + area (`AR1000`) | Upscaled area tiles; BG2HD whole-area 4× maps / 128 px overlap / day-night-door variants; PST SeedVR2 compare page; plus depth/normal maps and animated overlays | Real-ESRGAN adds convincing detail on one 512×512 base-layer crop (SSIM 0.838, no measured tile-boundary seam penalty on PyTorch/MPS) but is only the sharp-art layer: no whole-WED/day-night/door processing, no SeedVR2 comparison, no depth/normal maps, no animated overlays. |
+
+**What the pipeline must add beyond upscaling to meet the README target**
+
+1. **Depth and normal maps** for area art and sprites (AI depth/normal estimation + hand retouch); for sprites they must stay aligned to frame centres/cycles, so they need the fixed-anchor canvases this extractor now provides. Nothing in pilot 1 generates them.
+2. **Animated overlays** for water/foliage/fog — an authoring/overlay pipeline layer, separate from BAM upscaling and the pack format.
+3. **Whole-area processing and variants:** assemble WED/TIS (and MOS UI backgrounds) whole, process day/night/door/secondary variants consistently, keep search/height/light maps at 1×; the pilot only exercised one base-layer AR1000 crop.
+4. **Palette-aware character output:** index/material zones + AI detail + separate shadow alpha (spike b2), runtime recolour/tint/light/fade tests, and normal maps for 2D-lit sprites.
+5. **Human review and ledger:** per-asset accept/reject with recipe version, light/dark/checkerboard sheets, looping review files, in-engine replay; metrics are review-target finders, not acceptance.
+6. **Pack contract (`override/hd/`)** agreed with engine work: resource key, scale, logical rect/centre, texture rect, RGBA vs index+detail, alpha/shadow/blend semantics, mipmaps, fallback. `pack/` stays empty until then.
+7. **SeedVR2 / PBRify challengers** on the same samples (w19b + follow-up), with colour-correction and temporal recipes from PST:EE Forever; Real-ESRGAN is only the baseline row.
 
 ## 2. What ran
 
@@ -179,7 +216,9 @@ Observations from those sheets:
 - **Game art:** derived from IWD2 and not relicensed by any model or pipeline; keep fan-work/non-commercial notice and the requirement for the player's own copy. `pack/` remains empty; no binaries, art or weights in git.
 - **Bitmap text:** never AI-upscale text; pilot sample set contains no bitmap font resources. GBTNSTD is a generic button (no text).
 
-## 7. Recommendation and next steps
+## 7. Recommendation and next steps (against the README target)
+
+Pilot 1 is the sharp-art baseline for the README "Upscaled art" layer; the items below keep the rest of the README target (depth/normal maps, animated overlays, hand review) in scope rather than treating an upscaler as the finish line.
 
 1. **Keep the MIT extractor and tests as the pipeline base.** It gives byte-identical BAMC for canonical files and semantic round-trip for all 11,366 BAMs; add the non-canonical RLE/tail handling if exact byte equality on all files is needed.
 2. **UI/text:** deterministic only (nearest or xBRZ; hand-edit where needed). Exclude UI chrome from AI upscaling in the pack defaults.
@@ -187,7 +226,8 @@ Observations from those sheets:
 4. **Character/equipment:** do not ship RGB real-ESRgan. Implement spike route **b2** (upscaled index/material zones + AI detail + separate shadow alpha) and test at least six normal/extreme runtime palettes + tint/shadow-off; compare x2 BOX vs x4 and check loop shimmer. Both body and axe must share the same recipe.
 5. **Spell/area animations:** Real-ESRGAN is acceptable as a baseline with per-cycle review (especially loop wrap and additive/blended rendering on black). Review the full cycle as a looping animation, not only stills.
 6. **Areas:** Real-ESRGAN whole-crop is promising; move to whole-area/WED assembly later, keep search/height/light maps at 1×, and re-run seam checks with SeedVR2.
-7. **Next experiment:** SeedVR2 (w19b) comparison on the same `~/hd-exp/samples/` inputs, including colour-correction variants (none vs LAB vs PST low-frequency) before any global choice; then agree the future `override/hd/` payload contract with engine work (RGBA vs index+detail, alpha/shadow/blend semantics, mipmaps, fallback).
+7. **Next experiment:** SeedVR2 (w19b) comparison on the same `~/hd-exp/samples/` inputs, including colour-correction variants (none vs LAB vs PST low-frequency) before any global choice, judged against the PST:EE Forever compare page and BG2HD maps/animated scenery prior art; then agree the future `override/hd/` payload contract with engine work (RGBA vs index+detail, alpha/shadow/blend semantics, mipmaps, fallback).
+8. **Start the non-upscaling pipeline stages required by the README target:** (a) depth/normal map estimation for area art and frame-aligned sprite cycles, touched up by hand; (b) animated overlay authoring for water/foliage/fog; (c) whole-WED day/night/door variant processing. None of these is produced or measured by arms 1–2, and none should be claimed as covered by the pilot.
 
 ## 8. Open questions
 
@@ -204,5 +244,5 @@ Observations from those sheets:
 
 - Samples: `~/hd-exp/samples/` (`READY`, `meta.json`, `README.txt`, PNGs; 94 files).
 - Outputs: `~/hd-exp/out/` — `masters/<arm>/<bundle>/` (x4 RGBA), `x2/<arm>/<bundle>/` (BOX x2), `sheets/` (contact sheets), `metrics.csv`, `metrics.json`, `summary.json`, `summary.md`, `temporal.json`, `seam.json`, `run_info.json`, `inventory_roundtrip.json`, `diagnostics/area_crop_realesrgan_per_tile_x4.png`.
-- Report copy in repo: `pipeline/experiments/pilot1.md`; auto tables: `pipeline/experiments/pilot1-autosummary.md`.
+- Report copy in repo: `pipeline/experiments/pilot1.md`; auto tables: `pipeline/experiments/pilot1-autosummary.md`; review contact sheets: `pipeline/experiments/sheets/` (11 PNGs, derived art for review only); hashes manifest: `pipeline/experiments/pilot1-hashes.md`.
 - Weight: `~/hd-exp/models/RealESRGAN_x4plus.pth` (not in git). ncnn cross-check package: `~/hd-exp/models/realesrgan-ncnn-vulkan-20220424-macos.zip`.

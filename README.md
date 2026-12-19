@@ -24,6 +24,7 @@ Characters stay 2D, lit through their normal maps; true 3D models are out of sco
 
 - `pipeline/`: the tooling that produces the pack: extracting the original assets from the player's game, upscaling them, and rebuilding them in the formats the engine loads. The hard part is BAM handling: palettes, animation frames, shadows and colour-key transparency all have to survive the upscale.
 - `pack/`: the produced assets, in iwd2r's pack format, once that format exists (iwd2r HD plan, phase 3).
+  `pack/review/` holds the comparison sheets from pipeline experiments: any image made from the game's art goes under `pack/`, never under `pipeline/`.
 
 ## Prior art
 

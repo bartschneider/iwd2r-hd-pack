@@ -6,7 +6,11 @@ metrics and review sheets. Code here is MIT-licensed (see `../LICENSE`);
 game art, extracted frames and model weights never enter git.
 
 The pilot result is in [`experiments/pilot1.md`](experiments/pilot1.md)
-(auto-summary tables in [`experiments/pilot1-autosummary.md`](experiments/pilot1-autosummary.md)).
+(auto-summary tables in [`experiments/pilot1-autosummary.md`](experiments/pilot1-autosummary.md),
+hashes in [`experiments/pilot1-hashes.md`](experiments/pilot1-hashes.md), and
+review contact sheets in [`experiments/sheets/`](experiments/sheets/)).
+Contact sheets contain derived game art for review only; the MIT licence covers
+the pipeline code, not the art.
 
 ## Layout
 

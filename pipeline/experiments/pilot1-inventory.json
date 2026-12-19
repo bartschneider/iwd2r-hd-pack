@@ -1,0 +1,97 @@
+{
+ "bam_resources": 11366,
+ "bamc_byte_identical": 11160,
+ "byte_different": 206,
+ "semantic_identical": 11366,
+ "mismatch_classes": {
+  "trailing_or_gap_bytes": 116,
+  "rle_or_layout": 90
+ },
+ "errors": 0,
+ "frame_entries": 1559658,
+ "unique_frame_offsets_checked": 802279,
+ "elapsed_s": 104.11,
+ "overrides_ignored": "inventory round-trips base KEY/BIFF bytes; Override resources are listed separately by the pipeline",
+ "failures_sample": [
+  {
+   "bam": "ALANCET",
+   "reason": "trailing_or_gap_bytes",
+   "semantic_equal": true,
+   "first_diff": 784153,
+   "src_size": 866854,
+   "rebuilt_size": 866854
+  },
+  {
+   "bam": "CDMB1G14",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 27272,
+   "src_size": 58868,
+   "rebuilt_size": 58868
+  },
+  {
+   "bam": "CDMB2A8",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 81272,
+   "src_size": 118562,
+   "rebuilt_size": 118562
+  },
+  {
+   "bam": "CDMF4G12",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 58648,
+   "src_size": 98464,
+   "rebuilt_size": 98464
+  },
+  {
+   "bam": "CEFB2G19",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 74557,
+   "src_size": 108235,
+   "rebuilt_size": 108235
+  },
+  {
+   "bam": "CEFC4SS",
+   "reason": "trailing_or_gap_bytes",
+   "semantic_equal": true,
+   "first_diff": 117620,
+   "src_size": 118036,
+   "rebuilt_size": 118036
+  },
+  {
+   "bam": "CEFT1G19",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 9303,
+   "src_size": 108007,
+   "rebuilt_size": 108007
+  },
+  {
+   "bam": "CEFT2G19",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 9303,
+   "src_size": 108007,
+   "rebuilt_size": 108007
+  },
+  {
+   "bam": "CEMW2G18",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 42260,
+   "src_size": 145167,
+   "rebuilt_size": 145167
+  },
+  {
+   "bam": "CEMW4A3",
+   "reason": "rle_or_layout",
+   "semantic_equal": true,
+   "first_diff": 52425,
+   "src_size": 204299,
+   "rebuilt_size": 204299
+  }
+ ]
+}

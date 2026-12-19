@@ -1,3 +1,5 @@
 extracted/
 work/
 *.tmp
+__pycache__/
+*.pyc

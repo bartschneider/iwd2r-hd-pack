@@ -1,3 +1,82 @@
 # Pipeline
 
-Nothing here yet. See the top-level README for what goes here.
+Tooling that turns the player's own Icewind Dale II install into HD-pack
+candidates: lossless extraction, deterministic controls, model runners,
+metrics and review sheets. Code here is MIT-licensed (see `../LICENSE`);
+game art, extracted frames and model weights never enter git.
+
+The pilot result is in [`experiments/pilot1.md`](experiments/pilot1.md)
+(auto-summary tables in [`experiments/pilot1-autosummary.md`](experiments/pilot1-autosummary.md)).
+
+## Layout
+
+```text
+pipeline/
+  ie/key.py          KEY V1 + BIFF V1 / BIFC V1.0 reader, Override precedence, fixed tilesets
+  ie/bam.py          BAM v1 + BAMC decode/encode (RLE, palette, centres, cycles/LUT)
+  ie/bmp.py          uncompressed 4/8/24-bit BMP decoder
+  ie/tis.py          TIS V1 fixed tiles, WED V1.3 parser, whole-area assembly
+  extract.py         export the pilot sample bundles (PNG + meta.json + READY)
+  controls.py        nearest, alpha-aware BOX downsample, external xBRZ / Scale2x calls
+  models/realesrgan.py  RRDBNet (RealESRGAN_x4plus) + explicit overlapping-tile runner
+  run_arms.py        run controls + Real-ESRGAN general x4 on the samples
+  evaluate.py        downscale metrics, temporal + seam diagnostics, contact sheets
+  verify_inventory.py  BAMC round-trip over every BAM in CHITIN.KEY
+  tests/test_roundtrip.py  unit tests against the installed game data
+```
+
+## Environment (pilot 1)
+
+Pinned Python 3.12 via `uv`, dependencies in `requirements.txt`:
+
+```sh
+uv venv --python 3.12 ~/hd-exp/venv
+uv pip install --python ~/hd-exp/venv/bin/python -r requirements.txt
+```
+
+External GPL tools (invoked as separate processes, never linked or copied into
+this MIT tree):
+
+- xBRZ: build `xbrzraw` (a tiny raw-RGBA wrapper; source in `tools/xbrzraw.cpp`)
+  against [T1T4N/xBRZ-cli](https://github.com/T1T4N/xBRZ-cli) at commit
+  `8e1220d` (GPL-3.0) into `~/hd-exp/tools/xbrz_raw/`:
+
+  ```sh
+  git clone https://github.com/T1T4N/xBRZ-cli.git ~/hd-exp/tools/xBRZ-cli
+  mkdir -p ~/hd-exp/tools/xbrz_raw && cp tools/xbrzraw.cpp ~/hd-exp/tools/xbrz_raw/
+  cd ~/hd-exp/tools/xbrz_raw
+  clang++ -O2 -std=c++17 -I../xBRZ-cli/Sources/xBRZ xbrzraw.cpp \
+      ../xBRZ-cli/Sources/xBRZ/xbrz.cpp -o xbrzraw
+  ```
+- Scale2x: `brew install scale2x` -> `/opt/homebrew/bin/scalex` (GPL-2.0).
+- Real-ESRGAN weights: `RealESRGAN_x4plus.pth` from the official release into
+  `~/hd-exp/models/` (SHA-256
+  `4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1`).
+  Code BSD-3-Clause; weight redistribution permission is not explicit upstream.
+
+## Running the pilot
+
+Heavy outputs belong outside git, e.g. under `~/hd-exp/`:
+
+```sh
+# 1. Round-trip tests (requires an IWD2 install; set IWD2_GAME if not default)
+python -m unittest discover -s tests -v
+
+# 2. Lossless sample export: PNG RGBA + meta.json + READY last
+python extract.py --game ~/.local/share/iwd2r/game --out ~/hd-exp/samples
+
+# 3. Arms 1-2: controls + Real-ESRGAN general x4 (masters, x2 BOX copies, run_info)
+python run_arms.py --samples ~/hd-exp/samples --out ~/hd-exp/out \
+    --weights ~/hd-exp/models/RealESRGAN_x4plus.pth
+
+# 4. Metrics, temporal/seam diagnostics, contact sheets
+python evaluate.py --samples ~/hd-exp/samples --out ~/hd-exp/out \
+    --weights ~/hd-exp/models/RealESRGAN_x4plus.pth
+
+# 5. Optional: BAMC byte/semantic round-trip across all 11,366 BAMs
+python verify_inventory.py --json-out ~/hd-exp/out/inventory_roundtrip.json
+```
+
+`extract.py` writes `READY` last so parallel workers can poll for it. The game
+directory is opened read-only; Override files win over KEY/BIFF exactly as the
+engine loads them.

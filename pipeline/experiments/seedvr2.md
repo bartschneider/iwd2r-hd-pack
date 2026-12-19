@@ -160,13 +160,13 @@ ComfyUI `SeedVR2PostProcessing color_correction_method=lab`. Compare at 1x (BOX 
 | | LAB | 16.89 | 19.87 | 0.9158 |
 | | **PST low-freq** | **13.458** | **20.81** | **0.9489** |
 
-Visual check (`sheets/portrait_HMF_L_variants_*.png`, `ui_GBTNSTD_variants.png`,
-`character_frame043_variants.png`): differences are subtle in the portrait and UI (PST is closest to source
+Visual check (`pack/review/pilot-1/seedvr2/sheets/portrait_HMF_L_variants_*.png`,
+`ui_GBTNSTD_variants.png`, `character_frame043_variants.png`): differences are subtle in the portrait and UI (PST is closest to source
 tone without washing out the red scarf); LAB shifts the key-palette sprite's colours more. **PST wins on all
 three; use it as the default.** For runtime-remapped sprites this only matters for the RGB detail layer —
 palette identity must not come from SeedVR2 RGB at all.
 
-## Quality notes per class (review sheets in `~/hd-exp/out/seedvr2/sheets/`)
+## Quality notes per class (review sheets in `pack/review/pilot-1/seedvr2/sheets/`)
 
 - **UI — GBTNSTD (12 frames 117×25).** Fills get convincing stone/leather texture at x4 and look sharp at x2.
   However the 1 px outer border is altered: the bright outer border on rows 0–1 / columns 0 and last is lost or
@@ -194,7 +194,7 @@ palette identity must not come from SeedVR2 RGB at all.
   latent), so expect minor per-frame variation rather than smearing.
 - **Area animation + context — 1000MS1 over AR1000 512×512 crop.** Strong: x4 area crop is a clear improvement
   (stone courses, snow, roof planks, boat) with geometry intact; 1000MS1 frames land exactly at the original
-  animation placement scaled ×4 (verified overlay, `sheets/area_anim_1000MS1_compare.png`,
+  animation placement scaled ×4 (verified overlay, `pack/review/pilot-1/seedvr2/sheets/area_anim_1000MS1_compare.png`,
   `overlays/AR1000_1000MS1_frame_XXX_sv2_x4.png`); the smoke/steam puff stays coherent. Slight invented
   masonry cracks/patina possible — human review. Forecast: viable area route, but tiled big-area benchmarking
   (1024² crops, 128 px overlap, seams) is still unmeasured.
@@ -220,7 +220,7 @@ Committed (text + review sheets only; no model weights, no game-art masters/inpu
 - `pipeline/experiments/seedvr2.md` — this report
 - `pipeline/seedvr2/seedvr_client.py`, `run_batch.py` — ComfyUI API client/workflow and batch driver
 - `pipeline/seedvr2/postproc.py`, `sheets.py` — QA/metrics/colour-correction helpers and contact-sheet builder
-- `pipeline/seedvr2/sheets/` — the 15 review contact sheets from `~/hd-exp/out/seedvr2/sheets/`
+- `pack/review/pilot-1/seedvr2/sheets/` — the 15 review contact sheets (copies of `~/hd-exp/out/seedvr2/sheets/`)
 - `pipeline/seedvr2/hashes.md` — model SHA-256/sizes, runtime versions, recipe and seed
 - `pipeline/seedvr2/metrics.json` — per-run recipe, timings, memory, QA and output SHA-256
 

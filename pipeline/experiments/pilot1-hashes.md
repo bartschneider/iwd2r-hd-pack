@@ -2,8 +2,8 @@
 
 Generated 2026-12-19 from the pilot run on Apple M5 Max / macOS 27.3 (see `pilot1.md`).
 Heavy outputs (x4 masters, x2 BOX copies) stay outside git in `~/hd-exp/out/`; the
-contact-sheet PNGs listed below are committed alongside this manifest in
-`pipeline/experiments/sheets/`.
+contact-sheet PNGs listed below are committed under the pack art area in
+`pack/review/pilot-1/experiments/sheets/`.
 
 The contact-sheet PNGs contain derived Icewind Dale II art (fan work, not MIT);
 they are included for review only, as requested by the maintainer.
@@ -58,7 +58,7 @@ Sample PNG indices hashes are per frame in `samples/meta.json` (`indices_sha256`
 
 ## Run output hashes
 
-### Contact sheets (committed in `pipeline/experiments/sheets/`)
+### Contact sheets (committed in `pack/review/pilot-1/experiments/sheets/`)
 
 | Sheet | Size | SHA-256 |
 |---|---|---|

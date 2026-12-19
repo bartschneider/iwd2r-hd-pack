@@ -182,7 +182,7 @@ Model tile-join (core 256 + overlap 16 on the 512 crop): join MAE 8.50 vs interi
 
 ## 4. Visual review notes (per class; what looks good / bad)
 
-Review sheets are in `~/hd-exp/out/sheets/` (not in git):
+Review sheets are in `pack/review/pilot-1/experiments/sheets/` (committed):
 - `ui_x2_sheet.png`, `ui_x4_sheet.png` — source-nearest / nearest / xBRZ / Scale2x / Real-ESRGAN at identical logical size.
 - `portrait_x2_sheet.png` — 210×330 at 2× logical.
 - `character_composite_x2_sheet{,_light,_dark}.png` and `character_composite_x4_sheet.png` — body+axe composited using original signed centres on checker/light/dark; also `out/masters|out/x2` per-frame masters.
@@ -244,5 +244,5 @@ Pilot 1 is the sharp-art baseline for the README "Upscaled art" layer; the items
 
 - Samples: `~/hd-exp/samples/` (`READY`, `meta.json`, `README.txt`, PNGs; 94 files).
 - Outputs: `~/hd-exp/out/` — `masters/<arm>/<bundle>/` (x4 RGBA), `x2/<arm>/<bundle>/` (BOX x2), `sheets/` (contact sheets), `metrics.csv`, `metrics.json`, `summary.json`, `summary.md`, `temporal.json`, `seam.json`, `run_info.json`, `inventory_roundtrip.json`, `diagnostics/area_crop_realesrgan_per_tile_x4.png`.
-- Report copy in repo: `pipeline/experiments/pilot1.md`; auto tables: `pipeline/experiments/pilot1-autosummary.md`; review contact sheets: `pipeline/experiments/sheets/` (11 PNGs, derived art for review only); hashes manifest: `pipeline/experiments/pilot1-hashes.md`.
+- Report copy in repo: `pipeline/experiments/pilot1.md`; auto tables: `pipeline/experiments/pilot1-autosummary.md`; review contact sheets: `pack/review/pilot-1/experiments/sheets/` (11 PNGs, derived art for review only); hashes manifest: `pipeline/experiments/pilot1-hashes.md`.
 - Weight: `~/hd-exp/models/RealESRGAN_x4plus.pth` (not in git). ncnn cross-check package: `~/hd-exp/models/realesrgan-ncnn-vulkan-20220424-macos.zip`.

@@ -8,9 +8,9 @@ game art, extracted frames and model weights never enter git.
 The pilot result is in [`experiments/pilot1.md`](experiments/pilot1.md)
 (auto-summary tables in [`experiments/pilot1-autosummary.md`](experiments/pilot1-autosummary.md),
 hashes in [`experiments/pilot1-hashes.md`](experiments/pilot1-hashes.md), and
-review contact sheets in [`experiments/sheets/`](experiments/sheets/)).
+review contact sheets in [`pack/review/pilot-1/experiments/sheets/`](../pack/review/pilot-1/experiments/sheets/)).
 Contact sheets contain derived game art for review only; the MIT licence covers
-the pipeline code, not the art.
+the pipeline code, not the art. Art lives under `pack/`.
 
 **Scope vs the pack README target:** pilot 1 covers only the "Upscaled art"
 (sharp-art) layer for arms 1–2. The README's Pillars of Eternity II target also

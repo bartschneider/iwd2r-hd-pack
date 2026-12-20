@@ -1,0 +1,3490 @@
+{
+ "schema_version": 1,
+ "generated_by": "pipeline/portrait_inventory.py",
+ "game": {
+  "path_used_relative": "~/.local/share/iwd2r/game",
+  "chitin_key_sha256": "4e157c811ffe059f65a2d1135a5c85b550796b3e98c6b848c49107c87d5ed531",
+  "key_bif_count": 133,
+  "key_resource_count": 25819,
+  "bmp_resource_count": 598
+ },
+ "summary": {
+  "portrait_pairs": 83,
+  "portrait_resources": 166,
+  "L_present": 83,
+  "S_present": 83,
+  "both_present": 83,
+  "L_only": 0,
+  "S_only": 0,
+  "dimensions": [
+   {
+    "suffix": "L",
+    "width": 210,
+    "height": 330,
+    "count": 83
+   },
+   {
+    "suffix": "S",
+    "width": 42,
+    "height": 42,
+    "count": 83
+   }
+  ],
+  "bit_depths": [
+   {
+    "suffix": "L",
+    "bit_count": 24,
+    "count": 83
+   },
+   {
+    "suffix": "S",
+    "bit_count": 24,
+    "count": 83
+   }
+  ],
+  "size_bytes": {
+   "L:208614": 65,
+   "S:5432": 83,
+   "L:208616": 18
+  },
+  "unique_sha256": 166,
+  "category_counts": {
+   "gog_artworks": 3,
+   "inherited_iwd1": 53,
+   "iwd2_additions": 6,
+   "justin_sweet_old_gallery": 2,
+   "justin_sweet_site": 5,
+   "press_icewinddale": 1,
+   "unresolved": 13
+  },
+  "same_size_non_portrait_bmps": [
+   {
+    "resource": "NOPORTLG",
+    "width": 210,
+    "height": 330,
+    "bit_count": 24,
+    "reason": "not an _L/_S pair; placeholder/other art"
+   },
+   {
+    "resource": "NOPORTSM",
+    "width": 42,
+    "height": 42,
+    "bit_count": 24,
+    "reason": "not an _L/_S pair; placeholder/other art"
+   }
+  ],
+  "community_ids_missing_in_game": [],
+  "game_ids_not_in_community_inventory": []
+ },
+ "community_source_inventory": {
+  "url": "https://forums.beamdog.com/discussion/62178/original-portraits-from-icewind-dale-2",
+  "accessed": "2026-12-20",
+  "confidence": "community_research_unverified",
+  "note": "Classifications copied from image titles in the forum post; no external hi-res file was inspected. Treat as a lead to verify against legally obtained files, not as redistribution permission."
+ },
+ "portraits": [
+  {
+   "id": "2FBAR1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FBAR1_L",
+     "file": "2FBAR1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "110a361eeae728ea525005babfd737a92edcf07b6bdada486f3a82d631d8f7b6",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FBAR1_S",
+     "file": "2FBAR1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "d82620d5b23f6a81481e8a03d62c7aa30e56e3b37f575c79328bb66351cae3a4",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "iwd2_additions",
+   "source_status": "community-unverified: IWD:EE 420x660 (IWD2 addition)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "First appeared in IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "2FDEF1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FDEF1_L",
+     "file": "2FDEF1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "aab0667c4029a58347b4b870225e36374ec8fe69eb29beb941fbdf4008c8e1fa",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FDEF1_S",
+     "file": "2FDEF1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "ac40b0236b72b9c7eab1f7028b6d05cd29f25263c0ad8a49470ea4cd636f1aab",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "justin_sweet_site",
+   "source_status": "community-unverified: justinsweet.com hi-res (not fully cropped/post-processed)",
+   "claimed_hi_res": "hi-res on justinsweet.com, not completely cropped/post-processed",
+   "claimed_location": "justinsweet.com",
+   "source_confidence": "community_research_unverified",
+   "notes": "External artist-site art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2FELF1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FELF1_L",
+     "file": "2FELF1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "7524d8432d95aad36e52202b50f42d5366854a9c1afd6d227bf9745f136f91b3",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FELF1_S",
+     "file": "2FELF1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "9e0487e4437d5b31acbb98a722b011fae4a040f57d077ef5336ba997773e6b09",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "gog_artworks",
+   "source_status": "community-unverified: GOG IWD2 Artworks bonus, IWD:EE resolution",
+   "claimed_hi_res": "IWD:EE-resolution artwork",
+   "claimed_location": "GOG IWD2 Artworks bonus download",
+   "source_confidence": "community_research_unverified",
+   "notes": "Bonus-download art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2FELF2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FELF2_L",
+     "file": "2FELF2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "8a2cdfd7caafa8ea2892e95a4075389b4558f3c8eaa6ad364c76bee9fd102aed",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FELF2_S",
+     "file": "2FELF2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "554679bbdfadb5478fad28ddea838605becc556cae40d7c730fe51b322f6377f",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "gog_artworks",
+   "source_status": "community-unverified: GOG IWD2 Artworks bonus, IWD:EE resolution",
+   "claimed_hi_res": "IWD:EE-resolution artwork",
+   "claimed_location": "GOG IWD2 Artworks bonus download",
+   "source_confidence": "community_research_unverified",
+   "notes": "Bonus-download art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2FELF3",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FELF3_L",
+     "file": "2FELF3_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "0a0b5df0eb7e7fdc79bbdf1a407b198a03eb93c23efcb6351d801af50da41e29",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FELF3_S",
+     "file": "2FELF3_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "c442c87b165001cb57cf16edc55e376413abfb9ccb061ddf4aeb82bab20a9dd0",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "justin_sweet_old_gallery",
+   "source_status": "community-unverified: justinsweet.com old gallery (below IWD:EE size)",
+   "claimed_hi_res": "higher-res than IWD2 but not quite IWD:EE size",
+   "claimed_location": "justinsweet.com old gallery",
+   "source_confidence": "community_research_unverified",
+   "notes": "External artist-site art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2FGNM1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FGNM1_L",
+     "file": "2FGNM1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "860e1ea36261da4b334d0a09fbb9c887d5afd4061e8e889ef74f6ae88add907c",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FGNM1_S",
+     "file": "2FGNM1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "26549154047be933a9936e201b579aa2e68effea0e6987cbebc5dcd41e6d7b96",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2FHUM1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FHUM1_L",
+     "file": "2FHUM1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "88e57d3b27a58f321522d0e53a41b1f6447e59553ebf1ba07c1175ef9dfdf167",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FHUM1_S",
+     "file": "2FHUM1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "d3f8e67b15f2ce63b6f00f36b49971182b27a238bcd400ad205b611dcc0b8e0a",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2FHUM2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FHUM2_L",
+     "file": "2FHUM2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "9779c57c67f82a8b4617555d9333c01ced55705304a4db59d0dbabb330b2b16f",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FHUM2_S",
+     "file": "2FHUM2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "e4f25aab6b3bc14c126d3b9f26a44b516b9b08eb4f4fd373cb2c2fe9e03d0bb3",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2FHUM3",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FHUM3_L",
+     "file": "2FHUM3_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "ebf0cc1a377556d635802140b0659ea1e99c417aad40b10bd9861559fd67250f",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FHUM3_S",
+     "file": "2FHUM3_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "483ca6cdbf07731c55dc722a34e1087a9774d3113acedd69c6b203ddb77fc397",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2FHUM4",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FHUM4_L",
+     "file": "2FHUM4_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "7046e07d70c93fa2bb5c7b36ab5656181c563c358cd716813c16c13fcccd9016",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FHUM4_S",
+     "file": "2FHUM4_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "82a49ebb71623539f8715d99e55c139dce0d37b72ba61fe233590bbafc231a58",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "iwd2_additions",
+   "source_status": "community-unverified: IWD:EE 420x660 (IWD2 addition)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "First appeared in IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "2FORC1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FORC1_L",
+     "file": "2FORC1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "d90c98f13e421d6b1d5025da47d26fc17dca64424e0654da11a225322812ab2a",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FORC1_S",
+     "file": "2FORC1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "6ed016962cfd202544306b328c18ea7fd41e0fcafd118c1dc89ac83a398fe204",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "iwd2_additions",
+   "source_status": "community-unverified: IWD:EE 420x660 (IWD2 addition)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "First appeared in IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "2FTIF1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2FTIF1_L",
+     "file": "2FTIF1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "7ee9b592517b89877a13824f13cb3104bd1b5bd0f4ddf9695edbcced545d9fc9",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2FTIF1_S",
+     "file": "2FTIF1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "b9aed0f9434aa772a915f0c9b01de420d6c1c1ab0117788319d4ddd95db8ac9d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MAAS1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MAAS1_L",
+     "file": "2MAAS1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "66a92640ae9869ad5908e5e785265680e5db0392f8a096e8c4929f4a3b12ec57",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MAAS1_S",
+     "file": "2MAAS1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "2f04619d45711f882424586338c25f8b590767be77c28c6972a91a87e6828f41",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MBAR1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MBAR1_L",
+     "file": "2MBAR1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "bc1ce7d7aa6a5b3e0901e1f3cc9b4f72aca12ed953e40f1d932c7fa577bcd0ff",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MBAR1_S",
+     "file": "2MBAR1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "3fd87d014980bdbe96b539241ce865ec9ec770f7d9a5a7c2f0e7276c82426fe5",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "iwd2_additions",
+   "source_status": "community-unverified: IWD:EE 420x660 (IWD2 addition)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "First appeared in IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "2MDEF1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MDEF1_L",
+     "file": "2MDEF1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "0154d801b489b79502ec875e76ded5fdeb014b4c181d5c21d43866c316392084",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MDEF1_S",
+     "file": "2MDEF1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "d2dfea33667672188fa89eb6116c052101d540d605d8898523b5c3ae762f76bf",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "justin_sweet_site",
+   "source_status": "community-unverified: justinsweet.com hi-res (not fully cropped/post-processed)",
+   "claimed_hi_res": "hi-res on justinsweet.com, not completely cropped/post-processed",
+   "claimed_location": "justinsweet.com",
+   "source_confidence": "community_research_unverified",
+   "notes": "External artist-site art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2MDEF2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MDEF2_L",
+     "file": "2MDEF2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "52ee63b591dd5aaf437d9ffa7b40cfa968ec10376b689d7af16ec5462a6a0077",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MDEF2_S",
+     "file": "2MDEF2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "b5ab2844f04b0225353102b0779a0a2dc3d03178e561ee9c551e4428006c42d5",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "justin_sweet_site",
+   "source_status": "community-unverified: justinsweet.com hi-res (not fully cropped/post-processed)",
+   "claimed_hi_res": "hi-res on justinsweet.com, not completely cropped/post-processed",
+   "claimed_location": "justinsweet.com",
+   "source_confidence": "community_research_unverified",
+   "notes": "External artist-site art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2MDWF1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MDWF1_L",
+     "file": "2MDWF1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "2e0b7d1db73223f5aba005f30d141ca3496eb8f28c2d15a162f0a082ce66dba5",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MDWF1_S",
+     "file": "2MDWF1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "2308b1d7e802947d6fefc85f756e611e1499fca0560e5ec24bc6632c475dda98",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "justin_sweet_site",
+   "source_status": "community-unverified: justinsweet.com hi-res (not fully cropped/post-processed)",
+   "claimed_hi_res": "hi-res on justinsweet.com, not completely cropped/post-processed",
+   "claimed_location": "justinsweet.com",
+   "source_confidence": "community_research_unverified",
+   "notes": "External artist-site art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2MDWF2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MDWF2_L",
+     "file": "2MDWF2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "ca3c88233f57781c0be3c59150d33695b3956d47c30a730838f8ab8c7b45f63d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MDWF2_S",
+     "file": "2MDWF2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "7cad64358a8c15720ec7e879bc21eaf70357f218eff17847bf2eee63a4858078",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "justin_sweet_old_gallery",
+   "source_status": "community-unverified: justinsweet.com old gallery (below IWD:EE size)",
+   "claimed_hi_res": "higher-res than IWD2 but not quite IWD:EE size",
+   "claimed_location": "justinsweet.com old gallery",
+   "source_confidence": "community_research_unverified",
+   "notes": "External artist-site art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2MELF1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MELF1_L",
+     "file": "2MELF1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "4d6852a16a3b66b349a23967927eee14478edef46d33d60ddd07ba81e3134733",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MELF1_S",
+     "file": "2MELF1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "458d9f2da5abddccd4c5edb7d7d705fa42ed6f2ec74f5a98ff927f58b8faeae5",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MGNM1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MGNM1_L",
+     "file": "2MGNM1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "afcd7f092c219c40424829e01a0642c8e7593d1f43bf130ac669f88880c072c9",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MGNM1_S",
+     "file": "2MGNM1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "09b67faabd4fe6451cd16280ef7e79a743e5d807ff799cbc49a189a355ccc9c1",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "gog_artworks",
+   "source_status": "community-unverified: GOG IWD2 Artworks bonus, IWD:EE resolution",
+   "claimed_hi_res": "IWD:EE-resolution artwork",
+   "claimed_location": "GOG IWD2 Artworks bonus download",
+   "source_confidence": "community_research_unverified",
+   "notes": "Bonus-download art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2MHAF1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHAF1_L",
+     "file": "2MHAF1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "2427cd22444c65da29ed9400ac0c1613d89487feb5b7b5a1a8ed3ad766c06caf",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHAF1_S",
+     "file": "2MHAF1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "171db56d748c4f9759b16a902d04611ea0e981a9c6aea4f02cfddee1002671b7",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MHUM1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHUM1_L",
+     "file": "2MHUM1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "9e900dae3c875e5de1d74f521d039ee04296e8bccd0ee0701ec1d42e29258d5d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHUM1_S",
+     "file": "2MHUM1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "473bb2ddd60a8dcd630a7dde9e919a395253ae1e4667e3f2d84a20a40467b4f4",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "iwd2_additions",
+   "source_status": "community-unverified: IWD:EE 420x660 (IWD2 addition)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "First appeared in IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "2MHUM2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHUM2_L",
+     "file": "2MHUM2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "74090a88b1391cb72ec7cb3ea172090245727f19a6613b6409f63fc4f6f7e492",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHUM2_S",
+     "file": "2MHUM2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "8335e76ff9d7d2b53551462abc5819e420f2430593ad5e258ff08647844196c4",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MHUM3",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHUM3_L",
+     "file": "2MHUM3_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "c33954cb2f4a1e8578526daff5d7019dc05147ccb2b5408d54b207c6314f0ea6",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHUM3_S",
+     "file": "2MHUM3_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "08fb07c4131f13bd3748cdc72f5ca4a61e363914d104b2b08b854c6a90bb9621",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MHUM4",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHUM4_L",
+     "file": "2MHUM4_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "ed4d10638c81d4f07d358f9cb0f3c6ab0c7ac15e75afab17529df20aeb0b2d2b",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHUM4_S",
+     "file": "2MHUM4_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "2ba17b8b60bf89ea3f0e17e680e111b91d9ede129d5fec6e24290f61c0f896b0",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "justin_sweet_site",
+   "source_status": "community-unverified: justinsweet.com hi-res (not fully cropped/post-processed)",
+   "claimed_hi_res": "hi-res on justinsweet.com, not completely cropped/post-processed",
+   "claimed_location": "justinsweet.com",
+   "source_confidence": "community_research_unverified",
+   "notes": "External artist-site art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "2MHUM5",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHUM5_L",
+     "file": "2MHUM5_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "a6b1aa63772eedf0f2ea1490a393ee68fc38bc8056e18eedd25132800908037e",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHUM5_S",
+     "file": "2MHUM5_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "0336c0e722bfb031f1f334e72d19c8ded928e76aee3afeb7c2741f9e472a6652",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MHUM6",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHUM6_L",
+     "file": "2MHUM6_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "2cb3c6ded6b68f5dd52ffb59b7b3e7e3e82a3cf91a5c94ed8c817b0c3fa4b9bc",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHUM6_S",
+     "file": "2MHUM6_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "5bc783c8e706ec5a4b3e6eacd12f459afb5afa050dd4c201f892d39b375dab2f",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MHUM7",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MHUM7_L",
+     "file": "2MHUM7_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "82263b73f33228615ff64d43a55c13aafbc184c3b9743178a8760e4c794d3f3b",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MHUM7_S",
+     "file": "2MHUM7_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "efb927258d9e9cfb90f131e091d4dcbae9d894a3394a57fc6503377c3cad6d7e",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "unresolved",
+   "source_status": "community-unverified: unresolved (no hi-res found)",
+   "claimed_hi_res": "none found",
+   "claimed_location": null,
+   "source_confidence": "community_research_unverified",
+   "notes": "No hi-res source located by the community inventory; fallback or reviewed SR only."
+  },
+  {
+   "id": "2MORC1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MORC1_L",
+     "file": "2MORC1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "682b01b0d9c0b55a454a3ad17b7cb1947f448cc1be7a12622ce38e425f0fb260",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MORC1_S",
+     "file": "2MORC1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "0732a2051495a3c085ac5eece5c32cf985b415df62a3c5993f1276814471f327",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "iwd2_additions",
+   "source_status": "community-unverified: IWD:EE 420x660 (IWD2 addition)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "First appeared in IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "2MPAL1",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "2MPAL1_L",
+     "file": "2MPAL1_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208616,
+     "sha256": "43e39aa496daf8e6c91d5bc5b6e3166ebe8894dfe6f9c5df7e8292702eaac8f3",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "2MPAL1_S",
+     "file": "2MPAL1_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "915e982d0cf096e62816b9d1b37a354dabe46782ac8d38ebd01e9bdd4b8cdc7c",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "press_icewinddale",
+   "source_status": "community-unverified: press.icewinddale.com super hi-res",
+   "claimed_hi_res": "super hi-res press image",
+   "claimed_location": "press.icewinddale.com",
+   "source_confidence": "community_research_unverified",
+   "notes": "Press-page art: reference only until owner/provenance approval."
+  },
+  {
+   "id": "DFF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "DFF_L",
+     "file": "DFF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "a9c5e318ef3563865077d34333a3f30c970c02b536de00ab18c3e3c331f05975",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "DFF_S",
+     "file": "DFF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "727d23ec4b20fd7a45b108da798beb38749e545e4ea19eec3a818ad0384f4876",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "DMC",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "DMC_L",
+     "file": "DMC_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "00272ba4f84fd639214e71e679abdd074a5b6b2f149a3af50346e17c33379cbe",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "DMC_S",
+     "file": "DMC_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "a0ae87f285ca4b00ca991fff79528c2a21550dc29466506c066ef7170dd91c62",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "DMF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "DMF_L",
+     "file": "DMF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "ad0998f905cb0553b0bdaa70346df2103b98faf4879f8523f0621c049b294faf",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "DMF_S",
+     "file": "DMF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "3653b83121788d58c3558f9302687ec150b6be28987c56d71c623d5b46f517df",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "DMF2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "DMF2_L",
+     "file": "DMF2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "22e8da5c084ba5edb2beb2e93c58590065badab091766042d5494e1a4c550953",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "DMF2_S",
+     "file": "DMF2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "a555978eacba2717d415836e19d9889eadb83549ab2a3411d0ae7de07b86fa00",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "DMT",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "DMT_L",
+     "file": "DMT_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "6af9f3493c6418ba93e5552e0e9e30e08f2393fd3f40ec13f0788691a3e609fc",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "DMT_S",
+     "file": "DMT_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "ae4be080c6afa8f0a756d1e2137bfe846357b47256433bf9910e4099af285df2",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EFC",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EFC_L",
+     "file": "EFC_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "42d1f343cd150ff476b64769f08550deb654f2e0c617f173ca9fb74752404ef1",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EFC_S",
+     "file": "EFC_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "b7bc627685e5ee91257a3bc17d25e8ebe873deb3b14ab7c7cf10e9cdd0373297",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EFF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EFF_L",
+     "file": "EFF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "5566137eb893cd0c43da9fe079f8ce4b63d9089167ed3032b6e1f8c1c7394604",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EFF_S",
+     "file": "EFF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "84de8ffeaf1aea35c0d6122b1466e7f32a167a2076e98a41904f57d5e57808c2",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EFW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EFW_L",
+     "file": "EFW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "6648c67fb8224060b8fbff8acd9828a686929a26798590ba567247e0d3bd34b0",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EFW_S",
+     "file": "EFW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "b895069c8aa6348e0cee605b2202e5a9d75aa41a7f8db552db9af8478307cbe9",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EFW2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EFW2_L",
+     "file": "EFW2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "5845292e0ee7bc37bf248ac248101f15dc035ae5a9ba20bcde3bc328ce6c2f66",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EFW2_S",
+     "file": "EFW2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "2fab737e351b5bdb226ea067400078ef72e77741dbe2e03af4cc81090e2ea746",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EMC",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EMC_L",
+     "file": "EMC_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "d58f87e4f3e8847f047abc0d30219df754abe82f2a5e8d1034bb9332c444ef2c",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EMC_S",
+     "file": "EMC_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "fd7f829e3d9940bde3c90c664b8a5d0f2008d7ebaf58738901009e3af133a7c6",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EMF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EMF_L",
+     "file": "EMF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "eecc221a9831e0ca8760b56287e4892aeb7b2c32d7f7940bc1b9233eb53a8fbd",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EMF_S",
+     "file": "EMF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "1948f758885ae56be52686d8c789c1551c40249658e5bed07dbd9b6bc4c09e9e",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EMF2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EMF2_L",
+     "file": "EMF2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "9728084b2c5e4bdde49e17192736a29adde7ac2cf7358bc19d9943058d83e179",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EMF2_S",
+     "file": "EMF2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "cf04f84918d190f4089215db547fa36e9121c8441f46d1d678178aaf08fce7f1",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EMT",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EMT_L",
+     "file": "EMT_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "a3e0d9dbe8a63e059abecdd4bc52ad184d267adf1a575430de8d732513b5ac5d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EMT_S",
+     "file": "EMT_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "e7116b9d4eb424c5971d592a30faf08955d452a0f5e99c288a0b445281c2a068",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "EMW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "EMW_L",
+     "file": "EMW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "8892a50428fa6f2dd9bc752cdf8d4b5bd81a89b0b6e55f31f49b9256aaed3227",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "EMW_S",
+     "file": "EMW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "518a3ebb3fe7298a98db1b3dedec5672fda557304aeca7f0035f1e7bdfc29c06",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "GFW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "GFW_L",
+     "file": "GFW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "68341aca9b9723742f2fea54ce846687073203956c9f200ca20b55cb2e846f39",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "GFW_S",
+     "file": "GFW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "a0587f55a60f51329028dad415b0297ed2d100131a179cb9ab9444e8bbc2858d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "GMT",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "GMT_L",
+     "file": "GMT_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "aa944c4b335361d4531178bfe63ba7878fa4b10b10dbb282819889d4e7f5fabd",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "GMT_S",
+     "file": "GMT_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "2f0a874572837c8a6fd6d5b60286e7cb4abba909d1f8ec89a22248a060106ff6",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "GMW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "GMW_L",
+     "file": "GMW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "e0a0d975dc407eba4daacae28004c930980f3486de1df525ea25e1e8777d2112",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "GMW_S",
+     "file": "GMW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "6cde40218a2940d194417b65aa199d9c5d0041c19c141190d30706bc89f03e44",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HAFF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HAFF_L",
+     "file": "HAFF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "04771576149490238d669b88c4b011be5c3fb37d3eb6fae5daa215721a206502",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HAFF_S",
+     "file": "HAFF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "c682dae66280287297065679a25bb9ddcc25878b697ee1cf1d3179e2c9e22984",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HAFT",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HAFT_L",
+     "file": "HAFT_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "c77e5fd4839878477311e69b4fd9ecb4e5927b1694be8da5ebc4c8ce3b989a56",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HAFT_S",
+     "file": "HAFT_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "8a599251b96cc1c4c122e284383c18787126dc16f3c9e8b15ea435372eeb6a3f",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HAMF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HAMF_L",
+     "file": "HAMF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "6c6cdbbbb38ae2deedf23a4576cea30195270bda49d5349aa41c8558dfc4c664",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HAMF_S",
+     "file": "HAMF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "05c7247abe10553d031b16ced58c582535f2b669587db1596174a646c3eee4de",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HAMT",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HAMT_L",
+     "file": "HAMT_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "a559208bdec680a38b13dce2a96ce70679c0fc0e13fecb94a2615e00e79f2974",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HAMT_S",
+     "file": "HAMT_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "b71b34cb0b9be01f4fc3eee39918c5db00dfdc9e7724c85daa052e4cd20c9781",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HEFB",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HEFB_L",
+     "file": "HEFB_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "d073c5de3d18f4db91e83fc43358193f54f1e6068c5032ad43f118b47c67bc75",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HEFB_S",
+     "file": "HEFB_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "8a54f0f39769a321b4ca5dc9685712948b5de9fe286bfaa8099c18b29b34d02f",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HEFC",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HEFC_L",
+     "file": "HEFC_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "70e7aa49f8f6bfdf50955f75ee423db2f8e9573fc35deadeb0e54199eb2d4b37",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HEFC_S",
+     "file": "HEFC_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "d065b9a5d8dd276ffe346381a110002ee8b46f3340cc1de69170ce47396b1129",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HEFF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HEFF_L",
+     "file": "HEFF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "927a9364f166590e2dae923c729a6d1e180d97da695cbc701f1c9ac2b1875f9d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HEFF_S",
+     "file": "HEFF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "d3e3355f2378feea5b58057af54be4d6a34cd7978b15ad0dea262695a5b6a5f6",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HEFW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HEFW_L",
+     "file": "HEFW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "63b4d6ba1cb49d456dbb0492c5a256b5ce1ee7384647de63ef8123ba5b455bb2",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HEFW_S",
+     "file": "HEFW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "8cf31d87c62b8f25a2b3c73c82d3e655f5d2bc8809a9921543be64400a07486b",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HEMF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HEMF_L",
+     "file": "HEMF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "4614a5e0f4232b8768bb1d66f4da00bd0a857fe4b9a677365034750fc7f63f6f",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HEMF_S",
+     "file": "HEMF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "1ffa9cda5f898ac7a79a905c0f71515e1d206b3f7bd95dadecc4e8832235fda1",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HEMT",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HEMT_L",
+     "file": "HEMT_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "12c6245130d17e811c66764b7ca7a12527bc57e80cee6c4b94684eaac093692d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HEMT_S",
+     "file": "HEMT_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "5bd79c6f4c899e9cb197102a2736e640a410f6382a3a2d8a311e4f4dcfd8f3de",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HEMW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HEMW_L",
+     "file": "HEMW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "78f767464c1b3eba8310b8b5db2dd13c6e572ddd38cd845677de21269b44648e",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HEMW_S",
+     "file": "HEMW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "b20570682a03e275f742eff4532b7562eedfc5e6f141ebc058f80c1189ea0179",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFD",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFD_L",
+     "file": "HFD_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "f41187e4890af648c7e9305b088e0d7f7422126400b21b27b98f27965aca3a2a",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFD_S",
+     "file": "HFD_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "7498ed2624c236e0e7df591020c68d4f57e832b2f460cfa2135535e45b316013",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFF_L",
+     "file": "HFF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "c8951873d5c05ae4011b3099b3a4088c79c49a692363a829ff55dcbcca989d37",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFF_S",
+     "file": "HFF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "73ea9cdb44a6deea64ae8005272d1ef0f6af5b880e69cffc0ee51c0cfc64e3cc",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFF2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFF2_L",
+     "file": "HFF2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "e2583347466e6a8e1f068eea2646284a1ad7cced94aa72ecf1eb1f6f7e55e2c1",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFF2_S",
+     "file": "HFF2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "32951f1f6ca86dce70442d80023cf7089efa2dcee54e3d5b05a11b7ad0ea2650",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFT",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFT_L",
+     "file": "HFT_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "3cae886d685d705dec657191a4159d878ac11edaf554eb640573f880816eef11",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFT_S",
+     "file": "HFT_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "45894e8333a30d5b0a1ef22a2bb8a1884cac1ec14efef294dec3018dfb4c1f22",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFT2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFT2_L",
+     "file": "HFT2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "9491b2107f981213c8b84fd2450fd5d08e877a4147e811040f2a0fa9db498a04",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFT2_S",
+     "file": "HFT2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "a49d178bd22f2b8f4a915d739724a36c5a260bb6ddae891293e48cb5303c9e87",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFW_L",
+     "file": "HFW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "396ef72dbf40441e0287c41b717e9b6169f72d2887a85e0c97633fb4f904f193",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFW_S",
+     "file": "HFW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "7701c583a9640d05829c266a3e29c2edd7e030d61821e06b4af8010a2ebc635a",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFW2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFW2_L",
+     "file": "HFW2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "a481f7cf825db171bda91c3ae159cddefc1cd9e264b416707988cbea9aa273aa",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFW2_S",
+     "file": "HFW2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "e0083dbedcd517910a6f0070c7079b10c0f8decf6cda1a02b5d2637752ea6d28",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HFW3",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HFW3_L",
+     "file": "HFW3_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "4eaa31bc32496f2a0808651965cbd95970c58a46f7f821f3fb21fdedcf08291a",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HFW3_S",
+     "file": "HFW3_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "c5b622e79c2b95705a0624c7322ea2ad7db2deb82698dd0733c6d9cbedbd2263",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMB",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMB_L",
+     "file": "HMB_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "ca91db80e1dca37d4b0b65c2835c43dc80b9f30557ef8800d712d0a8bad5dda4",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMB_S",
+     "file": "HMB_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "0f282cee04a9fc399c0a3c6e62c8c393bf8af4ea0822e3cdadd1919efd9f28e8",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMB2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMB2_L",
+     "file": "HMB2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "43ce6a1186d3473cb0519a87b74f71e64df41c28149cbdc1c00ae7be89d969c2",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMB2_S",
+     "file": "HMB2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "92dfac7eb8759b410764fb13a7c8924ef342bbb808b9232b9fc81905c15f37bf",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMC",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMC_L",
+     "file": "HMC_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "ef3c0daf97d0973d6dddbe31496d3ec57507e00e88922f85bd3e2d54f4e43185",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMC_S",
+     "file": "HMC_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "4d45bdec191ef37b69c30631616317a25046e1d37c8dc79226df34b3f9a868b0",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMC2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMC2_L",
+     "file": "HMC2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "0d90967d47c6e933d7c88ef092fb1f357183cbdcc93fd6aed77ac5e3d8bbbc59",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMC2_S",
+     "file": "HMC2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "96b6cdf1dc69e4398a08eb87c082a9f4dc9168dcfd774bdda8ed6f00eec5b9e7",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMC3",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMC3_L",
+     "file": "HMC3_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "db612749193eadc6ca21183fad89b6b3b8376f1d7b5a8c77fb39fe084dd993c8",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMC3_S",
+     "file": "HMC3_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "58aef30368b0e8838f972c6a0ae3e3787eb26ee27cd40e5414468927cf9eb20a",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMC4",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMC4_L",
+     "file": "HMC4_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "b9ba75a234b548d20af7535b5633085894828d7de3d8ede1ca19cc15aac66ba2",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMC4_S",
+     "file": "HMC4_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "b4eb98bd9d29f6c3c618c6f3c64928af364c06bde0dbdb044e050b8aa4da5356",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMF",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMF_L",
+     "file": "HMF_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "ce9b3684544097a9d379c724330dcba6fba78c3e716b8ef8d75e2efde255e628",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMF_S",
+     "file": "HMF_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "217945b76ed958378905b01b517e489d932b32f104ff6ad7d671c8b4a78170b0",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "Explicitly cited in the report/guidance: IWD:EE hi-res counterpart (420x660) is the first source-recovery spike; HMF_S is its own crop test. IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMF2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMF2_L",
+     "file": "HMF2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "c0499bc70da1826c77d66f8652d8abafc260fe18fce108aca52f4c2a8f0834c3",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMF2_S",
+     "file": "HMF2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "951e66a2cb0296a9c4fb13bfca72ec5c7f956c76214e2c2d9ff3c26faafb1501",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMF3",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMF3_L",
+     "file": "HMF3_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "a324211495881882821438a3c2ae1136ca7b4d689668369eac81aacb3e150362",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMF3_S",
+     "file": "HMF3_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "f42b321aa4599e9b687bb81e7c0589956ad1d170caf063b41619864c3a86e868",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMF4",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMF4_L",
+     "file": "HMF4_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "b896bcd4bf89a07976dbe2ce57365a83e798322c9dcca8f42a993ed21697a379",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMF4_S",
+     "file": "HMF4_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "7055533b43a17e8d19eff09d189b1a5d8f384817e6eb5d3c826f8b53ae4f7046",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMF5",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMF5_L",
+     "file": "HMF5_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "e666a2a328712009631b3961b381c53b9f67c5a925a5b7da088c4c765ae980c4",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMF5_S",
+     "file": "HMF5_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "e2fd1f0edce3b5cfc6d9418a2f0e9f78e47f02c37fe02a610805ff8764544aea",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMF6",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMF6_L",
+     "file": "HMF6_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "df20ff95e7aea536d363e8f83deb54661f4fc6aaa5a1f248d306c0a2725d70db",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMF6_S",
+     "file": "HMF6_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "9441371e9318bb9657a7648281068ccd8bbad264b03b1151e5b470179dbbb5e2",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMF7",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMF7_L",
+     "file": "HMF7_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "5c5346bb472d8180baf95da9ab9222001f20bbe40a1bafd12976427105d683ba",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMF7_S",
+     "file": "HMF7_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "0728c98cee1d86267fd35973d3283d8604f24250eca20d61e7f84c29e7f3dfc6",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMW",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMW_L",
+     "file": "HMW_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "c7df25920a68b08115d32be9b67a30404207f92f21406fffd01f64ccb8103ffd",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMW_S",
+     "file": "HMW_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "3b0d8b64f5d82d4e2f3d62a2bb47e645f9b26ab32dd49f8e0754d2469208022a",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMW2",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMW2_L",
+     "file": "HMW2_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "2684d64926efd62115279eecb5be0289b77f0eef06e520f04f6707d701736f94",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMW2_S",
+     "file": "HMW2_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "7b9e8e2385282e4dae3a37a348984bf42effd1ce390a3a59ef52163f94e506a0",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMW3",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMW3_L",
+     "file": "HMW3_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "9b91f855f74f649ee424e007b13eed796798cf0630ed67a69de9295c7cb6813b",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMW3_S",
+     "file": "HMW3_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "dc1997336e5a9b83ae2dca9fe84aba765bdfbfc3f9bc01ecb865c15119e81947",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  },
+  {
+   "id": "HMW4",
+   "present": {
+    "L": true,
+    "S": true
+   },
+   "resources": {
+    "L": {
+     "resource": "HMW4_L",
+     "file": "HMW4_L.BMP",
+     "present": true,
+     "width": 210,
+     "height": 330,
+     "bit_count": 24,
+     "size_bytes": 208614,
+     "sha256": "91709c69ec1a4c99c3d1c1bf7c49da914c96eeee754a772725b6017d3333493d",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    },
+    "S": {
+     "resource": "HMW4_S",
+     "file": "HMW4_S.BMP",
+     "present": true,
+     "width": 42,
+     "height": 42,
+     "bit_count": 24,
+     "size_bytes": 5432,
+     "sha256": "e24f8ae0096326310fc4d5a139a0bd99d0e714edc15202cf4fa7980d70859a3b",
+     "green_keyed_pixels": 0,
+     "source": "key:data/ARTport.bif",
+     "source_is_override": false
+    }
+   },
+   "source_category": "inherited_iwd1",
+   "source_status": "community-unverified: IWD:EE 420x660 (inherited from IWD1)",
+   "claimed_hi_res": "IWD:EE built-in portrait, 420x660",
+   "claimed_location": "IWD:EE install",
+   "source_confidence": "community_research_unverified",
+   "notes": "IWD1 portrait copied into IWD2; community inventory says IWD:EE has a hi-res version."
+  }
+ ]
+}

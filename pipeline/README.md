@@ -12,6 +12,10 @@ review contact sheets in [`pack/review/pilot-1/experiments/sheets/`](../pack/rev
 Contact sheets contain derived game art for review only; the MIT licence covers
 the pipeline code, not the art. Art lives under `pack/`.
 
+What counts as faithful to the original, the per-class gates and the review
+ledger are in [`fidelity.md`](fidelity.md). It constrains the sharp-art layer
+only, not the depth/normal maps or animated overlays.
+
 **Scope vs the pack README target:** pilot 1 covers only the "Upscaled art"
 (sharp-art) layer for arms 1–2. The README's Pillars of Eternity II target also
 requires depth/normal maps for area art and sprites, animated overlays

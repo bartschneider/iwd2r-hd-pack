@@ -22,7 +22,7 @@ Characters stay 2D, lit through their normal maps; true 3D models are out of sco
 
 ## Layout
 
-- `pipeline/`: the tooling that produces the pack: extracting the original assets from the player's game, upscaling them, and rebuilding them in the formats the engine loads. The hard part is BAM handling: palettes, animation frames, shadows and colour-key transparency all have to survive the upscale.
+- `pipeline/`: the maintainers' tooling that produces the pack: extracting the original assets from a copy of the game, upscaling them, and rebuilding them in the formats the engine loads. Players never run it: they download the finished pack, and nothing is upscaled on their machine. The hard part is BAM handling: palettes, animation frames, shadows and colour-key transparency all have to survive the upscale.
 - `pack/`: the produced assets, in iwd2r's pack format, once that format exists (iwd2r HD plan, phase 3).
   `pack/review/` holds the comparison sheets from pipeline experiments: any image made from the game's art goes under `pack/`, never under `pipeline/`.
 
@@ -32,7 +32,7 @@ Projects that already solved much of this for other Infinity Engine games. Study
 
 - [PST:EE Forever](https://b5635.github.io/pst-ee-forever/compare.html): an HD mod for Planescape: Torment: Enhanced Edition. Its compare page shows vanilla next to the mod, including the effect pipeline and the raw sprite files frame by frame, which is the same BAM problem this pack faces.
 - [BG2 HD Visual Project](https://bg2hd.gaurox.dev/): an unofficial HD mod for Baldur's Gate II: Enhanced Edition, with 4× maps, animated scenery and reworked sprites.
-- [SeedVR](https://github.com/ByteDance-Seed/SeedVR) (7B): the open image and video restoration model the PST:EE Forever author settled on for upscaling. It runs locally on a GPU.
+- [SeedVR](https://github.com/ByteDance-Seed/SeedVR) (7B): the open image and video restoration model the PST:EE Forever author settled on for upscaling. The maintainers run it on their own GPUs.
 
 ## Licence
 

@@ -32,6 +32,7 @@ pipeline/
   run_arms.py        run controls + Real-ESRGAN general x4 on the samples
   evaluate.py        downscale metrics, temporal + seam diagnostics, contact sheets
   verify_inventory.py  BAMC round-trip over every BAM in CHITIN.KEY
+  portrait_inventory.py  IWD2 portrait ledger -> experiments/portraits.{json,md}
   tests/test_roundtrip.py  unit tests against the installed game data
 ```
 

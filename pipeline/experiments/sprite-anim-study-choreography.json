@@ -1,0 +1,5324 @@
+{
+ "schema_version": 1,
+ "creature": "human_fighter_axe",
+ "display_name": "Male human fighter (armor 1) with battle axe",
+ "source": "composited source BAM layers (body + weapon at shared anchor); metrics from source_trajectory.json",
+ "prompt_style": "same lowercase comma-separated pose phrasing as pipeline/sprite_gen_anim.py FRAME_POSES; FLUX 3 stage wraps this as \"Pose: <sentence>. (frame i of N)\" after its identity/style preamble",
+ "timing": {
+  "bam_frame_durations": null,
+  "fps": null,
+  "manifest_durations": null,
+  "evidence": "BAM v1 header is 24 bytes (frames, cycles, transparent, table/palette/frame-list offsets); FRAMEENTRY is width/height/centre_x/centre_y/offset; SEQUENCEENTRY is frames + starting_frame; there is no duration/fps field in the BAM or in the sample manifest (pipeline/experiments/sprite-frames.md note 8: \"BAM V1 stores no frame durations; timing comes from the engine animation code\").",
+  "note": "Playback rate is set by the engine animation code, not stored in these files. pipeline/sprite_gen_anim.py uses 120 ms/frame only as a preview GIF/APNG export convention (duration_ms=120), not source timing. Frame counts: walk 10, attack_slash 14."
+ },
+ "animations": {
+  "walk": {
+   "animation": "walk",
+   "body_resource": "CDMB1G11",
+   "weapon_resource": "WQLAXG1",
+   "frame_count": 10,
+   "dirs": {
+    "0": {
+     "dir": 0,
+     "compass": "S",
+     "facing_prompt": "front view facing directly toward the viewer",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "front view facing directly toward the viewer, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -11.4,
+        -15.0
+       ],
+       "weapon_bbox_size": [
+        5,
+        18
+       ],
+       "weapon_axis_deg": 98.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.6,
+        -16.4
+       ],
+       "body_bbox_size": [
+        32,
+        43
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "front view facing directly toward the viewer, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -11.5,
+        -15.2
+       ],
+       "weapon_bbox_size": [
+        3,
+        17
+       ],
+       "weapon_axis_deg": 94.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -14.5
+       ],
+       "body_bbox_size": [
+        33,
+        42
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "front view facing directly toward the viewer, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -11.5,
+        -15.8
+       ],
+       "weapon_bbox_size": [
+        3,
+        14
+       ],
+       "weapon_axis_deg": 93.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -15.3
+       ],
+       "body_bbox_size": [
+        33,
+        35
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "front view facing directly toward the viewer, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -11.7,
+        -14.0
+       ],
+       "weapon_bbox_size": [
+        3,
+        14
+       ],
+       "weapon_axis_deg": 96.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.3,
+        -16.1
+       ],
+       "body_bbox_size": [
+        32,
+        32
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "front view facing directly toward the viewer, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -11.2,
+        -13.3
+       ],
+       "weapon_bbox_size": [
+        3,
+        15
+       ],
+       "weapon_axis_deg": 93.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -16.5
+       ],
+       "body_bbox_size": [
+        31,
+        39
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "front view facing directly toward the viewer, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -10.0,
+        -11.7
+       ],
+       "weapon_bbox_size": [
+        2,
+        15
+       ],
+       "weapon_axis_deg": 90.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -16.1
+       ],
+       "body_bbox_size": [
+        28,
+        43
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "front view facing directly toward the viewer, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -8.7,
+        -10.0
+       ],
+       "weapon_bbox_size": [
+        4,
+        16
+       ],
+       "weapon_axis_deg": 83.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -15.0
+       ],
+       "body_bbox_size": [
+        27,
+        43
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "front view facing directly toward the viewer, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -9.0,
+        -10.6
+       ],
+       "weapon_bbox_size": [
+        4,
+        16
+       ],
+       "weapon_axis_deg": 84.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.5,
+        -15.6
+       ],
+       "body_bbox_size": [
+        28,
+        35
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "front view facing directly toward the viewer, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -10.2,
+        -12.7
+       ],
+       "weapon_bbox_size": [
+        3,
+        17
+       ],
+       "weapon_axis_deg": 89.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.6,
+        -15.9
+       ],
+       "body_bbox_size": [
+        28,
+        31
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "front view facing directly toward the viewer, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried upright in his right hand at his right side (viewer-left), blade up, bobbing only a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -10.7,
+        -13.2
+       ],
+       "weapon_bbox_size": [
+        3,
+        17
+       ],
+       "weapon_axis_deg": 94.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.6,
+        -16.8
+       ],
+       "body_bbox_size": [
+        31,
+        35
+       ]
+      }
+     ]
+    },
+    "1": {
+     "dir": 1,
+     "compass": "SSW",
+     "facing_prompt": "front view turned slightly toward the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "front view turned slightly toward the viewer-left, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -12.8,
+        -17.6
+       ],
+       "weapon_bbox_size": [
+        12,
+        19
+       ],
+       "weapon_axis_deg": 118.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -16.2
+       ],
+       "body_bbox_size": [
+        27,
+        42
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "front view turned slightly toward the viewer-left, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.7,
+        -17.2
+       ],
+       "weapon_bbox_size": [
+        13,
+        18
+       ],
+       "weapon_axis_deg": 122.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -14.0
+       ],
+       "body_bbox_size": [
+        26,
+        40
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "front view turned slightly toward the viewer-left, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -16.8,
+        -17.5
+       ],
+       "weapon_bbox_size": [
+        11,
+        13
+       ],
+       "weapon_axis_deg": 123.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -14.5
+       ],
+       "body_bbox_size": [
+        26,
+        35
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "front view turned slightly toward the viewer-left, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -17.1,
+        -17.1
+       ],
+       "weapon_bbox_size": [
+        12,
+        15
+       ],
+       "weapon_axis_deg": 125.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.7,
+        -15.7
+       ],
+       "body_bbox_size": [
+        30,
+        33
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "front view turned slightly toward the viewer-left, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -17.2,
+        -15.9
+       ],
+       "weapon_bbox_size": [
+        13,
+        16
+       ],
+       "weapon_axis_deg": 126.2,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.8,
+        -16.4
+       ],
+       "body_bbox_size": [
+        32,
+        40
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "front view turned slightly toward the viewer-left, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -17.0,
+        -14.4
+       ],
+       "weapon_bbox_size": [
+        11,
+        17
+       ],
+       "weapon_axis_deg": 120.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.5,
+        -16.3
+       ],
+       "body_bbox_size": [
+        32,
+        43
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "front view turned slightly toward the viewer-left, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -15.9,
+        -14.5
+       ],
+       "weapon_bbox_size": [
+        9,
+        16
+       ],
+       "weapon_axis_deg": 116.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.3,
+        -15.3
+       ],
+       "body_bbox_size": [
+        32,
+        44
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "front view turned slightly toward the viewer-left, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -16.3,
+        -14.2
+       ],
+       "weapon_bbox_size": [
+        8,
+        15
+       ],
+       "weapon_axis_deg": 114.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -15.4
+       ],
+       "body_bbox_size": [
+        32,
+        36
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "front view turned slightly toward the viewer-left, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -15.8,
+        -15.4
+       ],
+       "weapon_bbox_size": [
+        11,
+        18
+       ],
+       "weapon_axis_deg": 117.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -15.5
+       ],
+       "body_bbox_size": [
+        30,
+        32
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "front view turned slightly toward the viewer-left, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried in his right hand at his right side (viewer-left), angled up-left across his flank, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.4,
+        -15.5
+       ],
+       "weapon_bbox_size": [
+        11,
+        20
+       ],
+       "weapon_axis_deg": 116.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.3,
+        -16.4
+       ],
+       "body_bbox_size": [
+        29,
+        34
+       ]
+      }
+     ]
+    },
+    "2": {
+     "dir": 2,
+     "compass": "SW",
+     "facing_prompt": "three-quarter front view turned to the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "three-quarter front view turned to the viewer-left, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -12.9,
+        -20.3
+       ],
+       "weapon_bbox_size": [
+        15,
+        14
+       ],
+       "weapon_axis_deg": 135.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -15.8
+       ],
+       "body_bbox_size": [
+        25,
+        39
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "three-quarter front view turned to the viewer-left, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -15.6,
+        -21.1
+       ],
+       "weapon_bbox_size": [
+        16,
+        12
+       ],
+       "weapon_axis_deg": 140.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.5,
+        -13.7
+       ],
+       "body_bbox_size": [
+        25,
+        39
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "three-quarter front view turned to the viewer-left, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -18.9,
+        -22.4
+       ],
+       "weapon_bbox_size": [
+        19,
+        12
+       ],
+       "weapon_axis_deg": 149.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.1,
+        -14.1
+       ],
+       "body_bbox_size": [
+        22,
+        34
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "three-quarter front view turned to the viewer-left, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -19.8,
+        -21.8
+       ],
+       "weapon_bbox_size": [
+        19,
+        11
+       ],
+       "weapon_axis_deg": 150.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.1,
+        -15.0
+       ],
+       "body_bbox_size": [
+        24,
+        35
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "three-quarter front view turned to the viewer-left, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -20.6,
+        -20.3
+       ],
+       "weapon_bbox_size": [
+        20,
+        12
+       ],
+       "weapon_axis_deg": 149.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -15.5
+       ],
+       "body_bbox_size": [
+        31,
+        40
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "three-quarter front view turned to the viewer-left, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -21.2,
+        -19.0
+       ],
+       "weapon_bbox_size": [
+        19,
+        13
+       ],
+       "weapon_axis_deg": 144.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -15.9
+       ],
+       "body_bbox_size": [
+        33,
+        42
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "three-quarter front view turned to the viewer-left, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -21.1,
+        -18.0
+       ],
+       "weapon_bbox_size": [
+        17,
+        15
+       ],
+       "weapon_axis_deg": 138.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -15.1
+       ],
+       "body_bbox_size": [
+        34,
+        43
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "three-quarter front view turned to the viewer-left, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -20.8,
+        -18.2
+       ],
+       "weapon_bbox_size": [
+        18,
+        15
+       ],
+       "weapon_axis_deg": 138.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.8,
+        -14.9
+       ],
+       "body_bbox_size": [
+        31,
+        36
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "three-quarter front view turned to the viewer-left, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -19.0,
+        -19.3
+       ],
+       "weapon_bbox_size": [
+        18,
+        15
+       ],
+       "weapon_axis_deg": 139.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.2,
+        -14.7
+       ],
+       "body_bbox_size": [
+        28,
+        34
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "three-quarter front view turned to the viewer-left, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried in his right hand across the front of his body, shaft diagonal with the blade pointing up-left, bobbing gently with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -16.2,
+        -19.1
+       ],
+       "weapon_bbox_size": [
+        18,
+        16
+       ],
+       "weapon_axis_deg": 136.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -15.9
+       ],
+       "body_bbox_size": [
+        24,
+        33
+       ]
+      }
+     ]
+    },
+    "3": {
+     "dir": 3,
+     "compass": "SWW",
+     "facing_prompt": "three-quarter front view turned toward the viewer-left, nearly in profile",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -11.4,
+        -22.8
+       ],
+       "weapon_bbox_size": [
+        14,
+        9
+       ],
+       "weapon_axis_deg": 149.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -15.7
+       ],
+       "body_bbox_size": [
+        30,
+        37
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.0,
+        -24.9
+       ],
+       "weapon_bbox_size": [
+        18,
+        9
+       ],
+       "weapon_axis_deg": 158.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -13.9
+       ],
+       "body_bbox_size": [
+        28,
+        37
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -17.9,
+        -27.2
+       ],
+       "weapon_bbox_size": [
+        24,
+        7
+       ],
+       "weapon_axis_deg": 166.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -14.5
+       ],
+       "body_bbox_size": [
+        24,
+        34
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -19.1,
+        -26.6
+       ],
+       "weapon_bbox_size": [
+        24,
+        7
+       ],
+       "weapon_axis_deg": 169.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.0,
+        -15.1
+       ],
+       "body_bbox_size": [
+        21,
+        37
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -20.2,
+        -25.6
+       ],
+       "weapon_bbox_size": [
+        25,
+        7
+       ],
+       "weapon_axis_deg": 166.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -14.9
+       ],
+       "body_bbox_size": [
+        29,
+        40
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -21.2,
+        -24.5
+       ],
+       "weapon_bbox_size": [
+        24,
+        9
+       ],
+       "weapon_axis_deg": 163.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.6,
+        -15.1
+       ],
+       "body_bbox_size": [
+        33,
+        42
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -22.6,
+        -23.5
+       ],
+       "weapon_bbox_size": [
+        23,
+        10
+       ],
+       "weapon_axis_deg": 158.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -14.8
+       ],
+       "body_bbox_size": [
+        31,
+        42
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -21.9,
+        -23.8
+       ],
+       "weapon_bbox_size": [
+        23,
+        11
+       ],
+       "weapon_axis_deg": 157.3,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.0,
+        -14.3
+       ],
+       "body_bbox_size": [
+        27,
+        38
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -19.1,
+        -24.1
+       ],
+       "weapon_bbox_size": [
+        23,
+        11
+       ],
+       "weapon_axis_deg": 157.3,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -14.0
+       ],
+       "body_bbox_size": [
+        26,
+        37
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried in his right hand at his right side, held nearly horizontal pointing forward-left with the blade leading, bobbing gently",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -15.4,
+        -23.2
+       ],
+       "weapon_bbox_size": [
+        19,
+        10
+       ],
+       "weapon_axis_deg": 154.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.7,
+        -15.3
+       ],
+       "body_bbox_size": [
+        27,
+        33
+       ]
+      }
+     ]
+    },
+    "4": {
+     "dir": 4,
+     "compass": "W",
+     "facing_prompt": "left profile view facing the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "left profile view facing the viewer-left, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -7.2,
+        -25.5
+       ],
+       "weapon_bbox_size": [
+        24,
+        7
+       ],
+       "weapon_axis_deg": 170.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.5,
+        -15.9
+       ],
+       "body_bbox_size": [
+        32,
+        34
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "left profile view facing the viewer-left, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -12.2,
+        -27.8
+       ],
+       "weapon_bbox_size": [
+        15,
+        7
+       ],
+       "weapon_axis_deg": 176.2,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -14.8
+       ],
+       "body_bbox_size": [
+        29,
+        35
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "left profile view facing the viewer-left, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.9,
+        -31.1
+       ],
+       "weapon_bbox_size": [
+        19,
+        7
+       ],
+       "weapon_axis_deg": 2.2,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.0,
+        -15.4
+       ],
+       "body_bbox_size": [
+        25,
+        36
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "left profile view facing the viewer-left, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -16.2,
+        -30.9
+       ],
+       "weapon_bbox_size": [
+        20,
+        6
+       ],
+       "weapon_axis_deg": 2.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -15.2
+       ],
+       "body_bbox_size": [
+        22,
+        39
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "left profile view facing the viewer-left, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -17.7,
+        -30.1
+       ],
+       "weapon_bbox_size": [
+        19,
+        6
+       ],
+       "weapon_axis_deg": 0.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.2,
+        -14.5
+       ],
+       "body_bbox_size": [
+        29,
+        40
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "left profile view facing the viewer-left, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -18.7,
+        -29.4
+       ],
+       "weapon_bbox_size": [
+        24,
+        6
+       ],
+       "weapon_axis_deg": 178.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.1,
+        -15.0
+       ],
+       "body_bbox_size": [
+        33,
+        39
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "left profile view facing the viewer-left, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -19.3,
+        -29.0
+       ],
+       "weapon_bbox_size": [
+        24,
+        5
+       ],
+       "weapon_axis_deg": 174.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.5,
+        -14.6
+       ],
+       "body_bbox_size": [
+        31,
+        40
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "left profile view facing the viewer-left, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -18.6,
+        -29.0
+       ],
+       "weapon_bbox_size": [
+        25,
+        5
+       ],
+       "weapon_axis_deg": 174.2,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.5,
+        -14.4
+       ],
+       "body_bbox_size": [
+        26,
+        39
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "left profile view facing the viewer-left, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -17.1,
+        -28.3
+       ],
+       "weapon_bbox_size": [
+        19,
+        6
+       ],
+       "weapon_axis_deg": 170.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.5,
+        -14.4
+       ],
+       "body_bbox_size": [
+        24,
+        39
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "left profile view facing the viewer-left, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried in his right hand at shoulder height, held horizontal pointing forward-left with the blade leading, bobbing a few pixels with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -13.3,
+        -26.4
+       ],
+       "weapon_bbox_size": [
+        17,
+        6
+       ],
+       "weapon_axis_deg": 167.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.5,
+        -15.7
+       ],
+       "body_bbox_size": [
+        30,
+        36
+       ]
+      }
+     ]
+    },
+    "5": {
+     "dir": 5,
+     "compass": "NWW",
+     "facing_prompt": "three-quarter back view turned away to the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "three-quarter back view turned away to the viewer-left, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        2.9,
+        -26.9
+       ],
+       "weapon_bbox_size": [
+        21,
+        5
+       ],
+       "weapon_axis_deg": 7.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.5,
+        -16.1
+       ],
+       "body_bbox_size": [
+        34,
+        38
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "three-quarter back view turned away to the viewer-left, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -6.4,
+        -30.0
+       ],
+       "weapon_bbox_size": [
+        22,
+        8
+       ],
+       "weapon_axis_deg": 12.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.5,
+        -15.1
+       ],
+       "body_bbox_size": [
+        28,
+        39
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "three-quarter back view turned away to the viewer-left, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -11.3,
+        -34.5
+       ],
+       "weapon_bbox_size": [
+        13,
+        8
+       ],
+       "weapon_axis_deg": 22.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -16.2
+       ],
+       "body_bbox_size": [
+        26,
+        39
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "three-quarter back view turned away to the viewer-left, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -12.2,
+        -34.5
+       ],
+       "weapon_bbox_size": [
+        14,
+        8
+       ],
+       "weapon_axis_deg": 20.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -15.3
+       ],
+       "body_bbox_size": [
+        24,
+        40
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "three-quarter back view turned away to the viewer-left, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -13.4,
+        -33.9
+       ],
+       "weapon_bbox_size": [
+        15,
+        8
+       ],
+       "weapon_axis_deg": 18.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.2,
+        -14.6
+       ],
+       "body_bbox_size": [
+        29,
+        40
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "three-quarter back view turned away to the viewer-left, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.2,
+        -33.5
+       ],
+       "weapon_bbox_size": [
+        17,
+        7
+       ],
+       "weapon_axis_deg": 13.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.3,
+        -15.1
+       ],
+       "body_bbox_size": [
+        34,
+        39
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "three-quarter back view turned away to the viewer-left, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -16.0,
+        -33.2
+       ],
+       "weapon_bbox_size": [
+        18,
+        7
+       ],
+       "weapon_axis_deg": 9.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.0,
+        -14.7
+       ],
+       "body_bbox_size": [
+        32,
+        38
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "three-quarter back view turned away to the viewer-left, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.8,
+        -33.0
+       ],
+       "weapon_bbox_size": [
+        18,
+        6
+       ],
+       "weapon_axis_deg": 6.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.8,
+        -14.4
+       ],
+       "body_bbox_size": [
+        27,
+        40
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "three-quarter back view turned away to the viewer-left, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -12.8,
+        -32.0
+       ],
+       "weapon_bbox_size": [
+        15,
+        6
+       ],
+       "weapon_axis_deg": 7.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.6,
+        -14.8
+       ],
+       "body_bbox_size": [
+        24,
+        41
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "three-quarter back view turned away to the viewer-left, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried in his right hand behind him at his right side, shaft nearly horizontal pointing back-left, only a thin edge visible as it bobs",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -8.5,
+        -28.8
+       ],
+       "weapon_bbox_size": [
+        22,
+        7
+       ],
+       "weapon_axis_deg": 8.3,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.7,
+        -15.3
+       ],
+       "body_bbox_size": [
+        29,
+        41
+       ]
+      }
+     ]
+    },
+    "6": {
+     "dir": 6,
+     "compass": "NW",
+     "facing_prompt": "three-quarter back view facing away to the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "three-quarter back view facing away to the viewer-left, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.8,
+        -23.8
+       ],
+       "weapon_bbox_size": [
+        7,
+        4
+       ],
+       "weapon_axis_deg": 28.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.3,
+        -16.6
+       ],
+       "body_bbox_size": [
+        34,
+        43
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "three-quarter back view facing away to the viewer-left, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        9.9,
+        -25.3
+       ],
+       "weapon_bbox_size": [
+        5,
+        4
+       ],
+       "weapon_axis_deg": 39.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -16.0
+       ],
+       "body_bbox_size": [
+        33,
+        42
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "three-quarter back view facing away to the viewer-left, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        1.4,
+        -31.5
+       ],
+       "weapon_bbox_size": [
+        17,
+        13
+       ],
+       "weapon_axis_deg": 34.2,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.3,
+        -16.7
+       ],
+       "body_bbox_size": [
+        32,
+        42
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "three-quarter back view facing away to the viewer-left, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -4.9,
+        -36.7
+       ],
+       "weapon_bbox_size": [
+        17,
+        15
+       ],
+       "weapon_axis_deg": 38.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -15.2
+       ],
+       "body_bbox_size": [
+        26,
+        41
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "three-quarter back view facing away to the viewer-left, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -6.9,
+        -37.1
+       ],
+       "weapon_bbox_size": [
+        17,
+        14
+       ],
+       "weapon_axis_deg": 36.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -15.0
+       ],
+       "body_bbox_size": [
+        26,
+        43
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "three-quarter back view facing away to the viewer-left, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -9.6,
+        -37.1
+       ],
+       "weapon_bbox_size": [
+        7,
+        8
+       ],
+       "weapon_axis_deg": 53.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.4,
+        -15.2
+       ],
+       "body_bbox_size": [
+        30,
+        44
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "three-quarter back view facing away to the viewer-left, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -10.9,
+        -36.8
+       ],
+       "weapon_bbox_size": [
+        8,
+        8
+       ],
+       "weapon_axis_deg": 45.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.2,
+        -15.3
+       ],
+       "body_bbox_size": [
+        30,
+        42
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "three-quarter back view facing away to the viewer-left, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -10.0,
+        -36.3
+       ],
+       "weapon_bbox_size": [
+        8,
+        7
+       ],
+       "weapon_axis_deg": 42.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.7,
+        -14.8
+       ],
+       "body_bbox_size": [
+        24,
+        41
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "three-quarter back view facing away to the viewer-left, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -8.2,
+        -34.9
+       ],
+       "weapon_bbox_size": [
+        5,
+        8
+       ],
+       "weapon_axis_deg": 59.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.5,
+        -14.9
+       ],
+       "body_bbox_size": [
+        21,
+        43
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "three-quarter back view facing away to the viewer-left, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried in his right hand on the far side of his body, mostly hidden \u2014 only a small edge of the axehead peeks past his right shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        9.0,
+        -25.5
+       ],
+       "weapon_bbox_size": [
+        2,
+        3
+       ],
+       "weapon_axis_deg": 58.3,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.8,
+        -15.6
+       ],
+       "body_bbox_size": [
+        26,
+        45
+       ]
+      }
+     ]
+    },
+    "7": {
+     "dir": 7,
+     "compass": "NNW",
+     "facing_prompt": "back view turned slightly to the viewer-left, mostly seen from behind",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        8.0,
+        -24.4
+       ],
+       "weapon_bbox_size": [
+        8,
+        11
+       ],
+       "weapon_axis_deg": 55.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -15.8
+       ],
+       "body_bbox_size": [
+        34,
+        47
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        8.1,
+        -26.8
+       ],
+       "weapon_bbox_size": [
+        7,
+        11
+       ],
+       "weapon_axis_deg": 58.3,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -15.4
+       ],
+       "body_bbox_size": [
+        35,
+        46
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        8.0,
+        -28.7
+       ],
+       "weapon_bbox_size": [
+        6,
+        9
+       ],
+       "weapon_axis_deg": 61.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -16.0
+       ],
+       "body_bbox_size": [
+        34,
+        42
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        7.8,
+        -28.1
+       ],
+       "weapon_bbox_size": [
+        5,
+        9
+       ],
+       "weapon_axis_deg": 62.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.1,
+        -14.9
+       ],
+       "body_bbox_size": [
+        31,
+        43
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        7.4,
+        -28.2
+       ],
+       "weapon_bbox_size": [
+        5,
+        8
+       ],
+       "weapon_axis_deg": 60.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -14.9
+       ],
+       "body_bbox_size": [
+        25,
+        46
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        7.8,
+        -27.8
+       ],
+       "weapon_bbox_size": [
+        2,
+        2
+       ],
+       "weapon_axis_deg": 45.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -14.9
+       ],
+       "body_bbox_size": [
+        24,
+        48
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        7.1,
+        -28.7
+       ],
+       "weapon_bbox_size": [
+        2,
+        3
+       ],
+       "weapon_axis_deg": 71.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.8,
+        -14.9
+       ],
+       "body_bbox_size": [
+        25,
+        47
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        7.8,
+        -28.8
+       ],
+       "weapon_bbox_size": [
+        2,
+        2
+       ],
+       "weapon_axis_deg": 45.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.3,
+        -14.3
+       ],
+       "body_bbox_size": [
+        23,
+        42
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        7.5,
+        -28.5
+       ],
+       "weapon_bbox_size": [
+        5,
+        6
+       ],
+       "weapon_axis_deg": 51.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.0,
+        -14.5
+       ],
+       "body_bbox_size": [
+        24,
+        44
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried at his right side, seen almost edge-on from behind \u2014 only a small dark sliver beside his right shoulder bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        8.0,
+        -26.1
+       ],
+       "weapon_bbox_size": [
+        6,
+        8
+       ],
+       "weapon_axis_deg": 53.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -15.1
+       ],
+       "body_bbox_size": [
+        31,
+        47
+       ]
+      }
+     ]
+    },
+    "8": {
+     "dir": 8,
+     "compass": "N",
+     "facing_prompt": "full back view seen from directly behind",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "first stride contact",
+       "prompt": "full back view seen from directly behind, first step of the walk cycle, right leg reaching forward in the facing direction with the boot planted, left leg trailing behind, torso upright and leaning slightly into the step, arms swinging at his sides, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.1,
+        -20.9
+       ],
+       "weapon_bbox_size": [
+        4,
+        12
+       ],
+       "weapon_axis_deg": 103.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.6,
+        -15.1
+       ],
+       "body_bbox_size": [
+        32,
+        49
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "first stride drive",
+       "prompt": "full back view seen from directly behind, weight rolling onto the forward right foot, right leg extended taking the stride, left leg pushing off and lifting behind, hips and shoulders bobbing, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.5,
+        -26.8
+       ],
+       "weapon_bbox_size": [
+        3,
+        16
+       ],
+       "weapon_axis_deg": 93.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.1,
+        -14.8
+       ],
+       "body_bbox_size": [
+        32,
+        47
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "closing the first stride",
+       "prompt": "full back view seen from directly behind, left leg swinging through to close the stride, weight over the right foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.4,
+        -30.8
+       ],
+       "weapon_bbox_size": [
+        3,
+        19
+       ],
+       "weapon_axis_deg": 89.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -15.3
+       ],
+       "body_bbox_size": [
+        33,
+        41
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "passing pose",
+       "prompt": "full back view seen from directly behind, passing pose, legs together under the body, trailing foot lifting off to swing forward, torso at its lowest dip, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.1,
+        -33.0
+       ],
+       "weapon_bbox_size": [
+        3,
+        19
+       ],
+       "weapon_axis_deg": 88.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.1,
+        -15.0
+       ],
+       "body_bbox_size": [
+        32,
+        45
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "second stride lead",
+       "prompt": "full back view seen from directly behind, left leg reaching forward to plant, stride opening again, torso rising into the next step, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        9.9,
+        -32.9
+       ],
+       "weapon_bbox_size": [
+        2,
+        18
+       ],
+       "weapon_axis_deg": 88.5,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -14.9
+       ],
+       "body_bbox_size": [
+        30,
+        47
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "second stride contact",
+       "prompt": "full back view seen from directly behind, second step of the walk cycle, left leg planted forward in the facing direction with the boot grounded, right leg trailing behind, arms swinging, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        9.8,
+        -27.3
+       ],
+       "weapon_bbox_size": [
+        3,
+        14
+       ],
+       "weapon_axis_deg": 82.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -14.7
+       ],
+       "body_bbox_size": [
+        28,
+        50
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "second stride drive",
+       "prompt": "full back view seen from directly behind, weight rolling onto the forward left foot, left leg extended taking the stride, right leg pushing off behind, torso bobbing, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        9.8,
+        -26.8
+       ],
+       "weapon_bbox_size": [
+        2,
+        2
+       ],
+       "weapon_axis_deg": 45.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.3,
+        -14.5
+       ],
+       "body_bbox_size": [
+        27,
+        49
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "closing the second stride",
+       "prompt": "full back view seen from directly behind, right leg swinging forward to close the stride, weight on the left foot, torso dipping slightly as the legs pass, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.1,
+        -26.7
+       ],
+       "weapon_bbox_size": [
+        2,
+        3
+       ],
+       "weapon_axis_deg": 71.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.3,
+        -14.0
+       ],
+       "body_bbox_size": [
+        28,
+        44
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "passing pose",
+       "prompt": "full back view seen from directly behind, passing pose, legs together under the body, swing foot coming through, torso at its lowest dip, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.0,
+        -24.0
+       ],
+       "weapon_bbox_size": [
+        2,
+        2
+       ],
+       "weapon_axis_deg": 0.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -14.2
+       ],
+       "body_bbox_size": [
+        29,
+        44
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "loop transition",
+       "prompt": "full back view seen from directly behind, right leg reaching forward again to begin the next stride, stride opening, torso rising into the loop, battle axe carried in his right hand at his right side, mostly hidden behind his arm and torso from behind \u2014 only a thin vertical edge peeks out beside his shoulder, bobbing with the stride",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        9.8,
+        -20.5
+       ],
+       "weapon_bbox_size": [
+        2,
+        3
+       ],
+       "weapon_axis_deg": 90.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -14.7
+       ],
+       "body_bbox_size": [
+        32,
+        47
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "attack": {
+   "animation": "attack_slash",
+   "body_resource": "CDMB1A1",
+   "weapon_resource": "WQLAXA1",
+   "frame_count": 14,
+   "dirs": {
+    "0": {
+     "dir": 0,
+     "compass": "S",
+     "facing_prompt": "front view facing directly toward the viewer",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "front view facing directly toward the viewer, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held low in his right hand at his right side (viewer-left), blade angled down-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -21.3,
+        -15.4
+       ],
+       "weapon_bbox_size": [
+        11,
+        14
+       ],
+       "weapon_axis_deg": 127.6,
+       "weapon_body_gap_px": 2.83,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -12.6
+       ],
+       "body_bbox_size": [
+        29,
+        39
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "front view facing directly toward the viewer, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe leaving his right hand and rising vertically just above it, blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -19.4,
+        -40.9
+       ],
+       "weapon_bbox_size": [
+        6,
+        25
+       ],
+       "weapon_axis_deg": 82.2,
+       "weapon_body_gap_px": 5.39,
+       "body_centroid_anchor_rel": [
+        -1.1,
+        -14.0
+       ],
+       "body_bbox_size": [
+        29,
+        43
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "front view facing directly toward the viewer, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe flying high in mid-air above his head, nearly edge-on and spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -10.0,
+        -63.2
+       ],
+       "weapon_bbox_size": [
+        2,
+        17
+       ],
+       "weapon_axis_deg": 91.6,
+       "weapon_body_gap_px": 16.76,
+       "body_centroid_anchor_rel": [
+        -1.8,
+        -16.1
+       ],
+       "body_bbox_size": [
+        31,
+        47
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "front view facing directly toward the viewer, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe spinning in mid-air at the top of its arc directly above his head, seen nearly end-on as a compact rotating shape",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -5.8,
+        -66.1
+       ],
+       "weapon_bbox_size": [
+        8,
+        8
+       ],
+       "weapon_axis_deg": 139.8,
+       "weapon_body_gap_px": 23.0,
+       "body_centroid_anchor_rel": [
+        -1.8,
+        -17.2
+       ],
+       "body_bbox_size": [
+        29,
+        48
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "front view facing directly toward the viewer, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe still spinning at its apex above his head, blade face turning through the air",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -10.1,
+        -65.6
+       ],
+       "weapon_bbox_size": [
+        6,
+        7
+       ],
+       "weapon_axis_deg": 121.5,
+       "weapon_body_gap_px": 20.1,
+       "body_centroid_anchor_rel": [
+        -1.3,
+        -16.3
+       ],
+       "body_bbox_size": [
+        26,
+        51
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "front view facing directly toward the viewer, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe starting its descent above his head, edge-on and rotating",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -15.7,
+        -63.5
+       ],
+       "weapon_bbox_size": [
+        2,
+        8
+       ],
+       "weapon_axis_deg": 95.2,
+       "weapon_body_gap_px": 21.19,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -15.1
+       ],
+       "body_bbox_size": [
+        24,
+        49
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "front view facing directly toward the viewer, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe dropping and tilting diagonally over his right side (viewer-left), blade swinging down toward his raised hand",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -22.5,
+        -58.2
+       ],
+       "weapon_bbox_size": [
+        11,
+        20
+       ],
+       "weapon_axis_deg": 63.4,
+       "weapon_body_gap_px": 20.62,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -11.5
+       ],
+       "body_bbox_size": [
+        26,
+        40
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "front view facing directly toward the viewer, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe caught back in his right hand and swung forward at arm's length in front of him, vertical with the blade down, pointing down-screen toward the viewer below his feet",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        4.4,
+        13.3
+       ],
+       "weapon_bbox_size": [
+        4,
+        22
+       ],
+       "weapon_axis_deg": 84.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        2.7,
+        -7.7
+       ],
+       "body_bbox_size": [
+        28,
+        30
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "front view facing directly toward the viewer, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe swept low in front of his body toward the viewer, vertical at his feet",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -7.4,
+        5.0
+       ],
+       "weapon_bbox_size": [
+        3,
+        24
+       ],
+       "weapon_axis_deg": 94.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        3.4,
+        -7.1
+       ],
+       "body_bbox_size": [
+        29,
+        29
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "front view facing directly toward the viewer, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, battle axe airborne again to his right side (viewer-left) at hip height, tumbling up from the low slash",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -18.3,
+        -13.1
+       ],
+       "weapon_bbox_size": [
+        12,
+        16
+       ],
+       "weapon_axis_deg": 127.0,
+       "weapon_body_gap_px": 9.22,
+       "body_centroid_anchor_rel": [
+        2.9,
+        -7.4
+       ],
+       "body_bbox_size": [
+        29,
+        29
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "front view facing directly toward the viewer, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, battle axe airborne out to his right side (viewer-left) at waist height, rotating in the air",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -22.8,
+        -28.9
+       ],
+       "weapon_bbox_size": [
+        16,
+        10
+       ],
+       "weapon_axis_deg": 150.6,
+       "weapon_body_gap_px": 17.8,
+       "body_centroid_anchor_rel": [
+        1.7,
+        -7.9
+       ],
+       "body_bbox_size": [
+        31,
+        29
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "front view facing directly toward the viewer, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, battle axe airborne at shoulder height out to his right side (viewer-left), spinning in an arc toward his head",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -22.1,
+        -34.5
+       ],
+       "weapon_bbox_size": [
+        20,
+        12
+       ],
+       "weapon_axis_deg": 149.3,
+       "weapon_body_gap_px": 12.21,
+       "body_centroid_anchor_rel": [
+        0.4,
+        -9.7
+       ],
+       "body_bbox_size": [
+        32,
+        32
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "front view facing directly toward the viewer, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe coming back around at head height to his right side (viewer-left), closing on his right hand",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -24.3,
+        -30.8
+       ],
+       "weapon_bbox_size": [
+        18,
+        11
+       ],
+       "weapon_axis_deg": 151.3,
+       "weapon_body_gap_px": 6.71,
+       "body_centroid_anchor_rel": [
+        -0.2,
+        -11.5
+       ],
+       "body_bbox_size": [
+        31,
+        36
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "front view facing directly toward the viewer, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settling back into his right hand at his right side (viewer-left), blade angled down as he returns to guard",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -23.8,
+        -22.1
+       ],
+       "weapon_bbox_size": [
+        15,
+        14
+       ],
+       "weapon_axis_deg": 135.4,
+       "weapon_body_gap_px": 3.61,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -12.4
+       ],
+       "body_bbox_size": [
+        29,
+        37
+       ]
+      }
+     ]
+    },
+    "1": {
+     "dir": 1,
+     "compass": "SSW",
+     "facing_prompt": "front view turned slightly toward the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "front view turned slightly toward the viewer-left, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held low in his right hand at his right side (viewer-left), blade angled down-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -24.3,
+        -21.5
+       ],
+       "weapon_bbox_size": [
+        20,
+        11
+       ],
+       "weapon_axis_deg": 152.2,
+       "weapon_body_gap_px": 2.83,
+       "body_centroid_anchor_rel": [
+        -0.8,
+        -12.1
+       ],
+       "body_bbox_size": [
+        24,
+        40
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "front view turned slightly toward the viewer-left, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe leaving his right hand and rising vertically just above it, blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -22.3,
+        -46.5
+       ],
+       "weapon_bbox_size": [
+        7,
+        25
+       ],
+       "weapon_axis_deg": 82.3,
+       "weapon_body_gap_px": 9.85,
+       "body_centroid_anchor_rel": [
+        -1.1,
+        -13.7
+       ],
+       "body_bbox_size": [
+        26,
+        44
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "front view turned slightly toward the viewer-left, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe high in mid-air above his head, tilted and spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -3.1,
+        -65.3
+       ],
+       "weapon_bbox_size": [
+        11,
+        17
+       ],
+       "weapon_axis_deg": 122.7,
+       "weapon_body_gap_px": 18.03,
+       "body_centroid_anchor_rel": [
+        -1.2,
+        -16.3
+       ],
+       "body_bbox_size": [
+        27,
+        49
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "front view turned slightly toward the viewer-left, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe spinning at the top of its arc above him, turning edge-on",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        5.3,
+        -65.9
+       ],
+       "weapon_bbox_size": [
+        14,
+        7
+       ],
+       "weapon_axis_deg": 179.5,
+       "weapon_body_gap_px": 22.8,
+       "body_centroid_anchor_rel": [
+        -1.0,
+        -17.3
+       ],
+       "body_bbox_size": [
+        22,
+        50
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "front view turned slightly toward the viewer-left, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe at the apex of its spin above his head, rotating",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        1.2,
+        -66.5
+       ],
+       "weapon_bbox_size": [
+        14,
+        7
+       ],
+       "weapon_axis_deg": 174.5,
+       "weapon_body_gap_px": 20.62,
+       "body_centroid_anchor_rel": [
+        -1.0,
+        -16.6
+       ],
+       "body_bbox_size": [
+        20,
+        54
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "front view turned slightly toward the viewer-left, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe tipping over at the top of its arc above him, starting to drop",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -5.4,
+        -66.1
+       ],
+       "weapon_bbox_size": [
+        10,
+        7
+       ],
+       "weapon_axis_deg": 142.3,
+       "weapon_body_gap_px": 22.0,
+       "body_centroid_anchor_rel": [
+        -0.9,
+        -15.1
+       ],
+       "body_bbox_size": [
+        21,
+        51
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "front view turned slightly toward the viewer-left, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe dropping vertically above his right side (viewer-left), blade down",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -20.2,
+        -61.4
+       ],
+       "weapon_bbox_size": [
+        3,
+        21
+       ],
+       "weapon_axis_deg": 91.2,
+       "weapon_body_gap_px": 23.32,
+       "body_centroid_anchor_rel": [
+        -1.4,
+        -11.3
+       ],
+       "body_bbox_size": [
+        23,
+        42
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "front view turned slightly toward the viewer-left, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe caught in his right hand and thrust down-forward in front of him toward the viewer, angled down-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -13.8,
+        14.1
+       ],
+       "weapon_bbox_size": [
+        11,
+        26
+       ],
+       "weapon_axis_deg": 109.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.8,
+        -7.3
+       ],
+       "body_bbox_size": [
+        26,
+        31
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "front view turned slightly toward the viewer-left, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe swept low in front of him toward the viewer, angled down-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.1,
+        3.1
+       ],
+       "weapon_bbox_size": [
+        6,
+        17
+       ],
+       "weapon_axis_deg": 104.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.1,
+        -6.2
+       ],
+       "body_bbox_size": [
+        26,
+        29
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "front view turned slightly toward the viewer-left, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, battle axe airborne again out to his right side (viewer-left) at hip height, tumbling",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -17.9,
+        -18.6
+       ],
+       "weapon_bbox_size": [
+        9,
+        12
+       ],
+       "weapon_axis_deg": 126.3,
+       "weapon_body_gap_px": 10.3,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -6.5
+       ],
+       "body_bbox_size": [
+        24,
+        30
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "front view turned slightly toward the viewer-left, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, battle axe airborne to his right side (viewer-left) at waist height, nearly edge-on",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -18.9,
+        -34.3
+       ],
+       "weapon_bbox_size": [
+        12,
+        7
+       ],
+       "weapon_axis_deg": 153.7,
+       "weapon_body_gap_px": 17.89,
+       "body_centroid_anchor_rel": [
+        -1.0,
+        -7.4
+       ],
+       "body_bbox_size": [
+        26,
+        30
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "front view turned slightly toward the viewer-left, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, battle axe airborne out to his right side (viewer-left) at shoulder height, spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -17.0,
+        -38.6
+       ],
+       "weapon_bbox_size": [
+        17,
+        7
+       ],
+       "weapon_axis_deg": 158.2,
+       "weapon_body_gap_px": 11.7,
+       "body_centroid_anchor_rel": [
+        -1.7,
+        -9.7
+       ],
+       "body_bbox_size": [
+        26,
+        36
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "front view turned slightly toward the viewer-left, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe sweeping back toward his right hand at head height on his right side (viewer-left)",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -18.5,
+        -35.7
+       ],
+       "weapon_bbox_size": [
+        23,
+        8
+       ],
+       "weapon_axis_deg": 164.2,
+       "weapon_body_gap_px": 5.66,
+       "body_centroid_anchor_rel": [
+        -1.7,
+        -11.5
+       ],
+       "body_bbox_size": [
+        25,
+        40
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "front view turned slightly toward the viewer-left, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settling into his right hand at his right side (viewer-left), angled up-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -20.2,
+        -27.6
+       ],
+       "weapon_bbox_size": [
+        17,
+        11
+       ],
+       "weapon_axis_deg": 150.1,
+       "weapon_body_gap_px": 2.24,
+       "body_centroid_anchor_rel": [
+        -0.8,
+        -11.8
+       ],
+       "body_bbox_size": [
+        23,
+        39
+       ]
+      }
+     ]
+    },
+    "2": {
+     "dir": 2,
+     "compass": "SW",
+     "facing_prompt": "three-quarter front view turned to the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "three-quarter front view turned to the viewer-left, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held low in his right hand beside his hip, shaft near-horizontal pointing forward-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -23.1,
+        -27.6
+       ],
+       "weapon_bbox_size": [
+        23,
+        6
+       ],
+       "weapon_axis_deg": 169.6,
+       "weapon_body_gap_px": 2.0,
+       "body_centroid_anchor_rel": [
+        -0.9,
+        -11.5
+       ],
+       "body_bbox_size": [
+        21,
+        41
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "three-quarter front view turned to the viewer-left, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe leaving his right hand and rising vertically just above it, blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -21.6,
+        -51.6
+       ],
+       "weapon_bbox_size": [
+        8,
+        24
+       ],
+       "weapon_axis_deg": 82.5,
+       "weapon_body_gap_px": 11.66,
+       "body_centroid_anchor_rel": [
+        -1.1,
+        -13.7
+       ],
+       "body_bbox_size": [
+        23,
+        46
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "three-quarter front view turned to the viewer-left, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe rising high in mid-air up and to the right behind him (viewer-right), spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        4.9,
+        -65.8
+       ],
+       "weapon_bbox_size": [
+        20,
+        15
+       ],
+       "weapon_axis_deg": 144.0,
+       "weapon_body_gap_px": 19.31,
+       "body_centroid_anchor_rel": [
+        -0.7,
+        -16.5
+       ],
+       "body_bbox_size": [
+        21,
+        50
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter front view turned to the viewer-left, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe high in the air behind his right shoulder (viewer-right), spinning horizontally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        16.1,
+        -63.7
+       ],
+       "weapon_bbox_size": [
+        20,
+        9
+       ],
+       "weapon_axis_deg": 9.1,
+       "weapon_body_gap_px": 23.71,
+       "body_centroid_anchor_rel": [
+        -0.2,
+        -17.6
+       ],
+       "body_bbox_size": [
+        21,
+        54
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter front view turned to the viewer-left, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe at the top of its arc behind and above his right shoulder (viewer-right), spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        12.0,
+        -65.1
+       ],
+       "weapon_bbox_size": [
+        19,
+        8
+       ],
+       "weapon_axis_deg": 8.7,
+       "weapon_body_gap_px": 21.19,
+       "body_centroid_anchor_rel": [
+        -0.8,
+        -17.0
+       ],
+       "body_bbox_size": [
+        21,
+        56
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "three-quarter front view turned to the viewer-left, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe high behind him (viewer-right), spinning as it starts to come forward",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        5.3,
+        -66.0
+       ],
+       "weapon_bbox_size": [
+        17,
+        7
+       ],
+       "weapon_axis_deg": 167.0,
+       "weapon_body_gap_px": 21.59,
+       "body_centroid_anchor_rel": [
+        -1.4,
+        -15.4
+       ],
+       "body_bbox_size": [
+        20,
+        53
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "three-quarter front view turned to the viewer-left, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe swinging forward over his head from behind, tilted diagonally above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -14.4,
+        -67.7
+       ],
+       "weapon_bbox_size": [
+        12,
+        20
+       ],
+       "weapon_axis_deg": 116.3,
+       "weapon_body_gap_px": 23.71,
+       "body_centroid_anchor_rel": [
+        -3.2,
+        -12.3
+       ],
+       "body_bbox_size": [
+        23,
+        45
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "three-quarter front view turned to the viewer-left, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe caught in his right hand and slashed forward down-left toward the viewer-left at arm's length, blade leading",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -30.1,
+        8.5
+       ],
+       "weapon_bbox_size": [
+        20,
+        21
+       ],
+       "weapon_axis_deg": 131.0,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -5.2,
+        -7.5
+       ],
+       "body_bbox_size": [
+        28,
+        31
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "three-quarter front view turned to the viewer-left, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe swept low in front of his body, pointing down-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -18.1,
+        -1.1
+       ],
+       "weapon_bbox_size": [
+        9,
+        19
+       ],
+       "weapon_axis_deg": 109.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -4.1,
+        -6.3
+       ],
+       "body_bbox_size": [
+        24,
+        30
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "three-quarter front view turned to the viewer-left, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, right hand empty, battle axe on the far side of his body, only a tiny spinning glint visible high above his head",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -13.8,
+        -27.5
+       ],
+       "weapon_bbox_size": [
+        2,
+        3
+       ],
+       "weapon_axis_deg": 90.0,
+       "weapon_body_gap_px": 10.77,
+       "body_centroid_anchor_rel": [
+        -3.2,
+        -6.7
+       ],
+       "body_bbox_size": [
+        23,
+        31
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "three-quarter front view turned to the viewer-left, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, right hand empty, battle axe still mostly hidden behind his head and shoulder, only a speck high above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -11.8,
+        -39.0
+       ],
+       "weapon_bbox_size": [
+        3,
+        2
+       ],
+       "weapon_axis_deg": 14.9,
+       "weapon_body_gap_px": 19.0,
+       "body_centroid_anchor_rel": [
+        -3.2,
+        -7.7
+       ],
+       "body_bbox_size": [
+        23,
+        31
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "three-quarter front view turned to the viewer-left, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, right hand empty, battle axe peeking as a thin horizontal glint above his head while spinning around his right side",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -10.1,
+        -41.8
+       ],
+       "weapon_bbox_size": [
+        12,
+        5
+       ],
+       "weapon_axis_deg": 162.2,
+       "weapon_body_gap_px": 11.4,
+       "body_centroid_anchor_rel": [
+        -3.4,
+        -10.3
+       ],
+       "body_bbox_size": [
+        23,
+        40
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "three-quarter front view turned to the viewer-left, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe swinging around at head height above his right side, a thin sliver as it nears his hand",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -4.4,
+        -39.8
+       ],
+       "weapon_bbox_size": [
+        21,
+        2
+       ],
+       "weapon_axis_deg": 178.8,
+       "weapon_body_gap_px": 8.94,
+       "body_centroid_anchor_rel": [
+        -2.6,
+        -12.0
+       ],
+       "body_bbox_size": [
+        21,
+        43
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "three-quarter front view turned to the viewer-left, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settled into his right hand out in front-left of his shoulder, shaft horizontal",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -16.2,
+        -31.2
+       ],
+       "weapon_bbox_size": [
+        13,
+        6
+       ],
+       "weapon_axis_deg": 166.1,
+       "weapon_body_gap_px": 4.24,
+       "body_centroid_anchor_rel": [
+        -1.4,
+        -11.5
+       ],
+       "body_bbox_size": [
+        21,
+        42
+       ]
+      }
+     ]
+    },
+    "3": {
+     "dir": 3,
+     "compass": "SWW",
+     "facing_prompt": "three-quarter front view turned toward the viewer-left, nearly in profile",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held low in his right hand in front of his hip, shaft horizontal pointing left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -19.8,
+        -32.7
+       ],
+       "weapon_bbox_size": [
+        19,
+        6
+       ],
+       "weapon_axis_deg": 3.4,
+       "weapon_body_gap_px": 2.24,
+       "body_centroid_anchor_rel": [
+        -2.0,
+        -12.3
+       ],
+       "body_bbox_size": [
+        20,
+        42
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe leaving his right hand and rising vertically just above it, blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -17.6,
+        -55.3
+       ],
+       "weapon_bbox_size": [
+        8,
+        24
+       ],
+       "weapon_axis_deg": 82.8,
+       "weapon_body_gap_px": 13.42,
+       "body_centroid_anchor_rel": [
+        -1.4,
+        -14.1
+       ],
+       "body_bbox_size": [
+        23,
+        46
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe flying high up and behind him to the right (viewer-right), spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        12.6,
+        -64.2
+       ],
+       "weapon_bbox_size": [
+        25,
+        11
+       ],
+       "weapon_axis_deg": 160.0,
+       "weapon_body_gap_px": 20.88,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -17.0
+       ],
+       "body_bbox_size": [
+        25,
+        49
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe high behind his right shoulder (viewer-right), spinning face-on",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        24.9,
+        -59.7
+       ],
+       "weapon_bbox_size": [
+        23,
+        13
+       ],
+       "weapon_axis_deg": 19.3,
+       "weapon_body_gap_px": 22.2,
+       "body_centroid_anchor_rel": [
+        0.6,
+        -18.2
+       ],
+       "body_bbox_size": [
+        25,
+        54
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe at its apex behind and above his right shoulder (viewer-right), spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        21.9,
+        -61.7
+       ],
+       "weapon_bbox_size": [
+        23,
+        12
+       ],
+       "weapon_axis_deg": 17.3,
+       "weapon_body_gap_px": 20.12,
+       "body_centroid_anchor_rel": [
+        -0.6,
+        -17.7
+       ],
+       "body_bbox_size": [
+        25,
+        56
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe high behind him (viewer-right), spinning horizontally as it starts forward",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        15.3,
+        -63.8
+       ],
+       "weapon_bbox_size": [
+        23,
+        7
+       ],
+       "weapon_axis_deg": 3.1,
+       "weapon_body_gap_px": 21.59,
+       "body_centroid_anchor_rel": [
+        -2.0,
+        -15.8
+       ],
+       "body_bbox_size": [
+        20,
+        53
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe swinging forward over his head from behind, diagonal above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -7.0,
+        -69.5
+       ],
+       "weapon_bbox_size": [
+        19,
+        17
+       ],
+       "weapon_axis_deg": 137.1,
+       "weapon_body_gap_px": 23.77,
+       "body_centroid_anchor_rel": [
+        -4.7,
+        -13.3
+       ],
+       "body_bbox_size": [
+        24,
+        47
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe caught in his right hand and slashed forward-left at arm's length, shaft diagonal down-left, blade leading",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -39.4,
+        -1.7
+       ],
+       "weapon_bbox_size": [
+        25,
+        15
+       ],
+       "weapon_axis_deg": 148.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -7.3,
+        -9.5
+       ],
+       "body_bbox_size": [
+        31,
+        32
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe swept low in front of him, angled down-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -19.4,
+        -6.0
+       ],
+       "weapon_bbox_size": [
+        10,
+        17
+       ],
+       "weapon_axis_deg": 111.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -6.2,
+        -8.1
+       ],
+       "body_bbox_size": [
+        25,
+        30
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, right hand empty, battle axe hidden behind his head and torso with only a tiny glint above",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -11.2,
+        -30.2
+       ],
+       "weapon_bbox_size": [
+        2,
+        2
+       ],
+       "weapon_axis_deg": 135.0,
+       "weapon_body_gap_px": 10.77,
+       "body_centroid_anchor_rel": [
+        -5.4,
+        -8.0
+       ],
+       "body_bbox_size": [
+        23,
+        31
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, right hand empty, battle axe spinning on the far side of his body, a small glint above his head",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -5.0,
+        -40.0
+       ],
+       "weapon_bbox_size": [
+        8,
+        5
+       ],
+       "weapon_axis_deg": 24.6,
+       "weapon_body_gap_px": 17.03,
+       "body_centroid_anchor_rel": [
+        -4.9,
+        -9.0
+       ],
+       "body_bbox_size": [
+        22,
+        32
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, right hand empty, battle axe peeking over the top of his head as it spins around behind him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        0.9,
+        -42.4
+       ],
+       "weapon_bbox_size": [
+        5,
+        5
+       ],
+       "weapon_axis_deg": 31.7,
+       "weapon_body_gap_px": 10.77,
+       "body_centroid_anchor_rel": [
+        -4.5,
+        -11.3
+       ],
+       "body_bbox_size": [
+        23,
+        41
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe swinging around at head height behind his right shoulder, about to return to his hand",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -0.1,
+        -40.7
+       ],
+       "weapon_bbox_size": [
+        16,
+        5
+       ],
+       "weapon_axis_deg": 12.4,
+       "weapon_body_gap_px": 7.0,
+       "body_centroid_anchor_rel": [
+        -3.6,
+        -12.9
+       ],
+       "body_bbox_size": [
+        23,
+        44
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "three-quarter front view turned toward the viewer-left, nearly in profile, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settled into his right hand at shoulder height, shaft horizontal pointing left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -7.1,
+        -34.1
+       ],
+       "weapon_bbox_size": [
+        21,
+        6
+       ],
+       "weapon_axis_deg": 1.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -2.5,
+        -12.8
+       ],
+       "body_bbox_size": [
+        22,
+        42
+       ]
+      }
+     ]
+    },
+    "4": {
+     "dir": 4,
+     "compass": "W",
+     "facing_prompt": "left profile view facing the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "left profile view facing the viewer-left, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held low in his right hand in front of his hip, angled forward-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.6,
+        -36.9
+       ],
+       "weapon_bbox_size": [
+        13,
+        8
+       ],
+       "weapon_axis_deg": 23.6,
+       "weapon_body_gap_px": 3.16,
+       "body_centroid_anchor_rel": [
+        -2.6,
+        -14.2
+       ],
+       "body_bbox_size": [
+        23,
+        42
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "left profile view facing the viewer-left, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe leaving his right hand and rising vertically above his head, blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -11.4,
+        -58.0
+       ],
+       "weapon_bbox_size": [
+        8,
+        24
+       ],
+       "weapon_axis_deg": 83.5,
+       "weapon_body_gap_px": 11.31,
+       "body_centroid_anchor_rel": [
+        -1.6,
+        -15.6
+       ],
+       "body_bbox_size": [
+        25,
+        45
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "left profile view facing the viewer-left, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe flying high in mid-air behind him to the right (viewer-right), horizontal and spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        18.1,
+        -61.2
+       ],
+       "weapon_bbox_size": [
+        28,
+        7
+       ],
+       "weapon_axis_deg": 172.1,
+       "weapon_body_gap_px": 21.0,
+       "body_centroid_anchor_rel": [
+        0.5,
+        -17.6
+       ],
+       "body_bbox_size": [
+        27,
+        47
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "left profile view facing the viewer-left, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe high behind his back (viewer-right), spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        30.5,
+        -54.0
+       ],
+       "weapon_bbox_size": [
+        24,
+        17
+       ],
+       "weapon_axis_deg": 29.6,
+       "weapon_body_gap_px": 19.72,
+       "body_centroid_anchor_rel": [
+        1.2,
+        -18.6
+       ],
+       "body_bbox_size": [
+        28,
+        52
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "left profile view facing the viewer-left, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe at the top of its arc behind his back (viewer-right), spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        29.3,
+        -56.2
+       ],
+       "weapon_bbox_size": [
+        24,
+        16
+       ],
+       "weapon_axis_deg": 27.1,
+       "weapon_body_gap_px": 19.21,
+       "body_centroid_anchor_rel": [
+        -0.3,
+        -19.1
+       ],
+       "body_bbox_size": [
+        29,
+        54
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "left profile view facing the viewer-left, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe high behind his back (viewer-right), spinning as it begins to swing forward",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        23.9,
+        -59.9
+       ],
+       "weapon_bbox_size": [
+        25,
+        11
+       ],
+       "weapon_axis_deg": 13.5,
+       "weapon_body_gap_px": 21.02,
+       "body_centroid_anchor_rel": [
+        -2.5,
+        -17.7
+       ],
+       "body_bbox_size": [
+        25,
+        52
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "left profile view facing the viewer-left, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe directly overhead above his head, spinning horizontally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        1.5,
+        -70.1
+       ],
+       "weapon_bbox_size": [
+        25,
+        14
+       ],
+       "weapon_axis_deg": 151.5,
+       "weapon_body_gap_px": 23.02,
+       "body_centroid_anchor_rel": [
+        -6.3,
+        -15.6
+       ],
+       "body_bbox_size": [
+        26,
+        49
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "left profile view facing the viewer-left, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe caught in his right hand and slashed straight forward to the viewer-left at arm's length, shaft horizontal with the blade leading forward-left",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -42.0,
+        -13.0
+       ],
+       "weapon_bbox_size": [
+        24,
+        9
+       ],
+       "weapon_axis_deg": 163.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -8.9,
+        -12.0
+       ],
+       "body_bbox_size": [
+        32,
+        35
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "left profile view facing the viewer-left, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe pulled low and close in front of his chest, foreshortened, following through the slash",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -18.4,
+        -8.8
+       ],
+       "weapon_bbox_size": [
+        7,
+        5
+       ],
+       "weapon_axis_deg": 178.1,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -7.6,
+        -10.3
+       ],
+       "body_bbox_size": [
+        25,
+        32
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "left profile view facing the viewer-left, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, right hand empty, battle axe swinging up behind his back \u2014 only a few glint pixels visible just above and behind his head",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -3.2,
+        -28.4
+       ],
+       "weapon_bbox_size": [
+        8,
+        10
+       ],
+       "weapon_axis_deg": 48.9,
+       "weapon_body_gap_px": 4.0,
+       "body_centroid_anchor_rel": [
+        -7.2,
+        -10.0
+       ],
+       "body_bbox_size": [
+        24,
+        31
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "left profile view facing the viewer-left, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, right hand empty, battle axe spinning up behind his head (viewer-right), only a small diagonal sliver visible above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        1.8,
+        -40.6
+       ],
+       "weapon_bbox_size": [
+        12,
+        6
+       ],
+       "weapon_axis_deg": 24.7,
+       "weapon_body_gap_px": 17.09,
+       "body_centroid_anchor_rel": [
+        -6.9,
+        -11.4
+       ],
+       "body_bbox_size": [
+        27,
+        34
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "left profile view facing the viewer-left, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, right hand empty, battle axe still spinning behind his head and shoulder (viewer-right), a tiny glint visible",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        8.6,
+        -41.5
+       ],
+       "weapon_bbox_size": [
+        6,
+        5
+       ],
+       "weapon_axis_deg": 35.6,
+       "weapon_body_gap_px": 12.21,
+       "body_centroid_anchor_rel": [
+        -6.1,
+        -13.8
+       ],
+       "body_bbox_size": [
+        26,
+        40
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "left profile view facing the viewer-left, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe coming back around at head height behind his shoulder (viewer-right), a sliver appearing as it nears his hand",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        10.5,
+        -38.4
+       ],
+       "weapon_bbox_size": [
+        10,
+        8
+       ],
+       "weapon_axis_deg": 35.7,
+       "weapon_body_gap_px": 6.4,
+       "body_centroid_anchor_rel": [
+        -4.8,
+        -15.0
+       ],
+       "body_bbox_size": [
+        28,
+        43
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "left profile view facing the viewer-left, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settling back at his right hand near his shoulder, edge-on and angled back-right",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        6.5,
+        -33.3
+       ],
+       "weapon_bbox_size": [
+        12,
+        5
+       ],
+       "weapon_axis_deg": 10.4,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -3.3,
+        -14.8
+       ],
+       "body_bbox_size": [
+        30,
+        41
+       ]
+      }
+     ]
+    },
+    "5": {
+     "dir": 5,
+     "compass": "NWW",
+     "facing_prompt": "three-quarter back view turned away to the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "three-quarter back view turned away to the viewer-left, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held at his right shoulder, mostly hidden behind his body \u2014 only a small part of the axehead visible",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -4.7,
+        -38.8
+       ],
+       "weapon_bbox_size": [
+        17,
+        15
+       ],
+       "weapon_axis_deg": 38.6,
+       "weapon_body_gap_px": 1.41,
+       "body_centroid_anchor_rel": [
+        -2.8,
+        -15.4
+       ],
+       "body_bbox_size": [
+        27,
+        42
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "three-quarter back view turned away to the viewer-left, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe tossed straight up above his right shoulder, vertical with the blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -3.5,
+        -59.6
+       ],
+       "weapon_bbox_size": [
+        7,
+        23
+       ],
+       "weapon_axis_deg": 87.4,
+       "weapon_body_gap_px": 9.49,
+       "body_centroid_anchor_rel": [
+        -1.5,
+        -16.4
+       ],
+       "body_bbox_size": [
+        27,
+        44
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "three-quarter back view turned away to the viewer-left, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe rising high in mid-air up and to the right behind him (viewer-right), horizontal and spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        21.5,
+        -57.3
+       ],
+       "weapon_bbox_size": [
+        26,
+        8
+       ],
+       "weapon_axis_deg": 4.2,
+       "weapon_body_gap_px": 20.1,
+       "body_centroid_anchor_rel": [
+        0.8,
+        -17.5
+       ],
+       "body_bbox_size": [
+        26,
+        45
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter back view turned away to the viewer-left, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe high behind his right side (viewer-right), spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        32.2,
+        -47.0
+       ],
+       "weapon_bbox_size": [
+        22,
+        21
+       ],
+       "weapon_axis_deg": 41.8,
+       "weapon_body_gap_px": 16.28,
+       "body_centroid_anchor_rel": [
+        1.9,
+        -18.7
+       ],
+       "body_bbox_size": [
+        28,
+        47
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter back view turned away to the viewer-left, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe at the top of its arc behind his right side (viewer-right), spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        33.1,
+        -49.4
+       ],
+       "weapon_bbox_size": [
+        22,
+        20
+       ],
+       "weapon_axis_deg": 39.6,
+       "weapon_body_gap_px": 17.69,
+       "body_centroid_anchor_rel": [
+        0.3,
+        -19.6
+       ],
+       "body_bbox_size": [
+        31,
+        51
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "three-quarter back view turned away to the viewer-left, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe high behind his right side, horizontal and spinning as it starts forward",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        29.4,
+        -54.4
+       ],
+       "weapon_bbox_size": [
+        25,
+        16
+       ],
+       "weapon_axis_deg": 24.9,
+       "weapon_body_gap_px": 20.62,
+       "body_centroid_anchor_rel": [
+        -2.5,
+        -18.6
+       ],
+       "body_bbox_size": [
+        29,
+        50
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "three-quarter back view turned away to the viewer-left, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe swinging over his head from behind, horizontal above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        10.3,
+        -69.2
+       ],
+       "weapon_bbox_size": [
+        27,
+        10
+       ],
+       "weapon_axis_deg": 164.4,
+       "weapon_body_gap_px": 23.09,
+       "body_centroid_anchor_rel": [
+        -6.8,
+        -17.7
+       ],
+       "body_bbox_size": [
+        28,
+        50
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "three-quarter back view turned away to the viewer-left, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe caught in his right hand and slashed forward to the viewer-left at arm's length, horizontal with the blade leading",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -39.7,
+        -23.2
+       ],
+       "weapon_bbox_size": [
+        14,
+        6
+       ],
+       "weapon_axis_deg": 175.4,
+       "weapon_body_gap_px": 6.71,
+       "body_centroid_anchor_rel": [
+        -9.2,
+        -13.9
+       ],
+       "body_bbox_size": [
+        29,
+        37
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "three-quarter back view turned away to the viewer-left, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe drawn low in front of his body, foreshortened after the slash",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        -14.2,
+        -13.7
+       ],
+       "weapon_bbox_size": [
+        8,
+        14
+       ],
+       "weapon_axis_deg": 100.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -9.1,
+        -12.2
+       ],
+       "body_bbox_size": [
+        29,
+        35
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "three-quarter back view turned away to the viewer-left, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, right hand empty, battle axe swinging up on the far side of his body, a small diagonal glint at shoulder height",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        2.8,
+        -27.2
+       ],
+       "weapon_bbox_size": [
+        11,
+        12
+       ],
+       "weapon_axis_deg": 49.2,
+       "weapon_body_gap_px": 5.0,
+       "body_centroid_anchor_rel": [
+        -8.6,
+        -12.1
+       ],
+       "body_bbox_size": [
+        28,
+        34
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "three-quarter back view turned away to the viewer-left, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, right hand empty, battle axe spinning up behind his right shoulder (viewer-right), thin diagonal sliver above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        9.4,
+        -39.4
+       ],
+       "weapon_bbox_size": [
+        15,
+        9
+       ],
+       "weapon_axis_deg": 27.1,
+       "weapon_body_gap_px": 17.46,
+       "body_centroid_anchor_rel": [
+        -8.0,
+        -13.7
+       ],
+       "body_bbox_size": [
+        29,
+        37
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "three-quarter back view turned away to the viewer-left, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, right hand empty, battle axe still spinning up behind his right shoulder (viewer-right), small glint",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        16.7,
+        -38.5
+       ],
+       "weapon_bbox_size": [
+        11,
+        7
+       ],
+       "weapon_axis_deg": 29.6,
+       "weapon_body_gap_px": 11.4,
+       "body_centroid_anchor_rel": [
+        -6.5,
+        -15.6
+       ],
+       "body_bbox_size": [
+        33,
+        39
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "three-quarter back view turned away to the viewer-left, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe swinging around behind his right shoulder (viewer-right), a sliver nearing his hand",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        17.5,
+        -35.8
+       ],
+       "weapon_bbox_size": [
+        5,
+        9
+       ],
+       "weapon_axis_deg": 72.9,
+       "weapon_body_gap_px": 5.39,
+       "body_centroid_anchor_rel": [
+        -5.0,
+        -16.4
+       ],
+       "body_bbox_size": [
+        35,
+        42
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "three-quarter back view turned away to the viewer-left, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settling at his right hand near his shoulder, edge-on, pointing back-right",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        13.1,
+        -30.4
+       ],
+       "weapon_bbox_size": [
+        9,
+        7
+       ],
+       "weapon_axis_deg": 32.5,
+       "weapon_body_gap_px": 2.24,
+       "body_centroid_anchor_rel": [
+        -3.4,
+        -16.1
+       ],
+       "body_bbox_size": [
+        36,
+        42
+       ]
+      }
+     ]
+    },
+    "6": {
+     "dir": 6,
+     "compass": "NW",
+     "facing_prompt": "three-quarter back view facing away to the viewer-left",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "three-quarter back view facing away to the viewer-left, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held at his right side, almost completely hidden behind his body \u2014 only a tiny sliver visible",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        10.5,
+        -28.0
+       ],
+       "weapon_bbox_size": [
+        3,
+        2
+       ],
+       "weapon_axis_deg": 31.7,
+       "weapon_body_gap_px": 2.24,
+       "body_centroid_anchor_rel": [
+        -2.0,
+        -15.9
+       ],
+       "body_bbox_size": [
+        29,
+        40
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "three-quarter back view facing away to the viewer-left, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe tossed straight up high above his head, vertical with the blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        4.5,
+        -60.9
+       ],
+       "weapon_bbox_size": [
+        5,
+        15
+       ],
+       "weapon_axis_deg": 86.4,
+       "weapon_body_gap_px": 17.12,
+       "body_centroid_anchor_rel": [
+        -1.0,
+        -16.4
+       ],
+       "body_bbox_size": [
+        26,
+        41
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "three-quarter back view facing away to the viewer-left, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe flying high up and to the right behind him (viewer-right), spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        21.9,
+        -52.5
+       ],
+       "weapon_bbox_size": [
+        22,
+        12
+       ],
+       "weapon_axis_deg": 20.8,
+       "weapon_body_gap_px": 17.89,
+       "body_centroid_anchor_rel": [
+        1.5,
+        -17.5
+       ],
+       "body_bbox_size": [
+        28,
+        39
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter back view facing away to the viewer-left, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe high behind his right shoulder (viewer-right), spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        28.0,
+        -40.9
+       ],
+       "weapon_bbox_size": [
+        16,
+        25
+       ],
+       "weapon_axis_deg": 58.3,
+       "weapon_body_gap_px": 9.85,
+       "body_centroid_anchor_rel": [
+        2.2,
+        -18.2
+       ],
+       "body_bbox_size": [
+        31,
+        42
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "three-quarter back view facing away to the viewer-left, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe at the top of its arc behind and above his right shoulder (viewer-right), spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        30.2,
+        -43.2
+       ],
+       "weapon_bbox_size": [
+        17,
+        25
+       ],
+       "weapon_axis_deg": 55.4,
+       "weapon_body_gap_px": 13.42,
+       "body_centroid_anchor_rel": [
+        0.8,
+        -19.1
+       ],
+       "body_bbox_size": [
+        29,
+        45
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "three-quarter back view facing away to the viewer-left, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe high behind his right side (viewer-right), spinning and turning horizontal",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        30.7,
+        -47.9
+       ],
+       "weapon_bbox_size": [
+        22,
+        20
+       ],
+       "weapon_axis_deg": 38.2,
+       "weapon_body_gap_px": 19.8,
+       "body_centroid_anchor_rel": [
+        -2.0,
+        -18.5
+       ],
+       "body_bbox_size": [
+        28,
+        46
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "three-quarter back view facing away to the viewer-left, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe sweeping over his head from behind, horizontal above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        17.0,
+        -66.6
+       ],
+       "weapon_bbox_size": [
+        25,
+        8
+       ],
+       "weapon_axis_deg": 174.1,
+       "weapon_body_gap_px": 22.8,
+       "body_centroid_anchor_rel": [
+        -5.7,
+        -19.1
+       ],
+       "body_bbox_size": [
+        28,
+        49
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "three-quarter back view facing away to the viewer-left, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe caught in his right hand and slashed forward to the viewer-left, foreshortened to a small compact axehead at arm's length",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -30.7,
+        -31.1
+       ],
+       "weapon_bbox_size": [
+        11,
+        7
+       ],
+       "weapon_axis_deg": 2.3,
+       "weapon_body_gap_px": 5.0,
+       "body_centroid_anchor_rel": [
+        -8.2,
+        -15.8
+       ],
+       "body_bbox_size": [
+        30,
+        37
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "three-quarter back view facing away to the viewer-left, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe hidden in front of his body at the bottom of the slash (weapon fully behind his torso)",
+       "weapon_state": "none_all_transparent_frame",
+       "weapon_centroid_anchor_rel": null,
+       "weapon_bbox_size": null,
+       "weapon_axis_deg": null,
+       "weapon_body_gap_px": null,
+       "body_centroid_anchor_rel": [
+        -8.8,
+        -14.5
+       ],
+       "body_bbox_size": [
+        30,
+        35
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "three-quarter back view facing away to the viewer-left, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, right hand empty, battle axe coming back up on his right side, small angled shape at shoulder height (viewer-right)",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        8.6,
+        -26.4
+       ],
+       "weapon_bbox_size": [
+        12,
+        14
+       ],
+       "weapon_axis_deg": 50.2,
+       "weapon_body_gap_px": 9.22,
+       "body_centroid_anchor_rel": [
+        -8.4,
+        -14.2
+       ],
+       "body_bbox_size": [
+        29,
+        34
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "three-quarter back view facing away to the viewer-left, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, right hand empty, battle axe spinning up behind his right shoulder (viewer-right), larger angled shape above him",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        16.9,
+        -35.8
+       ],
+       "weapon_bbox_size": [
+        18,
+        13
+       ],
+       "weapon_axis_deg": 34.9,
+       "weapon_body_gap_px": 16.4,
+       "body_centroid_anchor_rel": [
+        -7.0,
+        -15.7
+       ],
+       "body_bbox_size": [
+        32,
+        37
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "three-quarter back view facing away to the viewer-left, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, right hand empty, battle axe swinging around behind him to the right (viewer-right), spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        22.6,
+        -33.8
+       ],
+       "weapon_bbox_size": [
+        15,
+        10
+       ],
+       "weapon_axis_deg": 31.4,
+       "weapon_body_gap_px": 10.2,
+       "body_centroid_anchor_rel": [
+        -5.5,
+        -16.9
+       ],
+       "body_bbox_size": [
+        37,
+        39
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "three-quarter back view facing away to the viewer-left, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe coming around to his right hand at shoulder height (viewer-right), spinning",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        23.4,
+        -30.5
+       ],
+       "weapon_bbox_size": [
+        10,
+        9
+       ],
+       "weapon_axis_deg": 150.8,
+       "weapon_body_gap_px": 2.0,
+       "body_centroid_anchor_rel": [
+        -3.8,
+        -17.4
+       ],
+       "body_bbox_size": [
+        37,
+        40
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "three-quarter back view facing away to the viewer-left, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settling back at his right hand near his shoulder (viewer-right), edge-on vertical",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        17.5,
+        -29.7
+       ],
+       "weapon_bbox_size": [
+        4,
+        12
+       ],
+       "weapon_axis_deg": 77.1,
+       "weapon_body_gap_px": 2.24,
+       "body_centroid_anchor_rel": [
+        -2.3,
+        -16.6
+       ],
+       "body_bbox_size": [
+        37,
+        40
+       ]
+      }
+     ]
+    },
+    "7": {
+     "dir": 7,
+     "compass": "NNW",
+     "facing_prompt": "back view turned slightly to the viewer-left, mostly seen from behind",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held upright at his right side (viewer-right), seen edge-on beside his shoulder",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        12.4,
+        -34.8
+       ],
+       "weapon_bbox_size": [
+        3,
+        18
+       ],
+       "weapon_axis_deg": 86.4,
+       "weapon_body_gap_px": 2.24,
+       "body_centroid_anchor_rel": [
+        -0.9,
+        -16.1
+       ],
+       "body_bbox_size": [
+        29,
+        39
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe tossed straight up above his right shoulder (viewer-right), vertical with the blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        11.9,
+        -56.4
+       ],
+       "weapon_bbox_size": [
+        5,
+        23
+       ],
+       "weapon_axis_deg": 96.4,
+       "weapon_body_gap_px": 10.63,
+       "body_centroid_anchor_rel": [
+        -0.1,
+        -16.3
+       ],
+       "body_bbox_size": [
+        27,
+        39
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe rising high in mid-air above his right shoulder (viewer-right), tilted and spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        17.9,
+        -48.3
+       ],
+       "weapon_bbox_size": [
+        14,
+        16
+       ],
+       "weapon_axis_deg": 45.2,
+       "weapon_body_gap_px": 12.08,
+       "body_centroid_anchor_rel": [
+        1.6,
+        -16.8
+       ],
+       "body_bbox_size": [
+        31,
+        36
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe spinning vertically right beside his raised right hand (viewer-right)",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        19.1,
+        -38.2
+       ],
+       "weapon_bbox_size": [
+        7,
+        29
+       ],
+       "weapon_axis_deg": 78.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        2.1,
+        -17.5
+       ],
+       "body_bbox_size": [
+        32,
+        38
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe spinning high above his right shoulder (viewer-right), tilted",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        22.9,
+        -39.1
+       ],
+       "weapon_bbox_size": [
+        9,
+        28
+       ],
+       "weapon_axis_deg": 75.3,
+       "weapon_body_gap_px": 6.71,
+       "body_centroid_anchor_rel": [
+        0.9,
+        -18.6
+       ],
+       "body_bbox_size": [
+        29,
+        40
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe high behind him to the right (viewer-right), spinning diagonally",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        26.5,
+        -41.9
+       ],
+       "weapon_bbox_size": [
+        15,
+        25
+       ],
+       "weapon_axis_deg": 59.6,
+       "weapon_body_gap_px": 15.26,
+       "body_centroid_anchor_rel": [
+        -1.3,
+        -18.9
+       ],
+       "body_bbox_size": [
+        26,
+        42
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe sweeping over his head from the right, horizontal above him (viewer-right)",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        22.3,
+        -62.7
+       ],
+       "weapon_bbox_size": [
+        21,
+        9
+       ],
+       "weapon_axis_deg": 5.3,
+       "weapon_body_gap_px": 22.36,
+       "body_centroid_anchor_rel": [
+        -3.8,
+        -20.0
+       ],
+       "body_bbox_size": [
+        26,
+        48
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe slashed forward in front of him, foreshortened to a small glint at the far left edge of his shoulder",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        -18.7,
+        -38.9
+       ],
+       "weapon_bbox_size": [
+        5,
+        5
+       ],
+       "weapon_axis_deg": 58.2,
+       "weapon_body_gap_px": 5.0,
+       "body_centroid_anchor_rel": [
+        -6.1,
+        -17.3
+       ],
+       "body_bbox_size": [
+        29,
+        38
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, battle axe hidden in front of his body at the bottom of the slash (weapon fully behind his torso)",
+       "weapon_state": "none_all_transparent_frame",
+       "weapon_centroid_anchor_rel": null,
+       "weapon_bbox_size": null,
+       "weapon_axis_deg": null,
+       "weapon_body_gap_px": null,
+       "body_centroid_anchor_rel": [
+        -6.7,
+        -16.2
+       ],
+       "body_bbox_size": [
+        30,
+        35
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, right hand empty, battle axe swinging around at his right side (viewer-right), angled down-right",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        13.5,
+        -24.3
+       ],
+       "weapon_bbox_size": [
+        12,
+        17
+       ],
+       "weapon_axis_deg": 55.2,
+       "weapon_body_gap_px": 9.85,
+       "body_centroid_anchor_rel": [
+        -6.4,
+        -16.1
+       ],
+       "body_bbox_size": [
+        29,
+        35
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, right hand empty, battle axe spinning out to his right side (viewer-right) at shoulder height",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        22.3,
+        -30.4
+       ],
+       "weapon_bbox_size": [
+        18,
+        18
+       ],
+       "weapon_axis_deg": 43.4,
+       "weapon_body_gap_px": 14.87,
+       "body_centroid_anchor_rel": [
+        -4.8,
+        -17.0
+       ],
+       "body_bbox_size": [
+        33,
+        38
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, right hand empty, battle axe swinging around to his right side (viewer-right), blade out",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        25.6,
+        -27.9
+       ],
+       "weapon_bbox_size": [
+        19,
+        14
+       ],
+       "weapon_axis_deg": 35.0,
+       "weapon_body_gap_px": 7.21,
+       "body_centroid_anchor_rel": [
+        -3.4,
+        -17.6
+       ],
+       "body_bbox_size": [
+        36,
+        39
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe coming back into his right hand at his side (viewer-right), horizontal",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        26.8,
+        -24.7
+       ],
+       "weapon_bbox_size": [
+        16,
+        8
+       ],
+       "weapon_axis_deg": 173.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -2.2,
+        -17.7
+       ],
+       "body_bbox_size": [
+        34,
+        40
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "back view turned slightly to the viewer-left, mostly seen from behind, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settled in his right hand at his side (viewer-right), held up at the guard",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        21.5,
+        -24.2
+       ],
+       "weapon_bbox_size": [
+        9,
+        12
+       ],
+       "weapon_axis_deg": 123.2,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -1.0,
+        -16.8
+       ],
+       "body_bbox_size": [
+        34,
+        39
+       ]
+      }
+     ]
+    },
+    "8": {
+     "dir": 8,
+     "compass": "N",
+     "facing_prompt": "full back view seen from directly behind",
+     "frames": [
+      {
+       "frame": 0,
+       "beat": "guard",
+       "prompt": "full back view seen from directly behind, ready stance with knees slightly bent and feet apart, torso upright, facing his target, battle axe held up at his right side (viewer-right), blade up, edge-on",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        18.1,
+        -30.9
+       ],
+       "weapon_bbox_size": [
+        9,
+        19
+       ],
+       "weapon_axis_deg": 113.9,
+       "weapon_body_gap_px": 2.24,
+       "body_centroid_anchor_rel": [
+        -0.0,
+        -16.0
+       ],
+       "body_bbox_size": [
+        28,
+        38
+       ]
+      },
+      {
+       "frame": 1,
+       "beat": "toss / release",
+       "prompt": "full back view seen from directly behind, weight shifting as he starts the toss, torso turning slightly, right arm swinging up from his side, left arm bent for balance, knees straightening, battle axe tossed straight up above his right shoulder (viewer-right), vertical with the blade up",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        17.6,
+        -52.3
+       ],
+       "weapon_bbox_size": [
+        5,
+        19
+       ],
+       "weapon_axis_deg": 97.4,
+       "weapon_body_gap_px": 15.56,
+       "body_centroid_anchor_rel": [
+        0.6,
+        -16.0
+       ],
+       "body_bbox_size": [
+        29,
+        37
+       ]
+      },
+      {
+       "frame": 2,
+       "beat": "axe airborne: rising above head",
+       "prompt": "full back view seen from directly behind, stretched tall on his toes, right arm thrown up overhead after the axe, left arm bent across his chest, head tilted back looking up, right hand empty, battle axe high above him to the right (viewer-right), vertical and spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        11.2,
+        -44.9
+       ],
+       "weapon_bbox_size": [
+        4,
+        15
+       ],
+       "weapon_axis_deg": 82.3,
+       "weapon_body_gap_px": 9.9,
+       "body_centroid_anchor_rel": [
+        1.5,
+        -15.9
+       ],
+       "body_bbox_size": [
+        31,
+        35
+       ]
+      },
+      {
+       "frame": 3,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "full back view seen from directly behind, fully extended, right arm raised high tracking the axe, left arm held out for balance, torso twisted, feet planted, right hand empty, battle axe spinning vertically just above his raised right hand (viewer-right)",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        7.5,
+        -32.1
+       ],
+       "weapon_bbox_size": [
+        8,
+        29
+       ],
+       "weapon_axis_deg": 102.3,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        1.2,
+        -16.1
+       ],
+       "body_bbox_size": [
+        29,
+        37
+       ]
+      },
+      {
+       "frame": 4,
+       "beat": "axe airborne: spinning at apex",
+       "prompt": "full back view seen from directly behind, stretched tall on his toes, right arm reaching straight up, left arm held out for balance, chest lifted and back arched slightly, right hand empty, battle axe spinning at the top of the toss beside his raised right hand (viewer-right), vertical",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        12.5,
+        -33.6
+       ],
+       "weapon_bbox_size": [
+        6,
+        29
+       ],
+       "weapon_axis_deg": 97.8,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.3,
+        -17.5
+       ],
+       "body_bbox_size": [
+        26,
+        40
+       ]
+      },
+      {
+       "frame": 5,
+       "beat": "axe airborne: tipping over from apex",
+       "prompt": "full back view seen from directly behind, beginning to rock forward, right arm still raised tracking the spinning axe, left arm coming down, knees loosening, right hand empty, battle axe high above his raised right hand (viewer-right), vertical and spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        18.2,
+        -38.7
+       ],
+       "weapon_bbox_size": [
+        4,
+        27
+       ],
+       "weapon_axis_deg": 84.7,
+       "weapon_body_gap_px": 7.0,
+       "body_centroid_anchor_rel": [
+        -0.4,
+        -18.8
+       ],
+       "body_bbox_size": [
+        23,
+        41
+       ]
+      },
+      {
+       "frame": 6,
+       "beat": "axe airborne: dropping / swinging down",
+       "prompt": "full back view seen from directly behind, leaning forward, right arm reaching up and forward to meet the falling axe, left arm dropping, knees bent, body coiling, right hand empty, battle axe tilting over above his right shoulder (viewer-right) as it starts down",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        23.9,
+        -57.9
+       ],
+       "weapon_bbox_size": [
+        14,
+        12
+       ],
+       "weapon_axis_deg": 36.7,
+       "weapon_body_gap_px": 20.62,
+       "body_centroid_anchor_rel": [
+        -1.4,
+        -20.5
+       ],
+       "body_bbox_size": [
+        24,
+        46
+       ]
+      },
+      {
+       "frame": 7,
+       "beat": "catch + forward strike",
+       "prompt": "full back view seen from directly behind, lunging forward into the strike, torso pitched low, head down, right arm thrust out forward at full stretch, left arm trailing behind, knees bent, rear leg extended, battle axe hidden in front of his body at the strike (weapon fully behind his torso, empty back view)",
+       "weapon_state": "none_all_transparent_frame",
+       "weapon_centroid_anchor_rel": null,
+       "weapon_bbox_size": null,
+       "weapon_axis_deg": null,
+       "weapon_body_gap_px": null,
+       "body_centroid_anchor_rel": [
+        -3.1,
+        -18.5
+       ],
+       "body_bbox_size": [
+        26,
+        38
+       ]
+      },
+      {
+       "frame": 8,
+       "beat": "low follow-through",
+       "prompt": "full back view seen from directly behind, deep crouch at the end of the slash, hunched forward with head down, right arm swung low in front, left arm braced, knees deeply bent, weight over his shadow, right hand empty, battle axe low at his right side (viewer-right), only a small vertical sliver visible",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        6.8,
+        -16.2
+       ],
+       "weapon_bbox_size": [
+        2,
+        7
+       ],
+       "weapon_axis_deg": 81.7,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -3.8,
+        -17.6
+       ],
+       "body_bbox_size": [
+        27,
+        36
+       ]
+      },
+      {
+       "frame": 9,
+       "beat": "recovery: axe swings up again on his right side",
+       "prompt": "full back view seen from directly behind, still crouched low, torso beginning to lift and turn, right arm sweeping out to his right side, head lifting, right hand empty, battle axe swinging up from low on his right side (viewer-right), spinning",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        18.0,
+        -18.4
+       ],
+       "weapon_bbox_size": [
+        11,
+        21
+       ],
+       "weapon_axis_deg": 63.1,
+       "weapon_body_gap_px": 8.06,
+       "body_centroid_anchor_rel": [
+        -3.4,
+        -17.4
+       ],
+       "body_bbox_size": [
+        26,
+        36
+       ]
+      },
+      {
+       "frame": 10,
+       "beat": "recovery: axe airborne, body rising",
+       "prompt": "full back view seen from directly behind, bent low but rising, torso straightening up, right arm reaching out to his right side, knees still bent, right hand empty, battle axe spinning out to his right side (viewer-right) at shoulder height",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        23.8,
+        -24.0
+       ],
+       "weapon_bbox_size": [
+        17,
+        22
+       ],
+       "weapon_axis_deg": 55.0,
+       "weapon_body_gap_px": 10.3,
+       "body_centroid_anchor_rel": [
+        -1.8,
+        -18.0
+       ],
+       "body_bbox_size": [
+        29,
+        38
+       ]
+      },
+      {
+       "frame": 11,
+       "beat": "recovery: axe arcs back toward hand",
+       "prompt": "full back view seen from directly behind, rising out of the crouch, chest lifting, right arm raised out to his right side, left arm balancing, legs straightening, right hand empty, battle axe swinging around to his right side (viewer-right), blade out",
+       "weapon_state": "airborne_or_occluded_fragment",
+       "weapon_centroid_anchor_rel": [
+        24.8,
+        -21.3
+       ],
+       "weapon_bbox_size": [
+        21,
+        19
+       ],
+       "weapon_axis_deg": 43.0,
+       "weapon_body_gap_px": 4.24,
+       "body_centroid_anchor_rel": [
+        -0.8,
+        -18.0
+       ],
+       "body_bbox_size": [
+        31,
+        38
+       ]
+      },
+      {
+       "frame": 12,
+       "beat": "recovery: axe returns to hand",
+       "prompt": "full back view seen from directly behind, nearly upright, right arm raised out to his right side to receive the axe, feet stepping under him, chest opening, battle axe coming back into his right hand at his side (viewer-right), horizontal",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        25.1,
+        -18.1
+       ],
+       "weapon_bbox_size": [
+        23,
+        8
+       ],
+       "weapon_axis_deg": 9.9,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        -0.3,
+        -17.8
+       ],
+       "body_bbox_size": [
+        31,
+        39
+       ]
+      },
+      {
+       "frame": 13,
+       "beat": "settle to guard",
+       "prompt": "full back view seen from directly behind, upright ready stance, feet settling apart, right arm lowering back to his side with the axe at guard, battle axe settled in his right hand at his right side (viewer-right), held up at the guard",
+       "weapon_state": "holding_or_adjacent",
+       "weapon_centroid_anchor_rel": [
+        23.1,
+        -18.8
+       ],
+       "weapon_bbox_size": [
+        17,
+        10
+       ],
+       "weapon_axis_deg": 157.6,
+       "weapon_body_gap_px": 1.0,
+       "body_centroid_anchor_rel": [
+        0.2,
+        -16.6
+       ],
+       "body_bbox_size": [
+        30,
+        39
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

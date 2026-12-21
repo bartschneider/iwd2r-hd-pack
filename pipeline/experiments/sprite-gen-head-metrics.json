@@ -1,0 +1,1719 @@
+{
+ "meta": {
+  "creature": "human_fighter_axe",
+  "actions": {
+   "walk": 10,
+   "attack_slash": 14
+  },
+  "dirs": 9,
+  "pilot": "generative hi-res head scaled DOWN to the x4 sprite head cell",
+  "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+  "generation": {
+   "width": 768,
+   "height": 768,
+   "steps": 4,
+   "cfg": 1.0,
+   "guidance": 3.5,
+   "sampler": "euler/simple",
+   "seed": 202,
+   "prompt_template": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, <view>. <tail>",
+   "views": {
+    "0": "front view, facing directly toward the viewer",
+    "1": "three-quarter front view, face turned slightly to the viewer's left",
+    "2": "three-quarter front view, face turned to the viewer's left",
+    "3": "sharp three-quarter view, face turned far to the viewer's left",
+    "4": "left profile view, facing the viewer's left",
+    "5": "rear three-quarter view seen from behind and slightly to the left, back of the head and dark hair visible, no face visible, looking away",
+    "6": "back view seen from behind, back of the head and dark hair visible, red scarf and steel armoured shoulders, no face visible",
+    "7": "rear three-quarter back view seen from behind, back of the head with dark hair, red scarf, armoured shoulders, no face visible, only the left ear visible",
+    "8": "full back view seen directly from behind, back of the head with dark hair, red scarf, steel armoured shoulders, no face visible"
+   },
+   "style": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait",
+   "identity": "a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders",
+   "tail": "Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+   "back_tail": "Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+   "prompts": {
+    "0": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, front view, facing directly toward the viewer. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "1": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, three-quarter front view, face turned slightly to the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "2": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, three-quarter front view, face turned to the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "3": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, sharp three-quarter view, face turned far to the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "4": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, left profile view, facing the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "5": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, rear three-quarter view seen from behind and slightly to the left, back of the head and dark hair visible, no face visible, looking away. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+    "6": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, back view seen from behind, back of the head and dark hair visible, red scarf and steel armoured shoulders, no face visible. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+    "7": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, rear three-quarter back view seen from behind, back of the head with dark hair, red scarf, armoured shoulders, no face visible, only the left ear visible. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+    "8": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, full back view seen directly from behind, back of the head with dark hair, red scarf, steel armoured shoulders, no face visible. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background"
+   }
+  },
+  "downscale": "generated head cropped to HEAD_CROPS (hi-res head box), cover-scaled LANCZOS to the x4 head-core bbox of the aligned 80x80 window, placed centred; head core mask from the 1x source idx (hair 76-87 | skin 40-51 | fixed >=88)",
+  "head_crops_hi_res_768": {
+   "0": [
+    170,
+    30,
+    600,
+    560
+   ],
+   "1": [
+    165,
+    30,
+    605,
+    560
+   ],
+   "2": [
+    165,
+    30,
+    605,
+    560
+   ],
+   "3": [
+    165,
+    30,
+    605,
+    560
+   ],
+   "4": [
+    140,
+    45,
+    590,
+    505
+   ],
+   "5": [
+    180,
+    60,
+    530,
+    440
+   ],
+   "6": [
+    200,
+    40,
+    560,
+    350
+   ],
+   "7": [
+    260,
+    50,
+    600,
+    380
+   ],
+   "8": [
+    210,
+    45,
+    570,
+    350
+   ]
+  },
+  "palette_mapping": "semantic block map inside the head core (skin 40-51 for warm pale face pixels, hair 76-87 for dark hair/beard, fixed >=88 for red cloth/bright/detail pixels; body blocks unchanged), then nearest-within-block CIE Lab KD-tree (sprite_palette.BlockQuantizer); block membership / SetRange exact against that block map",
+  "paste_mask": "canonical head core intersected with target source alpha, target weapon-layer pixels preserved; source alpha unchanged (sprite_head_canon.apply_canonical)",
+  "alignment": "head-core centroid x4 crop_box (same as sprite_face/sprite_head_canon)",
+  "palette": "/Users/bartschneider/hd-exp/sprite-pilot/samples/human_fighter_axe/palettes/CDMB1G11.pal",
+  "palette_sha256": "959dff6f9f27810a60fb201059132c04db54bc6b6ec06d02ffbce55d3acc79a3",
+  "portrait_reference": "/Users/bartschneider/hd-exp/samples/HMF_L.png",
+  "fidelity_caveat": "the 1x source head is ~8-10 px with no facial anatomy; fidelity to the source face is not the goal (the generated head deliberately replaces it). Source fidelity numbers are kept only for comparability with the PR #14 canonical-head table.",
+  "face_arm_metrics_note": "sprite_face.face_metrics on the pasted sequence masters (all-pairs face correlation/MAD, source fidelity, canonical delta, detail flicker, body control)"
+ },
+ "cost": {
+  "model": {
+   "family": "FLUX.1-schnell",
+   "repo": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "licence": "Apache-2.0",
+   "note": "distilled 12B rectified-flow model, 4 steps, cfg 1.0; Q4_K_S GGUF quantisation",
+   "files": {
+    "unet": {
+     "name": "flux1-schnell-Q4_K_S.gguf",
+     "source": "city96/FLUX.1-schnell-gguf",
+     "bytes": 6783943712,
+     "sha256": "4fd16477b3a5296d0cf722c4b92a9fd7f30d09ac7495826e4465d8de9c9fd973"
+    },
+    "clip_l": {
+     "name": "clip_l.safetensors",
+     "source": "comfyanonymous/flux_text_encoders",
+     "bytes": 246144152,
+     "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd"
+    },
+    "t5xxl": {
+     "name": "t5xxl_fp16.safetensors",
+     "source": "comfyanonymous/flux_text_encoders",
+     "bytes": 9787841024,
+     "sha256": "6e480b09fae049a72d2a8c5fbccb8d3e92febeb233bbe9dfe7256958a9167635"
+    },
+    "vae": {
+     "name": "ae.safetensors",
+     "source": "ffxvs/vae-flux (FLUX ae.safetensors mirror)",
+     "bytes": 335304388,
+     "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+    }
+   }
+  },
+  "gen_seconds_per_head": {
+   "n": 9,
+   "mean": 11.42,
+   "min": 9.98,
+   "max": 12.36,
+   "total": 102.82
+  },
+  "peak_footprint_gb_max": 20.0,
+  "gen_log": {
+   "0": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir0_S_s202.png",
+    "elapsed_s": 10.03,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, front view, facing directly toward the viewer. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "prompt_id": "dd529d11-0eb0-4d83-b845-12691f37d4bb",
+    "dir": 0
+   },
+   "1": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir1_SSW_s202.png",
+    "elapsed_s": 9.98,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, three-quarter front view, face turned slightly to the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "prompt_id": "3ca3c7a5-fd39-4b9a-ade0-24c22bd6515d",
+    "dir": 1
+   },
+   "2": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir2_SW_s202.png",
+    "elapsed_s": 10.87,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, three-quarter front view, face turned to the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "prompt_id": "294dfd49-0d3b-41f7-87b6-8cb07f898f67",
+    "dir": 2
+   },
+   "3": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir3_SWW_s202.png",
+    "elapsed_s": 11.23,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, sharp three-quarter view, face turned far to the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "prompt_id": "1c8e14fe-5fb2-4b19-bbe0-8bd7d8e7a49a",
+    "dir": 3
+   },
+   "4": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir4_W_s202.png",
+    "elapsed_s": 11.99,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, left profile view, facing the viewer's left. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, head and shoulders fill the frame, plain flat dark grey background",
+    "prompt_id": "441f6c22-8611-4a34-8cda-3a3cf4d1fead",
+    "dir": 4
+   },
+   "5": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir5_NWW_s202_v2.png",
+    "elapsed_s": 12.36,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, rear three-quarter view seen from behind and slightly to the left, back of the head and dark hair visible, no face visible, looking away. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+    "prompt_id": "44758422-769f-4dea-b66e-d2a71ece6794",
+    "dir": 5
+   },
+   "6": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir6_NW_s202_v2.png",
+    "elapsed_s": 12.14,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, back view seen from behind, back of the head and dark hair visible, red scarf and steel armoured shoulders, no face visible. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+    "prompt_id": "809481ff-546e-4866-8548-847e8af91aab",
+    "dir": 6
+   },
+   "7": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir7_NNW_s202_v3_0.png",
+    "elapsed_s": 12.04,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, rear three-quarter back view seen from behind, back of the head with dark hair, red scarf, armoured shoulders, no face visible, only the left ear visible. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+    "prompt_id": "6169a2e9-c338-43fe-8edf-defe5fc2eb61",
+    "dir": 7
+   },
+   "8": {
+    "file": "/Users/bartschneider/hd-exp/sprite-pilot/gen-head/hi/dir8_N_s202_v2.png",
+    "elapsed_s": 12.18,
+    "peak_rss_gb": 10.51,
+    "peak_footprint_gb": 20.0,
+    "size": [
+     768,
+     768
+    ],
+    "mode": "RGB",
+    "model": "FLUX.1-schnell (Q4_K_S GGUF, city96/FLUX.1-schnell-gguf)",
+    "seed": 202,
+    "steps": 4,
+    "guidance": 3.5,
+    "denoise": 1.0,
+    "prompt": "Dark fantasy RPG character portrait painted in the style of a classic Black Isle / Icewind Dale II character portrait: a gaunt middle-aged male human fighter, pale weathered skin with gaunt cheekbones, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache, a red cloth scarf wrapped around his neck, steel plate armour on his shoulders, full back view seen directly from behind, back of the head with dark hair, red scarf, steel armoured shoulders, no face visible. Painterly oil brushwork, realistic proportions, dramatic moody cold lighting, muted desaturated palette, dark moody background, centered composition, plain flat dark grey background",
+    "prompt_id": "e0856ad0-7777-4a13-8d7c-78b5eec4a5aa",
+    "dir": 8
+   }
+  }
+ },
+ "runtime_palette_preview": {
+  "values": [
+   30,
+   27,
+   66,
+   84,
+   23,
+   30,
+   0
+  ],
+  "portcolr_hmf_l": {
+   "SKIN": 84,
+   "HAIR": 0,
+   "MAJOR": 66,
+   "MINOR": 27
+  },
+  "master_resource_sha256": "9e65c15e6504ddc44fd0b40a2e426c40600efdb24b767862371a9464936e1f3c",
+  "neon_colour_stats_genhead_cores": {
+   "px_x4": 13168,
+   "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0,
+   "mean_sat": 0.885,
+   "mean_val": 0.197
+  }
+ },
+ "assets": {
+  "walk/dir0": {
+   "canonical_frame": 7,
+   "generated_file": "dir0_S_s202.png",
+   "head_crop_hi_res": [
+    170,
+    30,
+    600,
+    560
+   ],
+   "block_px_core_x4": {
+    "skin": 443,
+    "hair": 1266,
+    "fixed": 35
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1744,
+    "mae_pct": 16.748,
+    "de00_mean": 26.622,
+    "de00_p95": 37.304,
+    "unique_colours_rgb": 1591,
+    "unique_colours_indexed": 10
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": 0.0627,
+    "rgb_mae_pct_48": 23.14
+   }
+  },
+  "walk/dir1": {
+   "canonical_frame": 6,
+   "generated_file": "dir1_SSW_s202.png",
+   "head_crop_hi_res": [
+    165,
+    30,
+    605,
+    560
+   ],
+   "block_px_core_x4": {
+    "skin": 441,
+    "hair": 1405,
+    "fixed": 42
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1888,
+    "mae_pct": 16.523,
+    "de00_mean": 26.815,
+    "de00_p95": 40.006,
+    "unique_colours_rgb": 1717,
+    "unique_colours_indexed": 12
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": 0.1558,
+    "rgb_mae_pct_48": 21.071
+   }
+  },
+  "walk/dir2": {
+   "canonical_frame": 6,
+   "generated_file": "dir2_SW_s202.png",
+   "head_crop_hi_res": [
+    165,
+    30,
+    605,
+    560
+   ],
+   "block_px_core_x4": {
+    "skin": 392,
+    "hair": 1349,
+    "fixed": 19
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1760,
+    "mae_pct": 16.234,
+    "de00_mean": 26.292,
+    "de00_p95": 36.734,
+    "unique_colours_rgb": 1550,
+    "unique_colours_indexed": 12
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": 0.2411,
+    "rgb_mae_pct_48": 19.047
+   }
+  },
+  "walk/dir3": {
+   "canonical_frame": 5,
+   "generated_file": "dir3_SWW_s202.png",
+   "head_crop_hi_res": [
+    165,
+    30,
+    605,
+    560
+   ],
+   "block_px_core_x4": {
+    "skin": 386,
+    "hair": 1348,
+    "fixed": 42
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1776,
+    "mae_pct": 16.536,
+    "de00_mean": 26.529,
+    "de00_p95": 38.162,
+    "unique_colours_rgb": 1571,
+    "unique_colours_indexed": 11
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": 0.2652,
+    "rgb_mae_pct_48": 18.999
+   }
+  },
+  "walk/dir4": {
+   "canonical_frame": 3,
+   "generated_file": "dir4_W_s202.png",
+   "head_crop_hi_res": [
+    140,
+    45,
+    590,
+    505
+   ],
+   "block_px_core_x4": {
+    "skin": 322,
+    "hair": 1206,
+    "fixed": 8
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1536,
+    "mae_pct": 16.133,
+    "de00_mean": 26.537,
+    "de00_p95": 34.44,
+    "unique_colours_rgb": 1227,
+    "unique_colours_indexed": 9
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": 0.1388,
+    "rgb_mae_pct_48": 19.499
+   }
+  },
+  "walk/dir5": {
+   "canonical_frame": 3,
+   "generated_file": "dir5_NWW_s202_v2.png",
+   "head_crop_hi_res": [
+    180,
+    60,
+    530,
+    440
+   ],
+   "block_px_core_x4": {
+    "skin": 281,
+    "hair": 1068,
+    "fixed": 11
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1360,
+    "mae_pct": 16.233,
+    "de00_mean": 27.251,
+    "de00_p95": 33.997,
+    "unique_colours_rgb": 1092,
+    "unique_colours_indexed": 9
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": -0.0177,
+    "rgb_mae_pct_48": 20.859
+   }
+  },
+  "walk/dir6": {
+   "canonical_frame": 2,
+   "generated_file": "dir6_NW_s202_v2.png",
+   "head_crop_hi_res": [
+    200,
+    40,
+    560,
+    350
+   ],
+   "block_px_core_x4": {
+    "skin": 26,
+    "hair": 1137,
+    "fixed": 5
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1168,
+    "mae_pct": 12.606,
+    "de00_mean": 26.237,
+    "de00_p95": 29.412,
+    "unique_colours_rgb": 604,
+    "unique_colours_indexed": 7
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": 0.1345,
+    "rgb_mae_pct_48": 12.197
+   }
+  },
+  "walk/dir7": {
+   "canonical_frame": 0,
+   "generated_file": "dir7_NNW_s202_v3_0.png",
+   "head_crop_hi_res": [
+    260,
+    50,
+    600,
+    380
+   ],
+   "block_px_core_x4": {
+    "skin": 22,
+    "hair": 967,
+    "fixed": 19
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 1008,
+    "mae_pct": 12.377,
+    "de00_mean": 27.11,
+    "de00_p95": 34.993,
+    "unique_colours_rgb": 531,
+    "unique_colours_indexed": 10
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": 0.0931,
+    "rgb_mae_pct_48": 11.884
+   }
+  },
+  "walk/dir8": {
+   "canonical_frame": 3,
+   "generated_file": "dir8_N_s202_v2.png",
+   "head_crop_hi_res": [
+    210,
+    45,
+    570,
+    350
+   ],
+   "block_px_core_x4": {
+    "skin": 15,
+    "hair": 913,
+    "fixed": 0
+   },
+   "membership_violations": 0,
+   "index_quality_core": {
+    "px_x4": 928,
+    "mae_pct": 12.621,
+    "de00_mean": 26.108,
+    "de00_p95": 28.069,
+    "unique_colours_rgb": 537,
+    "unique_colours_indexed": 5
+   },
+   "portrait_similarity_rough": {
+    "luma_corr_48": -0.0508,
+    "rgb_mae_pct_48": 12.614
+   }
+  }
+ },
+ "evaluation": {
+  "genhead_per_facing_core": {
+   "note": "generated hi-res head (FLUX.1-schnell, portrait/style prompt, seed 202) downscaled to x4 sprite head cell, per facing, quantised in source blocks, head core pasted per frame, weapon preserved",
+   "by_sequence": {
+    "human_fighter_axe/walk/dir0": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 156.8,
+     "face_mad_consec_pct": 4.9695,
+     "face_corr_consec": 0.9758,
+     "face_bigdiff32_consec_pct": 18.203,
+     "face_mad_allpairs_pct": 5.5181,
+     "face_corr_allpairs": 0.9743,
+     "face_corr_allpairs_min": 0.9578,
+     "face_bigdiff32_allpairs_pct": 18.924,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.653,
+     "face_ref_corr": 0.9841,
+     "face_ref_mad_pct": 3.8944,
+     "face_detail_temporal_std_pct": 1.301,
+     "face_luma_temporal_std_pct": 1.278,
+     "face_canon_corr": 0.9707,
+     "face_canon_corr_min": 0.9578,
+     "face_src_canon_corr": 0.7957,
+     "face_canon_delta_mad_ratio": 0.246,
+     "face_canon_delta_corr": 0.0963,
+     "face_src_corr": 0.3532,
+     "face_src_mad_pct": 27.2193,
+     "face_src_bigdiff32_pct": 87.934,
+     "face_detail_std_ratio_vs_source": 0.231,
+     "body_mad_consec_pct": 11.5218,
+     "body_corr_consec": 0.7419,
+     "canonical_frame_used": 7
+    },
+    "human_fighter_axe/walk/dir1": {
+     "n_frames": 10,
+     "canon_frame": 7,
+     "head_area_1x_mean": 179.4,
+     "face_mad_consec_pct": 5.9913,
+     "face_corr_consec": 0.9589,
+     "face_bigdiff32_consec_pct": 21.791,
+     "face_mad_allpairs_pct": 6.5023,
+     "face_corr_allpairs": 0.9543,
+     "face_corr_allpairs_min": 0.9151,
+     "face_bigdiff32_allpairs_pct": 23.34,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.6508,
+     "face_ref_corr": 0.9693,
+     "face_ref_mad_pct": 4.6777,
+     "face_detail_temporal_std_pct": 1.357,
+     "face_luma_temporal_std_pct": 1.337,
+     "face_canon_corr": 0.9558,
+     "face_canon_corr_min": 0.917,
+     "face_src_canon_corr": 0.8241,
+     "face_canon_delta_mad_ratio": 0.322,
+     "face_canon_delta_corr": 0.1592,
+     "face_src_corr": 0.3673,
+     "face_src_mad_pct": 26.7088,
+     "face_src_bigdiff32_pct": 86.922,
+     "face_detail_std_ratio_vs_source": 0.249,
+     "body_mad_consec_pct": 10.7859,
+     "body_corr_consec": 0.7172,
+     "canonical_frame_used": 6
+    },
+    "human_fighter_axe/walk/dir2": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 170.9,
+     "face_mad_consec_pct": 6.796,
+     "face_corr_consec": 0.9105,
+     "face_bigdiff32_consec_pct": 23.1,
+     "face_mad_allpairs_pct": 6.8844,
+     "face_corr_allpairs": 0.914,
+     "face_corr_allpairs_min": 0.8321,
+     "face_bigdiff32_allpairs_pct": 23.277,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.6035,
+     "face_ref_corr": 0.9485,
+     "face_ref_mad_pct": 5.0156,
+     "face_detail_temporal_std_pct": 2.293,
+     "face_luma_temporal_std_pct": 2.298,
+     "face_canon_corr": 0.9091,
+     "face_canon_corr_min": 0.8649,
+     "face_src_canon_corr": 0.6739,
+     "face_canon_delta_mad_ratio": 0.368,
+     "face_canon_delta_corr": 0.2176,
+     "face_src_corr": 0.1831,
+     "face_src_mad_pct": 27.3067,
+     "face_src_bigdiff32_pct": 85.038,
+     "face_detail_std_ratio_vs_source": 0.381,
+     "body_mad_consec_pct": 11.2762,
+     "body_corr_consec": 0.603,
+     "canonical_frame_used": 6
+    },
+    "human_fighter_axe/walk/dir3": {
+     "n_frames": 10,
+     "canon_frame": 4,
+     "head_area_1x_mean": 158.9,
+     "face_mad_consec_pct": 7.2544,
+     "face_corr_consec": 0.8948,
+     "face_bigdiff32_consec_pct": 23.7,
+     "face_mad_allpairs_pct": 7.4881,
+     "face_corr_allpairs": 0.896,
+     "face_corr_allpairs_min": 0.8424,
+     "face_bigdiff32_allpairs_pct": 24.196,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.6074,
+     "face_ref_corr": 0.9401,
+     "face_ref_mad_pct": 5.0321,
+     "face_detail_temporal_std_pct": 3.512,
+     "face_luma_temporal_std_pct": 3.842,
+     "face_canon_corr": 0.9006,
+     "face_canon_corr_min": 0.8772,
+     "face_src_canon_corr": 0.5567,
+     "face_canon_delta_mad_ratio": 0.313,
+     "face_canon_delta_corr": 0.1606,
+     "face_src_corr": 0.173,
+     "face_src_mad_pct": 27.567,
+     "face_src_bigdiff32_pct": 85.369,
+     "face_detail_std_ratio_vs_source": 0.495,
+     "body_mad_consec_pct": 13.1603,
+     "body_corr_consec": 0.4952,
+     "canonical_frame_used": 5
+    },
+    "human_fighter_axe/walk/dir4": {
+     "n_frames": 10,
+     "canon_frame": 6,
+     "head_area_1x_mean": 137.7,
+     "face_mad_consec_pct": 8.7422,
+     "face_corr_consec": 0.8399,
+     "face_bigdiff32_consec_pct": 27.487,
+     "face_mad_allpairs_pct": 9.0507,
+     "face_corr_allpairs": 0.8378,
+     "face_corr_allpairs_min": 0.7535,
+     "face_bigdiff32_allpairs_pct": 27.886,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5766,
+     "face_ref_corr": 0.9075,
+     "face_ref_mad_pct": 5.9528,
+     "face_detail_temporal_std_pct": 4.46,
+     "face_luma_temporal_std_pct": 5.474,
+     "face_canon_corr": 0.8274,
+     "face_canon_corr_min": 0.7535,
+     "face_src_canon_corr": 0.3824,
+     "face_canon_delta_mad_ratio": 0.402,
+     "face_canon_delta_corr": 0.197,
+     "face_src_corr": 0.1091,
+     "face_src_mad_pct": 28.6881,
+     "face_src_bigdiff32_pct": 85.904,
+     "face_detail_std_ratio_vs_source": 0.592,
+     "body_mad_consec_pct": 14.7626,
+     "body_corr_consec": 0.4389,
+     "canonical_frame_used": 3
+    },
+    "human_fighter_axe/walk/dir5": {
+     "n_frames": 10,
+     "canon_frame": 5,
+     "head_area_1x_mean": 103.5,
+     "face_mad_consec_pct": 6.3786,
+     "face_corr_consec": 0.8419,
+     "face_bigdiff32_consec_pct": 20.426,
+     "face_mad_allpairs_pct": 7.1792,
+     "face_corr_allpairs": 0.8319,
+     "face_corr_allpairs_min": 0.6513,
+     "face_bigdiff32_allpairs_pct": 22.654,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5844,
+     "face_ref_corr": 0.9066,
+     "face_ref_mad_pct": 4.4876,
+     "face_detail_temporal_std_pct": 3.873,
+     "face_luma_temporal_std_pct": 5.036,
+     "face_canon_corr": 0.8604,
+     "face_canon_corr_min": 0.806,
+     "face_src_canon_corr": 0.5833,
+     "face_canon_delta_mad_ratio": 0.382,
+     "face_canon_delta_corr": 0.0187,
+     "face_src_corr": -0.0461,
+     "face_src_mad_pct": 30.8722,
+     "face_src_bigdiff32_pct": 91.308,
+     "face_detail_std_ratio_vs_source": 0.519,
+     "body_mad_consec_pct": 13.8921,
+     "body_corr_consec": 0.5277,
+     "canonical_frame_used": 3
+    },
+    "human_fighter_axe/walk/dir6": {
+     "n_frames": 10,
+     "canon_frame": 0,
+     "head_area_1x_mean": 90.4,
+     "face_mad_consec_pct": 2.8212,
+     "face_corr_consec": 0.9383,
+     "face_bigdiff32_consec_pct": 10.652,
+     "face_mad_allpairs_pct": 3.5428,
+     "face_corr_allpairs": 0.9315,
+     "face_corr_allpairs_min": 0.879,
+     "face_bigdiff32_allpairs_pct": 12.448,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.6565,
+     "face_ref_corr": 0.9647,
+     "face_ref_mad_pct": 2.5372,
+     "face_detail_temporal_std_pct": 1.412,
+     "face_luma_temporal_std_pct": 1.013,
+     "face_canon_corr": 0.9303,
+     "face_canon_corr_min": 0.8896,
+     "face_src_canon_corr": 0.7449,
+     "face_canon_delta_mad_ratio": 0.207,
+     "face_canon_delta_corr": 0.1294,
+     "face_src_corr": -0.0854,
+     "face_src_mad_pct": 30.6626,
+     "face_src_bigdiff32_pct": 91.982,
+     "face_detail_std_ratio_vs_source": 0.228,
+     "body_mad_consec_pct": 12.5685,
+     "body_corr_consec": 0.5738,
+     "canonical_frame_used": 2
+    },
+    "human_fighter_axe/walk/dir7": {
+     "n_frames": 10,
+     "canon_frame": 4,
+     "head_area_1x_mean": 79.4,
+     "face_mad_consec_pct": 3.1471,
+     "face_corr_consec": 0.9417,
+     "face_bigdiff32_consec_pct": 12.375,
+     "face_mad_allpairs_pct": 4.076,
+     "face_corr_allpairs": 0.9312,
+     "face_corr_allpairs_min": 0.8625,
+     "face_bigdiff32_allpairs_pct": 15.111,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.7111,
+     "face_ref_corr": 0.9655,
+     "face_ref_mad_pct": 2.8858,
+     "face_detail_temporal_std_pct": 1.315,
+     "face_luma_temporal_std_pct": 0.999,
+     "face_canon_corr": 0.9256,
+     "face_canon_corr_min": 0.8901,
+     "face_src_canon_corr": 0.7941,
+     "face_canon_delta_mad_ratio": 0.285,
+     "face_canon_delta_corr": 0.2682,
+     "face_src_corr": -0.1841,
+     "face_src_mad_pct": 28.8468,
+     "face_src_bigdiff32_pct": 90.946,
+     "face_detail_std_ratio_vs_source": 0.228,
+     "body_mad_consec_pct": 11.1232,
+     "body_corr_consec": 0.6361,
+     "canonical_frame_used": 0
+    },
+    "human_fighter_axe/walk/dir8": {
+     "n_frames": 10,
+     "canon_frame": 7,
+     "head_area_1x_mean": 68.5,
+     "face_mad_consec_pct": 2.5776,
+     "face_corr_consec": 0.9416,
+     "face_bigdiff32_consec_pct": 8.561,
+     "face_mad_allpairs_pct": 3.1585,
+     "face_corr_allpairs": 0.9281,
+     "face_corr_allpairs_min": 0.8277,
+     "face_bigdiff32_allpairs_pct": 9.493,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.7369,
+     "face_ref_corr": 0.9593,
+     "face_ref_mad_pct": 2.3511,
+     "face_detail_temporal_std_pct": 1.112,
+     "face_luma_temporal_std_pct": 0.832,
+     "face_canon_corr": 0.941,
+     "face_canon_corr_min": 0.8628,
+     "face_src_canon_corr": 0.806,
+     "face_canon_delta_mad_ratio": 0.233,
+     "face_canon_delta_corr": 0.258,
+     "face_src_corr": -0.0067,
+     "face_src_mad_pct": 29.7565,
+     "face_src_bigdiff32_pct": 89.44,
+     "face_detail_std_ratio_vs_source": 0.182,
+     "body_mad_consec_pct": 10.7503,
+     "body_corr_consec": 0.7131,
+     "canonical_frame_used": 3
+    },
+    "human_fighter_axe/attack/dir0": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 150.8,
+     "face_mad_consec_pct": 6.8687,
+     "face_corr_consec": 0.9341,
+     "face_bigdiff32_consec_pct": 24.288,
+     "face_mad_allpairs_pct": 7.8759,
+     "face_corr_allpairs": 0.9152,
+     "face_corr_allpairs_min": 0.7979,
+     "face_bigdiff32_allpairs_pct": 23.251,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4261,
+     "face_ref_corr": 0.9354,
+     "face_ref_mad_pct": 6.8113,
+     "face_detail_temporal_std_pct": 1.546,
+     "face_luma_temporal_std_pct": 1.385,
+     "face_canon_corr": 0.8711,
+     "face_canon_corr_min": 0.7979,
+     "face_src_canon_corr": 0.3533,
+     "face_canon_delta_mad_ratio": 0.251,
+     "face_canon_delta_corr": 0.4949,
+     "face_src_corr": 0.3704,
+     "face_src_mad_pct": 28.4688,
+     "face_src_bigdiff32_pct": 91.487,
+     "face_detail_std_ratio_vs_source": 0.195,
+     "body_mad_consec_pct": 17.4611,
+     "body_corr_consec": 0.4582,
+     "canonical_frame_used": 7
+    },
+    "human_fighter_axe/attack/dir1": {
+     "n_frames": 14,
+     "canon_frame": 9,
+     "head_area_1x_mean": 174.1,
+     "face_mad_consec_pct": 8.284,
+     "face_corr_consec": 0.8946,
+     "face_bigdiff32_consec_pct": 28.38,
+     "face_mad_allpairs_pct": 9.6997,
+     "face_corr_allpairs": 0.881,
+     "face_corr_allpairs_min": 0.744,
+     "face_bigdiff32_allpairs_pct": 27.564,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4468,
+     "face_ref_corr": 0.919,
+     "face_ref_mad_pct": 8.0568,
+     "face_detail_temporal_std_pct": 1.551,
+     "face_luma_temporal_std_pct": 1.74,
+     "face_canon_corr": 0.8574,
+     "face_canon_corr_min": 0.744,
+     "face_src_canon_corr": 0.4553,
+     "face_canon_delta_mad_ratio": 0.343,
+     "face_canon_delta_corr": 0.4984,
+     "face_src_corr": 0.3345,
+     "face_src_mad_pct": 27.8521,
+     "face_src_bigdiff32_pct": 90.163,
+     "face_detail_std_ratio_vs_source": 0.211,
+     "body_mad_consec_pct": 16.4115,
+     "body_corr_consec": 0.4638,
+     "canonical_frame_used": 6
+    },
+    "human_fighter_axe/attack/dir2": {
+     "n_frames": 14,
+     "canon_frame": 8,
+     "head_area_1x_mean": 188.9,
+     "face_mad_consec_pct": 10.9759,
+     "face_corr_consec": 0.8368,
+     "face_bigdiff32_consec_pct": 34.091,
+     "face_mad_allpairs_pct": 12.5984,
+     "face_corr_allpairs": 0.7982,
+     "face_corr_allpairs_min": 0.4195,
+     "face_bigdiff32_allpairs_pct": 33.737,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4485,
+     "face_ref_corr": 0.8625,
+     "face_ref_mad_pct": 10.3235,
+     "face_detail_temporal_std_pct": 2.036,
+     "face_luma_temporal_std_pct": 2.628,
+     "face_canon_corr": 0.7351,
+     "face_canon_corr_min": 0.4875,
+     "face_src_canon_corr": 0.3794,
+     "face_canon_delta_mad_ratio": 0.488,
+     "face_canon_delta_corr": 0.621,
+     "face_src_corr": 0.3346,
+     "face_src_mad_pct": 26.9939,
+     "face_src_bigdiff32_pct": 89.561,
+     "face_detail_std_ratio_vs_source": 0.281,
+     "body_mad_consec_pct": 14.2145,
+     "body_corr_consec": 0.5669,
+     "canonical_frame_used": 6
+    },
+    "human_fighter_axe/attack/dir3": {
+     "n_frames": 14,
+     "canon_frame": 7,
+     "head_area_1x_mean": 161.1,
+     "face_mad_consec_pct": 8.759,
+     "face_corr_consec": 0.8803,
+     "face_bigdiff32_consec_pct": 26.384,
+     "face_mad_allpairs_pct": 10.669,
+     "face_corr_allpairs": 0.8449,
+     "face_corr_allpairs_min": 0.6161,
+     "face_bigdiff32_allpairs_pct": 27.023,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4774,
+     "face_ref_corr": 0.8917,
+     "face_ref_mad_pct": 9.0627,
+     "face_detail_temporal_std_pct": 1.853,
+     "face_luma_temporal_std_pct": 1.833,
+     "face_canon_corr": 0.7636,
+     "face_canon_corr_min": 0.6161,
+     "face_src_canon_corr": 0.2736,
+     "face_canon_delta_mad_ratio": 0.453,
+     "face_canon_delta_corr": 0.5696,
+     "face_src_corr": 0.3048,
+     "face_src_mad_pct": 27.7136,
+     "face_src_bigdiff32_pct": 89.812,
+     "face_detail_std_ratio_vs_source": 0.273,
+     "body_mad_consec_pct": 12.9239,
+     "body_corr_consec": 0.6429,
+     "canonical_frame_used": 5
+    },
+    "human_fighter_axe/attack/dir4": {
+     "n_frames": 14,
+     "canon_frame": 9,
+     "head_area_1x_mean": 140.7,
+     "face_mad_consec_pct": 8.5938,
+     "face_corr_consec": 0.8725,
+     "face_bigdiff32_consec_pct": 26.387,
+     "face_mad_allpairs_pct": 10.1925,
+     "face_corr_allpairs": 0.8643,
+     "face_corr_allpairs_min": 0.6751,
+     "face_bigdiff32_allpairs_pct": 25.524,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5052,
+     "face_ref_corr": 0.9032,
+     "face_ref_mad_pct": 8.9754,
+     "face_detail_temporal_std_pct": 1.38,
+     "face_luma_temporal_std_pct": 1.338,
+     "face_canon_corr": 0.7686,
+     "face_canon_corr_min": 0.6751,
+     "face_src_canon_corr": 0.168,
+     "face_canon_delta_mad_ratio": 0.393,
+     "face_canon_delta_corr": 0.5351,
+     "face_src_corr": 0.2198,
+     "face_src_mad_pct": 28.3524,
+     "face_src_bigdiff32_pct": 88.927,
+     "face_detail_std_ratio_vs_source": 0.209,
+     "body_mad_consec_pct": 13.9076,
+     "body_corr_consec": 0.6103,
+     "canonical_frame_used": 3
+    },
+    "human_fighter_axe/attack/dir5": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 119.5,
+     "face_mad_consec_pct": 6.879,
+     "face_corr_consec": 0.9029,
+     "face_bigdiff32_consec_pct": 21.224,
+     "face_mad_allpairs_pct": 7.6138,
+     "face_corr_allpairs": 0.8996,
+     "face_corr_allpairs_min": 0.674,
+     "face_bigdiff32_allpairs_pct": 19.749,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5052,
+     "face_ref_corr": 0.9199,
+     "face_ref_mad_pct": 7.2143,
+     "face_detail_temporal_std_pct": 1.252,
+     "face_luma_temporal_std_pct": 0.768,
+     "face_canon_corr": 0.8945,
+     "face_canon_corr_min": 0.8169,
+     "face_src_canon_corr": 0.5061,
+     "face_canon_delta_mad_ratio": 0.286,
+     "face_canon_delta_corr": 0.4692,
+     "face_src_corr": 0.1126,
+     "face_src_mad_pct": 30.2385,
+     "face_src_bigdiff32_pct": 90.59,
+     "face_detail_std_ratio_vs_source": 0.202,
+     "body_mad_consec_pct": 14.0632,
+     "body_corr_consec": 0.631,
+     "canonical_frame_used": 3
+    },
+    "human_fighter_axe/attack/dir6": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 104.7,
+     "face_mad_consec_pct": 6.9245,
+     "face_corr_consec": 0.8647,
+     "face_bigdiff32_consec_pct": 21.216,
+     "face_mad_allpairs_pct": 8.0831,
+     "face_corr_allpairs": 0.8434,
+     "face_corr_allpairs_min": 0.5945,
+     "face_bigdiff32_allpairs_pct": 20.393,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4918,
+     "face_ref_corr": 0.9015,
+     "face_ref_mad_pct": 7.3585,
+     "face_detail_temporal_std_pct": 1.052,
+     "face_luma_temporal_std_pct": 0.892,
+     "face_canon_corr": 0.804,
+     "face_canon_corr_min": 0.6869,
+     "face_src_canon_corr": 0.4607,
+     "face_canon_delta_mad_ratio": 0.342,
+     "face_canon_delta_corr": 0.4985,
+     "face_src_corr": 0.0939,
+     "face_src_mad_pct": 29.2933,
+     "face_src_bigdiff32_pct": 89.076,
+     "face_detail_std_ratio_vs_source": 0.179,
+     "body_mad_consec_pct": 13.8771,
+     "body_corr_consec": 0.6305,
+     "canonical_frame_used": 2
+    },
+    "human_fighter_axe/attack/dir7": {
+     "n_frames": 14,
+     "canon_frame": 5,
+     "head_area_1x_mean": 84.4,
+     "face_mad_consec_pct": 6.3588,
+     "face_corr_consec": 0.8674,
+     "face_bigdiff32_consec_pct": 20.005,
+     "face_mad_allpairs_pct": 7.3816,
+     "face_corr_allpairs": 0.821,
+     "face_corr_allpairs_min": 0.6436,
+     "face_bigdiff32_allpairs_pct": 19.153,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4405,
+     "face_ref_corr": 0.8979,
+     "face_ref_mad_pct": 6.3756,
+     "face_detail_temporal_std_pct": 1.348,
+     "face_luma_temporal_std_pct": 0.969,
+     "face_canon_corr": 0.7768,
+     "face_canon_corr_min": 0.6436,
+     "face_src_canon_corr": 0.5758,
+     "face_canon_delta_mad_ratio": 0.357,
+     "face_canon_delta_corr": 0.4566,
+     "face_src_corr": -0.0608,
+     "face_src_mad_pct": 29.8408,
+     "face_src_bigdiff32_pct": 90.4,
+     "face_detail_std_ratio_vs_source": 0.228,
+     "body_mad_consec_pct": 13.7159,
+     "body_corr_consec": 0.65,
+     "canonical_frame_used": 0
+    },
+    "human_fighter_axe/attack/dir8": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 75.9,
+     "face_mad_consec_pct": 6.4162,
+     "face_corr_consec": 0.8297,
+     "face_bigdiff32_consec_pct": 19.638,
+     "face_mad_allpairs_pct": 7.3585,
+     "face_corr_allpairs": 0.7763,
+     "face_corr_allpairs_min": 0.2485,
+     "face_bigdiff32_allpairs_pct": 19.345,
+     "face_pairs_corr_lt_0_3_pct": 4.4,
+     "face_ssim_allpairs": 0.4146,
+     "face_ref_corr": 0.8901,
+     "face_ref_mad_pct": 6.4986,
+     "face_detail_temporal_std_pct": 2.176,
+     "face_luma_temporal_std_pct": 3.479,
+     "face_canon_corr": 0.3695,
+     "face_canon_corr_min": 0.2485,
+     "face_src_canon_corr": 0.3781,
+     "face_canon_delta_mad_ratio": 0.735,
+     "face_canon_delta_corr": 0.0404,
+     "face_src_corr": 0.1408,
+     "face_src_mad_pct": 30.5618,
+     "face_src_bigdiff32_pct": 92.121,
+     "face_detail_std_ratio_vs_source": 0.335,
+     "body_mad_consec_pct": 12.8985,
+     "body_corr_consec": 0.6767,
+     "canonical_frame_used": 3
+    }
+   },
+   "by_action": {
+    "walk": {
+     "head_area_1x_mean": 127.2778,
+     "face_mad_consec_pct": 5.4087,
+     "face_corr_consec": 0.9159,
+     "face_bigdiff32_consec_pct": 18.4772,
+     "face_mad_allpairs_pct": 5.9333,
+     "face_corr_allpairs": 0.911,
+     "face_corr_allpairs_min": 0.8357,
+     "face_bigdiff32_allpairs_pct": 19.7032,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.6422,
+     "face_ref_corr": 0.9495,
+     "face_ref_mad_pct": 4.0927,
+     "face_detail_temporal_std_pct": 2.2928,
+     "face_luma_temporal_std_pct": 2.4566,
+     "face_canon_corr": 0.9134,
+     "face_canon_corr_min": 0.8688,
+     "face_src_canon_corr": 0.6846,
+     "face_canon_delta_mad_ratio": 0.3064,
+     "face_canon_delta_corr": 0.1672,
+     "face_src_corr": 0.0959,
+     "face_src_mad_pct": 28.6253,
+     "face_src_bigdiff32_pct": 88.3159,
+     "face_detail_std_ratio_vs_source": 0.345,
+     "body_mad_consec_pct": 12.2045,
+     "body_corr_consec": 0.6052,
+     "canonical_frame_used": 3.8889
+    },
+    "attack": {
+     "head_area_1x_mean": 133.3444,
+     "face_mad_consec_pct": 7.7844,
+     "face_corr_consec": 0.8759,
+     "face_bigdiff32_consec_pct": 24.6237,
+     "face_mad_allpairs_pct": 9.0525,
+     "face_corr_allpairs": 0.8493,
+     "face_corr_allpairs_min": 0.6015,
+     "face_bigdiff32_allpairs_pct": 23.971,
+     "face_pairs_corr_lt_0_3_pct": 0.4889,
+     "face_ssim_allpairs": 0.4618,
+     "face_ref_corr": 0.9024,
+     "face_ref_mad_pct": 7.853,
+     "face_detail_temporal_std_pct": 1.5771,
+     "face_luma_temporal_std_pct": 1.6702,
+     "face_canon_corr": 0.7601,
+     "face_canon_corr_min": 0.6352,
+     "face_src_canon_corr": 0.3945,
+     "face_canon_delta_mad_ratio": 0.4053,
+     "face_canon_delta_corr": 0.4649,
+     "face_src_corr": 0.2056,
+     "face_src_mad_pct": 28.8128,
+     "face_src_bigdiff32_pct": 90.2374,
+     "face_detail_std_ratio_vs_source": 0.2348,
+     "body_mad_consec_pct": 14.3859,
+     "body_corr_consec": 0.5923,
+     "canonical_frame_used": 3.8889
+    },
+    "all": {
+     "head_area_1x_mean": 130.3111,
+     "face_mad_consec_pct": 6.5965,
+     "face_corr_consec": 0.8959,
+     "face_bigdiff32_consec_pct": 21.5504,
+     "face_mad_allpairs_pct": 7.4929,
+     "face_corr_allpairs": 0.8802,
+     "face_corr_allpairs_min": 0.7186,
+     "face_bigdiff32_allpairs_pct": 21.8371,
+     "face_pairs_corr_lt_0_3_pct": 0.2444,
+     "face_ssim_allpairs": 0.552,
+     "face_ref_corr": 0.9259,
+     "face_ref_mad_pct": 5.9728,
+     "face_detail_temporal_std_pct": 1.9349,
+     "face_luma_temporal_std_pct": 2.0634,
+     "face_canon_corr": 0.8367,
+     "face_canon_corr_min": 0.752,
+     "face_src_canon_corr": 0.5395,
+     "face_canon_delta_mad_ratio": 0.3559,
+     "face_canon_delta_corr": 0.316,
+     "face_src_corr": 0.1508,
+     "face_src_mad_pct": 28.7191,
+     "face_src_bigdiff32_pct": 89.2767,
+     "face_detail_std_ratio_vs_source": 0.2899,
+     "body_mad_consec_pct": 13.2952,
+     "body_corr_consec": 0.5987,
+     "canonical_frame_used": 3.8889
+    }
+   }
+  }
+ },
+ "paste_and_core_consistency": {
+  "paste": {
+   "walk": {
+    "canonical_core_px_x4_mean": 1463.1,
+    "pasted_fraction_mean": 0.9257,
+    "pasted_fraction_min": 0.7529,
+    "weapon_preserved_px_total": 3865,
+    "alpha_clipped_px_total": 5662,
+    "target_core_coverage_mean": 0.8647,
+    "target_core_coverage_min": 0.6887
+   },
+   "attack": {
+    "canonical_core_px_x4_mean": 1463.1,
+    "pasted_fraction_mean": 0.934,
+    "pasted_fraction_min": 0.5323,
+    "weapon_preserved_px_total": 535,
+    "alpha_clipped_px_total": 11107,
+    "target_core_coverage_mean": 0.8277,
+    "target_core_coverage_min": 0.3898
+   }
+  },
+  "core_only": {
+   "walk": {
+    "face_corr_allpairs_core": 1.0,
+    "face_mad_allpairs_core_pct": 0.0
+   },
+   "attack": {
+    "face_corr_allpairs_core": 1.0,
+    "face_mad_allpairs_core_pct": 0.0
+   }
+  }
+ },
+ "indexing": {
+  "genhead_per_facing_core": {
+   "frames": 216,
+   "px_x4": 2085752,
+   "membership_violations": 0,
+   "transparent_violations": 0,
+   "shadow_violations": 0,
+   "setrange_changed_outside": 0,
+   "setrange_missed": 0,
+   "setrange_by_range": {
+    "metal": {
+     "expected_px": 148929,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "minor_cloth": {
+     "expected_px": 116777,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "main_cloth": {
+     "expected_px": 569908,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "skin": {
+     "expected_px": 197461,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "leather": {
+     "expected_px": 419451,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "armor": {
+     "expected_px": 64288,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "hair": {
+     "expected_px": 250266,
+     "changed_outside": 0,
+     "missed": 0
+    }
+   },
+   "head_index_quality_walk": {
+    "mae_pct": 15.088,
+    "de00_mean": 26.682,
+    "de00_p95": 34.726
+   },
+   "head_index_quality_attack": {
+    "mae_pct": 15.13,
+    "de00_mean": 26.631,
+    "de00_p95": 34.417
+   }
+  },
+  "asset_block_membership": {
+   "walk/dir0": {
+    "canonical_frame": 7,
+    "generated_file": "dir0_S_s202.png",
+    "head_crop_hi_res": [
+     170,
+     30,
+     600,
+     560
+    ],
+    "block_px_core_x4": {
+     "skin": 443,
+     "hair": 1266,
+     "fixed": 35
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1744,
+     "mae_pct": 16.748,
+     "de00_mean": 26.622,
+     "de00_p95": 37.304,
+     "unique_colours_rgb": 1591,
+     "unique_colours_indexed": 10
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": 0.0627,
+     "rgb_mae_pct_48": 23.14
+    }
+   },
+   "walk/dir1": {
+    "canonical_frame": 6,
+    "generated_file": "dir1_SSW_s202.png",
+    "head_crop_hi_res": [
+     165,
+     30,
+     605,
+     560
+    ],
+    "block_px_core_x4": {
+     "skin": 441,
+     "hair": 1405,
+     "fixed": 42
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1888,
+     "mae_pct": 16.523,
+     "de00_mean": 26.815,
+     "de00_p95": 40.006,
+     "unique_colours_rgb": 1717,
+     "unique_colours_indexed": 12
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": 0.1558,
+     "rgb_mae_pct_48": 21.071
+    }
+   },
+   "walk/dir2": {
+    "canonical_frame": 6,
+    "generated_file": "dir2_SW_s202.png",
+    "head_crop_hi_res": [
+     165,
+     30,
+     605,
+     560
+    ],
+    "block_px_core_x4": {
+     "skin": 392,
+     "hair": 1349,
+     "fixed": 19
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1760,
+     "mae_pct": 16.234,
+     "de00_mean": 26.292,
+     "de00_p95": 36.734,
+     "unique_colours_rgb": 1550,
+     "unique_colours_indexed": 12
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": 0.2411,
+     "rgb_mae_pct_48": 19.047
+    }
+   },
+   "walk/dir3": {
+    "canonical_frame": 5,
+    "generated_file": "dir3_SWW_s202.png",
+    "head_crop_hi_res": [
+     165,
+     30,
+     605,
+     560
+    ],
+    "block_px_core_x4": {
+     "skin": 386,
+     "hair": 1348,
+     "fixed": 42
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1776,
+     "mae_pct": 16.536,
+     "de00_mean": 26.529,
+     "de00_p95": 38.162,
+     "unique_colours_rgb": 1571,
+     "unique_colours_indexed": 11
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": 0.2652,
+     "rgb_mae_pct_48": 18.999
+    }
+   },
+   "walk/dir4": {
+    "canonical_frame": 3,
+    "generated_file": "dir4_W_s202.png",
+    "head_crop_hi_res": [
+     140,
+     45,
+     590,
+     505
+    ],
+    "block_px_core_x4": {
+     "skin": 322,
+     "hair": 1206,
+     "fixed": 8
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1536,
+     "mae_pct": 16.133,
+     "de00_mean": 26.537,
+     "de00_p95": 34.44,
+     "unique_colours_rgb": 1227,
+     "unique_colours_indexed": 9
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": 0.1388,
+     "rgb_mae_pct_48": 19.499
+    }
+   },
+   "walk/dir5": {
+    "canonical_frame": 3,
+    "generated_file": "dir5_NWW_s202_v2.png",
+    "head_crop_hi_res": [
+     180,
+     60,
+     530,
+     440
+    ],
+    "block_px_core_x4": {
+     "skin": 281,
+     "hair": 1068,
+     "fixed": 11
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1360,
+     "mae_pct": 16.233,
+     "de00_mean": 27.251,
+     "de00_p95": 33.997,
+     "unique_colours_rgb": 1092,
+     "unique_colours_indexed": 9
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": -0.0177,
+     "rgb_mae_pct_48": 20.859
+    }
+   },
+   "walk/dir6": {
+    "canonical_frame": 2,
+    "generated_file": "dir6_NW_s202_v2.png",
+    "head_crop_hi_res": [
+     200,
+     40,
+     560,
+     350
+    ],
+    "block_px_core_x4": {
+     "skin": 26,
+     "hair": 1137,
+     "fixed": 5
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1168,
+     "mae_pct": 12.606,
+     "de00_mean": 26.237,
+     "de00_p95": 29.412,
+     "unique_colours_rgb": 604,
+     "unique_colours_indexed": 7
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": 0.1345,
+     "rgb_mae_pct_48": 12.197
+    }
+   },
+   "walk/dir7": {
+    "canonical_frame": 0,
+    "generated_file": "dir7_NNW_s202_v3_0.png",
+    "head_crop_hi_res": [
+     260,
+     50,
+     600,
+     380
+    ],
+    "block_px_core_x4": {
+     "skin": 22,
+     "hair": 967,
+     "fixed": 19
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 1008,
+     "mae_pct": 12.377,
+     "de00_mean": 27.11,
+     "de00_p95": 34.993,
+     "unique_colours_rgb": 531,
+     "unique_colours_indexed": 10
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": 0.0931,
+     "rgb_mae_pct_48": 11.884
+    }
+   },
+   "walk/dir8": {
+    "canonical_frame": 3,
+    "generated_file": "dir8_N_s202_v2.png",
+    "head_crop_hi_res": [
+     210,
+     45,
+     570,
+     350
+    ],
+    "block_px_core_x4": {
+     "skin": 15,
+     "hair": 913,
+     "fixed": 0
+    },
+    "membership_violations": 0,
+    "index_quality_core": {
+     "px_x4": 928,
+     "mae_pct": 12.621,
+     "de00_mean": 26.108,
+     "de00_p95": 28.069,
+     "unique_colours_rgb": 537,
+     "unique_colours_indexed": 5
+    },
+    "portrait_similarity_rough": {
+     "luma_corr_48": -0.0508,
+     "rgb_mae_pct_48": 12.614
+    }
+   }
+  }
+ },
+ "reference": {
+  "canonical_head_pr14_action_means": {
+   "nearest_per_facing_core": {
+    "walk": {
+     "face_corr_allpairs": 0.888,
+     "face_mad_allpairs_pct": 5.977,
+     "face_src_corr": 0.7913,
+     "face_src_mad_pct": 11.8484,
+     "face_canon_delta_corr": 0.2814,
+     "face_canon_delta_mad_ratio": 0.2989,
+     "face_detail_temporal_std_pct": 2.217,
+     "body_mad_consec_pct": 12.1979
+    },
+    "attack": {
+     "face_corr_allpairs": 0.8034,
+     "face_mad_allpairs_pct": 9.0566,
+     "face_src_corr": 0.7041,
+     "face_src_mad_pct": 16.7956,
+     "face_canon_delta_corr": 0.5291,
+     "face_canon_delta_mad_ratio": 0.3949,
+     "face_detail_temporal_std_pct": 1.9227,
+     "body_mad_consec_pct": 14.3849
+    }
+   },
+   "lanczos_per_facing_core": {
+    "walk": {
+     "face_corr_allpairs": 0.8863,
+     "face_mad_allpairs_pct": 5.9322,
+     "face_src_corr": 0.8036,
+     "face_src_mad_pct": 12.5097,
+     "face_canon_delta_corr": 0.2832,
+     "face_canon_delta_mad_ratio": 0.2972,
+     "face_detail_temporal_std_pct": 2.1557,
+     "body_mad_consec_pct": 12.1974
+    },
+    "attack": {
+     "face_corr_allpairs": 0.7989,
+     "face_mad_allpairs_pct": 9.053,
+     "face_src_corr": 0.716,
+     "face_src_mad_pct": 16.8107,
+     "face_canon_delta_corr": 0.5294,
+     "face_canon_delta_mad_ratio": 0.3953,
+     "face_detail_temporal_std_pct": 1.8811,
+     "body_mad_consec_pct": 14.3858
+    }
+   },
+   "lanczos_per_action_core": {
+    "walk": {
+     "face_corr_allpairs": 0.8863,
+     "face_mad_allpairs_pct": 5.9322,
+     "face_src_corr": 0.8036,
+     "face_src_mad_pct": 12.5097,
+     "face_canon_delta_corr": 0.2832,
+     "face_canon_delta_mad_ratio": 0.2972,
+     "face_detail_temporal_std_pct": 2.1557,
+     "body_mad_consec_pct": 12.1974
+    },
+    "attack": {
+     "face_corr_allpairs": 0.8083,
+     "face_mad_allpairs_pct": 9.0275,
+     "face_src_corr": 0.7254,
+     "face_src_mad_pct": 16.4581,
+     "face_canon_delta_corr": 0.5237,
+     "face_canon_delta_mad_ratio": 0.3962,
+     "face_detail_temporal_std_pct": 1.8376,
+     "body_mad_consec_pct": 14.3857
+    }
+   },
+   "seedvr2_per_facing_core": {
+    "walk": {
+     "face_corr_allpairs": 0.8925,
+     "face_mad_allpairs_pct": 6.0171,
+     "face_src_corr": 0.7432,
+     "face_src_mad_pct": 14.7909,
+     "face_canon_delta_corr": 0.2758,
+     "face_canon_delta_mad_ratio": 0.2999,
+     "face_detail_temporal_std_pct": 2.2676,
+     "body_mad_consec_pct": 12.2002
+    },
+    "attack": {
+     "face_corr_allpairs": 0.8074,
+     "face_mad_allpairs_pct": 9.0587,
+     "face_src_corr": 0.6789,
+     "face_src_mad_pct": 18.3755,
+     "face_canon_delta_corr": 0.5281,
+     "face_canon_delta_mad_ratio": 0.3937,
+     "face_detail_temporal_std_pct": 1.9097,
+     "body_mad_consec_pct": 14.3917
+    }
+   },
+   "seedvr2_per_action_core": {
+    "walk": {
+     "face_corr_allpairs": 0.8925,
+     "face_mad_allpairs_pct": 6.0171,
+     "face_src_corr": 0.7432,
+     "face_src_mad_pct": 14.7909,
+     "face_canon_delta_corr": 0.2758,
+     "face_canon_delta_mad_ratio": 0.2999,
+     "face_detail_temporal_std_pct": 2.2676,
+     "body_mad_consec_pct": 12.2002
+    },
+    "attack": {
+     "face_corr_allpairs": 0.8136,
+     "face_mad_allpairs_pct": 9.0408,
+     "face_src_corr": 0.6923,
+     "face_src_mad_pct": 18.0339,
+     "face_canon_delta_corr": 0.5247,
+     "face_canon_delta_mad_ratio": 0.3952,
+     "face_detail_temporal_std_pct": 1.8684,
+     "body_mad_consec_pct": 14.3879
+    }
+   },
+   "lanczos_per_facing_region": {
+    "walk": {
+     "face_corr_allpairs": 0.9316,
+     "face_mad_allpairs_pct": 2.1466,
+     "face_src_corr": 0.8032,
+     "face_src_mad_pct": 12.1408,
+     "face_canon_delta_corr": 0.2276,
+     "face_canon_delta_mad_ratio": 0.132,
+     "face_detail_temporal_std_pct": 1.3657,
+     "body_mad_consec_pct": 12.212
+    },
+    "attack": {
+     "face_corr_allpairs": 0.9106,
+     "face_mad_allpairs_pct": 3.6392,
+     "face_src_corr": 0.6513,
+     "face_src_mad_pct": 19.0,
+     "face_canon_delta_corr": 0.3337,
+     "face_canon_delta_mad_ratio": 0.2046,
+     "face_detail_temporal_std_pct": 1.1193,
+     "body_mad_consec_pct": 14.4601
+    }
+   }
+  }
+ }
+}

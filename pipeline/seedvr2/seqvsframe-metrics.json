@@ -1,0 +1,8371 @@
+{
+ "recipe": {
+  "model": "seedvr2_7b_int8_convrot.safetensors",
+  "model_sha256": "5aa0d25fc9d35e449b659d0c9a5dcb22e2a4fa04032101b95a39da42b32c1be6",
+  "vae": "seedvr2_ema_vae_fp16.safetensors",
+  "vae_sha256": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1",
+  "seed": 959948902156062,
+  "steps": 1,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "denoise": 1.0,
+  "scale": 4,
+  "pre_resize": "lanczos x4",
+  "tile": 512,
+  "overlap": 128,
+  "sequence_temporal": [
+   64,
+   8
+  ],
+  "color_correction": "none",
+  "source_frames": "~/hd-exp/sprite-pilot/samples/<creature> (s28a official) -> aligned composites + shadow masks under seqvsframe/frames/"
+ },
+ "sequences": {
+  "human_fighter_axe/walk/dir0": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 0,
+   "dir_name": "S",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    33,
+    45
+   ],
+   "origin": [
+    17,
+    34
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 0,
+     "dir_path": "CDMB1G11/walk/cycle00_dir00",
+     "lut": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ],
+     "frame_entries": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 0,
+     "dir_path": "WQLAXG1/walk/cycle00_dir00",
+     "lut": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+     ],
+     "frame_entries": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 8.3435,
+     "mad_consec_opaque_pct": 15.1665,
+     "mad_consec_luma_pct": 6.721,
+     "mad_max_consec_pct": 10.4294,
+     "mad_wrap_pct": 10.1957,
+     "per_pair_full_pct": [
+      10.4294,
+      7.2939,
+      8.1139,
+      10.1124,
+      7.9655,
+      6.8535,
+      8.8724,
+      5.816,
+      9.6343
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 18.896
+    },
+    "frame": {
+     "mad_consec_full_pct": 8.1423,
+     "mad_consec_opaque_pct": 14.8005,
+     "mad_consec_luma_pct": 6.1458,
+     "mad_max_consec_pct": 10.4898,
+     "mad_wrap_pct": 9.9072,
+     "per_pair_full_pct": [
+      10.4898,
+      7.2168,
+      7.9561,
+      9.6911,
+      7.7576,
+      6.6931,
+      8.7161,
+      5.6327,
+      9.1275
+     ],
+     "motion_ratio_vs_source": 0.9759,
+     "wrap_ratio_vs_source": 0.9717,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.004,
+      "psnr_db": 22.603,
+      "ssim": 0.934
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 17.716,
+      "hp_rms_luma_sigma2_std_over_frames": 1.532
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 5.6502,
+     "mad_consec_opaque_pct": 10.2571,
+     "mad_consec_luma_pct": 4.7374,
+     "mad_max_consec_pct": 7.4045,
+     "mad_wrap_pct": 10.7644,
+     "per_pair_full_pct": [
+      7.4045,
+      5.8074,
+      5.7655,
+      6.9917,
+      5.8758,
+      4.7581,
+      4.8878,
+      3.3661,
+      5.9949
+     ],
+     "motion_ratio_vs_source": 0.6772,
+     "wrap_ratio_vs_source": 1.0558,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 4.598,
+      "psnr_db": 19.674,
+      "ssim": 0.8423
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 15.005,
+      "hp_rms_luma_sigma2_std_over_frames": 1.328
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1152
+     },
+     "frame": {
+      "mean_pct_x4": 8.0387,
+      "max_pct_x4": 10.7979,
+      "mean_pct_1x": 5.7279,
+      "max_pct_1x": 7.5626,
+      "static_pixels_1x": 1152,
+      "static_pixels_4x_evaluated": 18432,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 84.955,
+      "per_pair_pct": [
+       10.7979,
+       6.9831,
+       8.1428,
+       5.8784,
+       8.4964,
+       8.6618,
+       8.0413,
+       6.9986,
+       8.348
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 5.3824,
+      "max_pct_x4": 8.1961,
+      "mean_pct_1x": 4.1334,
+      "max_pct_1x": 6.5451,
+      "static_pixels_1x": 1152,
+      "static_pixels_4x_evaluated": 18432,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 78.97,
+      "per_pair_pct": [
+       6.4019,
+       8.1961,
+       6.4391,
+       4.3901,
+       5.4944,
+       6.5081,
+       3.7486,
+       3.2422,
+       4.0212
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      33,
+      45
+     ],
+     "output_size": [
+      132,
+      180
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 16.98,
+     "inference_sum_s": 13.29,
+     "per_frame_s": [
+      1.09,
+      1.6,
+      1.14,
+      1.11,
+      1.6,
+      1.64,
+      1.15,
+      1.65,
+      1.17,
+      1.14
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir0",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      33,
+      45
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      33,
+      45
+     ],
+     "output_size": [
+      132,
+      180
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 1.61,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "67ca990f-3e9e-4738-bb84-825f1ce0b5a9",
+     "sequence_id": "human_fighter_axe/walk/dir0",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      33,
+      45
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir1": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 1,
+   "dir_name": "SSW",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    38,
+    45
+   ],
+   "origin": [
+    22,
+    34
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 1,
+     "dir_path": "CDMB1G11/walk/cycle01_dir01",
+     "lut": [
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146
+     ],
+     "frame_entries": [
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 1,
+     "dir_path": "WQLAXG1/walk/cycle01_dir01",
+     "lut": [
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+     ],
+     "frame_entries": [
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 7.406,
+     "mad_consec_opaque_pct": 15.3044,
+     "mad_consec_luma_pct": 5.9473,
+     "mad_max_consec_pct": 9.8006,
+     "mad_wrap_pct": 9.0417,
+     "per_pair_full_pct": [
+      9.8006,
+      7.2355,
+      7.3063,
+      8.3497,
+      6.982,
+      5.7383,
+      7.8802,
+      4.8976,
+      8.4639
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 18.691
+    },
+    "frame": {
+     "mad_consec_full_pct": 7.3481,
+     "mad_consec_opaque_pct": 15.187,
+     "mad_consec_luma_pct": 5.6248,
+     "mad_max_consec_pct": 9.5938,
+     "mad_wrap_pct": 8.8213,
+     "per_pair_full_pct": [
+      9.5938,
+      7.1855,
+      7.1516,
+      8.2553,
+      7.0582,
+      5.4685,
+      7.8733,
+      5.1951,
+      8.3519
+     ],
+     "motion_ratio_vs_source": 0.9922,
+     "wrap_ratio_vs_source": 0.9756,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 2.443,
+      "psnr_db": 23.715,
+      "ssim": 0.9453
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 17.214,
+      "hp_rms_luma_sigma2_std_over_frames": 1.122
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 5.2851,
+     "mad_consec_opaque_pct": 10.9332,
+     "mad_consec_luma_pct": 4.3351,
+     "mad_max_consec_pct": 6.9062,
+     "mad_wrap_pct": 9.1936,
+     "per_pair_full_pct": [
+      6.9062,
+      6.6103,
+      5.6153,
+      6.0509,
+      4.6212,
+      4.9815,
+      4.8076,
+      2.7441,
+      5.2289
+     ],
+     "motion_ratio_vs_source": 0.7136,
+     "wrap_ratio_vs_source": 1.0168,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.969,
+      "psnr_db": 20.372,
+      "ssim": 0.8548
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.829,
+      "hp_rms_luma_sigma2_std_over_frames": 1.365
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1077
+     },
+     "frame": {
+      "mean_pct_x4": 8.3576,
+      "max_pct_x4": 10.0501,
+      "mean_pct_1x": 5.9299,
+      "max_pct_1x": 7.3377,
+      "static_pixels_1x": 1077,
+      "static_pixels_4x_evaluated": 17232,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 87.664,
+      "per_pair_pct": [
+       10.0501,
+       8.8206,
+       8.2432,
+       9.219,
+       8.5587,
+       8.0699,
+       7.006,
+       8.1789,
+       7.072
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 6.1891,
+      "max_pct_x4": 10.8653,
+      "mean_pct_1x": 4.7781,
+      "max_pct_1x": 9.0078,
+      "static_pixels_1x": 1077,
+      "static_pixels_4x_evaluated": 17232,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 80.195,
+      "per_pair_pct": [
+       6.7151,
+       10.8653,
+       7.5027,
+       4.8773,
+       5.3732,
+       9.6551,
+       3.9616,
+       3.4815,
+       3.2696
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      38,
+      45
+     ],
+     "output_size": [
+      152,
+      180
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 18.25,
+     "inference_sum_s": 14.47,
+     "per_frame_s": [
+      1.63,
+      1.16,
+      1.12,
+      1.15,
+      1.6,
+      1.67,
+      1.23,
+      1.65,
+      1.65,
+      1.61
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir1",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 1,
+     "dir_name": "SSW",
+     "canvas": [
+      38,
+      45
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      38,
+      45
+     ],
+     "output_size": [
+      152,
+      180
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 1.69,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "2db82f78-045a-4d56-9238-845bce58a9ab",
+     "sequence_id": "human_fighter_axe/walk/dir1",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 1,
+     "dir_name": "SSW",
+     "canvas": [
+      38,
+      45
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir2": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 2,
+   "dir_name": "SW",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    45,
+    46
+   ],
+   "origin": [
+    28,
+    34
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 2,
+     "dir_path": "CDMB1G11/walk/cycle02_dir02",
+     "lut": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+     ],
+     "frame_entries": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 2,
+     "dir_path": "WQLAXG1/walk/cycle02_dir02",
+     "lut": [
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281
+     ],
+     "frame_entries": [
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 6.5634,
+     "mad_consec_opaque_pct": 16.5013,
+     "mad_consec_luma_pct": 5.6037,
+     "mad_max_consec_pct": 8.5286,
+     "mad_wrap_pct": 8.062,
+     "per_pair_full_pct": [
+      8.5286,
+      6.4719,
+      5.6981,
+      7.1083,
+      6.4411,
+      5.0383,
+      7.244,
+      4.8868,
+      7.6534
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.314
+    },
+    "frame": {
+     "mad_consec_full_pct": 6.5984,
+     "mad_consec_opaque_pct": 16.5878,
+     "mad_consec_luma_pct": 5.3914,
+     "mad_max_consec_pct": 8.3905,
+     "mad_wrap_pct": 7.8651,
+     "per_pair_full_pct": [
+      8.3905,
+      6.5507,
+      5.5763,
+      6.9825,
+      6.5005,
+      5.1915,
+      7.3732,
+      5.2022,
+      7.6181
+     ],
+     "motion_ratio_vs_source": 1.0053,
+     "wrap_ratio_vs_source": 0.9756,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.728,
+      "psnr_db": 25.665,
+      "ssim": 0.9605
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 18.187,
+      "hp_rms_luma_sigma2_std_over_frames": 1.002
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 4.8109,
+     "mad_consec_opaque_pct": 12.104,
+     "mad_consec_luma_pct": 4.2521,
+     "mad_max_consec_pct": 6.5082,
+     "mad_wrap_pct": 7.8846,
+     "per_pair_full_pct": [
+      6.5082,
+      5.5862,
+      3.944,
+      4.9264,
+      4.9067,
+      3.8066,
+      5.2126,
+      3.6075,
+      4.8001
+     ],
+     "motion_ratio_vs_source": 0.733,
+     "wrap_ratio_vs_source": 0.978,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.064,
+      "psnr_db": 21.803,
+      "ssim": 0.8813
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 15.61,
+      "hp_rms_luma_sigma2_std_over_frames": 0.928
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 970
+     },
+     "frame": {
+      "mean_pct_x4": 8.0946,
+      "max_pct_x4": 10.304,
+      "mean_pct_1x": 5.4722,
+      "max_pct_1x": 6.4842,
+      "static_pixels_1x": 970,
+      "static_pixels_4x_evaluated": 15520,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 83.866,
+      "per_pair_pct": [
+       10.304,
+       9.1231,
+       7.0394,
+       6.7445,
+       8.5781,
+       7.7332,
+       6.6425,
+       7.4451,
+       9.2412
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 6.0517,
+      "max_pct_x4": 9.7635,
+      "mean_pct_1x": 4.4968,
+      "max_pct_1x": 7.6807,
+      "static_pixels_1x": 970,
+      "static_pixels_4x_evaluated": 15520,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 90.308,
+      "per_pair_pct": [
+       7.0251,
+       9.7635,
+       5.5069,
+       4.9771,
+       6.1055,
+       7.4833,
+       5.2986,
+       3.737,
+       4.5682
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      45,
+      46
+     ],
+     "output_size": [
+      180,
+      184
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 18.43,
+     "inference_sum_s": 15.08,
+     "per_frame_s": [
+      1.13,
+      1.69,
+      1.64,
+      1.61,
+      1.67,
+      1.72,
+      1.19,
+      1.63,
+      1.65,
+      1.15
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir2",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 2,
+     "dir_name": "SW",
+     "canvas": [
+      45,
+      46
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      45,
+      46
+     ],
+     "output_size": [
+      180,
+      184
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 1.68,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "c1b10f2c-6550-4a0b-afb4-e6c2100a526e",
+     "sequence_id": "human_fighter_axe/walk/dir2",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 2,
+     "dir_name": "SW",
+     "canvas": [
+      45,
+      46
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir3": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 3,
+   "dir_name": "SWW",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    48,
+    48
+   ],
+   "origin": [
+    30,
+    35
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 3,
+     "dir_path": "CDMB1G11/walk/cycle03_dir03",
+     "lut": [
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334
+     ],
+     "frame_entries": [
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 3,
+     "dir_path": "WQLAXG1/walk/cycle03_dir03",
+     "lut": [
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375
+     ],
+     "frame_entries": [
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 6.2964,
+     "mad_consec_opaque_pct": 17.5389,
+     "mad_consec_luma_pct": 5.3672,
+     "mad_max_consec_pct": 8.5383,
+     "mad_wrap_pct": 8.4726,
+     "per_pair_full_pct": [
+      8.5383,
+      6.5961,
+      5.1153,
+      6.8322,
+      6.644,
+      4.8502,
+      6.472,
+      4.5058,
+      7.1137
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.357
+    },
+    "frame": {
+     "mad_consec_full_pct": 6.2901,
+     "mad_consec_opaque_pct": 17.52,
+     "mad_consec_luma_pct": 5.1265,
+     "mad_max_consec_pct": 8.4481,
+     "mad_wrap_pct": 8.4311,
+     "per_pair_full_pct": [
+      8.4481,
+      6.6061,
+      5.0237,
+      6.6677,
+      6.5715,
+      4.9291,
+      6.5704,
+      4.6334,
+      7.1609
+     ],
+     "motion_ratio_vs_source": 0.999,
+     "wrap_ratio_vs_source": 0.9951,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.504,
+      "psnr_db": 26.284,
+      "ssim": 0.9656
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 18.123,
+      "hp_rms_luma_sigma2_std_over_frames": 1.201
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 4.7954,
+     "mad_consec_opaque_pct": 13.3234,
+     "mad_consec_luma_pct": 4.2151,
+     "mad_max_consec_pct": 6.6579,
+     "mad_wrap_pct": 8.4774,
+     "per_pair_full_pct": [
+      6.6579,
+      5.6201,
+      3.5916,
+      5.2204,
+      5.6334,
+      3.9291,
+      4.8274,
+      3.0658,
+      4.6133
+     ],
+     "motion_ratio_vs_source": 0.7616,
+     "wrap_ratio_vs_source": 1.0006,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 2.861,
+      "psnr_db": 21.944,
+      "ssim": 0.8874
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 15.444,
+      "hp_rms_luma_sigma2_std_over_frames": 1.127
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 935
+     },
+     "frame": {
+      "mean_pct_x4": 7.5888,
+      "max_pct_x4": 8.6547,
+      "mean_pct_1x": 5.2922,
+      "max_pct_1x": 6.2634,
+      "static_pixels_1x": 935,
+      "static_pixels_4x_evaluated": 14960,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 83.137,
+      "per_pair_pct": [
+       8.6547,
+       8.3367,
+       7.9033,
+       7.7416,
+       6.3146,
+       7.5816,
+       6.8704,
+       6.6662,
+       8.2304
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 6.7535,
+      "max_pct_x4": 10.3515,
+      "mean_pct_1x": 5.177,
+      "max_pct_1x": 8.3844,
+      "static_pixels_1x": 935,
+      "static_pixels_4x_evaluated": 14960,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 90.327,
+      "per_pair_pct": [
+       8.0966,
+       10.3515,
+       7.0305,
+       6.0626,
+       6.412,
+       8.9642,
+       5.6337,
+       3.813,
+       4.4175
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      48,
+      48
+     ],
+     "output_size": [
+      192,
+      192
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 18.64,
+     "inference_sum_s": 15.46,
+     "per_frame_s": [
+      1.62,
+      1.14,
+      1.65,
+      1.16,
+      1.63,
+      1.62,
+      1.66,
+      1.72,
+      1.56,
+      1.7
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir3",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 3,
+     "dir_name": "SWW",
+     "canvas": [
+      48,
+      48
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      48,
+      48
+     ],
+     "output_size": [
+      192,
+      192
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 2.21,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "b05e3fda-02ad-4b2f-9ad9-8996b5b7c3d5",
+     "sequence_id": "human_fighter_axe/walk/dir3",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 3,
+     "dir_name": "SWW",
+     "canvas": [
+      48,
+      48
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir4": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 4,
+   "dir_name": "W",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    48,
+    47
+   ],
+   "origin": [
+    28,
+    35
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 4,
+     "dir_path": "CDMB1G11/walk/cycle04_dir04",
+     "lut": [
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428
+     ],
+     "frame_entries": [
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 4,
+     "dir_path": "WQLAXG1/walk/cycle04_dir04",
+     "lut": [
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469
+     ],
+     "frame_entries": [
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 6.7194,
+     "mad_consec_opaque_pct": 18.1114,
+     "mad_consec_luma_pct": 5.6387,
+     "mad_max_consec_pct": 8.6768,
+     "mad_wrap_pct": 8.878,
+     "per_pair_full_pct": [
+      8.6768,
+      6.7387,
+      5.7449,
+      7.7155,
+      7.1662,
+      5.1669,
+      6.7012,
+      5.0031,
+      7.561
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.15
+    },
+    "frame": {
+     "mad_consec_full_pct": 6.7913,
+     "mad_consec_opaque_pct": 18.3052,
+     "mad_consec_luma_pct": 5.4164,
+     "mad_max_consec_pct": 8.437,
+     "mad_wrap_pct": 8.6456,
+     "per_pair_full_pct": [
+      8.437,
+      6.8531,
+      5.7946,
+      7.7888,
+      7.3194,
+      5.3521,
+      6.8502,
+      4.9714,
+      7.7555
+     ],
+     "motion_ratio_vs_source": 1.0107,
+     "wrap_ratio_vs_source": 0.9738,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.703,
+      "psnr_db": 25.452,
+      "ssim": 0.961
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 19.664,
+      "hp_rms_luma_sigma2_std_over_frames": 1.261
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 5.255,
+     "mad_consec_opaque_pct": 14.1056,
+     "mad_consec_luma_pct": 4.5791,
+     "mad_max_consec_pct": 6.8306,
+     "mad_wrap_pct": 9.1009,
+     "per_pair_full_pct": [
+      6.8306,
+      5.9357,
+      4.1278,
+      6.0512,
+      6.3282,
+      4.4761,
+      5.1181,
+      3.4977,
+      4.93
+     ],
+     "motion_ratio_vs_source": 0.7821,
+     "wrap_ratio_vs_source": 1.0251,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.11,
+      "psnr_db": 21.25,
+      "ssim": 0.8818
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 16.052,
+      "hp_rms_luma_sigma2_std_over_frames": 0.908
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 942
+     },
+     "frame": {
+      "mean_pct_x4": 8.7882,
+      "max_pct_x4": 10.3698,
+      "mean_pct_1x": 6.3092,
+      "max_pct_1x": 8.001,
+      "static_pixels_1x": 942,
+      "static_pixels_4x_evaluated": 15072,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 83.399,
+      "per_pair_pct": [
+       8.9127,
+       9.3326,
+       8.8399,
+       9.4922,
+       8.2022,
+       8.2905,
+       7.9564,
+       7.6972,
+       10.3698
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 6.8405,
+      "max_pct_x4": 10.146,
+      "mean_pct_1x": 5.3493,
+      "max_pct_1x": 8.1215,
+      "static_pixels_1x": 942,
+      "static_pixels_4x_evaluated": 15072,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 86.416,
+      "per_pair_pct": [
+       6.0719,
+       10.146,
+       7.4882,
+       6.7031,
+       7.7501,
+       8.6898,
+       5.913,
+       4.1551,
+       4.6468
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      48,
+      47
+     ],
+     "output_size": [
+      192,
+      188
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 20.43,
+     "inference_sum_s": 16.27,
+     "per_frame_s": [
+      1.63,
+      1.67,
+      1.59,
+      1.58,
+      1.74,
+      1.63,
+      1.56,
+      1.67,
+      1.58,
+      1.62
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir4",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 4,
+     "dir_name": "W",
+     "canvas": [
+      48,
+      47
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      48,
+      47
+     ],
+     "output_size": [
+      192,
+      188
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 2.1,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "2ae246b4-b9f2-4b8e-b75a-9a0e3dc2729b",
+     "sequence_id": "human_fighter_axe/walk/dir4",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 4,
+     "dir_name": "W",
+     "canvas": [
+      48,
+      47
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir5": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 5,
+   "dir_name": "NWW",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    44,
+    51
+   ],
+   "origin": [
+    23,
+    39
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 5,
+     "dir_path": "CDMB1G11/walk/cycle05_dir05",
+     "lut": [
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522
+     ],
+     "frame_entries": [
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 5,
+     "dir_path": "WQLAXG1/walk/cycle05_dir05",
+     "lut": [
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563
+     ],
+     "frame_entries": [
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 7.0401,
+     "mad_consec_opaque_pct": 18.3519,
+     "mad_consec_luma_pct": 5.8228,
+     "mad_max_consec_pct": 8.6947,
+     "mad_wrap_pct": 8.5845,
+     "per_pair_full_pct": [
+      8.6947,
+      6.6081,
+      6.464,
+      8.3322,
+      7.1958,
+      5.4035,
+      6.6742,
+      5.3326,
+      8.6559
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.264
+    },
+    "frame": {
+     "mad_consec_full_pct": 7.1013,
+     "mad_consec_opaque_pct": 18.5198,
+     "mad_consec_luma_pct": 5.6525,
+     "mad_max_consec_pct": 8.6277,
+     "mad_wrap_pct": 8.5552,
+     "per_pair_full_pct": [
+      8.6277,
+      6.7338,
+      6.6865,
+      8.334,
+      7.2298,
+      5.441,
+      6.7884,
+      5.5105,
+      8.5598
+     ],
+     "motion_ratio_vs_source": 1.0087,
+     "wrap_ratio_vs_source": 0.9966,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.61,
+      "psnr_db": 26.161,
+      "ssim": 0.9669
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 18.221,
+      "hp_rms_luma_sigma2_std_over_frames": 1.4
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 5.196,
+     "mad_consec_opaque_pct": 13.4938,
+     "mad_consec_luma_pct": 4.3603,
+     "mad_max_consec_pct": 6.8007,
+     "mad_wrap_pct": 8.355,
+     "per_pair_full_pct": [
+      6.8007,
+      5.6075,
+      4.8579,
+      6.377,
+      5.921,
+      4.2216,
+      4.7248,
+      3.4509,
+      4.8028
+     ],
+     "motion_ratio_vs_source": 0.7381,
+     "wrap_ratio_vs_source": 0.9733,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.324,
+      "psnr_db": 20.979,
+      "ssim": 0.871
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 15.121,
+      "hp_rms_luma_sigma2_std_over_frames": 0.65
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1097
+     },
+     "frame": {
+      "mean_pct_x4": 7.9823,
+      "max_pct_x4": 8.9904,
+      "mean_pct_1x": 5.5523,
+      "max_pct_1x": 6.4455,
+      "static_pixels_1x": 1097,
+      "static_pixels_4x_evaluated": 17552,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 82.908,
+      "per_pair_pct": [
+       8.8694,
+       7.562,
+       7.9586,
+       7.7859,
+       7.8418,
+       7.8982,
+       7.5034,
+       7.431,
+       8.9904
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 6.3142,
+      "max_pct_x4": 10.0614,
+      "mean_pct_1x": 4.8736,
+      "max_pct_1x": 8.183,
+      "static_pixels_1x": 1097,
+      "static_pixels_4x_evaluated": 17552,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 84.456,
+      "per_pair_pct": [
+       5.9128,
+       10.0614,
+       6.5986,
+       5.296,
+       7.1616,
+       8.5526,
+       5.8294,
+       3.6548,
+       3.7611
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      44,
+      51
+     ],
+     "output_size": [
+      176,
+      204
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 21.05,
+     "inference_sum_s": 16.6,
+     "per_frame_s": [
+      1.63,
+      1.69,
+      1.59,
+      1.71,
+      1.72,
+      1.63,
+      1.58,
+      1.71,
+      1.68,
+      1.66
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir5",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 5,
+     "dir_name": "NWW",
+     "canvas": [
+      44,
+      51
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      44,
+      51
+     ],
+     "output_size": [
+      176,
+      204
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 2.26,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "0f088899-77d7-4861-a206-dabfe3a1d6a2",
+     "sequence_id": "human_fighter_axe/walk/dir5",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 5,
+     "dir_name": "NWW",
+     "canvas": [
+      44,
+      51
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir6": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 6,
+   "dir_name": "NW",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    34,
+    55
+   ],
+   "origin": [
+    16,
+    42
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 6,
+     "dir_path": "CDMB1G11/walk/cycle06_dir06",
+     "lut": [
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616
+     ],
+     "frame_entries": [
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 6,
+     "dir_path": "WQLAXG1/walk/cycle06_dir06",
+     "lut": [
+      648,
+      649,
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657
+     ],
+     "frame_entries": [
+      648,
+      649,
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 7.6374,
+     "mad_consec_opaque_pct": 16.4847,
+     "mad_consec_luma_pct": 6.4633,
+     "mad_max_consec_pct": 10.4769,
+     "mad_wrap_pct": 10.127,
+     "per_pair_full_pct": [
+      9.1958,
+      6.418,
+      7.6564,
+      9.3228,
+      7.2594,
+      5.2031,
+      7.0247,
+      6.1796,
+      10.4769
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 18.498
+    },
+    "frame": {
+     "mad_consec_full_pct": 7.7004,
+     "mad_consec_opaque_pct": 16.6252,
+     "mad_consec_luma_pct": 6.2401,
+     "mad_max_consec_pct": 10.5284,
+     "mad_wrap_pct": 10.1674,
+     "per_pair_full_pct": [
+      9.1614,
+      6.6221,
+      7.7295,
+      9.206,
+      7.4154,
+      5.2876,
+      6.931,
+      6.4221,
+      10.5284
+     ],
+     "motion_ratio_vs_source": 1.0082,
+     "wrap_ratio_vs_source": 1.004,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.957,
+      "psnr_db": 25.255,
+      "ssim": 0.9554
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 17.174,
+      "hp_rms_luma_sigma2_std_over_frames": 1.258
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 5.6125,
+     "mad_consec_opaque_pct": 12.0973,
+     "mad_consec_luma_pct": 4.9362,
+     "mad_max_consec_pct": 6.9489,
+     "mad_wrap_pct": 10.0228,
+     "per_pair_full_pct": [
+      6.9489,
+      5.7279,
+      5.8965,
+      6.6839,
+      5.5876,
+      4.2489,
+      4.6395,
+      4.1586,
+      6.6203
+     ],
+     "motion_ratio_vs_source": 0.7349,
+     "wrap_ratio_vs_source": 0.9897,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.714,
+      "psnr_db": 20.497,
+      "ssim": 0.8578
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.936,
+      "hp_rms_luma_sigma2_std_over_frames": 0.698
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1340
+     },
+     "frame": {
+      "mean_pct_x4": 7.6868,
+      "max_pct_x4": 8.1451,
+      "mean_pct_1x": 5.2803,
+      "max_pct_1x": 5.6613,
+      "static_pixels_1x": 1340,
+      "static_pixels_4x_evaluated": 21440,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 78.029,
+      "per_pair_pct": [
+       7.9561,
+       6.9492,
+       7.4849,
+       7.7494,
+       7.651,
+       8.0302,
+       8.1451,
+       7.6669,
+       7.5484
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 5.3072,
+      "max_pct_x4": 7.8793,
+      "mean_pct_1x": 4.1107,
+      "max_pct_1x": 6.5735,
+      "static_pixels_1x": 1340,
+      "static_pixels_4x_evaluated": 21440,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 76.435,
+      "per_pair_pct": [
+       5.5836,
+       7.8793,
+       5.1977,
+       3.4549,
+       4.8142,
+       7.2231,
+       4.7403,
+       4.3672,
+       4.5041
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      34,
+      55
+     ],
+     "output_size": [
+      136,
+      220
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 18.62,
+     "inference_sum_s": 14.63,
+     "per_frame_s": [
+      1.12,
+      1.15,
+      1.14,
+      1.62,
+      1.57,
+      1.57,
+      1.65,
+      1.58,
+      1.6,
+      1.63
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir6",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 6,
+     "dir_name": "NW",
+     "canvas": [
+      34,
+      55
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      34,
+      55
+     ],
+     "output_size": [
+      136,
+      220
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 2.17,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "89bc8290-67c0-4720-8879-8ead3bdab3a1",
+     "sequence_id": "human_fighter_axe/walk/dir6",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 6,
+     "dir_name": "NW",
+     "canvas": [
+      34,
+      55
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir7": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 7,
+   "dir_name": "NNW",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    35,
+    52
+   ],
+   "origin": [
+    17,
+    37
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 7,
+     "dir_path": "CDMB1G11/walk/cycle07_dir07",
+     "lut": [
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709,
+      710
+     ],
+     "frame_entries": [
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709,
+      710
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 7,
+     "dir_path": "WQLAXG1/walk/cycle07_dir07",
+     "lut": [
+      742,
+      743,
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751
+     ],
+     "frame_entries": [
+      742,
+      743,
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 6.9479,
+     "mad_consec_opaque_pct": 14.5549,
+     "mad_consec_luma_pct": 5.8682,
+     "mad_max_consec_pct": 10.7498,
+     "mad_wrap_pct": 9.692,
+     "per_pair_full_pct": [
+      8.855,
+      6.1847,
+      7.405,
+      7.9743,
+      5.8975,
+      3.981,
+      6.1337,
+      5.3499,
+      10.7498
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 18.504
+    },
+    "frame": {
+     "mad_consec_full_pct": 6.8745,
+     "mad_consec_opaque_pct": 14.4136,
+     "mad_consec_luma_pct": 5.4791,
+     "mad_max_consec_pct": 10.306,
+     "mad_wrap_pct": 9.3825,
+     "per_pair_full_pct": [
+      8.424,
+      6.2845,
+      7.335,
+      7.8584,
+      6.0356,
+      4.1859,
+      5.9781,
+      5.4632,
+      10.306
+     ],
+     "motion_ratio_vs_source": 0.9894,
+     "wrap_ratio_vs_source": 0.9681,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 2.095,
+      "psnr_db": 24.913,
+      "ssim": 0.9528
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 16.013,
+      "hp_rms_luma_sigma2_std_over_frames": 0.636
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 4.8854,
+     "mad_consec_opaque_pct": 10.2242,
+     "mad_consec_luma_pct": 4.2458,
+     "mad_max_consec_pct": 6.47,
+     "mad_wrap_pct": 9.7277,
+     "per_pair_full_pct": [
+      6.47,
+      5.162,
+      5.7538,
+      5.8498,
+      4.4855,
+      3.0055,
+      3.4771,
+      3.2996,
+      6.4652
+     ],
+     "motion_ratio_vs_source": 0.7031,
+     "wrap_ratio_vs_source": 1.0037,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.767,
+      "psnr_db": 20.717,
+      "ssim": 0.8601
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.02,
+      "hp_rms_luma_sigma2_std_over_frames": 1.376
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1616
+     },
+     "frame": {
+      "mean_pct_x4": 6.7978,
+      "max_pct_x4": 7.3069,
+      "mean_pct_1x": 4.8283,
+      "max_pct_1x": 5.6307,
+      "static_pixels_1x": 1616,
+      "static_pixels_4x_evaluated": 25856,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 77.026,
+      "per_pair_pct": [
+       7.2913,
+       7.0935,
+       5.9038,
+       7.2729,
+       6.5847,
+       7.3069,
+       7.1839,
+       5.9483,
+       6.595
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 4.6127,
+      "max_pct_x4": 5.9472,
+      "mean_pct_1x": 3.6248,
+      "max_pct_1x": 4.5927,
+      "static_pixels_1x": 1616,
+      "static_pixels_4x_evaluated": 25856,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 77.894,
+      "per_pair_pct": [
+       5.9472,
+       5.786,
+       5.1225,
+       4.2673,
+       3.981,
+       5.694,
+       3.7691,
+       3.3867,
+       3.561
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      35,
+      52
+     ],
+     "output_size": [
+      140,
+      208
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 19.19,
+     "inference_sum_s": 15.76,
+     "per_frame_s": [
+      1.59,
+      1.61,
+      1.66,
+      1.14,
+      1.66,
+      1.62,
+      1.69,
+      1.53,
+      1.7,
+      1.56
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir7",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 7,
+     "dir_name": "NNW",
+     "canvas": [
+      35,
+      52
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      35,
+      52
+     ],
+     "output_size": [
+      140,
+      208
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 2.16,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "eb298a1d-00cf-42bb-9adc-bf578ca7f22b",
+     "sequence_id": "human_fighter_axe/walk/dir7",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 7,
+     "dir_name": "NNW",
+     "canvas": [
+      35,
+      52
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/walk/dir8": {
+   "creature": "human_fighter_axe",
+   "action": "walk",
+   "dir": 8,
+   "dir_name": "N",
+   "source_animation": "walk",
+   "frame_count": 10,
+   "canvas": [
+    33,
+    57
+   ],
+   "origin": [
+    16,
+    41
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body",
+     "cycle": 8,
+     "dir_path": "CDMB1G11/walk/cycle08_dir08",
+     "lut": [
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804
+     ],
+     "frame_entries": [
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804
+     ]
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe",
+     "cycle": 8,
+     "dir_path": "WQLAXG1/walk/cycle08_dir08",
+     "lut": [
+      836,
+      837,
+      838,
+      839,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845
+     ],
+     "frame_entries": [
+      836,
+      837,
+      838,
+      839,
+      840,
+      841,
+      842,
+      843,
+      844,
+      845
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 6.0945,
+     "mad_consec_opaque_pct": 13.0394,
+     "mad_consec_luma_pct": 4.999,
+     "mad_max_consec_pct": 9.1565,
+     "mad_wrap_pct": 8.2451,
+     "per_pair_full_pct": [
+      7.2738,
+      5.9968,
+      6.1292,
+      5.6614,
+      5.1976,
+      4.1866,
+      6.0292,
+      5.2193,
+      9.1565
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 18.589
+    },
+    "frame": {
+     "mad_consec_full_pct": 6.1645,
+     "mad_consec_opaque_pct": 13.1969,
+     "mad_consec_luma_pct": 4.7883,
+     "mad_max_consec_pct": 9.0327,
+     "mad_wrap_pct": 8.3144,
+     "per_pair_full_pct": [
+      7.1688,
+      6.253,
+      6.0663,
+      5.6557,
+      5.4187,
+      4.3185,
+      6.1526,
+      5.4142,
+      9.0327
+     ],
+     "motion_ratio_vs_source": 1.0115,
+     "wrap_ratio_vs_source": 1.0084,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.985,
+      "psnr_db": 25.251,
+      "ssim": 0.9572
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 16.391,
+      "hp_rms_luma_sigma2_std_over_frames": 0.501
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 4.2123,
+     "mad_consec_opaque_pct": 9.0328,
+     "mad_consec_luma_pct": 3.5557,
+     "mad_max_consec_pct": 5.5312,
+     "mad_wrap_pct": 9.1373,
+     "per_pair_full_pct": [
+      5.0445,
+      4.9351,
+      4.2112,
+      3.4668,
+      3.6642,
+      3.2667,
+      4.1353,
+      3.6558,
+      5.5312
+     ],
+     "motion_ratio_vs_source": 0.6912,
+     "wrap_ratio_vs_source": 1.1082,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 3.607,
+      "psnr_db": 21.066,
+      "ssim": 0.8685
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.858,
+      "hp_rms_luma_sigma2_std_over_frames": 0.698
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1810
+     },
+     "frame": {
+      "mean_pct_x4": 6.64,
+      "max_pct_x4": 7.7187,
+      "mean_pct_1x": 4.4643,
+      "max_pct_1x": 5.2761,
+      "static_pixels_1x": 1810,
+      "static_pixels_4x_evaluated": 28960,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 74.461,
+      "per_pair_pct": [
+       7.6972,
+       7.7187,
+       5.6774,
+       6.1737,
+       6.5108,
+       6.59,
+       7.0884,
+       5.7209,
+       6.5833
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 4.896,
+      "max_pct_x4": 6.9811,
+      "mean_pct_1x": 3.8365,
+      "max_pct_1x": 5.8423,
+      "static_pixels_1x": 1810,
+      "static_pixels_4x_evaluated": 28960,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 75.496,
+      "per_pair_pct": [
+       6.5218,
+       6.9811,
+       4.4895,
+       3.7235,
+       4.8869,
+       6.2175,
+       4.5205,
+       2.961,
+       3.762
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 10,
+     "input_size": [
+      33,
+      57
+     ],
+     "output_size": [
+      132,
+      228
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 20.2,
+     "inference_sum_s": 16.1,
+     "per_frame_s": [
+      1.65,
+      1.7,
+      1.69,
+      1.7,
+      1.64,
+      1.57,
+      1.69,
+      1.14,
+      1.62,
+      1.7
+     ],
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/walk/dir8",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 8,
+     "dir_name": "N",
+     "canvas": [
+      33,
+      57
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 10,
+     "input_size": [
+      33,
+      57
+     ],
+     "output_size": [
+      132,
+      228
+     ],
+     "n_outputs": 10,
+     "elapsed_s": 2.17,
+     "peak_rss_gb": 1.0,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "769be7a3-a8a1-44a1-b728-54b141896f60",
+     "sequence_id": "human_fighter_axe/walk/dir8",
+     "creature": "human_fighter_axe",
+     "action": "walk",
+     "dir": 8,
+     "dir_name": "N",
+     "canvas": [
+      33,
+      57
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir0": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 0,
+   "dir_name": "S",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    52,
+    96
+   ],
+   "origin": [
+    32,
+    71
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 0,
+     "dir_path": "CDMB1A1/attack_slash/cycle00_dir00",
+     "lut": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "frame_entries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 0,
+     "dir_path": "WQLAXA1/attack_slash/cycle00_dir00",
+     "lut": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "frame_entries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 4.0922,
+     "mad_consec_opaque_pct": 22.31,
+     "mad_consec_luma_pct": 3.23,
+     "mad_max_consec_pct": 5.4903,
+     "mad_wrap_pct": 3.2793,
+     "per_pair_full_pct": [
+      4.9146,
+      5.4903,
+      3.4925,
+      3.4018,
+      4.304,
+      4.4563,
+      5.1623,
+      3.8011,
+      2.3137,
+      3.4359,
+      4.3001,
+      4.3531,
+      3.7733
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.736
+    },
+    "frame": {
+     "mad_consec_full_pct": 4.0492,
+     "mad_consec_opaque_pct": 22.0705,
+     "mad_consec_luma_pct": 3.0311,
+     "mad_max_consec_pct": 5.4822,
+     "mad_wrap_pct": 3.2471,
+     "per_pair_full_pct": [
+      4.7877,
+      5.4822,
+      3.5869,
+      3.3749,
+      4.3453,
+      4.4002,
+      4.9112,
+      3.5111,
+      2.3279,
+      3.4546,
+      4.2954,
+      4.2797,
+      3.8823
+     ],
+     "motion_ratio_vs_source": 0.9895,
+     "wrap_ratio_vs_source": 0.9902,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.802,
+      "psnr_db": 28.98,
+      "ssim": 0.9818
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 18.439,
+      "hp_rms_luma_sigma2_std_over_frames": 1.894
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 3.7615,
+     "mad_consec_opaque_pct": 20.4865,
+     "mad_consec_luma_pct": 3.0354,
+     "mad_max_consec_pct": 4.9566,
+     "mad_wrap_pct": 3.2988,
+     "per_pair_full_pct": [
+      4.1592,
+      4.8405,
+      3.1477,
+      3.0231,
+      4.4727,
+      4.0045,
+      4.9566,
+      3.2503,
+      1.9347,
+      3.2158,
+      3.968,
+      4.0831,
+      3.844
+     ],
+     "motion_ratio_vs_source": 0.9192,
+     "wrap_ratio_vs_source": 1.0059,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.411,
+      "psnr_db": 24.874,
+      "ssim": 0.9506
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.38,
+      "hp_rms_luma_sigma2_std_over_frames": 1.572
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1401
+     },
+     "frame": {
+      "mean_pct_x4": 7.7817,
+      "max_pct_x4": 9.1433,
+      "mean_pct_1x": 4.7923,
+      "max_pct_1x": 5.8423,
+      "static_pixels_1x": 1401,
+      "static_pixels_4x_evaluated": 22416,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 86.364,
+      "per_pair_pct": [
+       7.5327,
+       8.8479,
+       7.9425,
+       6.6379,
+       7.4331,
+       6.8465,
+       8.1729,
+       9.1433,
+       8.1999,
+       7.2551,
+       7.6266,
+       7.2399,
+       8.2844
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 6.6957,
+      "max_pct_x4": 9.2327,
+      "mean_pct_1x": 5.6872,
+      "max_pct_1x": 8.1103,
+      "static_pixels_1x": 1401,
+      "static_pixels_4x_evaluated": 22416,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 84.471,
+      "per_pair_pct": [
+       6.3567,
+       8.9189,
+       5.6328,
+       5.7113,
+       9.2327,
+       5.7956,
+       7.1283,
+       7.1626,
+       7.5232,
+       6.3276,
+       6.156,
+       4.9918,
+       6.106
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      52,
+      96
+     ],
+     "output_size": [
+      208,
+      384
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 29.25,
+     "inference_sum_s": 23.59,
+     "per_frame_s": [
+      1.68,
+      1.69,
+      1.61,
+      1.72,
+      1.67,
+      1.71,
+      1.74,
+      1.72,
+      1.61,
+      1.72,
+      1.75,
+      1.62,
+      1.69,
+      1.66
+     ],
+     "peak_rss_gb": 1.05,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir0",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      52,
+      96
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      52,
+      96
+     ],
+     "output_size": [
+      208,
+      384
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 3.23,
+     "peak_rss_gb": 1.04,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "3c490233-4025-4436-98b1-ee23e47b1af5",
+     "sequence_id": "human_fighter_axe/attack/dir0",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      52,
+      96
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir1": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 1,
+   "dir_name": "SSW",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    45,
+    97
+   ],
+   "origin": [
+    31,
+    73
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 1,
+     "dir_path": "CDMB1A1/attack_slash/cycle01_dir01",
+     "lut": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "frame_entries": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 1,
+     "dir_path": "WQLAXA1/attack_slash/cycle01_dir01",
+     "lut": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "frame_entries": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 4.5464,
+     "mad_consec_opaque_pct": 22.0761,
+     "mad_consec_luma_pct": 3.6346,
+     "mad_max_consec_pct": 6.1792,
+     "mad_wrap_pct": 3.4327,
+     "per_pair_full_pct": [
+      5.6527,
+      5.8987,
+      4.2334,
+      3.9513,
+      4.6499,
+      5.3957,
+      6.1792,
+      4.6707,
+      2.4518,
+      3.4654,
+      4.1362,
+      4.2897,
+      4.129
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.814
+    },
+    "frame": {
+     "mad_consec_full_pct": 4.506,
+     "mad_consec_opaque_pct": 21.897,
+     "mad_consec_luma_pct": 3.4397,
+     "mad_max_consec_pct": 5.8853,
+     "mad_wrap_pct": 3.5976,
+     "per_pair_full_pct": [
+      5.5236,
+      5.7356,
+      4.3041,
+      3.9528,
+      4.599,
+      5.3367,
+      5.8853,
+      4.5618,
+      2.4728,
+      3.4688,
+      4.164,
+      4.3701,
+      4.2038
+     ],
+     "motion_ratio_vs_source": 0.9911,
+     "wrap_ratio_vs_source": 1.048,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.913,
+      "psnr_db": 28.491,
+      "ssim": 0.9788
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 18.26,
+      "hp_rms_luma_sigma2_std_over_frames": 0.768
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 4.2996,
+     "mad_consec_opaque_pct": 20.8458,
+     "mad_consec_luma_pct": 3.498,
+     "mad_max_consec_pct": 6.0765,
+     "mad_wrap_pct": 3.6156,
+     "per_pair_full_pct": [
+      5.2856,
+      5.393,
+      3.9821,
+      3.7596,
+      4.6805,
+      5.0234,
+      6.0765,
+      4.5773,
+      2.0828,
+      2.9248,
+      3.9042,
+      4.0525,
+      4.153
+     ],
+     "motion_ratio_vs_source": 0.9457,
+     "wrap_ratio_vs_source": 1.0533,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.496,
+      "psnr_db": 24.763,
+      "ssim": 0.948
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 13.849,
+      "hp_rms_luma_sigma2_std_over_frames": 1.122
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1422
+     },
+     "frame": {
+      "mean_pct_x4": 7.8924,
+      "max_pct_x4": 9.1493,
+      "mean_pct_1x": 4.8825,
+      "max_pct_1x": 5.658,
+      "static_pixels_1x": 1422,
+      "static_pixels_4x_evaluated": 22752,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 87.361,
+      "per_pair_pct": [
+       8.9583,
+       9.1493,
+       7.4256,
+       7.8558,
+       8.2525,
+       7.8048,
+       6.5689,
+       7.32,
+       8.7831,
+       8.0511,
+       6.3382,
+       7.4968,
+       8.5962
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 7.0682,
+      "max_pct_x4": 9.9378,
+      "mean_pct_1x": 6.1414,
+      "max_pct_1x": 9.0367,
+      "static_pixels_1x": 1422,
+      "static_pixels_4x_evaluated": 22752,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 84.909,
+      "per_pair_pct": [
+       8.4147,
+       8.2836,
+       6.7861,
+       6.327,
+       9.9378,
+       7.5965,
+       7.5135,
+       6.1874,
+       6.7969,
+       6.4518,
+       6.3897,
+       5.2162,
+       5.9857
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      45,
+      97
+     ],
+     "output_size": [
+      180,
+      388
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 28.84,
+     "inference_sum_s": 23.48,
+     "per_frame_s": [
+      1.66,
+      1.71,
+      1.69,
+      1.63,
+      1.7,
+      1.65,
+      1.68,
+      1.67,
+      1.69,
+      1.62,
+      1.69,
+      1.71,
+      1.72,
+      1.66
+     ],
+     "peak_rss_gb": 1.05,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir1",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 1,
+     "dir_name": "SSW",
+     "canvas": [
+      45,
+      97
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      45,
+      97
+     ],
+     "output_size": [
+      180,
+      388
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 2.75,
+     "peak_rss_gb": 1.05,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "70076178-81ce-494b-99dd-f046c2f20fe3",
+     "sequence_id": "human_fighter_axe/attack/dir1",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 1,
+     "dir_name": "SSW",
+     "canvas": [
+      45,
+      97
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir2": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 2,
+   "dir_name": "SW",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    60,
+    95
+   ],
+   "origin": [
+    37,
+    75
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 2,
+     "dir_path": "CDMB1A1/attack_slash/cycle02_dir02",
+     "lut": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ],
+     "frame_entries": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 2,
+     "dir_path": "WQLAXA1/attack_slash/cycle02_dir02",
+     "lut": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ],
+     "frame_entries": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 3.4184,
+     "mad_consec_opaque_pct": 21.7675,
+     "mad_consec_luma_pct": 2.8558,
+     "mad_max_consec_pct": 4.9213,
+     "mad_wrap_pct": 2.4085,
+     "per_pair_full_pct": [
+      3.881,
+      4.6561,
+      3.5947,
+      3.1339,
+      3.6991,
+      4.5753,
+      4.9213,
+      3.8821,
+      1.8894,
+      2.4197,
+      2.6675,
+      2.5166,
+      2.6028
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.788
+    },
+    "frame": {
+     "mad_consec_full_pct": 3.4447,
+     "mad_consec_opaque_pct": 21.9432,
+     "mad_consec_luma_pct": 2.7307,
+     "mad_max_consec_pct": 4.9652,
+     "mad_wrap_pct": 2.4484,
+     "per_pair_full_pct": [
+      3.9573,
+      4.6392,
+      3.6753,
+      3.1606,
+      3.6528,
+      4.5831,
+      4.9652,
+      3.9012,
+      1.9872,
+      2.3951,
+      2.7357,
+      2.4976,
+      2.6301
+     ],
+     "motion_ratio_vs_source": 1.0077,
+     "wrap_ratio_vs_source": 1.0166,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.667,
+      "psnr_db": 29.941,
+      "ssim": 0.9855
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 18.612,
+      "hp_rms_luma_sigma2_std_over_frames": 1.909
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 3.2629,
+     "mad_consec_opaque_pct": 20.7379,
+     "mad_consec_luma_pct": 2.7672,
+     "mad_max_consec_pct": 4.7221,
+     "mad_wrap_pct": 2.6396,
+     "per_pair_full_pct": [
+      3.8363,
+      4.432,
+      3.2972,
+      2.8413,
+      3.9287,
+      4.3297,
+      4.7221,
+      3.6665,
+      1.7369,
+      1.8532,
+      2.7206,
+      2.3716,
+      2.6817
+     ],
+     "motion_ratio_vs_source": 0.9545,
+     "wrap_ratio_vs_source": 1.096,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.125,
+      "psnr_db": 26.002,
+      "ssim": 0.9594
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 15.128,
+      "hp_rms_luma_sigma2_std_over_frames": 0.882
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1399
+     },
+     "frame": {
+      "mean_pct_x4": 8.5218,
+      "max_pct_x4": 9.995,
+      "mean_pct_1x": 5.2173,
+      "max_pct_1x": 6.1879,
+      "static_pixels_1x": 1399,
+      "static_pixels_4x_evaluated": 22384,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 87.849,
+      "per_pair_pct": [
+       9.0934,
+       8.0804,
+       7.4314,
+       8.0975,
+       9.8019,
+       8.5847,
+       7.648,
+       8.0384,
+       8.9461,
+       8.9089,
+       8.175,
+       7.983,
+       9.995
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 7.1781,
+      "max_pct_x4": 12.5862,
+      "mean_pct_1x": 5.9039,
+      "max_pct_1x": 10.6639,
+      "static_pixels_1x": 1399,
+      "static_pixels_4x_evaluated": 22384,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 85.806,
+      "per_pair_pct": [
+       10.2969,
+       7.6375,
+       6.6548,
+       6.6661,
+       12.5862,
+       7.5174,
+       6.3841,
+       5.5059,
+       6.7615,
+       4.223,
+       5.7127,
+       5.2701,
+       8.0994
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      60,
+      95
+     ],
+     "output_size": [
+      240,
+      380
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 29.01,
+     "inference_sum_s": 23.68,
+     "per_frame_s": [
+      1.64,
+      1.7,
+      1.7,
+      1.6,
+      1.73,
+      1.67,
+      1.71,
+      1.67,
+      1.71,
+      1.74,
+      1.69,
+      1.72,
+      1.67,
+      1.73
+     ],
+     "peak_rss_gb": 1.06,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir2",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 2,
+     "dir_name": "SW",
+     "canvas": [
+      60,
+      95
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      60,
+      95
+     ],
+     "output_size": [
+      240,
+      380
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 3.82,
+     "peak_rss_gb": 1.05,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "3ade975b-a6ca-4cd5-9fbf-9cdf80e400ae",
+     "sequence_id": "human_fighter_axe/attack/dir2",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 2,
+     "dir_name": "SW",
+     "canvas": [
+      60,
+      95
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir3": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 3,
+   "dir_name": "SWW",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    81,
+    95
+   ],
+   "origin": [
+    48,
+    76
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 3,
+     "dir_path": "CDMB1A1/attack_slash/cycle03_dir03",
+     "lut": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ],
+     "frame_entries": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 3,
+     "dir_path": "WQLAXA1/attack_slash/cycle03_dir03",
+     "lut": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ],
+     "frame_entries": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 2.5197,
+     "mad_consec_opaque_pct": 21.2881,
+     "mad_consec_luma_pct": 2.1572,
+     "mad_max_consec_pct": 3.5754,
+     "mad_wrap_pct": 1.9385,
+     "per_pair_full_pct": [
+      2.8658,
+      3.5507,
+      2.6082,
+      2.4351,
+      3.1207,
+      3.5715,
+      3.5754,
+      2.7675,
+      1.2632,
+      1.6028,
+      1.6841,
+      1.6994,
+      2.0119
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.939
+    },
+    "frame": {
+     "mad_consec_full_pct": 2.5278,
+     "mad_consec_opaque_pct": 21.3683,
+     "mad_consec_luma_pct": 2.0914,
+     "mad_max_consec_pct": 3.6014,
+     "mad_wrap_pct": 2.0026,
+     "per_pair_full_pct": [
+      2.8889,
+      3.5362,
+      2.5947,
+      2.4539,
+      3.1333,
+      3.6014,
+      3.5637,
+      2.7494,
+      1.309,
+      1.6181,
+      1.6751,
+      1.6991,
+      2.0389
+     ],
+     "motion_ratio_vs_source": 1.0032,
+     "wrap_ratio_vs_source": 1.0331,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.458,
+      "psnr_db": 31.855,
+      "ssim": 0.9895
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 17.006,
+      "hp_rms_luma_sigma2_std_over_frames": 0.969
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 2.3839,
+     "mad_consec_opaque_pct": 20.1188,
+     "mad_consec_luma_pct": 2.0565,
+     "mad_max_consec_pct": 3.4512,
+     "mad_wrap_pct": 1.9833,
+     "per_pair_full_pct": [
+      2.702,
+      3.2733,
+      2.3589,
+      2.1757,
+      3.1354,
+      3.3856,
+      3.4512,
+      2.6876,
+      1.1492,
+      1.4123,
+      1.6062,
+      1.6382,
+      2.0155
+     ],
+     "motion_ratio_vs_source": 0.9461,
+     "wrap_ratio_vs_source": 1.0231,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.779,
+      "psnr_db": 27.806,
+      "ssim": 0.9733
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.491,
+      "hp_rms_luma_sigma2_std_over_frames": 1.249
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1500
+     },
+     "frame": {
+      "mean_pct_x4": 7.379,
+      "max_pct_x4": 8.322,
+      "mean_pct_1x": 4.6385,
+      "max_pct_1x": 5.4723,
+      "static_pixels_1x": 1500,
+      "static_pixels_4x_evaluated": 24000,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 87.201,
+      "per_pair_pct": [
+       7.3135,
+       7.8087,
+       7.4081,
+       7.9146,
+       7.2456,
+       6.2552,
+       7.2974,
+       7.7879,
+       8.3131,
+       8.322,
+       6.5065,
+       6.2784,
+       7.4761
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 5.9603,
+      "max_pct_x4": 7.526,
+      "mean_pct_1x": 4.9121,
+      "max_pct_1x": 6.4879,
+      "static_pixels_1x": 1500,
+      "static_pixels_4x_evaluated": 24000,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 84.193,
+      "per_pair_pct": [
+       6.8821,
+       7.526,
+       6.521,
+       6.1186,
+       6.6193,
+       7.1317,
+       5.9311,
+       4.6945,
+       5.4449,
+       5.563,
+       4.8899,
+       4.5532,
+       5.6088
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      81,
+      95
+     ],
+     "output_size": [
+      324,
+      380
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 28.89,
+     "inference_sum_s": 23.46,
+     "per_frame_s": [
+      1.72,
+      1.61,
+      1.66,
+      1.69,
+      1.54,
+      1.71,
+      1.73,
+      1.67,
+      1.66,
+      1.64,
+      1.73,
+      1.74,
+      1.73,
+      1.63
+     ],
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir3",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 3,
+     "dir_name": "SWW",
+     "canvas": [
+      81,
+      95
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      81,
+      95
+     ],
+     "output_size": [
+      324,
+      380
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 4.38,
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "2451b313-2eec-4764-8962-d2e3b9524048",
+     "sequence_id": "human_fighter_axe/attack/dir3",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 3,
+     "dir_name": "SWW",
+     "canvas": [
+      81,
+      95
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir4": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 4,
+   "dir_name": "W",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    89,
+    90
+   ],
+   "origin": [
+    50,
+    76
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 4,
+     "dir_path": "CDMB1A1/attack_slash/cycle04_dir04",
+     "lut": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+     ],
+     "frame_entries": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 4,
+     "dir_path": "WQLAXA1/attack_slash/cycle04_dir04",
+     "lut": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+     ],
+     "frame_entries": [
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 2.4946,
+     "mad_consec_opaque_pct": 21.2086,
+     "mad_consec_luma_pct": 2.1647,
+     "mad_max_consec_pct": 3.824,
+     "mad_wrap_pct": 2.089,
+     "per_pair_full_pct": [
+      2.857,
+      3.4436,
+      2.3694,
+      2.677,
+      3.3936,
+      3.824,
+      3.4485,
+      2.2732,
+      0.9833,
+      1.5392,
+      1.6369,
+      1.7999,
+      2.1837
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 20.199
+    },
+    "frame": {
+     "mad_consec_full_pct": 2.507,
+     "mad_consec_opaque_pct": 21.3409,
+     "mad_consec_luma_pct": 2.1035,
+     "mad_max_consec_pct": 3.815,
+     "mad_wrap_pct": 2.1389,
+     "per_pair_full_pct": [
+      2.8835,
+      3.4186,
+      2.3799,
+      2.6597,
+      3.3939,
+      3.815,
+      3.4613,
+      2.2717,
+      1.0283,
+      1.5592,
+      1.7016,
+      1.8346,
+      2.1832
+     ],
+     "motion_ratio_vs_source": 1.005,
+     "wrap_ratio_vs_source": 1.0239,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.406,
+      "psnr_db": 32.613,
+      "ssim": 0.9914
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 17.262,
+      "hp_rms_luma_sigma2_std_over_frames": 1.194
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 2.4219,
+     "mad_consec_opaque_pct": 20.5315,
+     "mad_consec_luma_pct": 2.0817,
+     "mad_max_consec_pct": 3.7977,
+     "mad_wrap_pct": 2.1139,
+     "per_pair_full_pct": [
+      2.682,
+      3.3288,
+      2.2334,
+      2.466,
+      3.524,
+      3.7977,
+      3.4372,
+      2.1962,
+      0.8971,
+      1.3766,
+      1.5767,
+      1.7341,
+      2.2349
+     ],
+     "motion_ratio_vs_source": 0.9709,
+     "wrap_ratio_vs_source": 1.0119,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.72,
+      "psnr_db": 28.369,
+      "ssim": 0.9755
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.217,
+      "hp_rms_luma_sigma2_std_over_frames": 0.941
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1521
+     },
+     "frame": {
+      "mean_pct_x4": 6.5638,
+      "max_pct_x4": 7.5254,
+      "mean_pct_1x": 4.1612,
+      "max_pct_1x": 4.714,
+      "static_pixels_1x": 1521,
+      "static_pixels_4x_evaluated": 24336,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 87.087,
+      "per_pair_pct": [
+       6.2213,
+       7.5254,
+       6.5687,
+       6.9104,
+       7.0749,
+       6.0097,
+       5.9699,
+       6.1978,
+       6.3011,
+       6.8545,
+       6.2219,
+       6.6006,
+       6.8728
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 6.4339,
+      "max_pct_x4": 8.6592,
+      "mean_pct_1x": 5.3762,
+      "max_pct_1x": 7.5527,
+      "static_pixels_1x": 1521,
+      "static_pixels_4x_evaluated": 24336,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 86.051,
+      "per_pair_pct": [
+       6.2774,
+       8.6592,
+       6.8448,
+       7.2573,
+       8.1474,
+       7.1823,
+       5.8986,
+       5.1201,
+       5.8252,
+       6.4724,
+       5.9082,
+       4.0622,
+       5.9852
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      89,
+      90
+     ],
+     "output_size": [
+      356,
+      360
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 28.86,
+     "inference_sum_s": 23.61,
+     "per_frame_s": [
+      1.66,
+      1.63,
+      1.71,
+      1.69,
+      1.74,
+      1.72,
+      1.72,
+      1.73,
+      1.69,
+      1.65,
+      1.61,
+      1.67,
+      1.66,
+      1.73
+     ],
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir4",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 4,
+     "dir_name": "W",
+     "canvas": [
+      89,
+      90
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      89,
+      90
+     ],
+     "output_size": [
+      356,
+      360
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 4.94,
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "bcf26671-9345-4190-83a6-3e9e49cb0b15",
+     "sequence_id": "human_fighter_axe/attack/dir4",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 4,
+     "dir_name": "W",
+     "canvas": [
+      89,
+      90
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir5": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 5,
+   "dir_name": "NWW",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    85,
+    84
+   ],
+   "origin": [
+    45,
+    74
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 5,
+     "dir_path": "CDMB1A1/attack_slash/cycle05_dir05",
+     "lut": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+     ],
+     "frame_entries": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 5,
+     "dir_path": "WQLAXA1/attack_slash/cycle05_dir05",
+     "lut": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+     ],
+     "frame_entries": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 2.9455,
+     "mad_consec_opaque_pct": 21.7437,
+     "mad_consec_luma_pct": 2.5676,
+     "mad_max_consec_pct": 4.6781,
+     "mad_wrap_pct": 2.2347,
+     "per_pair_full_pct": [
+      3.0137,
+      3.8686,
+      2.6636,
+      3.2912,
+      4.1291,
+      4.6781,
+      3.906,
+      2.4129,
+      1.1441,
+      2.0266,
+      2.1854,
+      2.2847,
+      2.6872
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 20.005
+    },
+    "frame": {
+     "mad_consec_full_pct": 2.9691,
+     "mad_consec_opaque_pct": 21.9371,
+     "mad_consec_luma_pct": 2.5076,
+     "mad_max_consec_pct": 4.7392,
+     "mad_wrap_pct": 2.2677,
+     "per_pair_full_pct": [
+      3.0477,
+      3.8844,
+      2.7104,
+      3.288,
+      4.1239,
+      4.7392,
+      3.8732,
+      2.3977,
+      1.216,
+      2.0507,
+      2.236,
+      2.3024,
+      2.7287
+     ],
+     "motion_ratio_vs_source": 1.008,
+     "wrap_ratio_vs_source": 1.0148,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.46,
+      "psnr_db": 32.139,
+      "ssim": 0.9911
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 16.758,
+      "hp_rms_luma_sigma2_std_over_frames": 1.002
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 2.8274,
+     "mad_consec_opaque_pct": 20.834,
+     "mad_consec_luma_pct": 2.4653,
+     "mad_max_consec_pct": 4.5942,
+     "mad_wrap_pct": 2.3075,
+     "per_pair_full_pct": [
+      2.7666,
+      3.5679,
+      2.4918,
+      3.1054,
+      4.2561,
+      4.5942,
+      3.7547,
+      2.2646,
+      1.0345,
+      1.9851,
+      2.1131,
+      2.1295,
+      2.6929
+     ],
+     "motion_ratio_vs_source": 0.9599,
+     "wrap_ratio_vs_source": 1.0326,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.797,
+      "psnr_db": 28.061,
+      "ssim": 0.9729
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.101,
+      "hp_rms_luma_sigma2_std_over_frames": 1.08
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1693
+     },
+     "frame": {
+      "mean_pct_x4": 6.5019,
+      "max_pct_x4": 8.8513,
+      "mean_pct_1x": 4.1552,
+      "max_pct_1x": 5.8301,
+      "static_pixels_1x": 1693,
+      "static_pixels_4x_evaluated": 27088,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 87.09,
+      "per_pair_pct": [
+       7.2731,
+       8.1458,
+       6.7668,
+       6.2072,
+       8.8513,
+       5.1432,
+       5.2681,
+       6.0234,
+       5.8756,
+       6.3011,
+       5.9446,
+       6.2804,
+       6.4442
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 5.717,
+      "max_pct_x4": 9.3592,
+      "mean_pct_1x": 4.688,
+      "max_pct_1x": 8.366,
+      "static_pixels_1x": 1693,
+      "static_pixels_4x_evaluated": 27088,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 84.767,
+      "per_pair_pct": [
+       4.905,
+       8.1704,
+       6.7582,
+       5.4173,
+       9.3592,
+       5.2249,
+       4.0061,
+       5.0522,
+       4.5047,
+       5.7337,
+       5.8791,
+       3.8082,
+       5.5023
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      85,
+      84
+     ],
+     "output_size": [
+      340,
+      336
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 28.9,
+     "inference_sum_s": 23.8,
+     "per_frame_s": [
+      1.72,
+      1.73,
+      1.71,
+      1.71,
+      1.63,
+      1.7,
+      1.74,
+      1.69,
+      1.68,
+      1.7,
+      1.75,
+      1.64,
+      1.72,
+      1.68
+     ],
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir5",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 5,
+     "dir_name": "NWW",
+     "canvas": [
+      85,
+      84
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      85,
+      84
+     ],
+     "output_size": [
+      340,
+      336
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 4.23,
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "ae7d8e2d-6333-4f5a-b08c-0213c8ec41eb",
+     "sequence_id": "human_fighter_axe/attack/dir5",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 5,
+     "dir_name": "NWW",
+     "canvas": [
+      85,
+      84
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir6": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 6,
+   "dir_name": "NW",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    73,
+    78
+   ],
+   "origin": [
+    35,
+    71
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 6,
+     "dir_path": "CDMB1A1/attack_slash/cycle06_dir06",
+     "lut": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ],
+     "frame_entries": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 6,
+     "dir_path": "WQLAXA1/attack_slash/cycle06_dir06",
+     "lut": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ],
+     "frame_entries": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 3.669,
+     "mad_consec_opaque_pct": 21.4472,
+     "mad_consec_luma_pct": 3.1585,
+     "mad_max_consec_pct": 5.918,
+     "mad_wrap_pct": 2.5745,
+     "per_pair_full_pct": [
+      3.3263,
+      4.4799,
+      3.1316,
+      4.206,
+      5.1668,
+      5.918,
+      4.9624,
+      2.6397,
+      1.3961,
+      2.7865,
+      3.1452,
+      3.0419,
+      3.4966
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.684
+    },
+    "frame": {
+     "mad_consec_full_pct": 3.7345,
+     "mad_consec_opaque_pct": 21.8369,
+     "mad_consec_luma_pct": 3.1096,
+     "mad_max_consec_pct": 6.0378,
+     "mad_wrap_pct": 2.6877,
+     "per_pair_full_pct": [
+      3.4582,
+      4.5714,
+      3.2253,
+      4.2086,
+      5.2851,
+      6.0378,
+      5.0436,
+      2.6447,
+      1.4849,
+      2.8312,
+      3.1665,
+      3.0259,
+      3.5659
+     ],
+     "motion_ratio_vs_source": 1.0179,
+     "wrap_ratio_vs_source": 1.044,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.617,
+      "psnr_db": 30.785,
+      "ssim": 0.987
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 16.664,
+      "hp_rms_luma_sigma2_std_over_frames": 0.906
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 3.4975,
+     "mad_consec_opaque_pct": 20.41,
+     "mad_consec_luma_pct": 3.0267,
+     "mad_max_consec_pct": 5.6129,
+     "mad_wrap_pct": 2.701,
+     "per_pair_full_pct": [
+      2.892,
+      4.1625,
+      2.8988,
+      3.9635,
+      5.2406,
+      5.6129,
+      4.6211,
+      2.3744,
+      1.2483,
+      2.7161,
+      2.9805,
+      3.0913,
+      3.6649
+     ],
+     "motion_ratio_vs_source": 0.9533,
+     "wrap_ratio_vs_source": 1.0491,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.99,
+      "psnr_db": 27.214,
+      "ssim": 0.9677
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.459,
+      "hp_rms_luma_sigma2_std_over_frames": 1.226
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 1963
+     },
+     "frame": {
+      "mean_pct_x4": 6.8907,
+      "max_pct_x4": 7.8232,
+      "mean_pct_1x": 4.2962,
+      "max_pct_1x": 4.6946,
+      "static_pixels_1x": 1963,
+      "static_pixels_4x_evaluated": 31408,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 83.634,
+      "per_pair_pct": [
+       7.8232,
+       7.1075,
+       6.6302,
+       5.7751,
+       7.2498,
+       7.2386,
+       6.8908,
+       7.053,
+       6.5396,
+       7.1743,
+       6.5494,
+       6.374,
+       7.1736
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 5.8497,
+      "max_pct_x4": 8.4817,
+      "mean_pct_1x": 4.7734,
+      "max_pct_1x": 7.216,
+      "static_pixels_1x": 1963,
+      "static_pixels_4x_evaluated": 31408,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 82.125,
+      "per_pair_pct": [
+       5.0591,
+       8.4817,
+       5.7388,
+       5.4351,
+       7.6299,
+       6.1059,
+       5.163,
+       4.8399,
+       4.6002,
+       6.5408,
+       4.7178,
+       5.9333,
+       5.8008
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      73,
+      78
+     ],
+     "output_size": [
+      292,
+      312
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 28.47,
+     "inference_sum_s": 23.29,
+     "per_frame_s": [
+      1.64,
+      1.63,
+      1.66,
+      1.65,
+      1.71,
+      1.66,
+      1.6,
+      1.66,
+      1.69,
+      1.72,
+      1.66,
+      1.71,
+      1.69,
+      1.61
+     ],
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir6",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 6,
+     "dir_name": "NW",
+     "canvas": [
+      73,
+      78
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      73,
+      78
+     ],
+     "output_size": [
+      292,
+      312
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 3.84,
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "fd482558-ff88-42a7-acae-e7027694e6b9",
+     "sequence_id": "human_fighter_axe/attack/dir6",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 6,
+     "dir_name": "NW",
+     "canvas": [
+      73,
+      78
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir7": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 7,
+   "dir_name": "NNW",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    56,
+    76
+   ],
+   "origin": [
+    24,
+    67
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 7,
+     "dir_path": "CDMB1A1/attack_slash/cycle07_dir07",
+     "lut": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118
+     ],
+     "frame_entries": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 7,
+     "dir_path": "WQLAXA1/attack_slash/cycle07_dir07",
+     "lut": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118
+     ],
+     "frame_entries": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 4.571,
+     "mad_consec_opaque_pct": 20.4936,
+     "mad_consec_luma_pct": 3.9649,
+     "mad_max_consec_pct": 7.2541,
+     "mad_wrap_pct": 3.614,
+     "per_pair_full_pct": [
+      4.133,
+      5.0398,
+      3.4909,
+      5.1611,
+      6.4382,
+      7.2541,
+      6.1305,
+      3.0533,
+      1.883,
+      3.9856,
+      4.2804,
+      3.805,
+      4.7685
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.847
+    },
+    "frame": {
+     "mad_consec_full_pct": 4.6337,
+     "mad_consec_opaque_pct": 20.7951,
+     "mad_consec_luma_pct": 3.876,
+     "mad_max_consec_pct": 7.3903,
+     "mad_wrap_pct": 3.687,
+     "per_pair_full_pct": [
+      4.2231,
+      5.0844,
+      3.5818,
+      5.1663,
+      6.4635,
+      7.3903,
+      6.1966,
+      3.1437,
+      2.0414,
+      4.0391,
+      4.2539,
+      3.8562,
+      4.7977
+     ],
+     "motion_ratio_vs_source": 1.0137,
+     "wrap_ratio_vs_source": 1.0202,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.806,
+      "psnr_db": 29.576,
+      "ssim": 0.9814
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 15.954,
+      "hp_rms_luma_sigma2_std_over_frames": 0.771
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 4.4032,
+     "mad_consec_opaque_pct": 19.7044,
+     "mad_consec_luma_pct": 3.8544,
+     "mad_max_consec_pct": 6.9876,
+     "mad_wrap_pct": 3.7095,
+     "per_pair_full_pct": [
+      3.8767,
+      4.7086,
+      3.2199,
+      4.7852,
+      6.6731,
+      6.9876,
+      5.6784,
+      2.84,
+      1.6994,
+      3.8734,
+      4.1535,
+      3.8311,
+      4.9149
+     ],
+     "motion_ratio_vs_source": 0.9633,
+     "wrap_ratio_vs_source": 1.0264,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.261,
+      "psnr_db": 26.274,
+      "ssim": 0.9563
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.118,
+      "hp_rms_luma_sigma2_std_over_frames": 1.004
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 2240
+     },
+     "frame": {
+      "mean_pct_x4": 6.1253,
+      "max_pct_x4": 7.2189,
+      "mean_pct_1x": 3.9237,
+      "max_pct_1x": 4.6699,
+      "static_pixels_1x": 2240,
+      "static_pixels_4x_evaluated": 35840,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 79.337,
+      "per_pair_pct": [
+       6.319,
+       6.2645,
+       5.8338,
+       5.2459,
+       6.2292,
+       6.6376,
+       6.0833,
+       5.6906,
+       5.7866,
+       6.6238,
+       6.0739,
+       5.6218,
+       7.2189
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 5.3404,
+      "max_pct_x4": 7.3789,
+      "mean_pct_1x": 4.3595,
+      "max_pct_1x": 6.2334,
+      "static_pixels_1x": 2240,
+      "static_pixels_4x_evaluated": 35840,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 76.14,
+      "per_pair_pct": [
+       5.2942,
+       6.9085,
+       4.7057,
+       4.1564,
+       6.3108,
+       7.3789,
+       5.0906,
+       4.8967,
+       3.722,
+       5.0108,
+       4.8162,
+       5.1035,
+       6.0304
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      56,
+      76
+     ],
+     "output_size": [
+      224,
+      304
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 28.43,
+     "inference_sum_s": 23.46,
+     "per_frame_s": [
+      1.66,
+      1.57,
+      1.71,
+      1.69,
+      1.72,
+      1.73,
+      1.73,
+      1.67,
+      1.69,
+      1.66,
+      1.64,
+      1.62,
+      1.68,
+      1.69
+     ],
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir7",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 7,
+     "dir_name": "NNW",
+     "canvas": [
+      56,
+      76
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      56,
+      76
+     ],
+     "output_size": [
+      224,
+      304
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 2.79,
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "08f77b8c-d2ad-4cad-902e-8e876f3ff356",
+     "sequence_id": "human_fighter_axe/attack/dir7",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 7,
+     "dir_name": "NNW",
+     "canvas": [
+      56,
+      76
+     ]
+    }
+   }
+  },
+  "human_fighter_axe/attack/dir8": {
+   "creature": "human_fighter_axe",
+   "action": "attack",
+   "dir": 8,
+   "dir_name": "N",
+   "source_animation": "attack_slash",
+   "frame_count": 14,
+   "canvas": [
+    51,
+    75
+   ],
+   "origin": [
+    18,
+    64
+   ],
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body",
+     "cycle": 8,
+     "dir_path": "CDMB1A1/attack_slash/cycle08_dir08",
+     "lut": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
+     ],
+     "frame_entries": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
+     ]
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe",
+     "cycle": 8,
+     "dir_path": "WQLAXA1/attack_slash/cycle08_dir08",
+     "lut": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
+     ],
+     "frame_entries": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
+     ]
+    }
+   ],
+   "palette_model": "false_color_ranges",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 4.6208,
+     "mad_consec_opaque_pct": 19.4499,
+     "mad_consec_luma_pct": 3.9388,
+     "mad_max_consec_pct": 6.7933,
+     "mad_wrap_pct": 3.965,
+     "per_pair_full_pct": [
+      4.2851,
+      4.6107,
+      3.7981,
+      5.2276,
+      6.0866,
+      6.7933,
+      5.6771,
+      2.7215,
+      2.2159,
+      4.7069,
+      4.7605,
+      3.9326,
+      5.2548
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 19.274
+    },
+    "frame": {
+     "mad_consec_full_pct": 4.6955,
+     "mad_consec_opaque_pct": 19.7967,
+     "mad_consec_luma_pct": 3.8337,
+     "mad_max_consec_pct": 6.7886,
+     "mad_wrap_pct": 4.108,
+     "per_pair_full_pct": [
+      4.4278,
+      4.6014,
+      3.9328,
+      5.3488,
+      6.1186,
+      6.7886,
+      5.7003,
+      2.9027,
+      2.4492,
+      4.7598,
+      4.7374,
+      4.0317,
+      5.2424
+     ],
+     "motion_ratio_vs_source": 1.0162,
+     "wrap_ratio_vs_source": 1.0361,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.908,
+      "psnr_db": 28.899,
+      "ssim": 0.9799
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 15.728,
+      "hp_rms_luma_sigma2_std_over_frames": 1.017
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 4.423,
+     "mad_consec_opaque_pct": 18.5808,
+     "mad_consec_luma_pct": 3.8,
+     "mad_max_consec_pct": 6.4692,
+     "mad_wrap_pct": 4.0704,
+     "per_pair_full_pct": [
+      3.8082,
+      4.3399,
+      3.3806,
+      4.9894,
+      6.4692,
+      6.448,
+      5.2924,
+      2.4539,
+      2.0917,
+      4.5345,
+      4.5864,
+      3.7262,
+      5.378
+     ],
+     "motion_ratio_vs_source": 0.9572,
+     "wrap_ratio_vs_source": 1.0266,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.366,
+      "psnr_db": 25.802,
+      "ssim": 0.9524
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 12.543,
+      "hp_rms_luma_sigma2_std_over_frames": 1.127
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 2322
+     },
+     "frame": {
+      "mean_pct_x4": 6.6047,
+      "max_pct_x4": 8.0883,
+      "mean_pct_1x": 4.1055,
+      "max_pct_1x": 4.7882,
+      "static_pixels_1x": 2322,
+      "static_pixels_4x_evaluated": 37152,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 80.368,
+      "per_pair_pct": [
+       5.974,
+       6.0004,
+       7.4709,
+       7.0666,
+       6.4604,
+       6.3299,
+       6.4444,
+       5.9751,
+       6.4739,
+       6.8747,
+       6.5934,
+       8.0883,
+       6.109
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 5.0608,
+      "max_pct_x4": 7.5083,
+      "mean_pct_1x": 4.1613,
+      "max_pct_1x": 6.0406,
+      "static_pixels_1x": 2322,
+      "static_pixels_4x_evaluated": 37152,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 77.366,
+      "per_pair_pct": [
+       3.5421,
+       5.5916,
+       5.5179,
+       5.1834,
+       7.437,
+       7.5083,
+       5.2648,
+       3.631,
+       3.3995,
+       4.5378,
+       4.6481,
+       4.389,
+       5.1395
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 14,
+     "input_size": [
+      51,
+      75
+     ],
+     "output_size": [
+      204,
+      300
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 27.52,
+     "inference_sum_s": 22.73,
+     "per_frame_s": [
+      1.71,
+      1.65,
+      1.62,
+      1.66,
+      1.74,
+      1.67,
+      1.74,
+      1.66,
+      1.72,
+      1.73,
+      1.75,
+      1.17,
+      1.62,
+      1.29
+     ],
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "human_fighter_axe/attack/dir8",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 8,
+     "dir_name": "N",
+     "canvas": [
+      51,
+      75
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 14,
+     "input_size": [
+      51,
+      75
+     ],
+     "output_size": [
+      204,
+      300
+     ],
+     "n_outputs": 14,
+     "elapsed_s": 2.75,
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "73d3c6de-4cc9-448b-99e3-e0bf9b4ce5fb",
+     "sequence_id": "human_fighter_axe/attack/dir8",
+     "creature": "human_fighter_axe",
+     "action": "attack",
+     "dir": 8,
+     "dir_name": "N",
+     "canvas": [
+      51,
+      75
+     ]
+    }
+   }
+  },
+  "beetle/walk/dir0": {
+   "creature": "beetle",
+   "action": "walk",
+   "dir": 0,
+   "dir_name": "S",
+   "source_animation": "walk",
+   "frame_count": 16,
+   "canvas": [
+    63,
+    61
+   ],
+   "origin": [
+    31,
+    29
+   ],
+   "layers": [
+    {
+     "resource": "MBETWK",
+     "role": "body",
+     "cycle": 0,
+     "dir_path": "MBETWK/walk/cycle00_dir00",
+     "lut": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "frame_entries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 1.7491,
+     "mad_consec_opaque_pct": 3.8356,
+     "mad_consec_luma_pct": 1.8216,
+     "mad_max_consec_pct": 1.9213,
+     "mad_wrap_pct": 1.7447,
+     "per_pair_full_pct": [
+      1.5482,
+      1.5547,
+      1.7537,
+      1.7637,
+      1.6946,
+      1.8483,
+      1.9213,
+      1.7171,
+      1.6737,
+      1.7218,
+      1.8594,
+      1.7922,
+      1.7228,
+      1.9162,
+      1.7489
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 14.662
+    },
+    "frame": {
+     "mad_consec_full_pct": 1.5072,
+     "mad_consec_opaque_pct": 3.3065,
+     "mad_consec_luma_pct": 1.5777,
+     "mad_max_consec_pct": 1.6428,
+     "mad_wrap_pct": 1.4821,
+     "per_pair_full_pct": [
+      1.3844,
+      1.3625,
+      1.4564,
+      1.4366,
+      1.4478,
+      1.6155,
+      1.6186,
+      1.547,
+      1.5227,
+      1.4928,
+      1.604,
+      1.5093,
+      1.4228,
+      1.6428,
+      1.5447
+     ],
+     "motion_ratio_vs_source": 0.8617,
+     "wrap_ratio_vs_source": 0.8495,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.909,
+      "psnr_db": 30.721,
+      "ssim": 0.9264
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 13.776,
+      "hp_rms_luma_sigma2_std_over_frames": 0.992
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 1.3748,
+     "mad_consec_opaque_pct": 3.0144,
+     "mad_consec_luma_pct": 1.4607,
+     "mad_max_consec_pct": 1.7072,
+     "mad_wrap_pct": 1.4532,
+     "per_pair_full_pct": [
+      1.2822,
+      1.0195,
+      1.4352,
+      1.3026,
+      1.3162,
+      1.6025,
+      1.6901,
+      1.3619,
+      1.3358,
+      1.1217,
+      1.7072,
+      1.2588,
+      1.2436,
+      1.3906,
+      1.5544
+     ],
+     "motion_ratio_vs_source": 0.786,
+     "wrap_ratio_vs_source": 0.8329,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.887,
+      "psnr_db": 30.632,
+      "ssim": 0.9269
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 12.366,
+      "hp_rms_luma_sigma2_std_over_frames": 0.507
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 6782
+     },
+     "frame": {
+      "mean_pct_x4": 1.834,
+      "max_pct_x4": 2.05,
+      "mean_pct_1x": 1.1938,
+      "max_pct_1x": 1.3373,
+      "static_pixels_1x": 6782,
+      "static_pixels_4x_evaluated": 108512,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 36.481,
+      "per_pair_pct": [
+       1.9466,
+       2.05,
+       1.6153,
+       1.5532,
+       1.642,
+       1.8081,
+       1.805,
+       1.8685,
+       1.9603,
+       1.8993,
+       1.7908,
+       1.9697,
+       1.8105,
+       1.8105,
+       1.9796
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 1.3399,
+      "max_pct_x4": 1.8347,
+      "mean_pct_1x": 0.8976,
+      "max_pct_1x": 1.3084,
+      "static_pixels_1x": 6782,
+      "static_pixels_4x_evaluated": 108512,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 28.429,
+      "per_pair_pct": [
+       1.3929,
+       1.1781,
+       1.4595,
+       1.1885,
+       1.2212,
+       1.6925,
+       1.4249,
+       1.2576,
+       1.3432,
+       1.0316,
+       1.8347,
+       1.0638,
+       1.1472,
+       1.2858,
+       1.577
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 16,
+     "input_size": [
+      63,
+      61
+     ],
+     "output_size": [
+      252,
+      244
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 30.56,
+     "inference_sum_s": 25.07,
+     "per_frame_s": [
+      1.76,
+      1.82,
+      1.69,
+      1.69,
+      1.75,
+      1.69,
+      1.63,
+      1.22,
+      1.3,
+      1.26,
+      1.32,
+      1.73,
+      1.31,
+      1.84,
+      1.25,
+      1.81
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/walk/dir0",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      63,
+      61
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 16,
+     "input_size": [
+      63,
+      61
+     ],
+     "output_size": [
+      252,
+      244
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 2.82,
+     "peak_rss_gb": 1.08,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "26ab42fe-3c80-4ad9-843d-cd95b95b18dc",
+     "sequence_id": "beetle/walk/dir0",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      63,
+      61
+     ]
+    }
+   }
+  },
+  "beetle/walk/dir1": {
+   "creature": "beetle",
+   "action": "walk",
+   "dir": 1,
+   "dir_name": "SW",
+   "source_animation": "walk",
+   "frame_count": 16,
+   "canvas": [
+    82,
+    61
+   ],
+   "origin": [
+    40,
+    33
+   ],
+   "layers": [
+    {
+     "resource": "MBETWK",
+     "role": "body",
+     "cycle": 1,
+     "dir_path": "MBETWK/walk/cycle01_dir01",
+     "lut": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "frame_entries": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 1.4447,
+     "mad_consec_opaque_pct": 4.0061,
+     "mad_consec_luma_pct": 1.5073,
+     "mad_max_consec_pct": 1.6095,
+     "mad_wrap_pct": 1.3756,
+     "per_pair_full_pct": [
+      1.3547,
+      1.4495,
+      1.5793,
+      1.6095,
+      1.4751,
+      1.4352,
+      1.4843,
+      1.3659,
+      1.1907,
+      1.3678,
+      1.5404,
+      1.4273,
+      1.4313,
+      1.527,
+      1.432
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 15.63
+    },
+    "frame": {
+     "mad_consec_full_pct": 1.2659,
+     "mad_consec_opaque_pct": 3.5107,
+     "mad_consec_luma_pct": 1.3313,
+     "mad_max_consec_pct": 1.4225,
+     "mad_wrap_pct": 1.192,
+     "per_pair_full_pct": [
+      1.132,
+      1.2568,
+      1.3888,
+      1.4225,
+      1.2659,
+      1.274,
+      1.2917,
+      1.2059,
+      1.0927,
+      1.1852,
+      1.3523,
+      1.2818,
+      1.2572,
+      1.315,
+      1.2674
+     ],
+     "motion_ratio_vs_source": 0.8762,
+     "wrap_ratio_vs_source": 0.8665,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.647,
+      "psnr_db": 32.562,
+      "ssim": 0.9563
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.327,
+      "hp_rms_luma_sigma2_std_over_frames": 0.782
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 1.256,
+     "mad_consec_opaque_pct": 3.4813,
+     "mad_consec_luma_pct": 1.3345,
+     "mad_max_consec_pct": 1.4781,
+     "mad_wrap_pct": 1.131,
+     "per_pair_full_pct": [
+      1.139,
+      1.1152,
+      1.4781,
+      1.3394,
+      1.2102,
+      1.3592,
+      1.4554,
+      1.1758,
+      0.9187,
+      1.1806,
+      1.4644,
+      1.2242,
+      1.07,
+      1.4244,
+      1.2846
+     ],
+     "motion_ratio_vs_source": 0.8694,
+     "wrap_ratio_vs_source": 0.8222,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.67,
+      "psnr_db": 32.192,
+      "ssim": 0.9582
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 13.437,
+      "hp_rms_luma_sigma2_std_over_frames": 0.732
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 6093
+     },
+     "frame": {
+      "mean_pct_x4": 1.828,
+      "max_pct_x4": 2.0822,
+      "mean_pct_1x": 1.1708,
+      "max_pct_1x": 1.4062,
+      "static_pixels_1x": 6093,
+      "static_pixels_4x_evaluated": 97488,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 41.082,
+      "per_pair_pct": [
+       1.7152,
+       1.9097,
+       1.812,
+       1.8001,
+       1.7491,
+       1.7391,
+       1.8908,
+       1.8881,
+       2.0822,
+       2.0135,
+       1.8135,
+       1.7409,
+       1.6939,
+       1.6796,
+       1.8921
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 1.5373,
+      "max_pct_x4": 1.9384,
+      "mean_pct_1x": 1.0555,
+      "max_pct_1x": 1.3675,
+      "static_pixels_1x": 6093,
+      "static_pixels_4x_evaluated": 97488,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 36.625,
+      "per_pair_pct": [
+       1.661,
+       1.3529,
+       1.6864,
+       1.3975,
+       1.148,
+       1.5245,
+       1.9384,
+       1.5593,
+       1.366,
+       1.708,
+       1.9334,
+       1.3574,
+       1.1703,
+       1.6331,
+       1.6241
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 16,
+     "input_size": [
+      82,
+      61
+     ],
+     "output_size": [
+      328,
+      244
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 35.42,
+     "inference_sum_s": 27.87,
+     "per_frame_s": [
+      1.22,
+      1.83,
+      1.84,
+      1.68,
+      1.76,
+      1.82,
+      1.87,
+      1.75,
+      1.22,
+      1.85,
+      1.84,
+      1.82,
+      1.84,
+      1.87,
+      1.83,
+      1.83
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/walk/dir1",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 1,
+     "dir_name": "SW",
+     "canvas": [
+      82,
+      61
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 16,
+     "input_size": [
+      82,
+      61
+     ],
+     "output_size": [
+      328,
+      244
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 3.49,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "4c4b948a-63f0-4624-bcf6-b6c12afe3570",
+     "sequence_id": "beetle/walk/dir1",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 1,
+     "dir_name": "SW",
+     "canvas": [
+      82,
+      61
+     ]
+    }
+   }
+  },
+  "beetle/walk/dir2": {
+   "creature": "beetle",
+   "action": "walk",
+   "dir": 2,
+   "dir_name": "W",
+   "source_animation": "walk",
+   "frame_count": 16,
+   "canvas": [
+    86,
+    47
+   ],
+   "origin": [
+    45,
+    24
+   ],
+   "layers": [
+    {
+     "resource": "MBETWK",
+     "role": "body",
+     "cycle": 2,
+     "dir_path": "MBETWK/walk/cycle02_dir02",
+     "lut": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ],
+     "frame_entries": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 1.9427,
+     "mad_consec_opaque_pct": 4.2871,
+     "mad_consec_luma_pct": 2.0259,
+     "mad_max_consec_pct": 2.3862,
+     "mad_wrap_pct": 1.9244,
+     "per_pair_full_pct": [
+      1.9634,
+      1.9152,
+      2.3404,
+      2.3862,
+      1.977,
+      1.7586,
+      1.6922,
+      1.7451,
+      1.6229,
+      1.7932,
+      1.9006,
+      1.8884,
+      2.1205,
+      2.1323,
+      1.904
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 15.706
+    },
+    "frame": {
+     "mad_consec_full_pct": 1.7356,
+     "mad_consec_opaque_pct": 3.8309,
+     "mad_consec_luma_pct": 1.8241,
+     "mad_max_consec_pct": 2.1313,
+     "mad_wrap_pct": 1.5448,
+     "per_pair_full_pct": [
+      1.6041,
+      1.595,
+      2.0569,
+      2.1313,
+      1.8446,
+      1.7587,
+      1.5657,
+      1.5103,
+      1.4113,
+      1.6402,
+      1.8065,
+      1.7624,
+      1.7985,
+      1.9137,
+      1.6346
+     ],
+     "motion_ratio_vs_source": 0.8934,
+     "wrap_ratio_vs_source": 0.8027,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.923,
+      "psnr_db": 30.451,
+      "ssim": 0.9467
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.632,
+      "hp_rms_luma_sigma2_std_over_frames": 0.754
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 1.6115,
+     "mad_consec_opaque_pct": 3.5556,
+     "mad_consec_luma_pct": 1.7115,
+     "mad_max_consec_pct": 2.1196,
+     "mad_wrap_pct": 1.5229,
+     "per_pair_full_pct": [
+      1.6339,
+      1.2569,
+      2.1196,
+      2.0029,
+      1.7051,
+      1.4951,
+      1.5688,
+      1.257,
+      1.2315,
+      1.3825,
+      1.7742,
+      1.6343,
+      1.7632,
+      1.8075,
+      1.5393
+     ],
+     "motion_ratio_vs_source": 0.8295,
+     "wrap_ratio_vs_source": 0.7914,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.917,
+      "psnr_db": 30.86,
+      "ssim": 0.9423
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 11.613,
+      "hp_rms_luma_sigma2_std_over_frames": 0.641
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 5467
+     },
+     "frame": {
+      "mean_pct_x4": 2.185,
+      "max_pct_x4": 2.5793,
+      "mean_pct_1x": 1.3991,
+      "max_pct_1x": 1.6825,
+      "static_pixels_1x": 5467,
+      "static_pixels_4x_evaluated": 87472,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 48.266,
+      "per_pair_pct": [
+       2.3817,
+       1.9885,
+       1.8398,
+       2.3485,
+       2.4357,
+       2.2495,
+       2.1388,
+       1.994,
+       2.0143,
+       1.9298,
+       2.0931,
+       2.5744,
+       2.5793,
+       2.0159,
+       2.1923
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 1.6154,
+      "max_pct_x4": 2.0193,
+      "mean_pct_1x": 1.0995,
+      "max_pct_1x": 1.4087,
+      "static_pixels_1x": 5467,
+      "static_pixels_4x_evaluated": 87472,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 41.083,
+      "per_pair_pct": [
+       1.9193,
+       1.1639,
+       2.0193,
+       1.8005,
+       1.506,
+       1.3469,
+       1.8111,
+       1.5294,
+       1.583,
+       1.3585,
+       1.6027,
+       1.5112,
+       1.767,
+       1.7433,
+       1.5689
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 16,
+     "input_size": [
+      86,
+      47
+     ],
+     "output_size": [
+      344,
+      188
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 30.63,
+     "inference_sum_s": 23.88,
+     "per_frame_s": [
+      1.16,
+      1.73,
+      1.19,
+      1.2,
+      1.75,
+      1.23,
+      1.83,
+      1.75,
+      1.24,
+      1.64,
+      1.83,
+      1.27,
+      1.27,
+      1.3,
+      1.81,
+      1.68
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/walk/dir2",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 2,
+     "dir_name": "W",
+     "canvas": [
+      86,
+      47
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 16,
+     "input_size": [
+      86,
+      47
+     ],
+     "output_size": [
+      344,
+      188
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 2.92,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "aa60037f-49a4-4a56-b256-4b39cfccf41b",
+     "sequence_id": "beetle/walk/dir2",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 2,
+     "dir_name": "W",
+     "canvas": [
+      86,
+      47
+     ]
+    }
+   }
+  },
+  "beetle/walk/dir3": {
+   "creature": "beetle",
+   "action": "walk",
+   "dir": 3,
+   "dir_name": "NW",
+   "source_animation": "walk",
+   "frame_count": 16,
+   "canvas": [
+    82,
+    63
+   ],
+   "origin": [
+    38,
+    32
+   ],
+   "layers": [
+    {
+     "resource": "MBETWK",
+     "role": "body",
+     "cycle": 3,
+     "dir_path": "MBETWK/walk/cycle03_dir03",
+     "lut": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ],
+     "frame_entries": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 1.2795,
+     "mad_consec_opaque_pct": 3.6178,
+     "mad_consec_luma_pct": 1.3354,
+     "mad_max_consec_pct": 1.4851,
+     "mad_wrap_pct": 1.3145,
+     "per_pair_full_pct": [
+      1.2613,
+      1.4851,
+      1.4533,
+      1.4439,
+      1.1807,
+      1.1919,
+      1.2348,
+      1.0128,
+      1.0527,
+      1.2511,
+      1.2723,
+      1.2639,
+      1.4179,
+      1.3692,
+      1.3017
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 14.079
+    },
+    "frame": {
+     "mad_consec_full_pct": 1.1029,
+     "mad_consec_opaque_pct": 3.1188,
+     "mad_consec_luma_pct": 1.1608,
+     "mad_max_consec_pct": 1.2407,
+     "mad_wrap_pct": 1.0939,
+     "per_pair_full_pct": [
+      1.0735,
+      1.2272,
+      1.2159,
+      1.2407,
+      1.0176,
+      1.0344,
+      1.0308,
+      0.9072,
+      0.9911,
+      1.0788,
+      1.1272,
+      1.1251,
+      1.1951,
+      1.1273,
+      1.1515
+     ],
+     "motion_ratio_vs_source": 0.862,
+     "wrap_ratio_vs_source": 0.8322,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.588,
+      "psnr_db": 33.245,
+      "ssim": 0.9494
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 12.22,
+      "hp_rms_luma_sigma2_std_over_frames": 0.551
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 1.0605,
+     "mad_consec_opaque_pct": 2.9977,
+     "mad_consec_luma_pct": 1.1331,
+     "mad_max_consec_pct": 1.2915,
+     "mad_wrap_pct": 1.0604,
+     "per_pair_full_pct": [
+      1.0424,
+      1.1012,
+      1.2915,
+      1.1456,
+      0.9592,
+      1.0139,
+      1.0913,
+      0.791,
+      0.8531,
+      1.0575,
+      1.1671,
+      0.9983,
+      1.1192,
+      1.1417,
+      1.1349
+     ],
+     "motion_ratio_vs_source": 0.8288,
+     "wrap_ratio_vs_source": 0.8067,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.615,
+      "psnr_db": 32.917,
+      "ssim": 0.9454
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 10.995,
+      "hp_rms_luma_sigma2_std_over_frames": 0.428
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 6941
+     },
+     "frame": {
+      "mean_pct_x4": 1.6437,
+      "max_pct_x4": 1.7997,
+      "mean_pct_1x": 1.0358,
+      "max_pct_1x": 1.1495,
+      "static_pixels_1x": 6941,
+      "static_pixels_4x_evaluated": 111056,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 45.281,
+      "per_pair_pct": [
+       1.7997,
+       1.7354,
+       1.5438,
+       1.6525,
+       1.6845,
+       1.6005,
+       1.5608,
+       1.5963,
+       1.6359,
+       1.5885,
+       1.6381,
+       1.7236,
+       1.5867,
+       1.5959,
+       1.7127
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 1.4088,
+      "max_pct_x4": 1.7243,
+      "mean_pct_1x": 0.8954,
+      "max_pct_1x": 1.1498,
+      "static_pixels_1x": 6941,
+      "static_pixels_4x_evaluated": 111056,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 41.611,
+      "per_pair_pct": [
+       1.5165,
+       1.4305,
+       1.7243,
+       1.3511,
+       1.2567,
+       1.4077,
+       1.4026,
+       1.2037,
+       1.2381,
+       1.2485,
+       1.5314,
+       1.2212,
+       1.4603,
+       1.573,
+       1.5663
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 16,
+     "input_size": [
+      82,
+      63
+     ],
+     "output_size": [
+      328,
+      252
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 34.11,
+     "inference_sum_s": 27.14,
+     "per_frame_s": [
+      1.86,
+      1.26,
+      1.8,
+      1.85,
+      1.64,
+      1.73,
+      1.24,
+      1.26,
+      1.79,
+      1.86,
+      1.65,
+      1.88,
+      1.9,
+      1.85,
+      1.71,
+      1.86
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/walk/dir3",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 3,
+     "dir_name": "NW",
+     "canvas": [
+      82,
+      63
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 16,
+     "input_size": [
+      82,
+      63
+     ],
+     "output_size": [
+      328,
+      252
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 3.0,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "c9392de6-53dd-453d-a0b9-7953b3dd0e2f",
+     "sequence_id": "beetle/walk/dir3",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 3,
+     "dir_name": "NW",
+     "canvas": [
+      82,
+      63
+     ]
+    }
+   }
+  },
+  "beetle/walk/dir4": {
+   "creature": "beetle",
+   "action": "walk",
+   "dir": 4,
+   "dir_name": "N",
+   "source_animation": "walk",
+   "frame_count": 16,
+   "canvas": [
+    66,
+    67
+   ],
+   "origin": [
+    33,
+    37
+   ],
+   "layers": [
+    {
+     "resource": "MBETWK",
+     "role": "body",
+     "cycle": 4,
+     "dir_path": "MBETWK/walk/cycle04_dir04",
+     "lut": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+     ],
+     "frame_entries": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 1.428,
+     "mad_consec_opaque_pct": 3.4974,
+     "mad_consec_luma_pct": 1.4882,
+     "mad_max_consec_pct": 1.5905,
+     "mad_wrap_pct": 1.2757,
+     "per_pair_full_pct": [
+      1.4546,
+      1.5905,
+      1.5839,
+      1.5551,
+      1.4435,
+      1.3476,
+      1.3245,
+      1.206,
+      1.2439,
+      1.3866,
+      1.4909,
+      1.4864,
+      1.497,
+      1.4565,
+      1.3528
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 13.465
+    },
+    "frame": {
+     "mad_consec_full_pct": 1.2579,
+     "mad_consec_opaque_pct": 3.0807,
+     "mad_consec_luma_pct": 1.3167,
+     "mad_max_consec_pct": 1.3924,
+     "mad_wrap_pct": 1.2127,
+     "per_pair_full_pct": [
+      1.3608,
+      1.3297,
+      1.3924,
+      1.3787,
+      1.281,
+      1.0965,
+      1.1547,
+      1.0831,
+      1.1135,
+      1.2655,
+      1.2158,
+      1.3289,
+      1.3805,
+      1.303,
+      1.1838
+     ],
+     "motion_ratio_vs_source": 0.8809,
+     "wrap_ratio_vs_source": 0.9506,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.759,
+      "psnr_db": 31.923,
+      "ssim": 0.9344
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 13.093,
+      "hp_rms_luma_sigma2_std_over_frames": 0.94
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 1.158,
+     "mad_consec_opaque_pct": 2.8356,
+     "mad_consec_luma_pct": 1.2263,
+     "mad_max_consec_pct": 1.3773,
+     "mad_wrap_pct": 1.0914,
+     "per_pair_full_pct": [
+      1.2159,
+      1.2342,
+      1.3773,
+      1.1741,
+      1.2108,
+      0.9423,
+      1.2827,
+      0.8825,
+      0.9553,
+      1.1007,
+      1.3621,
+      1.188,
+      1.1975,
+      1.0708,
+      1.176
+     ],
+     "motion_ratio_vs_source": 0.8109,
+     "wrap_ratio_vs_source": 0.8555,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.752,
+      "psnr_db": 32.146,
+      "ssim": 0.9317
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 11.273,
+      "hp_rms_luma_sigma2_std_over_frames": 0.476
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 7253
+     },
+     "frame": {
+      "mean_pct_x4": 1.9237,
+      "max_pct_x4": 2.2126,
+      "mean_pct_1x": 1.2061,
+      "max_pct_1x": 1.3632,
+      "static_pixels_1x": 7253,
+      "static_pixels_4x_evaluated": 116048,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 42.761,
+      "per_pair_pct": [
+       1.996,
+       2.1477,
+       1.8869,
+       2.2126,
+       1.8593,
+       1.5137,
+       2.0146,
+       2.0243,
+       1.9583,
+       1.9241,
+       1.6334,
+       1.891,
+       2.159,
+       1.8873,
+       1.7479
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 1.4116,
+      "max_pct_x4": 1.6532,
+      "mean_pct_1x": 0.9211,
+      "max_pct_1x": 1.1108,
+      "static_pixels_1x": 7253,
+      "static_pixels_4x_evaluated": 116048,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 34.103,
+      "per_pair_pct": [
+       1.5156,
+       1.5108,
+       1.6532,
+       1.3345,
+       1.586,
+       1.1714,
+       1.6141,
+       1.0641,
+       1.2161,
+       1.3,
+       1.5263,
+       1.3899,
+       1.495,
+       1.2974,
+       1.4997
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 16,
+     "input_size": [
+      66,
+      67
+     ],
+     "output_size": [
+      264,
+      268
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 30.49,
+     "inference_sum_s": 23.98,
+     "per_frame_s": [
+      1.22,
+      1.74,
+      1.55,
+      1.71,
+      1.27,
+      1.34,
+      1.7,
+      1.25,
+      1.2,
+      1.76,
+      1.75,
+      1.23,
+      1.27,
+      1.31,
+      1.86,
+      1.82
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/walk/dir4",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 4,
+     "dir_name": "N",
+     "canvas": [
+      66,
+      67
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 16,
+     "input_size": [
+      66,
+      67
+     ],
+     "output_size": [
+      264,
+      268
+     ],
+     "n_outputs": 16,
+     "elapsed_s": 2.81,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "65dde2a0-de38-4060-8e32-3251acfb0516",
+     "sequence_id": "beetle/walk/dir4",
+     "creature": "beetle",
+     "action": "walk",
+     "dir": 4,
+     "dir_name": "N",
+     "canvas": [
+      66,
+      67
+     ]
+    }
+   }
+  },
+  "beetle/attack/dir0": {
+   "creature": "beetle",
+   "action": "attack",
+   "dir": 0,
+   "dir_name": "S",
+   "source_animation": "attack",
+   "frame_count": 13,
+   "canvas": [
+    62,
+    62
+   ],
+   "origin": [
+    30,
+    30
+   ],
+   "layers": [
+    {
+     "resource": "MBETA1",
+     "role": "body",
+     "cycle": 0,
+     "dir_path": "MBETA1/attack/cycle00_dir00",
+     "lut": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "frame_entries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 2.0505,
+     "mad_consec_opaque_pct": 4.4074,
+     "mad_consec_luma_pct": 2.1337,
+     "mad_max_consec_pct": 2.802,
+     "mad_wrap_pct": 0.2927,
+     "per_pair_full_pct": [
+      2.802,
+      1.9714,
+      1.7472,
+      2.3101,
+      1.7768,
+      1.8429,
+      1.7813,
+      2.0659,
+      1.948,
+      1.5557,
+      2.4304,
+      2.3746
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 14.407
+    },
+    "frame": {
+     "mad_consec_full_pct": 1.7399,
+     "mad_consec_opaque_pct": 3.746,
+     "mad_consec_luma_pct": 1.8241,
+     "mad_max_consec_pct": 2.328,
+     "mad_wrap_pct": 0.5763,
+     "per_pair_full_pct": [
+      2.328,
+      1.6692,
+      1.4865,
+      1.8852,
+      1.3992,
+      1.5112,
+      1.5233,
+      1.7511,
+      1.7448,
+      1.5515,
+      2.1029,
+      1.9255
+     ],
+     "motion_ratio_vs_source": 0.8485,
+     "wrap_ratio_vs_source": 1.9689,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.835,
+      "psnr_db": 31.196,
+      "ssim": 0.9278
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 13.609,
+      "hp_rms_luma_sigma2_std_over_frames": 1.204
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 1.3771,
+     "mad_consec_opaque_pct": 2.9642,
+     "mad_consec_luma_pct": 1.4521,
+     "mad_max_consec_pct": 1.974,
+     "mad_wrap_pct": 0.8331,
+     "per_pair_full_pct": [
+      1.974,
+      1.473,
+      1.0021,
+      1.3572,
+      1.0908,
+      1.177,
+      1.2747,
+      1.4219,
+      1.4972,
+      1.1591,
+      1.6856,
+      1.4128
+     ],
+     "motion_ratio_vs_source": 0.6716,
+     "wrap_ratio_vs_source": 2.8463,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.148,
+      "psnr_db": 28.472,
+      "ssim": 0.8823
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 11.747,
+      "hp_rms_luma_sigma2_std_over_frames": 0.717
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 5406
+     },
+     "frame": {
+      "mean_pct_x4": 1.559,
+      "max_pct_x4": 1.9222,
+      "mean_pct_1x": 0.9969,
+      "max_pct_1x": 1.2227,
+      "static_pixels_1x": 5406,
+      "static_pixels_4x_evaluated": 86496,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 32.149,
+      "per_pair_pct": [
+       1.5224,
+       1.4931,
+       1.5295,
+       1.6153,
+       1.3963,
+       1.3411,
+       1.2909,
+       1.3701,
+       1.4821,
+       1.8591,
+       1.8859,
+       1.9222
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 1.3435,
+      "max_pct_x4": 1.6939,
+      "mean_pct_1x": 0.9028,
+      "max_pct_1x": 1.1827,
+      "static_pixels_1x": 5406,
+      "static_pixels_4x_evaluated": 86496,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 29.365,
+      "per_pair_pct": [
+       1.3029,
+       1.459,
+       1.1074,
+       1.0933,
+       1.3368,
+       1.3923,
+       1.3144,
+       1.0403,
+       1.2703,
+       1.6292,
+       1.6939,
+       1.4827
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 13,
+     "input_size": [
+      62,
+      62
+     ],
+     "output_size": [
+      248,
+      248
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 25.08,
+     "inference_sum_s": 19.64,
+     "per_frame_s": [
+      1.2,
+      1.25,
+      1.8,
+      1.84,
+      1.78,
+      1.23,
+      1.25,
+      1.8,
+      1.39,
+      1.23,
+      1.76,
+      1.84,
+      1.27
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/attack/dir0",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      62,
+      62
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 13,
+     "input_size": [
+      62,
+      62
+     ],
+     "output_size": [
+      248,
+      248
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 2.52,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "be81f55b-e476-4d2b-be40-c09a81271c2c",
+     "sequence_id": "beetle/attack/dir0",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 0,
+     "dir_name": "S",
+     "canvas": [
+      62,
+      62
+     ]
+    }
+   }
+  },
+  "beetle/attack/dir1": {
+   "creature": "beetle",
+   "action": "attack",
+   "dir": 1,
+   "dir_name": "SW",
+   "source_animation": "attack",
+   "frame_count": 13,
+   "canvas": [
+    81,
+    55
+   ],
+   "origin": [
+    38,
+    29
+   ],
+   "layers": [
+    {
+     "resource": "MBETA1",
+     "role": "body",
+     "cycle": 1,
+     "dir_path": "MBETA1/attack/cycle01_dir01",
+     "lut": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ],
+     "frame_entries": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 2.6079,
+     "mad_consec_opaque_pct": 6.2747,
+     "mad_consec_luma_pct": 2.7037,
+     "mad_max_consec_pct": 3.846,
+     "mad_wrap_pct": 0.2485,
+     "per_pair_full_pct": [
+      3.846,
+      2.3799,
+      1.8964,
+      3.7887,
+      2.8544,
+      2.8792,
+      2.4217,
+      2.4284,
+      2.2436,
+      1.4068,
+      2.2345,
+      2.9157
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 14.739
+    },
+    "frame": {
+     "mad_consec_full_pct": 2.2206,
+     "mad_consec_opaque_pct": 5.3395,
+     "mad_consec_luma_pct": 2.3283,
+     "mad_max_consec_pct": 3.2994,
+     "mad_wrap_pct": 0.4935,
+     "per_pair_full_pct": [
+      3.2994,
+      1.863,
+      1.5353,
+      3.2706,
+      2.5044,
+      2.4697,
+      2.0554,
+      2.033,
+      1.9354,
+      1.298,
+      1.8715,
+      2.5117
+     ],
+     "motion_ratio_vs_source": 0.8515,
+     "wrap_ratio_vs_source": 1.9859,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.721,
+      "psnr_db": 32.204,
+      "ssim": 0.9471
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 12.849,
+      "hp_rms_luma_sigma2_std_over_frames": 1.011
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 2.1124,
+     "mad_consec_opaque_pct": 5.0788,
+     "mad_consec_luma_pct": 2.2151,
+     "mad_max_consec_pct": 3.3688,
+     "mad_wrap_pct": 0.768,
+     "per_pair_full_pct": [
+      3.3688,
+      1.9019,
+      1.4295,
+      3.0247,
+      2.3411,
+      2.2806,
+      1.95,
+      1.9187,
+      1.8783,
+      1.085,
+      1.9411,
+      2.2294
+     ],
+     "motion_ratio_vs_source": 0.81,
+     "wrap_ratio_vs_source": 3.0905,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.962,
+      "psnr_db": 29.929,
+      "ssim": 0.9271
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 12.868,
+      "hp_rms_luma_sigma2_std_over_frames": 1.127
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 3315
+     },
+     "frame": {
+      "mean_pct_x4": 1.6727,
+      "max_pct_x4": 1.9985,
+      "mean_pct_1x": 1.2191,
+      "max_pct_1x": 1.5209,
+      "static_pixels_1x": 3315,
+      "static_pixels_4x_evaluated": 53040,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 36.239,
+      "per_pair_pct": [
+       1.5055,
+       1.8654,
+       1.7176,
+       1.7949,
+       1.9985,
+       1.5916,
+       1.4357,
+       1.39,
+       1.7085,
+       1.907,
+       1.604,
+       1.5541
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 1.9263,
+      "max_pct_x4": 2.484,
+      "mean_pct_1x": 1.3387,
+      "max_pct_1x": 1.8716,
+      "static_pixels_1x": 3315,
+      "static_pixels_4x_evaluated": 53040,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 40.837,
+      "per_pair_pct": [
+       1.6614,
+       1.9988,
+       2.0429,
+       1.6988,
+       2.484,
+       2.1495,
+       1.8423,
+       1.6721,
+       1.9807,
+       1.6413,
+       2.1255,
+       1.8187
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 13,
+     "input_size": [
+      81,
+      55
+     ],
+     "output_size": [
+      324,
+      220
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 27.08,
+     "inference_sum_s": 21.29,
+     "per_frame_s": [
+      1.3,
+      1.85,
+      1.77,
+      1.78,
+      1.84,
+      1.29,
+      1.79,
+      1.69,
+      1.32,
+      1.83,
+      1.29,
+      1.77,
+      1.77
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/attack/dir1",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 1,
+     "dir_name": "SW",
+     "canvas": [
+      81,
+      55
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 13,
+     "input_size": [
+      81,
+      55
+     ],
+     "output_size": [
+      324,
+      220
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 2.74,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "3a68e6c1-cd1d-46f1-8d83-5e8dd4652e3c",
+     "sequence_id": "beetle/attack/dir1",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 1,
+     "dir_name": "SW",
+     "canvas": [
+      81,
+      55
+     ]
+    }
+   }
+  },
+  "beetle/attack/dir2": {
+   "creature": "beetle",
+   "action": "attack",
+   "dir": 2,
+   "dir_name": "W",
+   "source_animation": "attack",
+   "frame_count": 13,
+   "canvas": [
+    87,
+    52
+   ],
+   "origin": [
+    48,
+    29
+   ],
+   "layers": [
+    {
+     "resource": "MBETA1",
+     "role": "body",
+     "cycle": 2,
+     "dir_path": "MBETA1/attack/cycle02_dir02",
+     "lut": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ],
+     "frame_entries": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 3.2532,
+     "mad_consec_opaque_pct": 7.5838,
+     "mad_consec_luma_pct": 3.3704,
+     "mad_max_consec_pct": 4.8778,
+     "mad_wrap_pct": 0.2766,
+     "per_pair_full_pct": [
+      4.3286,
+      2.919,
+      2.4408,
+      4.8778,
+      3.5039,
+      3.6858,
+      3.5613,
+      3.4767,
+      2.6797,
+      1.4892,
+      2.5338,
+      3.5415
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 15.567
+    },
+    "frame": {
+     "mad_consec_full_pct": 2.8254,
+     "mad_consec_opaque_pct": 6.5796,
+     "mad_consec_luma_pct": 2.9488,
+     "mad_max_consec_pct": 4.3988,
+     "mad_wrap_pct": 0.5254,
+     "per_pair_full_pct": [
+      3.8592,
+      2.3748,
+      1.9594,
+      4.3988,
+      3.0048,
+      3.2924,
+      3.075,
+      3.0003,
+      2.414,
+      1.3135,
+      2.1301,
+      3.0829
+     ],
+     "motion_ratio_vs_source": 0.8685,
+     "wrap_ratio_vs_source": 1.8995,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.787,
+      "psnr_db": 31.479,
+      "ssim": 0.9465
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.103,
+      "hp_rms_luma_sigma2_std_over_frames": 1.443
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 2.8581,
+     "mad_consec_opaque_pct": 6.6587,
+     "mad_consec_luma_pct": 2.9849,
+     "mad_max_consec_pct": 4.1523,
+     "mad_wrap_pct": 0.8174,
+     "per_pair_full_pct": [
+      3.7798,
+      2.454,
+      1.9807,
+      4.1523,
+      3.2266,
+      3.4327,
+      3.2334,
+      2.9714,
+      2.4841,
+      1.2755,
+      2.3337,
+      2.9725
+     ],
+     "motion_ratio_vs_source": 0.8786,
+     "wrap_ratio_vs_source": 2.9552,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 1.08,
+      "psnr_db": 29.558,
+      "ssim": 0.9293
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 13.759,
+      "hp_rms_luma_sigma2_std_over_frames": 1.475
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 2538
+     },
+     "frame": {
+      "mean_pct_x4": 1.8577,
+      "max_pct_x4": 2.17,
+      "mean_pct_1x": 1.285,
+      "max_pct_1x": 1.591,
+      "static_pixels_1x": 2538,
+      "static_pixels_4x_evaluated": 40608,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 43.428,
+      "per_pair_pct": [
+       1.6154,
+       1.6053,
+       2.0172,
+       2.0801,
+       1.6595,
+       1.8531,
+       1.8422,
+       1.7256,
+       1.9193,
+       2.17,
+       1.7485,
+       2.056
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 2.2994,
+      "max_pct_x4": 2.9247,
+      "mean_pct_1x": 1.609,
+      "max_pct_1x": 2.1128,
+      "static_pixels_1x": 2538,
+      "static_pixels_4x_evaluated": 40608,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 52.872,
+      "per_pair_pct": [
+       1.7475,
+       2.0259,
+       2.5262,
+       2.1498,
+       2.6113,
+       2.9247,
+       2.4011,
+       2.0898,
+       2.0823,
+       2.0527,
+       2.4191,
+       2.5626
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 13,
+     "input_size": [
+      87,
+      52
+     ],
+     "output_size": [
+      348,
+      208
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 26.25,
+     "inference_sum_s": 20.6,
+     "per_frame_s": [
+      1.27,
+      1.55,
+      1.77,
+      1.24,
+      1.23,
+      1.84,
+      1.83,
+      1.82,
+      1.26,
+      1.31,
+      1.8,
+      1.83,
+      1.85
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/attack/dir2",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 2,
+     "dir_name": "W",
+     "canvas": [
+      87,
+      52
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 13,
+     "input_size": [
+      87,
+      52
+     ],
+     "output_size": [
+      348,
+      208
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 2.22,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "52a1a109-dc3d-4081-85bc-2c907f4f488f",
+     "sequence_id": "beetle/attack/dir2",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 2,
+     "dir_name": "W",
+     "canvas": [
+      87,
+      52
+     ]
+    }
+   }
+  },
+  "beetle/attack/dir3": {
+   "creature": "beetle",
+   "action": "attack",
+   "dir": 3,
+   "dir_name": "NW",
+   "source_animation": "attack",
+   "frame_count": 13,
+   "canvas": [
+    78,
+    81
+   ],
+   "origin": [
+    37,
+    50
+   ],
+   "layers": [
+    {
+     "resource": "MBETA1",
+     "role": "body",
+     "cycle": 3,
+     "dir_path": "MBETA1/attack/cycle03_dir03",
+     "lut": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ],
+     "frame_entries": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 2.0629,
+     "mad_consec_opaque_pct": 6.6464,
+     "mad_consec_luma_pct": 2.1454,
+     "mad_max_consec_pct": 3.4835,
+     "mad_wrap_pct": 0.2029,
+     "per_pair_full_pct": [
+      2.5875,
+      1.7876,
+      1.8282,
+      3.4835,
+      2.7159,
+      2.6928,
+      2.5731,
+      2.0697,
+      1.313,
+      0.6918,
+      1.1854,
+      1.8256
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 14.897
+    },
+    "frame": {
+     "mad_consec_full_pct": 1.8444,
+     "mad_consec_opaque_pct": 5.9424,
+     "mad_consec_luma_pct": 1.9323,
+     "mad_max_consec_pct": 3.172,
+     "mad_wrap_pct": 0.3633,
+     "per_pair_full_pct": [
+      2.351,
+      1.5778,
+      1.5833,
+      3.172,
+      2.4351,
+      2.3975,
+      2.2189,
+      1.9022,
+      1.1863,
+      0.6908,
+      1.0237,
+      1.5942
+     ],
+     "motion_ratio_vs_source": 0.8941,
+     "wrap_ratio_vs_source": 1.7905,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.475,
+      "psnr_db": 34.279,
+      "ssim": 0.9685
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 12.873,
+      "hp_rms_luma_sigma2_std_over_frames": 0.784
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 1.799,
+     "mad_consec_opaque_pct": 5.787,
+     "mad_consec_luma_pct": 1.8869,
+     "mad_max_consec_pct": 3.0595,
+     "mad_wrap_pct": 0.5095,
+     "per_pair_full_pct": [
+      2.3455,
+      1.4665,
+      1.5136,
+      3.0595,
+      2.4233,
+      2.4748,
+      2.2604,
+      1.7608,
+      1.1327,
+      0.5677,
+      1.0112,
+      1.5726
+     ],
+     "motion_ratio_vs_source": 0.8721,
+     "wrap_ratio_vs_source": 2.5111,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.714,
+      "psnr_db": 31.71,
+      "ssim": 0.9437
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 12.403,
+      "hp_rms_luma_sigma2_std_over_frames": 0.913
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 3218
+     },
+     "frame": {
+      "mean_pct_x4": 1.8189,
+      "max_pct_x4": 2.0228,
+      "mean_pct_1x": 1.1914,
+      "max_pct_1x": 1.3931,
+      "static_pixels_1x": 3218,
+      "static_pixels_4x_evaluated": 51488,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 45.23,
+      "per_pair_pct": [
+       1.9049,
+       1.7993,
+       1.7647,
+       2.0228,
+       1.9843,
+       1.9652,
+       1.7851,
+       1.6678,
+       1.5738,
+       1.7464,
+       1.8671,
+       1.745
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 2.1447,
+      "max_pct_x4": 2.6645,
+      "mean_pct_1x": 1.4711,
+      "max_pct_1x": 1.8963,
+      "static_pixels_1x": 3218,
+      "static_pixels_4x_evaluated": 51488,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 53.436,
+      "per_pair_pct": [
+       1.8002,
+       2.2176,
+       2.0137,
+       2.6645,
+       2.2818,
+       2.4835,
+       2.5957,
+       1.8595,
+       1.8969,
+       1.8689,
+       2.0358,
+       2.0183
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 13,
+     "input_size": [
+      78,
+      81
+     ],
+     "output_size": [
+      312,
+      324
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 29.01,
+     "inference_sum_s": 23.28,
+     "per_frame_s": [
+      1.8,
+      1.62,
+      1.83,
+      1.93,
+      1.74,
+      1.69,
+      1.67,
+      1.86,
+      1.86,
+      1.84,
+      1.82,
+      1.87,
+      1.75
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/attack/dir3",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 3,
+     "dir_name": "NW",
+     "canvas": [
+      78,
+      81
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 13,
+     "input_size": [
+      78,
+      81
+     ],
+     "output_size": [
+      312,
+      324
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 2.95,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "f060407f-50be-4afd-866e-2b12c6218b81",
+     "sequence_id": "beetle/attack/dir3",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 3,
+     "dir_name": "NW",
+     "canvas": [
+      78,
+      81
+     ]
+    }
+   }
+  },
+  "beetle/attack/dir4": {
+   "creature": "beetle",
+   "action": "attack",
+   "dir": 4,
+   "dir_name": "N",
+   "source_animation": "attack",
+   "frame_count": 13,
+   "canvas": [
+    63,
+    86
+   ],
+   "origin": [
+    32,
+    58
+   ],
+   "layers": [
+    {
+     "resource": "MBETA1",
+     "role": "body",
+     "cycle": 4,
+     "dir_path": "MBETA1/attack/cycle04_dir04",
+     "lut": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ],
+     "frame_entries": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+     ]
+    }
+   ],
+   "palette_model": "fixed",
+   "temporal": {
+    "source": {
+     "mad_consec_full_pct": 2.4761,
+     "mad_consec_opaque_pct": 6.682,
+     "mad_consec_luma_pct": 2.5666,
+     "mad_max_consec_pct": 4.7971,
+     "mad_wrap_pct": 0.1851,
+     "per_pair_full_pct": [
+      3.0919,
+      1.9434,
+      2.2083,
+      4.7971,
+      3.7642,
+      3.5264,
+      2.9065,
+      2.1294,
+      1.2794,
+      0.6792,
+      1.2076,
+      2.1803
+     ],
+     "sharpness_x4_nearest_hp_rms_mean": 14.482
+    },
+    "frame": {
+     "mad_consec_full_pct": 2.1404,
+     "mad_consec_opaque_pct": 5.7723,
+     "mad_consec_luma_pct": 2.2371,
+     "mad_max_consec_pct": 4.2553,
+     "mad_wrap_pct": 0.3897,
+     "per_pair_full_pct": [
+      2.6991,
+      1.6158,
+      1.8689,
+      4.2553,
+      3.3276,
+      3.0904,
+      2.3794,
+      1.786,
+      1.0221,
+      0.6988,
+      1.0587,
+      1.8833
+     ],
+     "motion_ratio_vs_source": 0.8644,
+     "wrap_ratio_vs_source": 2.1053,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.676,
+      "psnr_db": 32.107,
+      "ssim": 0.9417
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 13.505,
+      "hp_rms_luma_sigma2_std_over_frames": 0.558
+     }
+    },
+    "sequence": {
+     "mad_consec_full_pct": 2.0765,
+     "mad_consec_opaque_pct": 5.5981,
+     "mad_consec_luma_pct": 2.1627,
+     "mad_max_consec_pct": 3.9903,
+     "mad_wrap_pct": 0.6632,
+     "per_pair_full_pct": [
+      2.5918,
+      1.387,
+      1.7931,
+      3.9903,
+      3.2367,
+      2.9515,
+      2.7055,
+      1.7862,
+      1.0627,
+      0.6722,
+      1.0446,
+      1.696
+     ],
+     "motion_ratio_vs_source": 0.8386,
+     "wrap_ratio_vs_source": 3.5829,
+     "fidelity_1x_vs_source": {
+      "mae_pct_full": 0.929,
+      "psnr_db": 30.209,
+      "ssim": 0.9216
+     },
+     "sharpness_x4": {
+      "hp_rms_luma_sigma2_mean": 14.221,
+      "hp_rms_luma_sigma2_std_over_frames": 0.802
+     }
+    },
+    "static_source_flicker_pct": {
+     "source": {
+      "mean_pct": 0.0,
+      "max_pct": 0.0,
+      "static_pixels_1x": 3539
+     },
+     "frame": {
+      "mean_pct_x4": 1.8554,
+      "max_pct_x4": 2.2292,
+      "mean_pct_1x": 1.265,
+      "max_pct_1x": 1.5228,
+      "static_pixels_1x": 3539,
+      "static_pixels_4x_evaluated": 56624,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 41.852,
+      "per_pair_pct": [
+       1.8412,
+       2.1629,
+       1.8978,
+       1.6146,
+       1.7447,
+       1.7075,
+       1.4931,
+       1.7268,
+       2.0914,
+       2.2292,
+       1.9074,
+       1.8484
+      ]
+     },
+     "sequence": {
+      "mean_pct_x4": 2.1661,
+      "max_pct_x4": 2.7224,
+      "mean_pct_1x": 1.5487,
+      "max_pct_1x": 2.0646,
+      "static_pixels_1x": 3539,
+      "static_pixels_4x_evaluated": 56624,
+      "pct_static_x4_pixels_over_1pct_pair_mean": 49.063,
+      "per_pair_pct": [
+       1.8093,
+       2.2056,
+       1.9933,
+       2.0169,
+       2.1593,
+       2.2136,
+       2.7224,
+       2.1117,
+       2.3069,
+       2.0971,
+       2.2577,
+       2.099
+      ]
+     }
+    }
+   },
+   "perf": {
+    "frame": {
+     "mode": "frame",
+     "n_frames": 13,
+     "input_size": [
+      63,
+      86
+     ],
+     "output_size": [
+      252,
+      344
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 26.33,
+     "inference_sum_s": 20.42,
+     "per_frame_s": [
+      1.3,
+      1.76,
+      1.83,
+      1.71,
+      1.29,
+      1.25,
+      1.8,
+      1.7,
+      1.68,
+      1.32,
+      1.3,
+      1.82,
+      1.66
+     ],
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "sequence_id": "beetle/attack/dir4",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 4,
+     "dir_name": "N",
+     "canvas": [
+      63,
+      86
+     ]
+    },
+    "sequence": {
+     "mode": "sequence",
+     "n_frames": 13,
+     "input_size": [
+      63,
+      86
+     ],
+     "output_size": [
+      252,
+      344
+     ],
+     "n_outputs": 13,
+     "elapsed_s": 2.93,
+     "peak_rss_gb": 1.09,
+     "peak_footprint_gb": 14.0,
+     "model": "7b",
+     "seed": 959948902156062,
+     "scale": 4,
+     "tile": 512,
+     "overlap": 128,
+     "temporal_size": 64,
+     "temporal_overlap": 8,
+     "prompt_id": "eac3462d-67f4-4874-81e6-79034f86cbae",
+     "sequence_id": "beetle/attack/dir4",
+     "creature": "beetle",
+     "action": "attack",
+     "dir": 4,
+     "dir_name": "N",
+     "canvas": [
+      63,
+      86
+     ]
+    }
+   }
+  }
+ },
+ "capital": null
+}

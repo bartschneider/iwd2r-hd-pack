@@ -1,0 +1,2125 @@
+{
+ "meta": {
+  "creature": "human_fighter_axe",
+  "actions": {
+   "walk": 10,
+   "attack": 14
+  },
+  "dirs": [
+   0,
+   2,
+   4,
+   8
+  ],
+  "pilot": "FLUX 3 whole-figure generation + head post-process (paper-mask fix)",
+  "model": "black-forest-labs/flux-3-image (Black Forest Labs FLUX.3, via OpenRouter /api/v1/images)",
+  "generation": {
+   "resolution": "768",
+   "aspect_ratio": "3:4",
+   "output_pixels": [
+    672,
+    880
+   ],
+   "prompt_template": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: <pose>.",
+   "style": "Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible.",
+   "identity": "a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache",
+   "proportions": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: ",
+   "prompts": {
+    "walk/dir0": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: front view facing directly toward the viewer, walking toward the viewer in mid-stride, arms held out slightly from the body, battle axe in his right hand.",
+    "walk/dir2": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: three-quarter front view turned to the viewer-left, walking toward the viewer-left in mid-stride, battle axe held in his right hand at his side.",
+    "walk/dir4": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: left profile view facing the viewer-left, walking to the left in mid-stride, one leg stepping forward, battle axe held in his hand.",
+    "walk/dir8": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: full back view seen from directly behind, walking away from the viewer, back of the head with dark wavy hair, back of the steel plate armour, battle axe held at his side.",
+    "attack/dir0": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: front view, dynamic mid-attack pose lunging forward and swinging the battle axe in a wide horizontal slash, arms extended with the axe.",
+    "attack/dir2": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: three-quarter front view turned to the viewer-left, dynamic mid-attack pose swinging the battle axe in a wide horizontal slash, arms extended with the axe.",
+    "attack/dir4": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: left profile view facing the viewer-left, dynamic mid-attack pose lunging and swinging the battle axe forward to the left, arms extended with the axe.",
+    "attack/dir8": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: full back view seen from directly behind during an attack swing, body twisted mid-swing with the battle axe extended out to the side, back of the head with dark wavy hair, back of the steel plate armour."
+   },
+   "input_references": [
+    "runtime-hmf_l source 1x canonical frame (x12 nearest, grey bg)",
+    "HMF_L portrait upscaled 420x660 (min 256px)"
+   ],
+   "keying": "magenta background key: min(R,B)-G > 25 connected to border, plus enclosed components >=150 px with median score >50; despill R,B by excess",
+   "downscale": "whole figure cover-fit LANCZOS to x4 sprite cell, scaled so generated body height equals source body-layer bbox height; bottom-centre aligned to source body bbox per frame; head_post: head box cover-fit to x4 head-core bbox"
+  },
+  "palette_mapping": "runtime hmf_l = [30,27,66,84,23,30,0] from MPALETTE.BMP + PORTCOLR HMF_L (w34a); whole-figure: semantic block map (metal/main_cloth/skin/leather/hair) then nearest-within-block CIE Lab to runtime palette; head-post: PR#16 semantic skin/hair/derived core map -> runtime palette -> posterise -> dark outline",
+  "palette": "/Users/bartschneider/hd-exp/sprite-pilot/samples/human_fighter_axe/palettes/CDMB1G11.pal",
+  "palette_sha256": "959dff6f9f27810a60fb201059132c04db54bc6b6ec06d02ffbce55d3acc79a3",
+  "fidelity_caveat": "whole-figure body+head is invented generative detail (disclosed); source fidelity is low by construction. The whole-figure block map is newly assigned (no source block contract on the generated body); head-post keeps source body blocks and only replaces the head core."
+ },
+ "cost": {
+  "model_id": "black-forest-labs/flux-3-image (Black Forest Labs FLUX.3, via OpenRouter /api/v1/images)",
+  "endpoint": "https://openrouter.ai/api/v1/images",
+  "request": "POST /api/v1/images {model, prompt, input_references[2], resolution=768, aspect_ratio=3:4, response_format=b64_json}",
+  "final_set": {
+   "n_images": 8,
+   "total_seconds": 165.92,
+   "mean_seconds": 20.74,
+   "min_seconds": 17.28,
+   "max_seconds": 23.79,
+   "total_usd": 0.328,
+   "mean_usd": 0.041
+  },
+  "development_note": "18 API images were generated during prompt iteration (calls during all exploratory smoke/pose tests, incl. discarded variants) = 18 x $0.041 = $0.738; the 8 selected final images above cost $0.328 in 165.9 s (16 retry/iteration calls totalling ~$0.41 excluded from the per-image cost of the route).",
+  "gen_log": {
+   "walk/dir0": {
+    "action": "walk",
+    "dir": 0,
+    "file": "hi/walk_dir0.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: front view facing directly toward the viewer, walking toward the viewer in mid-stride, arms held out slightly from the body, battle axe in his right hand.",
+    "input_references": [
+     "refs/src_runtime_walk_dir0_k7.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 17.28,
+    "cost_usd": 0.041,
+    "bytes": 783142
+   },
+   "walk/dir2": {
+    "action": "walk",
+    "dir": 2,
+    "file": "hi/walk_dir2.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: three-quarter front view turned to the viewer-left, walking toward the viewer-left in mid-stride, battle axe held in his right hand at his side.",
+    "input_references": [
+     "refs/src_runtime_walk_dir2_k6.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 23.36,
+    "cost_usd": 0.041,
+    "bytes": 781065
+   },
+   "walk/dir4": {
+    "action": "walk",
+    "dir": 4,
+    "file": "hi/walk_dir4.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: left profile view facing the viewer-left, walking to the left in mid-stride, one leg stepping forward, battle axe held in his hand.",
+    "input_references": [
+     "refs/src_runtime_walk_dir4_k3.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 18.44,
+    "cost_usd": 0.041,
+    "bytes": 735017
+   },
+   "walk/dir8": {
+    "action": "walk",
+    "dir": 8,
+    "file": "hi/walk_dir8.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: full back view seen from directly behind, walking away from the viewer, back of the head with dark wavy hair, back of the steel plate armour, battle axe held at his side.",
+    "input_references": [
+     "refs/src_runtime_walk_dir8_k3.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 23.27,
+    "cost_usd": 0.041,
+    "bytes": 796796
+   },
+   "attack/dir0": {
+    "action": "attack",
+    "dir": 0,
+    "file": "hi/attack_dir0.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: front view, dynamic mid-attack pose lunging forward and swinging the battle axe in a wide horizontal slash, arms extended with the axe.",
+    "input_references": [
+     "refs/src_runtime_attack_dir0_k10.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 21.27,
+    "cost_usd": 0.041,
+    "bytes": 738746
+   },
+   "attack/dir2": {
+    "action": "attack",
+    "dir": 2,
+    "file": "hi/attack_dir2.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: three-quarter front view turned to the viewer-left, dynamic mid-attack pose swinging the battle axe in a wide horizontal slash, arms extended with the axe.",
+    "input_references": [
+     "refs/src_runtime_attack_dir2_k1.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 20.61,
+    "cost_usd": 0.041,
+    "bytes": 702909
+   },
+   "attack/dir4": {
+    "action": "attack",
+    "dir": 4,
+    "file": "hi/attack_dir4.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: left profile view facing the viewer-left, dynamic mid-attack pose lunging and swinging the battle axe forward to the left, arms extended with the axe.",
+    "input_references": [
+     "refs/src_runtime_attack_dir4_k11.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 17.9,
+    "cost_usd": 0.041,
+    "bytes": 650967
+   },
+   "attack/dir8": {
+    "action": "attack",
+    "dir": 8,
+    "file": "hi/attack_dir8.png",
+    "model": "black-forest-labs/flux-3-image",
+    "prompt": "Use the first reference image (small pixel-art game sprite) as the pose, silhouette and proportions guide: stylized heroic fantasy sprite proportions with a noticeably large head (head about one quarter of total height), stocky compact torso, short sturdy legs and chunky limbs. Use the second reference image (portrait) for the face and identity: a gaunt middle-aged male human fighter with pale weathered skin, deep-set dark eyes under heavy dark eyebrows, strong nose, dark brown receding wavy hair, full dark brown beard and moustache. Full-body dark fantasy RPG character painting in the style of a classic Black Isle / Icewind Dale II character sprite, entire warrior visible from head to toe, dark iron plate armour with silver pauldrons, dark tattered tunic, brown leather trousers and boots, holding a large battle axe with a broad crescent blade. Painterly oil brushwork, muted desaturated cold palette, crisp dark outline around the figure, flat solid pure magenta background (#FF00FF), no ground shadow, no text, full figure centred, feet visible. Pose: full back view seen from directly behind during an attack swing, body twisted mid-swing with the battle axe extended out to the side, back of the head with dark wavy hair, back of the steel plate armour.",
+    "input_references": [
+     "refs/src_runtime_attack_dir8_k0.png",
+     "refs/HMF_L_420x660.png"
+    ],
+    "resolution": "768",
+    "aspect_ratio": "3:4",
+    "response_format": "b64_json",
+    "elapsed_s": 23.79,
+    "cost_usd": 0.041,
+    "bytes": 682014
+   }
+  }
+ },
+ "runtime_palette": {
+  "values": [
+   30,
+   27,
+   66,
+   84,
+   23,
+   30,
+   0
+  ],
+  "portcolr_hmf_l": {
+   "SKIN": 84,
+   "HAIR": 0,
+   "MAJOR": 66,
+   "MINOR": 27
+  },
+  "master_resource_sha256": "9e65c15e6504ddc44fd0b40a2e426c40600efdb24b767862371a9464936e1f3c"
+ },
+ "whole_figure": {
+  "assets": {
+   "human_fighter_axe/walk/dir0": {
+    "canonical_frame": 7,
+    "generated_file": "walk_dir0.png",
+    "scale_hi_to_x4": 0.195122,
+    "hi_figure_bbox": [
+     58,
+     27,
+     575,
+     847
+    ],
+    "source_body_bbox_x4_canonical": [
+     8,
+     12,
+     120,
+     172
+    ],
+    "x4_canvas": [
+     132,
+     180
+    ],
+    "placement_canonical": {
+     "offset": [
+      2,
+      12
+     ],
+     "size": [
+      101,
+      160
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      8,
+      12,
+      120,
+      172
+     ]
+    },
+    "block_px": {
+     "metal": 2649,
+     "main_cloth": 2047,
+     "skin": 120,
+     "leather": 2456,
+     "hair": 587
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 7859,
+     "mae_pct": 2.474,
+     "de00_mean": 5.725,
+     "de00_p95": 12.381,
+     "unique_colours_rgb": 5733,
+     "unique_colours_indexed": 42,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0037
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      33,
+      0,
+      86,
+      29
+     ],
+     "local_head_px": 789,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   },
+   "human_fighter_axe/walk/dir2": {
+    "canonical_frame": 6,
+    "generated_file": "walk_dir2.png",
+    "scale_hi_to_x4": 0.20698,
+    "hi_figure_bbox": [
+     47,
+     30,
+     579,
+     861
+    ],
+    "source_body_bbox_x4_canonical": [
+     44,
+     4,
+     180,
+     176
+    ],
+    "x4_canvas": [
+     180,
+     184
+    ],
+    "placement_canonical": {
+     "offset": [
+      56,
+      4
+     ],
+     "size": [
+      110,
+      172
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      44,
+      4,
+      180,
+      176
+     ]
+    },
+    "block_px": {
+     "metal": 2848,
+     "main_cloth": 2847,
+     "skin": 103,
+     "leather": 2204,
+     "hair": 665
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 8667,
+     "mae_pct": 2.506,
+     "de00_mean": 5.598,
+     "de00_p95": 12.014,
+     "unique_colours_rgb": 6058,
+     "unique_colours_indexed": 43,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0025
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      44,
+      0,
+      88,
+      30
+     ],
+     "local_head_px": 771,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   },
+   "human_fighter_axe/walk/dir4": {
+    "canonical_frame": 3,
+    "generated_file": "walk_dir4.png",
+    "scale_hi_to_x4": 0.242105,
+    "hi_figure_bbox": [
+     55,
+     59,
+     590,
+     819
+    ],
+    "source_body_bbox_x4_canonical": [
+     64,
+     4,
+     152,
+     188
+    ],
+    "x4_canvas": [
+     192,
+     188
+    ],
+    "placement_canonical": {
+     "offset": [
+      39,
+      4
+     ],
+     "size": [
+      130,
+      184
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      64,
+      4,
+      152,
+      188
+     ]
+    },
+    "block_px": {
+     "metal": 3012,
+     "main_cloth": 3417,
+     "skin": 177,
+     "leather": 2707,
+     "hair": 822
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 10135,
+     "mae_pct": 2.594,
+     "de00_mean": 6.133,
+     "de00_p95": 12.85,
+     "unique_colours_rgb": 7021,
+     "unique_colours_indexed": 45,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0047
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      49,
+      0,
+      95,
+      46
+     ],
+     "local_head_px": 1461,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   },
+   "human_fighter_axe/walk/dir8": {
+    "canonical_frame": 3,
+    "generated_file": "walk_dir8.png",
+    "scale_hi_to_x4": 0.21978,
+    "hi_figure_bbox": [
+     120,
+     34,
+     614,
+     853
+    ],
+    "source_body_bbox_x4_canonical": [
+     4,
+     16,
+     132,
+     196
+    ],
+    "x4_canvas": [
+     132,
+     228
+    ],
+    "placement_canonical": {
+     "offset": [
+      23,
+      16
+     ],
+     "size": [
+      109,
+      180
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      4,
+      16,
+      132,
+      196
+     ]
+    },
+    "block_px": {
+     "metal": 3587,
+     "main_cloth": 2443,
+     "skin": 37,
+     "leather": 3290,
+     "hair": 557
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 9914,
+     "mae_pct": 2.45,
+     "de00_mean": 5.922,
+     "de00_p95": 12.126,
+     "unique_colours_rgb": 6115,
+     "unique_colours_indexed": 42,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0001
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      30,
+      0,
+      66,
+      29
+     ],
+     "local_head_px": 680,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   },
+   "human_fighter_axe/attack/dir0": {
+    "canonical_frame": 10,
+    "generated_file": "attack_dir0.png",
+    "scale_hi_to_x4": 0.227129,
+    "hi_figure_bbox": [
+     11,
+     148,
+     598,
+     782
+    ],
+    "source_body_bbox_x4_canonical": [
+     68,
+     200,
+     192,
+     344
+    ],
+    "x4_canvas": [
+     208,
+     384
+    ],
+    "placement_canonical": {
+     "offset": [
+      31,
+      200
+     ],
+     "size": [
+      133,
+      144
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      68,
+      200,
+      192,
+      344
+     ]
+    },
+    "block_px": {
+     "metal": 2048,
+     "main_cloth": 1952,
+     "skin": 170,
+     "leather": 2970,
+     "hair": 585
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 7725,
+     "mae_pct": 2.633,
+     "de00_mean": 5.932,
+     "de00_p95": 12.46,
+     "unique_colours_rgb": 5468,
+     "unique_colours_indexed": 45,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.004
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      47,
+      0,
+      119,
+      36
+     ],
+     "local_head_px": 1363,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   },
+   "human_fighter_axe/attack/dir2": {
+    "canonical_frame": 1,
+    "generated_file": "attack_dir2.png",
+    "scale_hi_to_x4": 0.238342,
+    "hi_figure_bbox": [
+     74,
+     62,
+     582,
+     834
+    ],
+    "source_body_bbox_x4_canonical": [
+     92,
+     156,
+     184,
+     340
+    ],
+    "x4_canvas": [
+     240,
+     380
+    ],
+    "placement_canonical": {
+     "offset": [
+      74,
+      156
+     ],
+     "size": [
+      121,
+      184
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      92,
+      156,
+      184,
+      340
+     ]
+    },
+    "block_px": {
+     "metal": 2789,
+     "main_cloth": 1795,
+     "skin": 189,
+     "leather": 2920,
+     "hair": 250
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 7943,
+     "mae_pct": 2.548,
+     "de00_mean": 6.155,
+     "de00_p95": 13.474,
+     "unique_colours_rgb": 6055,
+     "unique_colours_indexed": 44,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0072
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      52,
+      24,
+      108,
+      61
+     ],
+     "local_head_px": 1021,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   },
+   "human_fighter_axe/attack/dir4": {
+    "canonical_frame": 11,
+    "generated_file": "attack_dir4.png",
+    "scale_hi_to_x4": 0.326214,
+    "hi_figure_bbox": [
+     25,
+     234,
+     628,
+     749
+    ],
+    "source_body_bbox_x4_canonical": [
+     116,
+     180,
+     220,
+     348
+    ],
+    "x4_canvas": [
+     356,
+     360
+    ],
+    "placement_canonical": {
+     "offset": [
+      49,
+      180
+     ],
+     "size": [
+      197,
+      168
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      116,
+      180,
+      220,
+      348
+     ]
+    },
+    "block_px": {
+     "metal": 3492,
+     "main_cloth": 2502,
+     "skin": 158,
+     "leather": 4676,
+     "hair": 723
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 11551,
+     "mae_pct": 2.63,
+     "de00_mean": 6.107,
+     "de00_p95": 13.045,
+     "unique_colours_rgb": 7868,
+     "unique_colours_indexed": 45,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0046
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      77,
+      0,
+      123,
+      44
+     ],
+     "local_head_px": 1475,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   },
+   "human_fighter_axe/attack/dir8": {
+    "canonical_frame": 0,
+    "generated_file": "attack_dir8.png",
+    "scale_hi_to_x4": 0.278146,
+    "hi_figure_bbox": [
+     110,
+     197,
+     633,
+     801
+    ],
+    "source_body_bbox_x4_canonical": [
+     20,
+     112,
+     132,
+     280
+    ],
+    "x4_canvas": [
+     204,
+     300
+    ],
+    "placement_canonical": {
+     "offset": [
+      14,
+      112
+     ],
+     "size": [
+      145,
+      168
+     ],
+     "clipped_px": 0,
+     "source_body_bbox_x4": [
+      20,
+      112,
+      132,
+      280
+     ]
+    },
+    "block_px": {
+     "metal": 3688,
+     "main_cloth": 2847,
+     "skin": 78,
+     "leather": 3137,
+     "hair": 721
+    },
+    "fixed_px": 0,
+    "index_quality_asset": {
+     "px_x4": 10471,
+     "mae_pct": 2.489,
+     "de00_mean": 5.599,
+     "de00_p95": 13.235,
+     "unique_colours_rgb": 7294,
+     "unique_colours_indexed": 44,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0024
+    },
+    "generated_head_self_consistency_local": {
+     "local_head_rect_x4": [
+      40,
+      0,
+      79,
+      39
+     ],
+     "local_head_px": 1000,
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0,
+     "local_index_max_diff_across_frames": 0,
+     "note": "same canonical generated figure placed rigidly on every frame (local pixel crop identical by construction; face region fixed)"
+    }
+   }
+  },
+  "palette_validation": {
+   "frames": 96,
+   "px_x4": 892990,
+   "membership_violations": 0,
+   "transparent_violations": 0,
+   "shadow_violations": 0,
+   "setrange_changed_outside": 0,
+   "setrange_missed": 0,
+   "setrange_by_range": {
+    "metal": {
+     "expected_px": 289144,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "minor_cloth": {
+     "expected_px": 0,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "main_cloth": {
+     "expected_px": 234606,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "skin": {
+     "expected_px": 12681,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "leather": {
+     "expected_px": 298320,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "armor": {
+     "expected_px": 0,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "hair": {
+     "expected_px": 58239,
+     "changed_outside": 0,
+     "missed": 0
+    }
+   }
+  },
+  "evaluation": {
+   "note": "FLUX.3 whole-figure generation per facing x pose, downscaled to the x4 sprite cell, semantic runtime hmf_l block map + nearest-within-block runtime quantisation; placed bottom-centre on each frame source body bbox (canonical rigid figure following source root motion; walk/attack pose frozen)",
+   "by_sequence": {
+    "human_fighter_axe/walk/dir0": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 156.8,
+     "face_mad_consec_pct": 12.2956,
+     "face_corr_consec": 0.2829,
+     "face_bigdiff32_consec_pct": 44.957,
+     "face_mad_allpairs_pct": 12.7666,
+     "face_corr_allpairs": 0.2437,
+     "face_corr_allpairs_min": -0.2117,
+     "face_bigdiff32_allpairs_pct": 46.678,
+     "face_pairs_corr_lt_0_3_pct": 53.33,
+     "face_ssim_allpairs": 0.3584,
+     "face_ref_corr": 0.5391,
+     "face_ref_mad_pct": 8.1543,
+     "face_detail_temporal_std_pct": 6.044,
+     "face_luma_temporal_std_pct": 11.276,
+     "face_canon_corr": 0.2419,
+     "face_canon_corr_min": -0.1248,
+     "face_src_canon_corr": 0.7957,
+     "face_canon_delta_mad_ratio": 1.439,
+     "face_canon_delta_corr": 0.007,
+     "face_src_corr": 0.1496,
+     "face_src_mad_pct": 34.4594,
+     "face_src_bigdiff32_pct": 96.907,
+     "face_detail_std_ratio_vs_source": 1.073,
+     "body_mad_consec_pct": 5.3078,
+     "body_corr_consec": 0.652
+    },
+    "human_fighter_axe/walk/dir2": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 170.9,
+     "face_mad_consec_pct": 4.9548,
+     "face_corr_consec": 0.5841,
+     "face_bigdiff32_consec_pct": 20.055,
+     "face_mad_allpairs_pct": 5.3278,
+     "face_corr_allpairs": 0.5399,
+     "face_corr_allpairs_min": 0.3682,
+     "face_bigdiff32_allpairs_pct": 21.944,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5802,
+     "face_ref_corr": 0.7617,
+     "face_ref_mad_pct": 3.3816,
+     "face_detail_temporal_std_pct": 2.846,
+     "face_luma_temporal_std_pct": 4.591,
+     "face_canon_corr": 0.509,
+     "face_canon_corr_min": 0.3682,
+     "face_src_canon_corr": 0.6739,
+     "face_canon_delta_mad_ratio": 0.455,
+     "face_canon_delta_corr": 0.0124,
+     "face_src_corr": -0.1369,
+     "face_src_mad_pct": 39.4712,
+     "face_src_bigdiff32_pct": 99.322,
+     "face_detail_std_ratio_vs_source": 0.473,
+     "body_mad_consec_pct": 6.3626,
+     "body_corr_consec": 0.5685
+    },
+    "human_fighter_axe/walk/dir4": {
+     "n_frames": 10,
+     "canon_frame": 6,
+     "head_area_1x_mean": 137.7,
+     "face_mad_consec_pct": 4.6626,
+     "face_corr_consec": 0.5518,
+     "face_bigdiff32_consec_pct": 18.012,
+     "face_mad_allpairs_pct": 4.9629,
+     "face_corr_allpairs": 0.5105,
+     "face_corr_allpairs_min": 0.1082,
+     "face_bigdiff32_allpairs_pct": 18.881,
+     "face_pairs_corr_lt_0_3_pct": 20.0,
+     "face_ssim_allpairs": 0.6989,
+     "face_ref_corr": 0.7174,
+     "face_ref_mad_pct": 3.1314,
+     "face_detail_temporal_std_pct": 2.606,
+     "face_luma_temporal_std_pct": 4.677,
+     "face_canon_corr": 0.5796,
+     "face_canon_corr_min": 0.3571,
+     "face_src_canon_corr": 0.3824,
+     "face_canon_delta_mad_ratio": 0.29,
+     "face_canon_delta_corr": -0.0221,
+     "face_src_corr": -0.0095,
+     "face_src_mad_pct": 43.6228,
+     "face_src_bigdiff32_pct": 99.643,
+     "face_detail_std_ratio_vs_source": 0.346,
+     "body_mad_consec_pct": 7.962,
+     "body_corr_consec": 0.4195
+    },
+    "human_fighter_axe/walk/dir8": {
+     "n_frames": 10,
+     "canon_frame": 7,
+     "head_area_1x_mean": 68.5,
+     "face_mad_consec_pct": 10.2252,
+     "face_corr_consec": 0.3146,
+     "face_bigdiff32_consec_pct": 43.721,
+     "face_mad_allpairs_pct": 10.9905,
+     "face_corr_allpairs": 0.3582,
+     "face_corr_allpairs_min": 0.1533,
+     "face_bigdiff32_allpairs_pct": 46.743,
+     "face_pairs_corr_lt_0_3_pct": 40.0,
+     "face_ssim_allpairs": 0.5878,
+     "face_ref_corr": 0.6083,
+     "face_ref_mad_pct": 6.9622,
+     "face_detail_temporal_std_pct": 4.98,
+     "face_luma_temporal_std_pct": 10.099,
+     "face_canon_corr": 0.2655,
+     "face_canon_corr_min": 0.1936,
+     "face_src_canon_corr": 0.806,
+     "face_canon_delta_mad_ratio": 2.075,
+     "face_canon_delta_corr": -0.037,
+     "face_src_corr": -0.2098,
+     "face_src_mad_pct": 37.2795,
+     "face_src_bigdiff32_pct": 99.937,
+     "face_detail_std_ratio_vs_source": 0.817,
+     "body_mad_consec_pct": 9.0478,
+     "body_corr_consec": 0.3455
+    },
+    "human_fighter_axe/attack/dir0": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 150.8,
+     "face_mad_consec_pct": 6.3635,
+     "face_corr_consec": 0.3421,
+     "face_bigdiff32_consec_pct": 22.664,
+     "face_mad_allpairs_pct": 8.5796,
+     "face_corr_allpairs": 0.1847,
+     "face_corr_allpairs_min": -0.0873,
+     "face_bigdiff32_allpairs_pct": 30.506,
+     "face_pairs_corr_lt_0_3_pct": 74.73,
+     "face_ssim_allpairs": 0.6083,
+     "face_ref_corr": 0.43,
+     "face_ref_mad_pct": 5.0965,
+     "face_detail_temporal_std_pct": 3.539,
+     "face_luma_temporal_std_pct": 9.078,
+     "face_canon_corr": 0.0,
+     "face_canon_corr_min": 0.0,
+     "face_src_canon_corr": 0.3533,
+     "face_canon_delta_mad_ratio": 0.311,
+     "face_canon_delta_corr": -0.0491,
+     "face_src_corr": -0.1564,
+     "face_src_mad_pct": 39.6198,
+     "face_src_bigdiff32_pct": 98.752,
+     "face_detail_std_ratio_vs_source": 0.446,
+     "body_mad_consec_pct": 7.1596,
+     "body_corr_consec": 0.4306
+    },
+    "human_fighter_axe/attack/dir2": {
+     "n_frames": 14,
+     "canon_frame": 8,
+     "head_area_1x_mean": 188.9,
+     "face_mad_consec_pct": 8.7036,
+     "face_corr_consec": 0.2554,
+     "face_bigdiff32_consec_pct": 35.655,
+     "face_mad_allpairs_pct": 10.8415,
+     "face_corr_allpairs": 0.1289,
+     "face_corr_allpairs_min": -0.1992,
+     "face_bigdiff32_allpairs_pct": 44.359,
+     "face_pairs_corr_lt_0_3_pct": 86.81,
+     "face_ssim_allpairs": 0.3406,
+     "face_ref_corr": 0.413,
+     "face_ref_mad_pct": 7.0343,
+     "face_detail_temporal_std_pct": 4.388,
+     "face_luma_temporal_std_pct": 10.707,
+     "face_canon_corr": 0.0634,
+     "face_canon_corr_min": -0.1855,
+     "face_src_canon_corr": 0.3794,
+     "face_canon_delta_mad_ratio": 0.733,
+     "face_canon_delta_corr": 0.0531,
+     "face_src_corr": -0.028,
+     "face_src_mad_pct": 40.1835,
+     "face_src_bigdiff32_pct": 98.881,
+     "face_detail_std_ratio_vs_source": 0.605,
+     "body_mad_consec_pct": 7.3441,
+     "body_corr_consec": 0.4928
+    },
+    "human_fighter_axe/attack/dir4": {
+     "n_frames": 14,
+     "canon_frame": 9,
+     "head_area_1x_mean": 140.7,
+     "face_mad_consec_pct": 11.7643,
+     "face_corr_consec": 0.2367,
+     "face_bigdiff32_consec_pct": 42.489,
+     "face_mad_allpairs_pct": 16.2827,
+     "face_corr_allpairs": 0.0648,
+     "face_corr_allpairs_min": -0.2427,
+     "face_bigdiff32_allpairs_pct": 59.283,
+     "face_pairs_corr_lt_0_3_pct": 84.62,
+     "face_ssim_allpairs": 0.2819,
+     "face_ref_corr": 0.3143,
+     "face_ref_mad_pct": 10.6744,
+     "face_detail_temporal_std_pct": 5.955,
+     "face_luma_temporal_std_pct": 14.353,
+     "face_canon_corr": -0.0034,
+     "face_canon_corr_min": -0.2235,
+     "face_src_canon_corr": 0.168,
+     "face_canon_delta_mad_ratio": 0.851,
+     "face_canon_delta_corr": -0.0057,
+     "face_src_corr": -0.0522,
+     "face_src_mad_pct": 39.5687,
+     "face_src_bigdiff32_pct": 99.337,
+     "face_detail_std_ratio_vs_source": 0.9,
+     "body_mad_consec_pct": 7.8133,
+     "body_corr_consec": 0.4328
+    },
+    "human_fighter_axe/attack/dir8": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 75.9,
+     "face_mad_consec_pct": 12.3142,
+     "face_corr_consec": 0.3451,
+     "face_bigdiff32_consec_pct": 44.628,
+     "face_mad_allpairs_pct": 16.2545,
+     "face_corr_allpairs": 0.1355,
+     "face_corr_allpairs_min": -0.2898,
+     "face_bigdiff32_allpairs_pct": 59.194,
+     "face_pairs_corr_lt_0_3_pct": 75.82,
+     "face_ssim_allpairs": 0.3824,
+     "face_ref_corr": 0.4276,
+     "face_ref_mad_pct": 10.3092,
+     "face_detail_temporal_std_pct": 7.412,
+     "face_luma_temporal_std_pct": 14.793,
+     "face_canon_corr": 0.1665,
+     "face_canon_corr_min": -0.1091,
+     "face_src_canon_corr": 0.3781,
+     "face_canon_delta_mad_ratio": 0.906,
+     "face_canon_delta_corr": 0.1365,
+     "face_src_corr": -0.0981,
+     "face_src_mad_pct": 37.655,
+     "face_src_bigdiff32_pct": 98.746,
+     "face_detail_std_ratio_vs_source": 1.142,
+     "body_mad_consec_pct": 8.6437,
+     "body_corr_consec": 0.3475
+    }
+   },
+   "by_action": {
+    "walk": {
+     "head_area_1x_mean": 133.475,
+     "face_mad_consec_pct": 8.0345,
+     "face_corr_consec": 0.4334,
+     "face_bigdiff32_consec_pct": 31.6863,
+     "face_mad_allpairs_pct": 8.512,
+     "face_corr_allpairs": 0.4131,
+     "face_corr_allpairs_min": 0.1045,
+     "face_bigdiff32_allpairs_pct": 33.5615,
+     "face_pairs_corr_lt_0_3_pct": 28.3325,
+     "face_ssim_allpairs": 0.5563,
+     "face_ref_corr": 0.6566,
+     "face_ref_mad_pct": 5.4074,
+     "face_detail_temporal_std_pct": 4.119,
+     "face_luma_temporal_std_pct": 7.6608,
+     "face_canon_corr": 0.399,
+     "face_canon_corr_min": 0.1985,
+     "face_src_canon_corr": 0.6645,
+     "face_canon_delta_mad_ratio": 1.0648,
+     "face_canon_delta_corr": -0.0099,
+     "face_src_corr": -0.0516,
+     "face_src_mad_pct": 38.7082,
+     "face_src_bigdiff32_pct": 98.9522,
+     "face_detail_std_ratio_vs_source": 0.6772,
+     "body_mad_consec_pct": 7.17,
+     "body_corr_consec": 0.4964
+    },
+    "attack": {
+     "head_area_1x_mean": 139.075,
+     "face_mad_consec_pct": 9.7864,
+     "face_corr_consec": 0.2948,
+     "face_bigdiff32_consec_pct": 36.359,
+     "face_mad_allpairs_pct": 12.9896,
+     "face_corr_allpairs": 0.1285,
+     "face_corr_allpairs_min": -0.2047,
+     "face_bigdiff32_allpairs_pct": 48.3355,
+     "face_pairs_corr_lt_0_3_pct": 80.495,
+     "face_ssim_allpairs": 0.4033,
+     "face_ref_corr": 0.3962,
+     "face_ref_mad_pct": 8.2786,
+     "face_detail_temporal_std_pct": 5.3235,
+     "face_luma_temporal_std_pct": 12.2327,
+     "face_canon_corr": 0.0566,
+     "face_canon_corr_min": -0.1295,
+     "face_src_canon_corr": 0.3197,
+     "face_canon_delta_mad_ratio": 0.7003,
+     "face_canon_delta_corr": 0.0337,
+     "face_src_corr": -0.0837,
+     "face_src_mad_pct": 39.2568,
+     "face_src_bigdiff32_pct": 98.929,
+     "face_detail_std_ratio_vs_source": 0.7732,
+     "body_mad_consec_pct": 7.7402,
+     "body_corr_consec": 0.4259
+    },
+    "all": {
+     "head_area_1x_mean": 136.275,
+     "face_mad_consec_pct": 8.9105,
+     "face_corr_consec": 0.3641,
+     "face_bigdiff32_consec_pct": 34.0226,
+     "face_mad_allpairs_pct": 10.7508,
+     "face_corr_allpairs": 0.2708,
+     "face_corr_allpairs_min": -0.0501,
+     "face_bigdiff32_allpairs_pct": 40.9485,
+     "face_pairs_corr_lt_0_3_pct": 54.4138,
+     "face_ssim_allpairs": 0.4798,
+     "face_ref_corr": 0.5264,
+     "face_ref_mad_pct": 6.843,
+     "face_detail_temporal_std_pct": 4.7212,
+     "face_luma_temporal_std_pct": 9.9467,
+     "face_canon_corr": 0.2278,
+     "face_canon_corr_min": 0.0345,
+     "face_src_canon_corr": 0.4921,
+     "face_canon_delta_mad_ratio": 0.8825,
+     "face_canon_delta_corr": 0.0119,
+     "face_src_corr": -0.0677,
+     "face_src_mad_pct": 38.9825,
+     "face_src_bigdiff32_pct": 98.9406,
+     "face_detail_std_ratio_vs_source": 0.7252,
+     "body_mad_consec_pct": 7.4551,
+     "body_corr_consec": 0.4611
+    }
+   }
+  },
+  "generated_head_self_consistency": {
+   "note": "same canonical generated figure placed rigidly on every frame; local index crop identical across all frames (local_index_max_diff_across_frames=0 for every pose), so the generated head/face region is pixel-identical by construction (corr 1.000 / MAD 0.000 %). The evaluation above uses the PR #16 source-head-region metric (source head centroid alignment + source head mask), which penalises the generated head being smaller and moving with the body rather than with the source head centroid.",
+   "by_action": {
+    "walk": {
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0
+    },
+    "attack": {
+     "face_corr_allpairs": 1.0,
+     "face_mad_allpairs_pct": 0.0
+    }
+   }
+  }
+ },
+ "head_postprocess": {
+  "assets": {
+   "human_fighter_axe/walk/dir0": {
+    "canonical_frame": 7,
+    "hi_head_box": [
+     228,
+     5,
+     498,
+     178
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 274,
+     "skin": 377,
+     "hair": 1093
+    },
+    "outline_ring_px": 274,
+    "stray_core_px_dropped": 0,
+    "prepost_unique_indexed": 16,
+    "postpost_unique_indexed": 10,
+    "index_quality_core": {
+     "px_x4": 1744,
+     "mae_pct": 7.704,
+     "de00_mean": 9.9,
+     "de00_p95": 14.838,
+     "unique_colours_rgb": 1398,
+     "unique_colours_indexed": 10,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0516
+    }
+   },
+   "human_fighter_axe/walk/dir2": {
+    "canonical_frame": 6,
+    "hi_head_box": [
+     259,
+     13,
+     472,
+     173
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 246,
+     "skin": 282,
+     "hair": 1152
+    },
+    "outline_ring_px": 246,
+    "stray_core_px_dropped": 80,
+    "prepost_unique_indexed": 16,
+    "postpost_unique_indexed": 10,
+    "index_quality_core": {
+     "px_x4": 1680,
+     "mae_pct": 7.276,
+     "de00_mean": 10.271,
+     "de00_p95": 14.386,
+     "unique_colours_rgb": 1205,
+     "unique_colours_indexed": 10,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0375
+    }
+   },
+   "human_fighter_axe/walk/dir4": {
+    "canonical_frame": 3,
+    "hi_head_box": [
+     256,
+     42,
+     449,
+     247
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 196,
+     "skin": 138,
+     "hair": 1121,
+     "fixed": 1
+    },
+    "outline_ring_px": 196,
+    "stray_core_px_dropped": 80,
+    "prepost_unique_indexed": 19,
+    "postpost_unique_indexed": 12,
+    "index_quality_core": {
+     "px_x4": 1456,
+     "mae_pct": 6.761,
+     "de00_mean": 10.518,
+     "de00_p95": 14.531,
+     "unique_colours_rgb": 986,
+     "unique_colours_indexed": 12,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0261
+    }
+   },
+   "human_fighter_axe/walk/dir8": {
+    "canonical_frame": 3,
+    "hi_head_box": [
+     258,
+     22,
+     420,
+     165
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 133,
+     "skin": 18,
+     "hair": 776,
+     "fixed": 1
+    },
+    "outline_ring_px": 133,
+    "stray_core_px_dropped": 0,
+    "prepost_unique_indexed": 13,
+    "postpost_unique_indexed": 9,
+    "index_quality_core": {
+     "px_x4": 928,
+     "mae_pct": 6.214,
+     "de00_mean": 9.488,
+     "de00_p95": 13.98,
+     "unique_colours_rgb": 750,
+     "unique_colours_indexed": 9,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0043
+    }
+   },
+   "human_fighter_axe/attack/dir0": {
+    "canonical_frame": 10,
+    "hi_head_box": [
+     220,
+     122,
+     537,
+     308
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 269,
+     "skin": 358,
+     "hair": 1085
+    },
+    "outline_ring_px": 269,
+    "stray_core_px_dropped": 0,
+    "prepost_unique_indexed": 17,
+    "postpost_unique_indexed": 10,
+    "index_quality_core": {
+     "px_x4": 1712,
+     "mae_pct": 7.312,
+     "de00_mean": 9.328,
+     "de00_p95": 13.704,
+     "unique_colours_rgb": 1332,
+     "unique_colours_indexed": 10,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0415
+    }
+   },
+   "human_fighter_axe/attack/dir2": {
+    "canonical_frame": 1,
+    "hi_head_box": [
+     292,
+     161,
+     528,
+     317
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 233,
+     "skin": 281,
+     "hair": 1102
+    },
+    "outline_ring_px": 233,
+    "stray_core_px_dropped": 128,
+    "prepost_unique_indexed": 17,
+    "postpost_unique_indexed": 10,
+    "index_quality_core": {
+     "px_x4": 1616,
+     "mae_pct": 7.024,
+     "de00_mean": 9.842,
+     "de00_p95": 14.229,
+     "unique_colours_rgb": 1219,
+     "unique_colours_indexed": 10,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.0464
+    }
+   },
+   "human_fighter_axe/attack/dir4": {
+    "canonical_frame": 11,
+    "hi_head_box": [
+     260,
+     222,
+     402,
+     370
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 231,
+     "skin": 138,
+     "hair": 1229,
+     "fixed": 2
+    },
+    "outline_ring_px": 231,
+    "stray_core_px_dropped": 0,
+    "prepost_unique_indexed": 17,
+    "postpost_unique_indexed": 12,
+    "index_quality_core": {
+     "px_x4": 1600,
+     "mae_pct": 6.816,
+     "de00_mean": 9.982,
+     "de00_p95": 14.738,
+     "unique_colours_rgb": 1155,
+     "unique_colours_indexed": 12,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.03
+    }
+   },
+   "human_fighter_axe/attack/dir8": {
+    "canonical_frame": 0,
+    "hi_head_box": [
+     253,
+     185,
+     395,
+     336
+    ],
+    "block_px_core_x4": {
+     "main_cloth": 119,
+     "skin": 50,
+     "hair": 704,
+     "fixed": 7
+    },
+    "outline_ring_px": 119,
+    "stray_core_px_dropped": 0,
+    "prepost_unique_indexed": 25,
+    "postpost_unique_indexed": 18,
+    "index_quality_core": {
+     "px_x4": 880,
+     "mae_pct": 7.111,
+     "de00_mean": 10.105,
+     "de00_p95": 14.527,
+     "unique_colours_rgb": 604,
+     "unique_colours_indexed": 18,
+     "neon_frac_sat_ge_0_6_val_ge_0_5": 0.017
+    }
+   }
+  },
+  "palette_validation": {
+   "frames": 96,
+   "px_x4": 920192,
+   "membership_violations": 0,
+   "transparent_violations": 0,
+   "shadow_violations": 0,
+   "setrange_changed_outside": 0,
+   "setrange_missed": 0,
+   "setrange_by_range": {
+    "metal": {
+     "expected_px": 68586,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "minor_cloth": {
+     "expected_px": 50612,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "main_cloth": {
+     "expected_px": 269409,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "skin": {
+     "expected_px": 82979,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "leather": {
+     "expected_px": 178207,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "armor": {
+     "expected_px": 29376,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "hair": {
+     "expected_px": 100111,
+     "changed_outside": 0,
+     "missed": 0
+    }
+   }
+  },
+  "evaluation": {
+   "note": "FLUX.3 generated head downscaled to x4 head core, runtime hmf_l quantisation, posterised (skin 6 / hair 5 levels) + 1 px dark main_cloth outline, pasted on original sequence-master body (source blocks, rendered in runtime hmf_l), weapon preserved; per action x facing canonical frame",
+   "by_sequence": {
+    "human_fighter_axe/walk/dir0": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 156.8,
+     "face_mad_consec_pct": 3.4134,
+     "face_corr_consec": 0.8564,
+     "face_bigdiff32_consec_pct": 12.083,
+     "face_mad_allpairs_pct": 3.4982,
+     "face_corr_allpairs": 0.8529,
+     "face_corr_allpairs_min": 0.7957,
+     "face_bigdiff32_allpairs_pct": 12.45,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.575,
+     "face_ref_corr": 0.9163,
+     "face_ref_mad_pct": 2.443,
+     "face_detail_temporal_std_pct": 2.282,
+     "face_luma_temporal_std_pct": 2.211,
+     "face_canon_corr": 0.8486,
+     "face_canon_corr_min": 0.7957,
+     "face_src_canon_corr": 0.7957,
+     "face_canon_delta_mad_ratio": 0.418,
+     "face_canon_delta_corr": 0.107,
+     "face_src_corr": 0.3841,
+     "face_src_mad_pct": 32.043,
+     "face_src_bigdiff32_pct": 96.199,
+     "face_detail_std_ratio_vs_source": 0.405,
+     "body_mad_consec_pct": 10.1245,
+     "body_corr_consec": 0.5837
+    },
+    "human_fighter_axe/walk/dir2": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 170.9,
+     "face_mad_consec_pct": 5.7746,
+     "face_corr_consec": 0.7333,
+     "face_bigdiff32_consec_pct": 18.252,
+     "face_mad_allpairs_pct": 5.6607,
+     "face_corr_allpairs": 0.7334,
+     "face_corr_allpairs_min": 0.6113,
+     "face_bigdiff32_allpairs_pct": 17.706,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5695,
+     "face_ref_corr": 0.8471,
+     "face_ref_mad_pct": 3.9371,
+     "face_detail_temporal_std_pct": 3.541,
+     "face_luma_temporal_std_pct": 3.814,
+     "face_canon_corr": 0.7458,
+     "face_canon_corr_min": 0.6758,
+     "face_src_canon_corr": 0.6739,
+     "face_canon_delta_mad_ratio": 0.538,
+     "face_canon_delta_corr": 0.114,
+     "face_src_corr": 0.3062,
+     "face_src_mad_pct": 33.6052,
+     "face_src_bigdiff32_pct": 97.379,
+     "face_detail_std_ratio_vs_source": 0.588,
+     "body_mad_consec_pct": 10.506,
+     "body_corr_consec": 0.4725
+    },
+    "human_fighter_axe/walk/dir4": {
+     "n_frames": 10,
+     "canon_frame": 6,
+     "head_area_1x_mean": 137.7,
+     "face_mad_consec_pct": 8.4132,
+     "face_corr_consec": 0.5819,
+     "face_bigdiff32_consec_pct": 23.299,
+     "face_mad_allpairs_pct": 8.7539,
+     "face_corr_allpairs": 0.569,
+     "face_corr_allpairs_min": 0.4429,
+     "face_bigdiff32_allpairs_pct": 24.45,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5241,
+     "face_ref_corr": 0.7498,
+     "face_ref_mad_pct": 5.4528,
+     "face_detail_temporal_std_pct": 6.542,
+     "face_luma_temporal_std_pct": 8.543,
+     "face_canon_corr": 0.5984,
+     "face_canon_corr_min": 0.5241,
+     "face_src_canon_corr": 0.3824,
+     "face_canon_delta_mad_ratio": 0.571,
+     "face_canon_delta_corr": -0.0626,
+     "face_src_corr": 0.2221,
+     "face_src_mad_pct": 35.2717,
+     "face_src_bigdiff32_pct": 98.417,
+     "face_detail_std_ratio_vs_source": 0.869,
+     "body_mad_consec_pct": 13.2556,
+     "body_corr_consec": 0.3221
+    },
+    "human_fighter_axe/walk/dir8": {
+     "n_frames": 10,
+     "canon_frame": 7,
+     "head_area_1x_mean": 68.5,
+     "face_mad_consec_pct": 1.3155,
+     "face_corr_consec": 0.8953,
+     "face_bigdiff32_consec_pct": 5.446,
+     "face_mad_allpairs_pct": 1.4569,
+     "face_corr_allpairs": 0.879,
+     "face_corr_allpairs_min": 0.7006,
+     "face_bigdiff32_allpairs_pct": 5.908,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.7275,
+     "face_ref_corr": 0.9294,
+     "face_ref_mad_pct": 1.1082,
+     "face_detail_temporal_std_pct": 1.055,
+     "face_luma_temporal_std_pct": 0.801,
+     "face_canon_corr": 0.8961,
+     "face_canon_corr_min": 0.8133,
+     "face_src_canon_corr": 0.806,
+     "face_canon_delta_mad_ratio": 0.195,
+     "face_canon_delta_corr": 0.2106,
+     "face_src_corr": 0.0789,
+     "face_src_mad_pct": 35.376,
+     "face_src_bigdiff32_pct": 99.563,
+     "face_detail_std_ratio_vs_source": 0.173,
+     "body_mad_consec_pct": 10.4388,
+     "body_corr_consec": 0.5547
+    },
+    "human_fighter_axe/attack/dir0": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 150.8,
+     "face_mad_consec_pct": 4.4429,
+     "face_corr_consec": 0.8545,
+     "face_bigdiff32_consec_pct": 15.782,
+     "face_mad_allpairs_pct": 4.4975,
+     "face_corr_allpairs": 0.8425,
+     "face_corr_allpairs_min": 0.7271,
+     "face_bigdiff32_allpairs_pct": 15.531,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.3933,
+     "face_ref_corr": 0.89,
+     "face_ref_mad_pct": 3.773,
+     "face_detail_temporal_std_pct": 1.385,
+     "face_luma_temporal_std_pct": 1.072,
+     "face_canon_corr": 0.8228,
+     "face_canon_corr_min": 0.7665,
+     "face_src_canon_corr": 0.3533,
+     "face_canon_delta_mad_ratio": 0.242,
+     "face_canon_delta_corr": 0.425,
+     "face_src_corr": 0.3463,
+     "face_src_mad_pct": 33.3128,
+     "face_src_bigdiff32_pct": 96.591,
+     "face_detail_std_ratio_vs_source": 0.175,
+     "body_mad_consec_pct": 13.6955,
+     "body_corr_consec": 0.3694
+    },
+    "human_fighter_axe/attack/dir2": {
+     "n_frames": 14,
+     "canon_frame": 8,
+     "head_area_1x_mean": 188.9,
+     "face_mad_consec_pct": 9.1318,
+     "face_corr_consec": 0.647,
+     "face_bigdiff32_consec_pct": 28.688,
+     "face_mad_allpairs_pct": 9.6215,
+     "face_corr_allpairs": 0.6082,
+     "face_corr_allpairs_min": 0.2562,
+     "face_bigdiff32_allpairs_pct": 30.273,
+     "face_pairs_corr_lt_0_3_pct": 1.1,
+     "face_ssim_allpairs": 0.3883,
+     "face_ref_corr": 0.7544,
+     "face_ref_mad_pct": 7.1934,
+     "face_detail_temporal_std_pct": 3.249,
+     "face_luma_temporal_std_pct": 4.485,
+     "face_canon_corr": 0.5766,
+     "face_canon_corr_min": 0.3752,
+     "face_src_canon_corr": 0.3794,
+     "face_canon_delta_mad_ratio": 0.562,
+     "face_canon_delta_corr": 0.5204,
+     "face_src_corr": 0.4256,
+     "face_src_mad_pct": 31.5959,
+     "face_src_bigdiff32_pct": 95.861,
+     "face_detail_std_ratio_vs_source": 0.448,
+     "body_mad_consec_pct": 10.958,
+     "body_corr_consec": 0.4398
+    },
+    "human_fighter_axe/attack/dir4": {
+     "n_frames": 14,
+     "canon_frame": 9,
+     "head_area_1x_mean": 140.7,
+     "face_mad_consec_pct": 4.8511,
+     "face_corr_consec": 0.7235,
+     "face_bigdiff32_consec_pct": 15.374,
+     "face_mad_allpairs_pct": 4.8022,
+     "face_corr_allpairs": 0.7173,
+     "face_corr_allpairs_min": 0.478,
+     "face_bigdiff32_allpairs_pct": 15.401,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4865,
+     "face_ref_corr": 0.8078,
+     "face_ref_mad_pct": 4.424,
+     "face_detail_temporal_std_pct": 1.551,
+     "face_luma_temporal_std_pct": 1.267,
+     "face_canon_corr": 0.5902,
+     "face_canon_corr_min": 0.478,
+     "face_src_canon_corr": 0.168,
+     "face_canon_delta_mad_ratio": 0.36,
+     "face_canon_delta_corr": 0.3957,
+     "face_src_corr": 0.2218,
+     "face_src_mad_pct": 35.4027,
+     "face_src_bigdiff32_pct": 97.906,
+     "face_detail_std_ratio_vs_source": 0.234,
+     "body_mad_consec_pct": 10.1822,
+     "body_corr_consec": 0.4858
+    },
+    "human_fighter_axe/attack/dir8": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 75.9,
+     "face_mad_consec_pct": 5.3753,
+     "face_corr_consec": 0.7238,
+     "face_bigdiff32_consec_pct": 17.066,
+     "face_mad_allpairs_pct": 5.9523,
+     "face_corr_allpairs": 0.6691,
+     "face_corr_allpairs_min": 0.0916,
+     "face_bigdiff32_allpairs_pct": 18.044,
+     "face_pairs_corr_lt_0_3_pct": 12.09,
+     "face_ssim_allpairs": 0.3964,
+     "face_ref_corr": 0.8119,
+     "face_ref_mad_pct": 4.335,
+     "face_detail_temporal_std_pct": 3.392,
+     "face_luma_temporal_std_pct": 4.36,
+     "face_canon_corr": 0.2252,
+     "face_canon_corr_min": 0.0916,
+     "face_src_canon_corr": 0.3781,
+     "face_canon_delta_mad_ratio": 0.885,
+     "face_canon_delta_corr": 0.1209,
+     "face_src_corr": 0.2516,
+     "face_src_mad_pct": 33.5076,
+     "face_src_bigdiff32_pct": 97.611,
+     "face_detail_std_ratio_vs_source": 0.522,
+     "body_mad_consec_pct": 9.5151,
+     "body_corr_consec": 0.5861
+    }
+   },
+   "by_action": {
+    "walk": {
+     "head_area_1x_mean": 133.475,
+     "face_mad_consec_pct": 4.7292,
+     "face_corr_consec": 0.7667,
+     "face_bigdiff32_consec_pct": 14.77,
+     "face_mad_allpairs_pct": 4.8424,
+     "face_corr_allpairs": 0.7586,
+     "face_corr_allpairs_min": 0.6376,
+     "face_bigdiff32_allpairs_pct": 15.1285,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.599,
+     "face_ref_corr": 0.8606,
+     "face_ref_mad_pct": 3.2353,
+     "face_detail_temporal_std_pct": 3.355,
+     "face_luma_temporal_std_pct": 3.8422,
+     "face_canon_corr": 0.7722,
+     "face_canon_corr_min": 0.7022,
+     "face_src_canon_corr": 0.6645,
+     "face_canon_delta_mad_ratio": 0.4305,
+     "face_canon_delta_corr": 0.0922,
+     "face_src_corr": 0.2478,
+     "face_src_mad_pct": 34.074,
+     "face_src_bigdiff32_pct": 97.8895,
+     "face_detail_std_ratio_vs_source": 0.5088,
+     "body_mad_consec_pct": 11.0812,
+     "body_corr_consec": 0.4833
+    },
+    "attack": {
+     "head_area_1x_mean": 139.075,
+     "face_mad_consec_pct": 5.9503,
+     "face_corr_consec": 0.7372,
+     "face_bigdiff32_consec_pct": 19.2275,
+     "face_mad_allpairs_pct": 6.2184,
+     "face_corr_allpairs": 0.7093,
+     "face_corr_allpairs_min": 0.3882,
+     "face_bigdiff32_allpairs_pct": 19.8122,
+     "face_pairs_corr_lt_0_3_pct": 3.2975,
+     "face_ssim_allpairs": 0.4161,
+     "face_ref_corr": 0.816,
+     "face_ref_mad_pct": 4.9314,
+     "face_detail_temporal_std_pct": 2.3942,
+     "face_luma_temporal_std_pct": 2.796,
+     "face_canon_corr": 0.5537,
+     "face_canon_corr_min": 0.4278,
+     "face_src_canon_corr": 0.3197,
+     "face_canon_delta_mad_ratio": 0.5123,
+     "face_canon_delta_corr": 0.3655,
+     "face_src_corr": 0.3113,
+     "face_src_mad_pct": 33.4548,
+     "face_src_bigdiff32_pct": 96.9922,
+     "face_detail_std_ratio_vs_source": 0.3448,
+     "body_mad_consec_pct": 11.0877,
+     "body_corr_consec": 0.4703
+    },
+    "all": {
+     "head_area_1x_mean": 136.275,
+     "face_mad_consec_pct": 5.3397,
+     "face_corr_consec": 0.752,
+     "face_bigdiff32_consec_pct": 16.9988,
+     "face_mad_allpairs_pct": 5.5304,
+     "face_corr_allpairs": 0.7339,
+     "face_corr_allpairs_min": 0.5129,
+     "face_bigdiff32_allpairs_pct": 17.4704,
+     "face_pairs_corr_lt_0_3_pct": 1.6487,
+     "face_ssim_allpairs": 0.5076,
+     "face_ref_corr": 0.8383,
+     "face_ref_mad_pct": 4.0833,
+     "face_detail_temporal_std_pct": 2.8746,
+     "face_luma_temporal_std_pct": 3.3191,
+     "face_canon_corr": 0.663,
+     "face_canon_corr_min": 0.565,
+     "face_src_canon_corr": 0.4921,
+     "face_canon_delta_mad_ratio": 0.4714,
+     "face_canon_delta_corr": 0.2289,
+     "face_src_corr": 0.2796,
+     "face_src_mad_pct": 33.7644,
+     "face_src_bigdiff32_pct": 97.4409,
+     "face_detail_std_ratio_vs_source": 0.4268,
+     "body_mad_consec_pct": 11.0845,
+     "body_corr_consec": 0.4768
+    }
+   }
+  }
+ },
+ "pr16_head_only_reference": {
+  "built": "PR #16 FLUX.1-schnell hi-res heads + canonical-head paste rebuilt on the same dirs, rendered in runtime hmf_l",
+  "palette_validation": {
+   "frames": 96,
+   "px_x4": 920208,
+   "membership_violations": 0,
+   "transparent_violations": 0,
+   "shadow_violations": 0,
+   "setrange_changed_outside": 0,
+   "setrange_missed": 0,
+   "setrange_by_range": {
+    "metal": {
+     "expected_px": 68470,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "minor_cloth": {
+     "expected_px": 49690,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "main_cloth": {
+     "expected_px": 251340,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "skin": {
+     "expected_px": 91063,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "leather": {
+     "expected_px": 178142,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "armor": {
+     "expected_px": 29376,
+     "changed_outside": 0,
+     "missed": 0
+    },
+    "hair": {
+     "expected_px": 111388,
+     "changed_outside": 0,
+     "missed": 0
+    }
+   }
+  },
+  "evaluation": {
+   "note": "PR #16 head-only reference rebuilt on the same dirs and rendered in runtime hmf_l (FLUX.1-schnell hi-res head, canonical-head paste, original body quantised in source blocks)",
+   "by_sequence": {
+    "human_fighter_axe/walk/dir0": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 156.8,
+     "face_mad_consec_pct": 3.4134,
+     "face_corr_consec": 0.9269,
+     "face_bigdiff32_consec_pct": 12.083,
+     "face_mad_allpairs_pct": 3.4982,
+     "face_corr_allpairs": 0.9254,
+     "face_corr_allpairs_min": 0.8942,
+     "face_bigdiff32_allpairs_pct": 12.45,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5651,
+     "face_ref_corr": 0.9573,
+     "face_ref_mad_pct": 2.443,
+     "face_detail_temporal_std_pct": 2.263,
+     "face_luma_temporal_std_pct": 2.211,
+     "face_canon_corr": 0.9232,
+     "face_canon_corr_min": 0.8942,
+     "face_src_canon_corr": 0.7957,
+     "face_canon_delta_mad_ratio": 0.418,
+     "face_canon_delta_corr": 0.107,
+     "face_src_corr": 0.274,
+     "face_src_mad_pct": 34.3785,
+     "face_src_bigdiff32_pct": 97.13,
+     "face_detail_std_ratio_vs_source": 0.402,
+     "body_mad_consec_pct": 10.1245,
+     "body_corr_consec": 0.5837
+    },
+    "human_fighter_axe/walk/dir2": {
+     "n_frames": 10,
+     "canon_frame": 8,
+     "head_area_1x_mean": 170.9,
+     "face_mad_consec_pct": 5.5298,
+     "face_corr_consec": 0.8417,
+     "face_bigdiff32_consec_pct": 16.826,
+     "face_mad_allpairs_pct": 5.3777,
+     "face_corr_allpairs": 0.8451,
+     "face_corr_allpairs_min": 0.7308,
+     "face_bigdiff32_allpairs_pct": 16.161,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5769,
+     "face_ref_corr": 0.9096,
+     "face_ref_mad_pct": 3.7436,
+     "face_detail_temporal_std_pct": 3.481,
+     "face_luma_temporal_std_pct": 3.747,
+     "face_canon_corr": 0.8561,
+     "face_canon_corr_min": 0.8124,
+     "face_src_canon_corr": 0.6739,
+     "face_canon_delta_mad_ratio": 0.508,
+     "face_canon_delta_corr": 0.0811,
+     "face_src_corr": 0.124,
+     "face_src_mad_pct": 37.0101,
+     "face_src_bigdiff32_pct": 98.202,
+     "face_detail_std_ratio_vs_source": 0.578,
+     "body_mad_consec_pct": 10.506,
+     "body_corr_consec": 0.4725
+    },
+    "human_fighter_axe/walk/dir4": {
+     "n_frames": 10,
+     "canon_frame": 6,
+     "head_area_1x_mean": 137.7,
+     "face_mad_consec_pct": 8.7063,
+     "face_corr_consec": 0.7291,
+     "face_bigdiff32_consec_pct": 22.812,
+     "face_mad_allpairs_pct": 9.0093,
+     "face_corr_allpairs": 0.7228,
+     "face_corr_allpairs_min": 0.6047,
+     "face_bigdiff32_allpairs_pct": 23.685,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5396,
+     "face_ref_corr": 0.8415,
+     "face_ref_mad_pct": 5.5005,
+     "face_detail_temporal_std_pct": 7.353,
+     "face_luma_temporal_std_pct": 9.486,
+     "face_canon_corr": 0.7238,
+     "face_canon_corr_min": 0.6296,
+     "face_src_canon_corr": 0.3824,
+     "face_canon_delta_mad_ratio": 0.614,
+     "face_canon_delta_corr": 0.0351,
+     "face_src_corr": 0.0818,
+     "face_src_mad_pct": 38.74,
+     "face_src_bigdiff32_pct": 98.527,
+     "face_detail_std_ratio_vs_source": 0.976,
+     "body_mad_consec_pct": 13.2589,
+     "body_corr_consec": 0.321
+    },
+    "human_fighter_axe/walk/dir8": {
+     "n_frames": 10,
+     "canon_frame": 7,
+     "head_area_1x_mean": 68.5,
+     "face_mad_consec_pct": 1.3155,
+     "face_corr_consec": 0.9021,
+     "face_bigdiff32_consec_pct": 5.446,
+     "face_mad_allpairs_pct": 1.4569,
+     "face_corr_allpairs": 0.8874,
+     "face_corr_allpairs_min": 0.7295,
+     "face_bigdiff32_allpairs_pct": 5.908,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.7179,
+     "face_ref_corr": 0.9349,
+     "face_ref_mad_pct": 1.1082,
+     "face_detail_temporal_std_pct": 0.931,
+     "face_luma_temporal_std_pct": 0.801,
+     "face_canon_corr": 0.906,
+     "face_canon_corr_min": 0.8248,
+     "face_src_canon_corr": 0.806,
+     "face_canon_delta_mad_ratio": 0.195,
+     "face_canon_delta_corr": 0.2106,
+     "face_src_corr": -0.0524,
+     "face_src_mad_pct": 37.5452,
+     "face_src_bigdiff32_pct": 99.824,
+     "face_detail_std_ratio_vs_source": 0.153,
+     "body_mad_consec_pct": 10.4388,
+     "body_corr_consec": 0.5547
+    },
+    "human_fighter_axe/attack/dir0": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 150.8,
+     "face_mad_consec_pct": 4.5246,
+     "face_corr_consec": 0.9105,
+     "face_bigdiff32_consec_pct": 15.864,
+     "face_mad_allpairs_pct": 4.5505,
+     "face_corr_allpairs": 0.9065,
+     "face_corr_allpairs_min": 0.8545,
+     "face_bigdiff32_allpairs_pct": 15.775,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.3927,
+     "face_ref_corr": 0.9355,
+     "face_ref_mad_pct": 3.7402,
+     "face_detail_temporal_std_pct": 1.978,
+     "face_luma_temporal_std_pct": 1.808,
+     "face_canon_corr": 0.8968,
+     "face_canon_corr_min": 0.8613,
+     "face_src_canon_corr": 0.3533,
+     "face_canon_delta_mad_ratio": 0.252,
+     "face_canon_delta_corr": 0.4144,
+     "face_src_corr": 0.3032,
+     "face_src_mad_pct": 35.2198,
+     "face_src_bigdiff32_pct": 97.529,
+     "face_detail_std_ratio_vs_source": 0.249,
+     "body_mad_consec_pct": 13.6961,
+     "body_corr_consec": 0.3694
+    },
+    "human_fighter_axe/attack/dir2": {
+     "n_frames": 14,
+     "canon_frame": 8,
+     "head_area_1x_mean": 188.9,
+     "face_mad_consec_pct": 7.8007,
+     "face_corr_consec": 0.8101,
+     "face_bigdiff32_consec_pct": 24.454,
+     "face_mad_allpairs_pct": 8.136,
+     "face_corr_allpairs": 0.7949,
+     "face_corr_allpairs_min": 0.5583,
+     "face_bigdiff32_allpairs_pct": 25.688,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4231,
+     "face_ref_corr": 0.8666,
+     "face_ref_mad_pct": 6.3098,
+     "face_detail_temporal_std_pct": 2.317,
+     "face_luma_temporal_std_pct": 2.764,
+     "face_canon_corr": 0.7692,
+     "face_canon_corr_min": 0.6378,
+     "face_src_canon_corr": 0.3794,
+     "face_canon_delta_mad_ratio": 0.487,
+     "face_canon_delta_corr": 0.4852,
+     "face_src_corr": 0.2711,
+     "face_src_mad_pct": 34.8909,
+     "face_src_bigdiff32_pct": 96.491,
+     "face_detail_std_ratio_vs_source": 0.32,
+     "body_mad_consec_pct": 10.9607,
+     "body_corr_consec": 0.4397
+    },
+    "human_fighter_axe/attack/dir4": {
+     "n_frames": 14,
+     "canon_frame": 9,
+     "head_area_1x_mean": 140.7,
+     "face_mad_consec_pct": 5.7291,
+     "face_corr_consec": 0.8678,
+     "face_bigdiff32_consec_pct": 18.157,
+     "face_mad_allpairs_pct": 5.8508,
+     "face_corr_allpairs": 0.8621,
+     "face_corr_allpairs_min": 0.7537,
+     "face_bigdiff32_allpairs_pct": 18.606,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.4827,
+     "face_ref_corr": 0.9008,
+     "face_ref_mad_pct": 4.9957,
+     "face_detail_temporal_std_pct": 1.527,
+     "face_luma_temporal_std_pct": 1.508,
+     "face_canon_corr": 0.8007,
+     "face_canon_corr_min": 0.7537,
+     "face_src_canon_corr": 0.168,
+     "face_canon_delta_mad_ratio": 0.395,
+     "face_canon_delta_corr": 0.4464,
+     "face_src_corr": 0.191,
+     "face_src_mad_pct": 37.3429,
+     "face_src_bigdiff32_pct": 97.962,
+     "face_detail_std_ratio_vs_source": 0.231,
+     "body_mad_consec_pct": 10.2034,
+     "body_corr_consec": 0.4834
+    },
+    "human_fighter_axe/attack/dir8": {
+     "n_frames": 14,
+     "canon_frame": 3,
+     "head_area_1x_mean": 75.9,
+     "face_mad_consec_pct": 5.2513,
+     "face_corr_consec": 0.7294,
+     "face_bigdiff32_consec_pct": 15.987,
+     "face_mad_allpairs_pct": 5.7414,
+     "face_corr_allpairs": 0.6735,
+     "face_corr_allpairs_min": 0.0363,
+     "face_bigdiff32_allpairs_pct": 16.489,
+     "face_pairs_corr_lt_0_3_pct": 14.29,
+     "face_ssim_allpairs": 0.39,
+     "face_ref_corr": 0.8372,
+     "face_ref_mad_pct": 4.0236,
+     "face_detail_temporal_std_pct": 3.301,
+     "face_luma_temporal_std_pct": 5.51,
+     "face_canon_corr": 0.1295,
+     "face_canon_corr_min": 0.0363,
+     "face_src_canon_corr": 0.3781,
+     "face_canon_delta_mad_ratio": 1.101,
+     "face_canon_delta_corr": -0.0507,
+     "face_src_corr": 0.0624,
+     "face_src_mad_pct": 36.95,
+     "face_src_bigdiff32_pct": 98.297,
+     "face_detail_std_ratio_vs_source": 0.508,
+     "body_mad_consec_pct": 9.5151,
+     "body_corr_consec": 0.5861
+    }
+   },
+   "by_action": {
+    "walk": {
+     "head_area_1x_mean": 133.475,
+     "face_mad_consec_pct": 4.7413,
+     "face_corr_consec": 0.8499,
+     "face_bigdiff32_consec_pct": 14.2918,
+     "face_mad_allpairs_pct": 4.8355,
+     "face_corr_allpairs": 0.8452,
+     "face_corr_allpairs_min": 0.7398,
+     "face_bigdiff32_allpairs_pct": 14.551,
+     "face_pairs_corr_lt_0_3_pct": 0.0,
+     "face_ssim_allpairs": 0.5999,
+     "face_ref_corr": 0.9108,
+     "face_ref_mad_pct": 3.1988,
+     "face_detail_temporal_std_pct": 3.507,
+     "face_luma_temporal_std_pct": 4.0613,
+     "face_canon_corr": 0.8523,
+     "face_canon_corr_min": 0.7902,
+     "face_src_canon_corr": 0.6645,
+     "face_canon_delta_mad_ratio": 0.4338,
+     "face_canon_delta_corr": 0.1084,
+     "face_src_corr": 0.1069,
+     "face_src_mad_pct": 36.9184,
+     "face_src_bigdiff32_pct": 98.4207,
+     "face_detail_std_ratio_vs_source": 0.5272,
+     "body_mad_consec_pct": 11.082,
+     "body_corr_consec": 0.483
+    },
+    "attack": {
+     "head_area_1x_mean": 139.075,
+     "face_mad_consec_pct": 5.8264,
+     "face_corr_consec": 0.8295,
+     "face_bigdiff32_consec_pct": 18.6155,
+     "face_mad_allpairs_pct": 6.0697,
+     "face_corr_allpairs": 0.8093,
+     "face_corr_allpairs_min": 0.5507,
+     "face_bigdiff32_allpairs_pct": 19.1395,
+     "face_pairs_corr_lt_0_3_pct": 3.5725,
+     "face_ssim_allpairs": 0.4221,
+     "face_ref_corr": 0.885,
+     "face_ref_mad_pct": 4.7673,
+     "face_detail_temporal_std_pct": 2.2808,
+     "face_luma_temporal_std_pct": 2.8975,
+     "face_canon_corr": 0.6491,
+     "face_canon_corr_min": 0.5723,
+     "face_src_canon_corr": 0.3197,
+     "face_canon_delta_mad_ratio": 0.5587,
+     "face_canon_delta_corr": 0.3238,
+     "face_src_corr": 0.2069,
+     "face_src_mad_pct": 36.1009,
+     "face_src_bigdiff32_pct": 97.5697,
+     "face_detail_std_ratio_vs_source": 0.327,
+     "body_mad_consec_pct": 11.0938,
+     "body_corr_consec": 0.4697
+    },
+    "all": {
+     "head_area_1x_mean": 136.275,
+     "face_mad_consec_pct": 5.2838,
+     "face_corr_consec": 0.8397,
+     "face_bigdiff32_consec_pct": 16.4536,
+     "face_mad_allpairs_pct": 5.4526,
+     "face_corr_allpairs": 0.8272,
+     "face_corr_allpairs_min": 0.6452,
+     "face_bigdiff32_allpairs_pct": 16.8453,
+     "face_pairs_corr_lt_0_3_pct": 1.7862,
+     "face_ssim_allpairs": 0.511,
+     "face_ref_corr": 0.8979,
+     "face_ref_mad_pct": 3.9831,
+     "face_detail_temporal_std_pct": 2.8939,
+     "face_luma_temporal_std_pct": 3.4794,
+     "face_canon_corr": 0.7507,
+     "face_canon_corr_min": 0.6813,
+     "face_src_canon_corr": 0.4921,
+     "face_canon_delta_mad_ratio": 0.4962,
+     "face_canon_delta_corr": 0.2161,
+     "face_src_corr": 0.1569,
+     "face_src_mad_pct": 36.5097,
+     "face_src_bigdiff32_pct": 97.9952,
+     "face_detail_std_ratio_vs_source": 0.4271,
+     "body_mad_consec_pct": 11.0879,
+     "body_corr_consec": 0.4763
+    }
+   }
+  },
+  "recorded_full_9dir_unquantised": {
+   "walk": {
+    "face_corr_allpairs": 0.911,
+    "face_mad_allpairs_pct": 5.9333,
+    "face_src_corr": 0.0959,
+    "face_src_mad_pct": 28.6253,
+    "face_detail_temporal_std_pct": 2.2928,
+    "body_mad_consec_pct": 12.2045
+   },
+   "attack": {
+    "face_corr_allpairs": 0.8493,
+    "face_mad_allpairs_pct": 9.0525,
+    "face_src_corr": 0.2056,
+    "face_src_mad_pct": 28.8128,
+    "face_detail_temporal_std_pct": 1.5771,
+    "body_mad_consec_pct": 14.3859
+   },
+   "note": "full 9-dir PR #16 arm on unquantised RGB composite, from gen-head-metrics.json"
+  }
+ }
+}

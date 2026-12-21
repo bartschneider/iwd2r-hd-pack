@@ -31,6 +31,8 @@ pipeline/
   ie/bmp.py          uncompressed 4/8/24-bit BMP decoder
   ie/tis.py          TIS V1 fixed tiles, WED V1.3 parser, whole-area assembly
   extract.py         export the pilot sample bundles (PNG + meta.json + READY)
+  extract_sprite_frames.py  sprite-pilot creature walk/attack frame + cycle inventory
+  experiments/sprite-frames.md  sprite-pilot frame inventory and open questions
   controls.py        nearest, alpha-aware BOX downsample, external xBRZ / Scale2x calls
   models/realesrgan.py  RRDBNet (RealESRGAN_x4plus) + explicit overlapping-tile runner
   run_arms.py        run controls + Real-ESRGAN general x4 on the samples

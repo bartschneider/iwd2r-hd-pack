@@ -1,0 +1,4024 @@
+{
+ "meta": {
+  "creature": "beetle",
+  "actions": {
+   "attack": 13
+  },
+  "poses_tested": [
+   "attack:0",
+   "attack:2"
+  ],
+  "arms": [
+   "arm1"
+  ],
+  "pilot": "round 2 \u2014 Wan-Animate-2 motion transfer (Arm 1 source-frames-driven) on a CLEAN animation without a floating weapon: beetle attack, dir0 S + dir2 W",
+  "model": {
+   "family": "Wan2.2-Animate-2-14B",
+   "repo": "Comfy-Org/Wan-Animate-2",
+   "comfy_checkpoint": "wan_animate_2_int8_convrot.safetensors",
+   "lora": "lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors",
+   "text_encoder": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+   "clip_vision": "clip_vision_h.safetensors",
+   "vae": "Wan2_1_VAE_bf16.safetensors",
+   "graph": "same PR #28 graph: WanAnimate2ToVideo + WanAnimate2Cache (cpu) + ModelSamplingSD3 shift 5 + BasicScheduler simple 6 steps + KSamplerSelect lcm + SamplerCustom cfg 1 + TrimVideoLatent + VAEDecode; driving frames as ImageBatch of LoadImage PNGs; length padded to 4k+1",
+   "prompts": {
+    "positive": "Character Description: A large monstrous black horned beetle with a glossy dark brown-black chitinous shell, a thick armoured carapace split by a central seam, a pair of curved horns and mandibles on the head, orange-brown highlights along the ridges and joints and six spiny legs. Full body, entire beetle visible, stylized heroic fantasy RPG monster sprite painting, painterly oil brushwork, crisp dark outline.\nBackground description: flat solid pure white background, no ground shadow, no scenery, no text, full figure centred.",
+    "negative": "blurry, low quality, distorted, deformed legs, extra legs, bad anatomy, text, watermark, scenery, ground shadow, flickering identity, colour shift, cropped body",
+    "positive_pose": "A large horned beetle performing a melee attack: rearing up, raising its horned head and front legs, lunging forward to bite and gore, then settling back to guard, camera static."
+   },
+   "resolution": 384,
+   "steps": 6,
+   "seed": 12345,
+   "cache": true
+  },
+  "arm_definitions": {
+   "arm1": "reference = existing x4 master frame_000 per facing (beetle attack dir0/dir2); driving = source attack frames (non-shadow true colour) on white, fixed union bbox, NEAREST upscale to 82 % height (same recipe as PR #28 Arm 1)",
+   "arm2": "not run: no Blender beetle rig exists; PR #28 Arm 2 required per-clip keyframes, not available for a different animation"
+  },
+  "pack_pass": "per-frame foreground key (border-median flat background + border/enclosed component keying, 1 px opening, min component filter) -> PR #20 composite_area_box scale normalisation vs source non-shadow silhouette -> g_1x_mode palette-first quantise to fixed beetle palette MBETA1.pal (nearest Lab over indices 2..255 at hi-res -> modal index per 1x logical pixel -> NEAREST x4) -> exact palette membership verification",
+  "box_mode": "composite_area_box",
+  "palette": {
+   "path": "/Users/bartschneider/hd-exp/sprite-pilot/samples/beetle/palettes/MBETA1.pal",
+   "sha256": "09e4fe9604851f053dd04cec145fe5cc0062ae306c9158cd148b881013ea0c7a",
+   "model": "fixed real-colour palette (no runtime SetRange ranges)",
+   "transparent_index": 0,
+   "shadow_index": 1,
+   "quantiser": "nearest Lab over palette indices 2..255, modal index per 1x logical pixel, NEAREST x4"
+  },
+  "fidelity_caveat": "whole creature is generative repaint driven by the reference master; not source pixels (pipeline/fidelity.md)."
+ },
+ "human_attack_variants": {
+  "backslash": {
+   "layers": [
+    "CDMB1A3",
+    "WQLAXA3"
+   ],
+   "max_weapon_body_gap_px": 18.97,
+   "dirs": {
+    "0": {
+     "compass": "S",
+     "max_weapon_body_gap_px": 18.87,
+     "frames_gap_gt4_px": 9,
+     "frames_weapon_detached": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "weapon_centroid_y_range": 75.6,
+     "blank_weapon_frames": []
+    },
+    "1": {
+     "compass": "SSW",
+     "max_weapon_body_gap_px": 16.64,
+     "frames_gap_gt4_px": 8,
+     "frames_weapon_detached": [
+      1,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11
+     ],
+     "weapon_centroid_y_range": 73.9,
+     "blank_weapon_frames": []
+    },
+    "2": {
+     "compass": "SW",
+     "max_weapon_body_gap_px": 12.73,
+     "frames_gap_gt4_px": 8,
+     "frames_weapon_detached": [
+      1,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "weapon_centroid_y_range": 62.3,
+     "blank_weapon_frames": []
+    },
+    "3": {
+     "compass": "SWW",
+     "max_weapon_body_gap_px": 14.14,
+     "frames_gap_gt4_px": 9,
+     "frames_weapon_detached": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "weapon_centroid_y_range": 45.7,
+     "blank_weapon_frames": []
+    },
+    "4": {
+     "compass": "W",
+     "max_weapon_body_gap_px": 15.65,
+     "frames_gap_gt4_px": 9,
+     "frames_weapon_detached": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "weapon_centroid_y_range": 27.1,
+     "blank_weapon_frames": []
+    },
+    "5": {
+     "compass": "NWW",
+     "max_weapon_body_gap_px": 15.62,
+     "frames_gap_gt4_px": 11,
+     "frames_weapon_detached": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "weapon_centroid_y_range": 18.4,
+     "blank_weapon_frames": []
+    },
+    "6": {
+     "compass": "NW",
+     "max_weapon_body_gap_px": 18.44,
+     "frames_gap_gt4_px": 12,
+     "frames_weapon_detached": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "weapon_centroid_y_range": 27.5,
+     "blank_weapon_frames": []
+    },
+    "7": {
+     "compass": "NNW",
+     "max_weapon_body_gap_px": 18.36,
+     "frames_gap_gt4_px": 10,
+     "frames_weapon_detached": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "weapon_centroid_y_range": 39.7,
+     "blank_weapon_frames": []
+    },
+    "8": {
+     "compass": "N",
+     "max_weapon_body_gap_px": 18.97,
+     "frames_gap_gt4_px": 9,
+     "frames_weapon_detached": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "weapon_centroid_y_range": 51.9,
+     "blank_weapon_frames": []
+    }
+   }
+  },
+  "jab": {
+   "layers": [
+    "CDMB1A5",
+    "WQLAXA5"
+   ],
+   "max_weapon_body_gap_px": 14.42,
+   "dirs": {
+    "0": {
+     "compass": "S",
+     "max_weapon_body_gap_px": 13.89,
+     "frames_gap_gt4_px": 5,
+     "frames_weapon_detached": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "weapon_centroid_y_range": 72.7,
+     "blank_weapon_frames": [
+      7
+     ]
+    },
+    "1": {
+     "compass": "SSW",
+     "max_weapon_body_gap_px": 12.65,
+     "frames_gap_gt4_px": 7,
+     "frames_weapon_detached": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      12,
+      13
+     ],
+     "weapon_centroid_y_range": 70.8,
+     "blank_weapon_frames": []
+    },
+    "2": {
+     "compass": "SW",
+     "max_weapon_body_gap_px": 12.0,
+     "frames_gap_gt4_px": 10,
+     "frames_weapon_detached": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13
+     ],
+     "weapon_centroid_y_range": 58.3,
+     "blank_weapon_frames": []
+    },
+    "3": {
+     "compass": "SWW",
+     "max_weapon_body_gap_px": 12.37,
+     "frames_gap_gt4_px": 10,
+     "frames_weapon_detached": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "weapon_centroid_y_range": 40.3,
+     "blank_weapon_frames": []
+    },
+    "4": {
+     "compass": "W",
+     "max_weapon_body_gap_px": 13.89,
+     "frames_gap_gt4_px": 10,
+     "frames_weapon_detached": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "weapon_centroid_y_range": 25.7,
+     "blank_weapon_frames": []
+    },
+    "5": {
+     "compass": "NWW",
+     "max_weapon_body_gap_px": 14.42,
+     "frames_gap_gt4_px": 11,
+     "frames_weapon_detached": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "weapon_centroid_y_range": 15.8,
+     "blank_weapon_frames": []
+    },
+    "6": {
+     "compass": "NW",
+     "max_weapon_body_gap_px": 11.18,
+     "frames_gap_gt4_px": 11,
+     "frames_weapon_detached": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "weapon_centroid_y_range": 26.5,
+     "blank_weapon_frames": []
+    },
+    "7": {
+     "compass": "NNW",
+     "max_weapon_body_gap_px": 10.44,
+     "frames_gap_gt4_px": 8,
+     "frames_weapon_detached": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "weapon_centroid_y_range": 38.1,
+     "blank_weapon_frames": []
+    },
+    "8": {
+     "compass": "N",
+     "max_weapon_body_gap_px": 12.04,
+     "frames_gap_gt4_px": 6,
+     "frames_weapon_detached": [
+      7,
+      8,
+      9,
+      11,
+      12,
+      13
+     ],
+     "weapon_centroid_y_range": 46.2,
+     "blank_weapon_frames": []
+    }
+   }
+  },
+  "slash_A1_reference": {
+   "source": "/Users/bartschneider/source/iwd2r-hd-pack-worktrees/s49a/pipeline/experiments/sprite-anim-study-trajectory.json",
+   "max_weapon_body_gap_px": 23.77,
+   "dirs": {
+    "0": {
+     "compass": "S",
+     "max_weapon_body_gap_px": 23.0,
+     "frames_gap_gt4_px": 10
+    },
+    "1": {
+     "compass": "SSW",
+     "max_weapon_body_gap_px": 23.32,
+     "frames_gap_gt4_px": 10
+    },
+    "2": {
+     "compass": "SW",
+     "max_weapon_body_gap_px": 23.71,
+     "frames_gap_gt4_px": 11
+    },
+    "3": {
+     "compass": "SWW",
+     "max_weapon_body_gap_px": 23.77,
+     "frames_gap_gt4_px": 10
+    },
+    "4": {
+     "compass": "W",
+     "max_weapon_body_gap_px": 23.02,
+     "frames_gap_gt4_px": 9
+    },
+    "5": {
+     "compass": "NWW",
+     "max_weapon_body_gap_px": 23.09,
+     "frames_gap_gt4_px": 11
+    },
+    "6": {
+     "compass": "NW",
+     "max_weapon_body_gap_px": 22.8,
+     "frames_gap_gt4_px": 10
+    },
+    "7": {
+     "compass": "NNW",
+     "max_weapon_body_gap_px": 22.36,
+     "frames_gap_gt4_px": 9
+    },
+    "8": {
+     "compass": "N",
+     "max_weapon_body_gap_px": 20.62,
+     "frames_gap_gt4_px": 7
+    }
+   }
+  },
+  "palette": {
+   "name": "hmf_l",
+   "values": [
+    30,
+    27,
+    66,
+    84,
+    23,
+    30,
+    0
+   ]
+  },
+  "weapon_detached_rule": "weapon_body_gap_px > 4 (in-hand / adjacent is 1-3 px)"
+ },
+ "pr28_walk_control_analysis": {
+  "arm1": {
+   "human_fighter_axe/walk/dir0": {
+    "iou_mean": 0.5552,
+    "centroid_err_mean": 2.051,
+    "body_mad_consec_pct": 6.6961,
+    "face_mad_allpairs_pct": 8.366,
+    "gen_head_corr_allpairs": 0.4124,
+    "gen_head_mad_allpairs_pct": 11.0794,
+    "raw_shape": {
+     "n_frames": 10,
+     "aspect_ratio_min": 0.702,
+     "aspect_ratio_max": 1.046,
+     "aspect_ratio_range": 0.344,
+     "aspect_ratio_rel_std": 0.1285,
+     "height_rel_std": 0.0927,
+     "width_rel_std": 0.0928,
+     "area_rel_std": 0.0726,
+     "fill_fraction_range": 0.113
+    }
+   },
+   "human_fighter_axe/attack/dir0": {
+    "iou_mean": 0.4551,
+    "centroid_err_mean": 5.047,
+    "body_mad_consec_pct": 8.8558,
+    "face_mad_allpairs_pct": 12.4863,
+    "gen_head_corr_allpairs": 0.157,
+    "gen_head_mad_allpairs_pct": 12.0073,
+    "raw_shape": {
+     "n_frames": 14,
+     "aspect_ratio_min": 0.619,
+     "aspect_ratio_max": 1.327,
+     "aspect_ratio_range": 0.708,
+     "aspect_ratio_rel_std": 0.2397,
+     "height_rel_std": 0.1014,
+     "width_rel_std": 0.1508,
+     "area_rel_std": 0.0848,
+     "fill_fraction_range": 0.138
+    }
+   },
+   "human_fighter_axe/walk/dir4": {
+    "iou_mean": 0.4848,
+    "centroid_err_mean": 2.789,
+    "body_mad_consec_pct": 7.4916,
+    "face_mad_allpairs_pct": 14.3835,
+    "gen_head_corr_allpairs": 0.196,
+    "gen_head_mad_allpairs_pct": 14.0867,
+    "raw_shape": {
+     "n_frames": 10,
+     "aspect_ratio_min": 0.924,
+     "aspect_ratio_max": 1.109,
+     "aspect_ratio_range": 0.186,
+     "aspect_ratio_rel_std": 0.0647,
+     "height_rel_std": 0.032,
+     "width_rel_std": 0.08,
+     "area_rel_std": 0.0482,
+     "fill_fraction_range": 0.091
+    }
+   },
+   "human_fighter_axe/attack/dir4": {
+    "iou_mean": 0.302,
+    "centroid_err_mean": 5.656,
+    "body_mad_consec_pct": 7.0852,
+    "face_mad_allpairs_pct": 13.7399,
+    "gen_head_corr_allpairs": -0.0047,
+    "gen_head_mad_allpairs_pct": 11.3026,
+    "raw_shape": {
+     "n_frames": 14,
+     "aspect_ratio_min": 0.771,
+     "aspect_ratio_max": 1.465,
+     "aspect_ratio_range": 0.695,
+     "aspect_ratio_rel_std": 0.2244,
+     "height_rel_std": 0.0999,
+     "width_rel_std": 0.1096,
+     "area_rel_std": 0.0657,
+     "fill_fraction_range": 0.069
+    }
+   }
+  },
+  "arm2": {
+   "human_fighter_axe/walk/dir0": {
+    "iou_mean": 0.5281,
+    "centroid_err_mean": 2.658,
+    "body_mad_consec_pct": 6.489,
+    "face_mad_allpairs_pct": 8.6548,
+    "gen_head_corr_allpairs": 0.6682,
+    "gen_head_mad_allpairs_pct": 6.3757,
+    "raw_shape": {
+     "n_frames": 10,
+     "aspect_ratio_min": 0.66,
+     "aspect_ratio_max": 0.826,
+     "aspect_ratio_range": 0.166,
+     "aspect_ratio_rel_std": 0.0588,
+     "height_rel_std": 0.0417,
+     "width_rel_std": 0.0319,
+     "area_rel_std": 0.0125,
+     "fill_fraction_range": 0.086
+    }
+   },
+   "human_fighter_axe/attack/dir0": {
+    "iou_mean": 0.4425,
+    "centroid_err_mean": 4.748,
+    "body_mad_consec_pct": 7.0874,
+    "face_mad_allpairs_pct": 12.3503,
+    "gen_head_corr_allpairs": 0.0053,
+    "gen_head_mad_allpairs_pct": 11.5237,
+    "raw_shape": {
+     "n_frames": 14,
+     "aspect_ratio_min": 0.694,
+     "aspect_ratio_max": 1.21,
+     "aspect_ratio_range": 0.516,
+     "aspect_ratio_rel_std": 0.1761,
+     "height_rel_std": 0.0809,
+     "width_rel_std": 0.1263,
+     "area_rel_std": 0.1026,
+     "fill_fraction_range": 0.138
+    }
+   },
+   "human_fighter_axe/walk/dir4": {
+    "iou_mean": 0.5033,
+    "centroid_err_mean": 2.553,
+    "body_mad_consec_pct": 8.7933,
+    "face_mad_allpairs_pct": 15.0287,
+    "gen_head_corr_allpairs": 0.4292,
+    "gen_head_mad_allpairs_pct": 9.9643,
+    "raw_shape": {
+     "n_frames": 10,
+     "aspect_ratio_min": 0.761,
+     "aspect_ratio_max": 1.031,
+     "aspect_ratio_range": 0.269,
+     "aspect_ratio_rel_std": 0.0752,
+     "height_rel_std": 0.017,
+     "width_rel_std": 0.0689,
+     "area_rel_std": 0.0363,
+     "fill_fraction_range": 0.047
+    }
+   },
+   "human_fighter_axe/attack/dir4": {
+    "iou_mean": 0.3293,
+    "centroid_err_mean": 5.928,
+    "body_mad_consec_pct": 8.6914,
+    "face_mad_allpairs_pct": 10.0516,
+    "gen_head_corr_allpairs": 0.0436,
+    "gen_head_mad_allpairs_pct": 10.2484,
+    "raw_shape": {
+     "n_frames": 14,
+     "aspect_ratio_min": 0.421,
+     "aspect_ratio_max": 1.177,
+     "aspect_ratio_range": 0.756,
+     "aspect_ratio_rel_std": 0.3454,
+     "height_rel_std": 0.103,
+     "width_rel_std": 0.2488,
+     "area_rel_std": 0.0911,
+     "fill_fraction_range": 0.193
+    }
+   }
+  },
+  "source": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer/motion-transfer-metrics.json"
+ },
+ "prep": {
+  "attack_dir0": {
+   "ref": {
+    "rgba_input": "/Users/bartschneider/hd-exp/sprite-pilot/seqvsframe/masters/beetle/attack/dir0/frame/frame_000.png",
+    "out": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/inputs/ref/attack_dir0.png",
+    "res": 384,
+    "rgba_bbox": [
+     4,
+     4,
+     240,
+     248
+    ],
+    "placed_bbox": [
+     39,
+     38,
+     344,
+     353
+    ]
+   },
+   "arm1": {
+    "driver": "arm1_source_sprite_frames",
+    "res": 384,
+    "union_bbox_1x": [
+     0,
+     0,
+     62,
+     61
+    ],
+    "placed_bbox": [
+     32,
+     38,
+     352,
+     353
+    ],
+    "scale": "NEAREST",
+    "n_frames": 13,
+    "source_scale_1x_to_drive": 5.161
+   }
+  },
+  "attack_dir2": {
+   "ref": {
+    "rgba_input": "/Users/bartschneider/hd-exp/sprite-pilot/seqvsframe/masters/beetle/attack/dir2/frame/frame_000.png",
+    "out": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/inputs/ref/attack_dir2.png",
+    "res": 384,
+    "rgba_bbox": [
+     20,
+     16,
+     336,
+     204
+    ],
+    "placed_bbox": [
+     4,
+     129,
+     380,
+     353
+    ]
+   },
+   "arm1": {
+    "driver": "arm1_source_sprite_frames",
+    "res": 384,
+    "union_bbox_1x": [
+     0,
+     0,
+     86,
+     51
+    ],
+    "placed_bbox": [
+     4,
+     130,
+     380,
+     353
+    ],
+    "scale": "NEAREST",
+    "n_frames": 13,
+    "source_scale_1x_to_drive": 4.372
+   }
+  }
+ },
+ "cost": {
+  "arm1": {
+   "model_repo": "Comfy-Org/Wan-Animate-2",
+   "model_files": {
+    "diffusion_models/wan_animate_2_int8_convrot.safetensors": 16650000000.0,
+    "loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors": 740000000.0,
+    "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors": 6740000000.0,
+    "clip_vision/clip_vision_h.safetensors": 1260000000.0,
+    "vae/Wan2_1_VAE_bf16.safetensors": 250000000.0
+   },
+   "download_gb_total": 25.64,
+   "weights_note": "existing PR #28 weights reused from ~/hd-exp/seedvr2/ComfyUI/models; no new download and no FLUX-3 / hosted API call in this round",
+   "clips": 2,
+   "wall_clock_s": {
+    "attack_dir0": 48.53,
+    "attack_dir2": 40.67
+   },
+   "total_s": 89.2,
+   "mean_s": 44.6,
+   "usd_per_clip": 0.0,
+   "usd_total": 0.0,
+   "note": "self-hosted local inference on Apple M5 Max (MPS), no API cost"
+  }
+ },
+ "arms": {
+  "arm1": {
+   "label": "arm1",
+   "per_pose": {
+    "beetle/attack/dir0": {
+     "clip": "attack_dir0",
+     "compass": "S",
+     "n_frames": 13,
+     "run": {
+      "arm": "arm1",
+      "creature": "beetle",
+      "action": "attack",
+      "dir": 0,
+      "clip": "attack_dir0",
+      "compass": "S",
+      "frames_driving": 13,
+      "length_padded": 13,
+      "res": 384,
+      "steps": 6,
+      "seed": 12345,
+      "cache": true,
+      "elapsed_s": 48.53,
+      "peak_server_rss_gb": 10.54,
+      "prompt_id": "1efec369-61ef-411d-abd7-482dffd4e274",
+      "outputs_saved": 13,
+      "out_raw": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0"
+     },
+     "prompts": {
+      "positive": "Character Description: A large monstrous black horned beetle with a glossy dark brown-black chitinous shell, a thick armoured carapace split by a central seam, a pair of curved horns and mandibles on the head, orange-brown highlights along the ridges and joints and six spiny legs. Full body, entire beetle visible, stylized heroic fantasy RPG monster sprite painting, painterly oil brushwork, crisp dark outline.\nBackground description: flat solid pure white background, no ground shadow, no scenery, no text, full figure centred.",
+      "negative": "blurry, low quality, distorted, deformed legs, extra legs, bad anatomy, text, watermark, scenery, ground shadow, flickering identity, colour shift, cropped body",
+      "positive_pose": "A large horned beetle performing a melee attack: rearing up, raising its horned head and front legs, lunging forward to bite and gore, then settling back to guard, camera static."
+     },
+     "frames": [
+      {
+       "frame": 0,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_00.png",
+       "bg_estimate_rgb": [
+        254.0,
+        254.0,
+        251.0
+       ],
+       "hi_figure_bbox": [
+        39,
+        30,
+        340,
+        342
+       ],
+       "hi_figure_height": 312,
+       "placement_1x": {
+        "ox": 4,
+        "oy": 6,
+        "nw": 54,
+        "nh": 50
+       },
+       "scale_norm": {
+        "ox": 4,
+        "oy": 6,
+        "nw": 54,
+        "nh": 50,
+        "src_composite_bbox_1x": [
+         1,
+         1,
+         60,
+         56
+        ],
+        "src_composite_area_1x": 1267.0,
+        "src_composite_fill_frac": 0.3904,
+        "gen_fill_frac": 0.4741,
+        "scale_k": 0.9075,
+        "hi_figure_bbox": [
+         39,
+         30,
+         340,
+         342
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 61,
+       "style_stats": {
+        "adjacent_pairs": 39512,
+        "flat_pair_frac": 0.93,
+        "blurred_pair_frac": 0.0341,
+        "hard_step_frac_ge24": 0.0255,
+        "soft_share_of_nonzero": 0.4877,
+        "mean_abs_luma_step": 2.29,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1271,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5084,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3306,
+        "unique_indexed_colours": 61,
+        "unique_raw_colours": 61,
+        "block_px": {
+         "fixed_real_colour_palette": 20336
+        }
+       },
+       "motion": {
+        "frame": 0,
+        "generated": {
+         "bbox_x4": [
+          16,
+          24,
+          232,
+          224
+         ],
+         "centroid_1x": [
+          31.46,
+          26.37
+         ],
+         "area_x4": 20336,
+         "area_1x": 1271.0,
+         "tip_x4": [
+          171.0,
+          223.0
+         ],
+         "tip_dist_x4": 125.9,
+         "tip_dist_norm": 0.5077,
+         "tip_angle_deg": 68.99
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          4,
+          240,
+          224
+         ],
+         "centroid_1x": [
+          29.71,
+          22.22
+         ],
+         "area_x4": 20272,
+         "area_1x": 1267.0,
+         "tip_dist_x4": 139.41,
+         "tip_dist_norm": 0.5621,
+         "tip_angle_deg": 137.53
+        },
+        "iou_vs_source_composite": 0.5134,
+        "centroid_err_1x_px": 4.504,
+        "bbox_abs_err_1x_px": [
+         3.0,
+         5.0,
+         2.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 68.54,
+        "axe_tip_dist_err_norm": -0.0544
+       }
+      },
+      {
+       "frame": 1,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_01.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        252.0
+       ],
+       "hi_figure_bbox": [
+        41,
+        30,
+        343,
+        336
+       ],
+       "hi_figure_height": 306,
+       "placement_1x": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 55,
+        "nh": 46
+       },
+       "scale_norm": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 55,
+        "nh": 46,
+        "src_composite_bbox_1x": [
+         1,
+         0,
+         62,
+         51
+        ],
+        "src_composite_area_1x": 1232.0,
+        "src_composite_fill_frac": 0.396,
+        "gen_fill_frac": 0.494,
+        "scale_k": 0.8954,
+        "hi_figure_bbox": [
+         41,
+         30,
+         343,
+         336
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 70,
+       "style_stats": {
+        "adjacent_pairs": 38528,
+        "flat_pair_frac": 0.9142,
+        "blurred_pair_frac": 0.0387,
+        "hard_step_frac_ge24": 0.0324,
+        "soft_share_of_nonzero": 0.4516,
+        "mean_abs_luma_step": 3.12,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1236,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 4944,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3215,
+        "unique_indexed_colours": 70,
+        "unique_raw_colours": 70,
+        "block_px": {
+         "fixed_real_colour_palette": 19776
+        }
+       },
+       "motion": {
+        "frame": 1,
+        "generated": {
+         "bbox_x4": [
+          16,
+          20,
+          236,
+          204
+         ],
+         "centroid_1x": [
+          31.57,
+          24.24
+         ],
+         "area_x4": 19776,
+         "area_1x": 1236.0,
+         "tip_x4": [
+          16.0,
+          52.0
+         ],
+         "tip_dist_x4": 119.09,
+         "tip_dist_norm": 0.4802,
+         "tip_angle_deg": -157.82
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          0,
+          248,
+          204
+         ],
+         "centroid_1x": [
+          29.89,
+          21.14
+         ],
+         "area_x4": 19712,
+         "area_1x": 1232.0,
+         "tip_dist_x4": 137.5,
+         "tip_dist_norm": 0.5544,
+         "tip_angle_deg": 138.87
+        },
+        "iou_vs_source_composite": 0.5339,
+        "centroid_err_1x_px": 3.526,
+        "bbox_abs_err_1x_px": [
+         3.0,
+         5.0,
+         3.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 296.69,
+        "axe_tip_dist_err_norm": -0.0742
+       }
+      },
+      {
+       "frame": 2,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_02.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        253.0
+       ],
+       "hi_figure_bbox": [
+        39,
+        27,
+        353,
+        314
+       ],
+       "hi_figure_height": 287,
+       "placement_1x": {
+        "ox": 3,
+        "oy": 3,
+        "nw": 56,
+        "nh": 42
+       },
+       "scale_norm": {
+        "ox": 3,
+        "oy": 3,
+        "nw": 56,
+        "nh": 42,
+        "src_composite_bbox_1x": [
+         1,
+         0,
+         61,
+         45
+        ],
+        "src_composite_area_1x": 1208.0,
+        "src_composite_fill_frac": 0.4474,
+        "gen_fill_frac": 0.517,
+        "scale_k": 0.9303,
+        "hi_figure_bbox": [
+         39,
+         27,
+         353,
+         314
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 84,
+       "style_stats": {
+        "adjacent_pairs": 37796,
+        "flat_pair_frac": 0.8955,
+        "blurred_pair_frac": 0.0496,
+        "hard_step_frac_ge24": 0.0419,
+        "soft_share_of_nonzero": 0.4752,
+        "mean_abs_luma_step": 3.94,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1212,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 4848,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3153,
+        "unique_indexed_colours": 84,
+        "unique_raw_colours": 84,
+        "block_px": {
+         "fixed_real_colour_palette": 19392
+        }
+       },
+       "motion": {
+        "frame": 2,
+        "generated": {
+         "bbox_x4": [
+          12,
+          12,
+          236,
+          180
+         ],
+         "centroid_1x": [
+          29.98,
+          21.59
+         ],
+         "area_x4": 19392,
+         "area_1x": 1212.0,
+         "tip_x4": [
+          235.0,
+          40.0
+         ],
+         "tip_dist_x4": 124.08,
+         "tip_dist_norm": 0.5003,
+         "tip_angle_deg": -21.95
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          0,
+          244,
+          180
+         ],
+         "centroid_1x": [
+          29.81,
+          20.39
+         ],
+         "area_x4": 19328,
+         "area_1x": 1208.0,
+         "tip_dist_x4": 139.26,
+         "tip_dist_norm": 0.5615,
+         "tip_angle_deg": 137.86
+        },
+        "iou_vs_source_composite": 0.6155,
+        "centroid_err_1x_px": 1.212,
+        "bbox_abs_err_1x_px": [
+         2.0,
+         3.0,
+         2.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 159.81,
+        "axe_tip_dist_err_norm": -0.0612
+       }
+      },
+      {
+       "frame": 3,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_03.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        253.0
+       ],
+       "hi_figure_bbox": [
+        41,
+        31,
+        342,
+        306
+       ],
+       "hi_figure_height": 275,
+       "placement_1x": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 53,
+        "nh": 41
+       },
+       "scale_norm": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 53,
+        "nh": 41,
+        "src_composite_bbox_1x": [
+         1,
+         0,
+         61,
+         46
+        ],
+        "src_composite_area_1x": 1164.0,
+        "src_composite_fill_frac": 0.4217,
+        "gen_fill_frac": 0.5422,
+        "scale_k": 0.882,
+        "hi_figure_bbox": [
+         41,
+         31,
+         342,
+         306
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 101,
+       "style_stats": {
+        "adjacent_pairs": 36548,
+        "flat_pair_frac": 0.9047,
+        "blurred_pair_frac": 0.0455,
+        "hard_step_frac_ge24": 0.0389,
+        "soft_share_of_nonzero": 0.4776,
+        "mean_abs_luma_step": 3.37,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1174,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 4696,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3054,
+        "unique_indexed_colours": 101,
+        "unique_raw_colours": 101,
+        "block_px": {
+         "fixed_real_colour_palette": 18784
+        }
+       },
+       "motion": {
+        "frame": 3,
+        "generated": {
+         "bbox_x4": [
+          20,
+          20,
+          228,
+          184
+         ],
+         "centroid_1x": [
+          30.69,
+          23.29
+         ],
+         "area_x4": 18784,
+         "area_1x": 1174.0,
+         "tip_x4": [
+          24.0,
+          159.0
+         ],
+         "tip_dist_x4": 118.68,
+         "tip_dist_norm": 0.4785,
+         "tip_angle_deg": 146.31
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          0,
+          244,
+          184
+         ],
+         "centroid_1x": [
+          29.83,
+          19.8
+         ],
+         "area_x4": 18624,
+         "area_1x": 1164.0,
+         "tip_dist_x4": 146.48,
+         "tip_dist_norm": 0.5906,
+         "tip_angle_deg": 134.87
+        },
+        "iou_vs_source_composite": 0.5463,
+        "centroid_err_1x_px": 3.594,
+        "bbox_abs_err_1x_px": [
+         4.0,
+         5.0,
+         4.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -11.44,
+        "axe_tip_dist_err_norm": -0.1121
+       }
+      },
+      {
+       "frame": 4,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_04.png",
+       "bg_estimate_rgb": [
+        255.0,
+        254.0,
+        253.0
+       ],
+       "hi_figure_bbox": [
+        41,
+        31,
+        342,
+        299
+       ],
+       "hi_figure_height": 268,
+       "placement_1x": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 52,
+        "nh": 41
+       },
+       "scale_norm": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 52,
+        "nh": 41,
+        "src_composite_bbox_1x": [
+         0,
+         0,
+         59,
+         46
+        ],
+        "src_composite_area_1x": 1169.0,
+        "src_composite_fill_frac": 0.4307,
+        "gen_fill_frac": 0.5549,
+        "scale_k": 0.8811,
+        "hi_figure_bbox": [
+         41,
+         31,
+         342,
+         299
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 99,
+       "style_stats": {
+        "adjacent_pairs": 36672,
+        "flat_pair_frac": 0.9048,
+        "blurred_pair_frac": 0.0422,
+        "hard_step_frac_ge24": 0.0405,
+        "soft_share_of_nonzero": 0.4433,
+        "mean_abs_luma_step": 3.98,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1179,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 4716,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3067,
+        "unique_indexed_colours": 99,
+        "unique_raw_colours": 99,
+        "block_px": {
+         "fixed_real_colour_palette": 18864
+        }
+       },
+       "motion": {
+        "frame": 4,
+        "generated": {
+         "bbox_x4": [
+          16,
+          20,
+          224,
+          184
+         ],
+         "centroid_1x": [
+          29.96,
+          23.75
+         ],
+         "area_x4": 18864,
+         "area_1x": 1179.0,
+         "tip_x4": [
+          24.0,
+          163.0
+         ],
+         "tip_dist_x4": 117.52,
+         "tip_dist_norm": 0.4739,
+         "tip_angle_deg": 144.64
+        },
+        "source_composite": {
+         "bbox_x4": [
+          0,
+          0,
+          236,
+          184
+         ],
+         "centroid_1x": [
+          29.55,
+          20.15
+         ],
+         "area_x4": 18704,
+         "area_1x": 1169.0,
+         "tip_dist_x4": 144.66,
+         "tip_dist_norm": 0.5833,
+         "tip_angle_deg": 134.94
+        },
+        "iou_vs_source_composite": 0.488,
+        "centroid_err_1x_px": 3.623,
+        "bbox_abs_err_1x_px": [
+         4.0,
+         5.0,
+         3.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -9.7,
+        "axe_tip_dist_err_norm": -0.1094
+       }
+      },
+      {
+       "frame": 5,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_05.png",
+       "bg_estimate_rgb": [
+        255.0,
+        253.0,
+        251.0
+       ],
+       "hi_figure_bbox": [
+        37,
+        33,
+        340,
+        303
+       ],
+       "hi_figure_height": 270,
+       "placement_1x": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 53,
+        "nh": 41
+       },
+       "scale_norm": {
+        "ox": 4,
+        "oy": 5,
+        "nw": 53,
+        "nh": 41,
+        "src_composite_bbox_1x": [
+         0,
+         0,
+         60,
+         46
+        ],
+        "src_composite_area_1x": 1175.0,
+        "src_composite_fill_frac": 0.4257,
+        "gen_fill_frac": 0.5386,
+        "scale_k": 0.8891,
+        "hi_figure_bbox": [
+         37,
+         33,
+         340,
+         303
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 119,
+       "style_stats": {
+        "adjacent_pairs": 36256,
+        "flat_pair_frac": 0.8871,
+        "blurred_pair_frac": 0.0562,
+        "hard_step_frac_ge24": 0.043,
+        "soft_share_of_nonzero": 0.4976,
+        "mean_abs_luma_step": 4.1,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1163,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 4652,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3025,
+        "unique_indexed_colours": 119,
+        "unique_raw_colours": 119,
+        "block_px": {
+         "fixed_real_colour_palette": 18608
+        }
+       },
+       "motion": {
+        "frame": 5,
+        "generated": {
+         "bbox_x4": [
+          16,
+          20,
+          228,
+          184
+         ],
+         "centroid_1x": [
+          30.92,
+          23.25
+         ],
+         "area_x4": 18608,
+         "area_1x": 1163.0,
+         "tip_x4": [
+          28.0,
+          167.0
+         ],
+         "tip_dist_x4": 120.96,
+         "tip_dist_norm": 0.4877,
+         "tip_angle_deg": 142.27
+        },
+        "source_composite": {
+         "bbox_x4": [
+          0,
+          0,
+          240,
+          184
+         ],
+         "centroid_1x": [
+          29.81,
+          20.35
+         ],
+         "area_x4": 18800,
+         "area_1x": 1175.0,
+         "tip_dist_x4": 145.39,
+         "tip_dist_norm": 0.5862,
+         "tip_angle_deg": 42.16
+        },
+        "iou_vs_source_composite": 0.5392,
+        "centroid_err_1x_px": 3.105,
+        "bbox_abs_err_1x_px": [
+         4.0,
+         5.0,
+         3.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -100.11,
+        "axe_tip_dist_err_norm": -0.0985
+       }
+      },
+      {
+       "frame": 6,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_06.png",
+       "bg_estimate_rgb": [
+        254.0,
+        252.0,
+        250.0
+       ],
+       "hi_figure_bbox": [
+        31,
+        43,
+        352,
+        340
+       ],
+       "hi_figure_height": 297,
+       "placement_1x": {
+        "ox": 0,
+        "oy": 1,
+        "nw": 58,
+        "nh": 45
+       },
+       "scale_norm": {
+        "ox": 0,
+        "oy": 1,
+        "nw": 58,
+        "nh": 45,
+        "src_composite_bbox_1x": [
+         0,
+         0,
+         59,
+         46
+        ],
+        "src_composite_area_1x": 1197.0,
+        "src_composite_fill_frac": 0.441,
+        "gen_fill_frac": 0.46,
+        "scale_k": 0.9792,
+        "hi_figure_bbox": [
+         31,
+         43,
+         352,
+         340
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 117,
+       "style_stats": {
+        "adjacent_pairs": 37044,
+        "flat_pair_frac": 0.8809,
+        "blurred_pair_frac": 0.0594,
+        "hard_step_frac_ge24": 0.0454,
+        "soft_share_of_nonzero": 0.4986,
+        "mean_abs_luma_step": 4.12,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1191,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 4764,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3098,
+        "unique_indexed_colours": 117,
+        "unique_raw_colours": 117,
+        "block_px": {
+         "fixed_real_colour_palette": 19056
+        }
+       },
+       "motion": {
+        "frame": 6,
+        "generated": {
+         "bbox_x4": [
+          4,
+          4,
+          232,
+          184
+         ],
+         "centroid_1x": [
+          29.16,
+          18.97
+         ],
+         "area_x4": 19056,
+         "area_1x": 1191.0,
+         "tip_x4": [
+          12.0,
+          143.0
+         ],
+         "tip_dist_x4": 124.31,
+         "tip_dist_norm": 0.5013,
+         "tip_angle_deg": 147.33
+        },
+        "source_composite": {
+         "bbox_x4": [
+          0,
+          0,
+          236,
+          184
+         ],
+         "centroid_1x": [
+          29.72,
+          20.8
+         ],
+         "area_x4": 19152,
+         "area_1x": 1197.0,
+         "tip_dist_x4": 143.32,
+         "tip_dist_norm": 0.5779,
+         "tip_angle_deg": 135.87
+        },
+        "iou_vs_source_composite": 0.5639,
+        "centroid_err_1x_px": 1.914,
+        "bbox_abs_err_1x_px": [
+         1.0,
+         1.0,
+         1.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -11.46,
+        "axe_tip_dist_err_norm": -0.0766
+       }
+      },
+      {
+       "frame": 7,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_07.png",
+       "bg_estimate_rgb": [
+        252.0,
+        252.0,
+        250.0
+       ],
+       "hi_figure_bbox": [
+        31,
+        46,
+        351,
+        345
+       ],
+       "hi_figure_height": 299,
+       "placement_1x": {
+        "ox": 2,
+        "oy": 3,
+        "nw": 58,
+        "nh": 47
+       },
+       "scale_norm": {
+        "ox": 2,
+        "oy": 3,
+        "nw": 58,
+        "nh": 47,
+        "src_composite_bbox_1x": [
+         1,
+         0,
+         62,
+         50
+        ],
+        "src_composite_area_1x": 1248.0,
+        "src_composite_fill_frac": 0.4092,
+        "gen_fill_frac": 0.4591,
+        "scale_k": 0.9441,
+        "hi_figure_bbox": [
+         31,
+         46,
+         351,
+         345
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 114,
+       "style_stats": {
+        "adjacent_pairs": 38828,
+        "flat_pair_frac": 0.868,
+        "blurred_pair_frac": 0.0722,
+        "hard_step_frac_ge24": 0.0451,
+        "soft_share_of_nonzero": 0.5472,
+        "mean_abs_luma_step": 4.11,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1247,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 4988,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3244,
+        "unique_indexed_colours": 114,
+        "unique_raw_colours": 114,
+        "block_px": {
+         "fixed_real_colour_palette": 19952
+        }
+       },
+       "motion": {
+        "frame": 7,
+        "generated": {
+         "bbox_x4": [
+          8,
+          12,
+          240,
+          200
+         ],
+         "centroid_1x": [
+          31.34,
+          21.49
+         ],
+         "area_x4": 19952,
+         "area_1x": 1247.0,
+         "tip_x4": [
+          20.0,
+          155.0
+         ],
+         "tip_dist_x4": 125.96,
+         "tip_dist_norm": 0.5079,
+         "tip_angle_deg": 146.76
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          0,
+          248,
+          200
+         ],
+         "centroid_1x": [
+          29.64,
+          21.79
+         ],
+         "area_x4": 19968,
+         "area_1x": 1248.0,
+         "tip_dist_x4": 139.08,
+         "tip_dist_norm": 0.5608,
+         "tip_angle_deg": 41.32
+        },
+        "iou_vs_source_composite": 0.5682,
+        "centroid_err_1x_px": 1.726,
+        "bbox_abs_err_1x_px": [
+         1.0,
+         3.0,
+         2.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -105.44,
+        "axe_tip_dist_err_norm": -0.0529
+       }
+      },
+      {
+       "frame": 8,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_08.png",
+       "bg_estimate_rgb": [
+        252.0,
+        251.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        41,
+        47,
+        346,
+        357
+       ],
+       "hi_figure_height": 310,
+       "placement_1x": {
+        "ox": 4,
+        "oy": 7,
+        "nw": 54,
+        "nh": 50
+       },
+       "scale_norm": {
+        "ox": 4,
+        "oy": 7,
+        "nw": 54,
+        "nh": 50,
+        "src_composite_bbox_1x": [
+         1,
+         1,
+         62,
+         57
+        ],
+        "src_composite_area_1x": 1291.0,
+        "src_composite_fill_frac": 0.3779,
+        "gen_fill_frac": 0.4756,
+        "scale_k": 0.8914,
+        "hi_figure_bbox": [
+         41,
+         47,
+         346,
+         357
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 120,
+       "style_stats": {
+        "adjacent_pairs": 39600,
+        "flat_pair_frac": 0.8678,
+        "blurred_pair_frac": 0.0727,
+        "hard_step_frac_ge24": 0.0445,
+        "soft_share_of_nonzero": 0.55,
+        "mean_abs_luma_step": 4.37,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1272,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5088,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3309,
+        "unique_indexed_colours": 120,
+        "unique_raw_colours": 120,
+        "block_px": {
+         "fixed_real_colour_palette": 20352
+        }
+       },
+       "motion": {
+        "frame": 8,
+        "generated": {
+         "bbox_x4": [
+          16,
+          28,
+          232,
+          228
+         ],
+         "centroid_1x": [
+          30.93,
+          26.47
+         ],
+         "area_x4": 20352,
+         "area_1x": 1272.0,
+         "tip_x4": [
+          163.0,
+          227.0
+         ],
+         "tip_dist_x4": 127.31,
+         "tip_dist_norm": 0.5134,
+         "tip_angle_deg": 72.04
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          4,
+          248,
+          228
+         ],
+         "centroid_1x": [
+          29.75,
+          22.82
+         ],
+         "area_x4": 20656,
+         "area_1x": 1291.0,
+         "tip_dist_x4": 137.93,
+         "tip_dist_norm": 0.5562,
+         "tip_angle_deg": 138.32
+        },
+        "iou_vs_source_composite": 0.5338,
+        "centroid_err_1x_px": 3.836,
+        "bbox_abs_err_1x_px": [
+         3.0,
+         6.0,
+         4.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 66.28,
+        "axe_tip_dist_err_norm": -0.0428
+       }
+      },
+      {
+       "frame": 9,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_09.png",
+       "bg_estimate_rgb": [
+        252.0,
+        251.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        51,
+        50,
+        344,
+        353
+       ],
+       "hi_figure_height": 303,
+       "placement_1x": {
+        "ox": 6,
+        "oy": 10,
+        "nw": 52,
+        "nh": 49
+       },
+       "scale_norm": {
+        "ox": 6,
+        "oy": 10,
+        "nw": 52,
+        "nh": 49,
+        "src_composite_bbox_1x": [
+         1,
+         1,
+         62,
+         59
+        ],
+        "src_composite_area_1x": 1294.0,
+        "src_composite_fill_frac": 0.3657,
+        "gen_fill_frac": 0.5082,
+        "scale_k": 0.8484,
+        "hi_figure_bbox": [
+         51,
+         50,
+         344,
+         353
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 139,
+       "style_stats": {
+        "adjacent_pairs": 40420,
+        "flat_pair_frac": 0.8694,
+        "blurred_pair_frac": 0.0656,
+        "hard_step_frac_ge24": 0.0474,
+        "soft_share_of_nonzero": 0.5023,
+        "mean_abs_luma_step": 4.32,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1296,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5184,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3371,
+        "unique_indexed_colours": 139,
+        "unique_raw_colours": 139,
+        "block_px": {
+         "fixed_real_colour_palette": 20736
+        }
+       },
+       "motion": {
+        "frame": 9,
+        "generated": {
+         "bbox_x4": [
+          24,
+          40,
+          232,
+          236
+         ],
+         "centroid_1x": [
+          31.33,
+          29.59
+         ],
+         "area_x4": 20736,
+         "area_1x": 1296.0,
+         "tip_x4": [
+          24.0,
+          48.0
+         ],
+         "tip_dist_x4": 123.35,
+         "tip_dist_norm": 0.4974,
+         "tip_angle_deg": -145.23
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          4,
+          248,
+          236
+         ],
+         "centroid_1x": [
+          29.7,
+          23.4
+         ],
+         "area_x4": 20704,
+         "area_1x": 1294.0,
+         "tip_dist_x4": 143.93,
+         "tip_dist_norm": 0.5804,
+         "tip_angle_deg": 100.72
+        },
+        "iou_vs_source_composite": 0.4741,
+        "centroid_err_1x_px": 6.401,
+        "bbox_abs_err_1x_px": [
+         5.0,
+         9.0,
+         4.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 245.95,
+        "axe_tip_dist_err_norm": -0.083
+       }
+      },
+      {
+       "frame": 10,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_10.png",
+       "bg_estimate_rgb": [
+        251.0,
+        251.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        48,
+        48,
+        339,
+        348
+       ],
+       "hi_figure_height": 300,
+       "placement_1x": {
+        "ox": 6,
+        "oy": 12,
+        "nw": 51,
+        "nh": 49
+       },
+       "scale_norm": {
+        "ox": 6,
+        "oy": 12,
+        "nw": 51,
+        "nh": 49,
+        "src_composite_bbox_1x": [
+         1,
+         2,
+         62,
+         61
+        ],
+        "src_composite_area_1x": 1290.0,
+        "src_composite_fill_frac": 0.3584,
+        "gen_fill_frac": 0.5093,
+        "scale_k": 0.8389,
+        "hi_figure_bbox": [
+         48,
+         48,
+         339,
+         348
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 125,
+       "style_stats": {
+        "adjacent_pairs": 38952,
+        "flat_pair_frac": 0.8745,
+        "blurred_pair_frac": 0.0654,
+        "hard_step_frac_ge24": 0.0447,
+        "soft_share_of_nonzero": 0.5213,
+        "mean_abs_luma_step": 4.17,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1250,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5000,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3252,
+        "unique_indexed_colours": 125,
+        "unique_raw_colours": 125,
+        "block_px": {
+         "fixed_real_colour_palette": 20000
+        }
+       },
+       "motion": {
+        "frame": 10,
+        "generated": {
+         "bbox_x4": [
+          24,
+          48,
+          228,
+          244
+         ],
+         "centroid_1x": [
+          31.45,
+          31.59
+         ],
+         "area_x4": 20000,
+         "area_1x": 1250.0,
+         "tip_x4": [
+          167.0,
+          243.0
+         ],
+         "tip_dist_x4": 123.72,
+         "tip_dist_norm": 0.4989,
+         "tip_angle_deg": 70.54
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          8,
+          248,
+          244
+         ],
+         "centroid_1x": [
+          29.76,
+          23.51
+         ],
+         "area_x4": 20640,
+         "area_1x": 1290.0,
+         "tip_dist_x4": 150.89,
+         "tip_dist_norm": 0.6084,
+         "tip_angle_deg": 80.87
+        },
+        "iou_vs_source_composite": 0.4262,
+        "centroid_err_1x_px": 8.255,
+        "bbox_abs_err_1x_px": [
+         5.0,
+         10.0,
+         5.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 10.33,
+        "axe_tip_dist_err_norm": -0.1095
+       }
+      },
+      {
+       "frame": 11,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_11.png",
+       "bg_estimate_rgb": [
+        251.0,
+        251.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        47,
+        48,
+        340,
+        358
+       ],
+       "hi_figure_height": 310,
+       "placement_1x": {
+        "ox": 5,
+        "oy": 10,
+        "nw": 52,
+        "nh": 49
+       },
+       "scale_norm": {
+        "ox": 5,
+        "oy": 10,
+        "nw": 52,
+        "nh": 49,
+        "src_composite_bbox_1x": [
+         1,
+         2,
+         61,
+         59
+        ],
+        "src_composite_area_1x": 1274.0,
+        "src_composite_fill_frac": 0.3725,
+        "gen_fill_frac": 0.4942,
+        "scale_k": 0.8682,
+        "hi_figure_bbox": [
+         47,
+         48,
+         340,
+         358
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 123,
+       "style_stats": {
+        "adjacent_pairs": 39180,
+        "flat_pair_frac": 0.8684,
+        "blurred_pair_frac": 0.0712,
+        "hard_step_frac_ge24": 0.0443,
+        "soft_share_of_nonzero": 0.5407,
+        "mean_abs_luma_step": 4.2,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1257,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5028,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.327,
+        "unique_indexed_colours": 123,
+        "unique_raw_colours": 123,
+        "block_px": {
+         "fixed_real_colour_palette": 20112
+        }
+       },
+       "motion": {
+        "frame": 11,
+        "generated": {
+         "bbox_x4": [
+          20,
+          40,
+          228,
+          236
+         ],
+         "centroid_1x": [
+          30.76,
+          29.34
+         ],
+         "area_x4": 20112,
+         "area_1x": 1257.0,
+         "tip_x4": [
+          159.0,
+          235.0
+         ],
+         "tip_dist_x4": 123.0,
+         "tip_dist_norm": 0.496,
+         "tip_angle_deg": 73.01
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          8,
+          244,
+          236
+         ],
+         "centroid_1x": [
+          29.7,
+          23.1
+         ],
+         "area_x4": 20384,
+         "area_1x": 1274.0,
+         "tip_dist_x4": 146.19,
+         "tip_dist_norm": 0.5895,
+         "tip_angle_deg": 77.28
+        },
+        "iou_vs_source_composite": 0.4681,
+        "centroid_err_1x_px": 6.329,
+        "bbox_abs_err_1x_px": [
+         4.0,
+         8.0,
+         4.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 4.27,
+        "axe_tip_dist_err_norm": -0.0935
+       }
+      },
+      {
+       "frame": 12,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir0/frame_12.png",
+       "bg_estimate_rgb": [
+        251.0,
+        251.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        47,
+        48,
+        343,
+        349
+       ],
+       "hi_figure_height": 301,
+       "placement_1x": {
+        "ox": 4,
+        "oy": 7,
+        "nw": 52,
+        "nh": 49
+       },
+       "scale_norm": {
+        "ox": 4,
+        "oy": 7,
+        "nw": 52,
+        "nh": 49,
+        "src_composite_bbox_1x": [
+         1,
+         1,
+         59,
+         56
+        ],
+        "src_composite_area_1x": 1270.0,
+        "src_composite_fill_frac": 0.3981,
+        "gen_fill_frac": 0.504,
+        "scale_k": 0.8888,
+        "hi_figure_bbox": [
+         47,
+         48,
+         343,
+         349
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 125,
+       "style_stats": {
+        "adjacent_pairs": 39644,
+        "flat_pair_frac": 0.8699,
+        "blurred_pair_frac": 0.0699,
+        "hard_step_frac_ge24": 0.0453,
+        "soft_share_of_nonzero": 0.5376,
+        "mean_abs_luma_step": 4.35,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1273,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5092,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.3312,
+        "unique_indexed_colours": 125,
+        "unique_raw_colours": 125,
+        "block_px": {
+         "fixed_real_colour_palette": 20368
+        }
+       },
+       "motion": {
+        "frame": 12,
+        "generated": {
+         "bbox_x4": [
+          16,
+          28,
+          224,
+          224
+         ],
+         "centroid_1x": [
+          29.59,
+          26.72
+         ],
+         "area_x4": 20368,
+         "area_1x": 1273.0,
+         "tip_x4": [
+          171.0,
+          219.0
+         ],
+         "tip_dist_x4": 123.87,
+         "tip_dist_norm": 0.4995,
+         "tip_angle_deg": 64.85
+        },
+        "source_composite": {
+         "bbox_x4": [
+          4,
+          4,
+          236,
+          224
+         ],
+         "centroid_1x": [
+          29.69,
+          22.2
+         ],
+         "area_x4": 20320,
+         "area_1x": 1270.0,
+         "tip_dist_x4": 139.42,
+         "tip_dist_norm": 0.5622,
+         "tip_angle_deg": 137.49
+        },
+        "iou_vs_source_composite": 0.5155,
+        "centroid_err_1x_px": 4.521,
+        "bbox_abs_err_1x_px": [
+         3.0,
+         6.0,
+         3.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 72.64,
+        "axe_tip_dist_err_norm": -0.0627
+       }
+      }
+     ],
+     "motion": {
+      "n_frames": 13,
+      "iou_vs_source_composite_mean": 0.522,
+      "iou_vs_source_composite_min": 0.4262,
+      "centroid_err_vs_source_composite_1x_px": {
+       "mean": 4.042,
+       "max": 8.253
+      },
+      "centroid_traj_corr_x": 0.2632,
+      "centroid_traj_corr_y": 0.8165,
+      "bbox_traj_corr_vs_source_composite": {
+       "x0": 0.4031,
+       "y0": 0.8825,
+       "x1": 0.5751,
+       "y1": 1.0
+      },
+      "bbox_mae_vs_source_composite_1x_px": {
+       "x0": 3.23,
+       "y0": 5.46,
+       "x1": 3.08,
+       "y1": 0.0
+      },
+      "gen_area_1x_mean": 1232.38,
+      "source_composite_area_1x_mean": 1236.85,
+      "gen_area_rel_std": 0.0342,
+      "source_composite_area_rel_std": 0.038,
+      "silhouette_consec_iou_mean": 0.6238,
+      "source_composite_consec_iou_mean": 0.8379,
+      "axe_swing": {
+       "gen_angle_deg_range_circular": 169.28,
+       "source_angle_deg_range_circular": 97.55,
+       "gen_dist_norm_range": 0.0395,
+       "source_dist_norm_range": 0.054,
+       "angle_traj_corr": -0.2443,
+       "dist_traj_corr": -0.3548,
+       "gen_dist_traj_norm": [
+        0.5077,
+        0.4802,
+        0.5003,
+        0.4785,
+        0.4739,
+        0.4877,
+        0.5013,
+        0.5079,
+        0.5134,
+        0.4974,
+        0.4989,
+        0.496,
+        0.4995
+       ],
+       "source_dist_traj_norm": [
+        0.5621,
+        0.5544,
+        0.5615,
+        0.5906,
+        0.5833,
+        0.5862,
+        0.5779,
+        0.5608,
+        0.5562,
+        0.5804,
+        0.6084,
+        0.5895,
+        0.5622
+       ]
+      }
+     },
+     "raw_shape": {
+      "n_frames": 13,
+      "aspect_ratio_min": 0.945,
+      "aspect_ratio_max": 1.123,
+      "aspect_ratio_range": 0.178,
+      "aspect_ratio_rel_std": 0.0631,
+      "height_rel_std": 0.0499,
+      "width_rel_std": 0.0309,
+      "area_rel_std": 0.0158,
+      "fill_fraction_range": 0.096
+     },
+     "consistency": {
+      "generated": {
+       "allpairs_mad_pct": 12.0785,
+       "allpairs_corr": 0.1786,
+       "consec_mad_pct": 10.6694,
+       "consec_corr": 0.2404,
+       "n_pairs": 78,
+       "n_consec": 13
+      },
+      "source": {
+       "allpairs_mad_pct": 7.3548,
+       "allpairs_corr": 0.5391,
+       "consec_mad_pct": 4.8021,
+       "consec_corr": 0.7058,
+       "n_pairs": 78,
+       "n_consec": 13
+      },
+      "note": "RGB MAD (% full 8-bit range) / luma correlation over common opaque silhouette pixels; all-pairs and consecutive incl. loop wrap"
+     },
+     "face_body_metrics": {
+      "applicable": false,
+      "note": "beetle has no human face/head-core (no hair/skin palette ranges); sprite_face source-head metrics are n/a \u2014 silhouette consistency replaces them"
+     },
+     "clipping_x4_total": 0,
+     "clipping_x4_max_frame": 0
+    },
+    "beetle/attack/dir2": {
+     "clip": "attack_dir2",
+     "compass": "W",
+     "n_frames": 13,
+     "run": {
+      "arm": "arm1",
+      "creature": "beetle",
+      "action": "attack",
+      "dir": 2,
+      "clip": "attack_dir2",
+      "compass": "W",
+      "frames_driving": 13,
+      "length_padded": 13,
+      "res": 384,
+      "steps": 6,
+      "seed": 12345,
+      "cache": true,
+      "elapsed_s": 40.67,
+      "peak_server_rss_gb": 10.54,
+      "prompt_id": "1da241ec-7215-4469-8d91-39037e68c53c",
+      "outputs_saved": 13,
+      "out_raw": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2"
+     },
+     "prompts": {
+      "positive": "Character Description: A large monstrous black horned beetle with a glossy dark brown-black chitinous shell, a thick armoured carapace split by a central seam, a pair of curved horns and mandibles on the head, orange-brown highlights along the ridges and joints and six spiny legs. Full body, entire beetle visible, stylized heroic fantasy RPG monster sprite painting, painterly oil brushwork, crisp dark outline.\nBackground description: flat solid pure white background, no ground shadow, no scenery, no text, full figure centred.",
+      "negative": "blurry, low quality, distorted, deformed legs, extra legs, bad anatomy, text, watermark, scenery, ground shadow, flickering identity, colour shift, cropped body",
+      "positive_pose": "A large horned beetle performing a melee attack: rearing up, raising its horned head and front legs, lunging forward to bite and gore, then settling back to guard, camera static."
+     },
+     "frames": [
+      {
+       "frame": 0,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_00.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        251.0
+       ],
+       "hi_figure_bbox": [
+        26,
+        137,
+        384,
+        354
+       ],
+       "hi_figure_height": 217,
+       "placement_1x": {
+        "ox": 12,
+        "oy": 12,
+        "nw": 64,
+        "nh": 39
+       },
+       "scale_norm": {
+        "ox": 12,
+        "oy": 12,
+        "nw": 64,
+        "nh": 39,
+        "src_composite_bbox_1x": [
+         5,
+         4,
+         83,
+         51
+        ],
+        "src_composite_area_1x": 1309.0,
+        "src_composite_fill_frac": 0.3571,
+        "gen_fill_frac": 0.5278,
+        "scale_k": 0.8225,
+        "hi_figure_bbox": [
+         26,
+         137,
+         384,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 106,
+       "style_stats": {
+        "adjacent_pairs": 40844,
+        "flat_pair_frac": 0.8837,
+        "blurred_pair_frac": 0.0594,
+        "hard_step_frac_ge24": 0.0422,
+        "soft_share_of_nonzero": 0.5109,
+        "mean_abs_luma_step": 5.6,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1299,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5196,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2871,
+        "unique_indexed_colours": 106,
+        "unique_raw_colours": 106,
+        "block_px": {
+         "fixed_real_colour_palette": 20784
+        }
+       },
+       "motion": {
+        "frame": 0,
+        "generated": {
+         "bbox_x4": [
+          48,
+          48,
+          304,
+          204
+         ],
+         "centroid_1x": [
+          47.4,
+          29.09
+         ],
+         "area_x4": 20784,
+         "area_1x": 1299.0,
+         "tip_x4": [
+          48.0,
+          147.0
+         ],
+         "tip_dist_x4": 144.89,
+         "tip_dist_norm": 0.6966,
+         "tip_angle_deg": 167.8
+        },
+        "source_composite": {
+         "bbox_x4": [
+          20,
+          16,
+          332,
+          204
+         ],
+         "centroid_1x": [
+          49.82,
+          20.96
+         ],
+         "area_x4": 20944,
+         "area_1x": 1309.0,
+         "tip_dist_x4": 181.95,
+         "tip_dist_norm": 0.8748,
+         "tip_angle_deg": 170.14
+        },
+        "iou_vs_source_composite": 0.3748,
+        "centroid_err_1x_px": 8.483,
+        "bbox_abs_err_1x_px": [
+         7.0,
+         8.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 2.34,
+        "axe_tip_dist_err_norm": -0.1782
+       }
+      },
+      {
+       "frame": 1,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_01.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        252.0
+       ],
+       "hi_figure_bbox": [
+        39,
+        146,
+        384,
+        352
+       ],
+       "hi_figure_height": 206,
+       "placement_1x": {
+        "ox": 16,
+        "oy": 13,
+        "nw": 63,
+        "nh": 37
+       },
+       "scale_norm": {
+        "ox": 16,
+        "oy": 13,
+        "nw": 63,
+        "nh": 37,
+        "src_composite_bbox_1x": [
+         8,
+         5,
+         86,
+         50
+        ],
+        "src_composite_area_1x": 1310.0,
+        "src_composite_fill_frac": 0.3732,
+        "gen_fill_frac": 0.566,
+        "scale_k": 0.8121,
+        "hi_figure_bbox": [
+         39,
+         146,
+         384,
+         352
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 110,
+       "style_stats": {
+        "adjacent_pairs": 41332,
+        "flat_pair_frac": 0.883,
+        "blurred_pair_frac": 0.0605,
+        "hard_step_frac_ge24": 0.0376,
+        "soft_share_of_nonzero": 0.517,
+        "mean_abs_luma_step": 3.82,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1316,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5264,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2909,
+        "unique_indexed_colours": 110,
+        "unique_raw_colours": 110,
+        "block_px": {
+         "fixed_real_colour_palette": 21056
+        }
+       },
+       "motion": {
+        "frame": 1,
+        "generated": {
+         "bbox_x4": [
+          64,
+          52,
+          316,
+          200
+         ],
+         "centroid_1x": [
+          52.66,
+          29.9
+         ],
+         "area_x4": 21056,
+         "area_1x": 1316.0,
+         "tip_x4": [
+          64.0,
+          155.0
+         ],
+         "tip_dist_x4": 150.84,
+         "tip_dist_norm": 0.7252,
+         "tip_angle_deg": 166.43
+        },
+        "source_composite": {
+         "bbox_x4": [
+          32,
+          20,
+          344,
+          200
+         ],
+         "centroid_1x": [
+          52.72,
+          22.5
+         ],
+         "area_x4": 20960,
+         "area_1x": 1310.0,
+         "tip_dist_x4": 184.71,
+         "tip_dist_norm": 0.888,
+         "tip_angle_deg": -165.57
+        },
+        "iou_vs_source_composite": 0.4118,
+        "centroid_err_1x_px": 7.4,
+        "bbox_abs_err_1x_px": [
+         8.0,
+         8.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -332.0,
+        "axe_tip_dist_err_norm": -0.1628
+       }
+      },
+      {
+       "frame": 2,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_02.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        252.0
+       ],
+       "hi_figure_bbox": [
+        31,
+        142,
+        384,
+        352
+       ],
+       "hi_figure_height": 210,
+       "placement_1x": {
+        "ox": 18,
+        "oy": 12,
+        "nw": 63,
+        "nh": 38
+       },
+       "scale_norm": {
+        "ox": 18,
+        "oy": 12,
+        "nw": 63,
+        "nh": 38,
+        "src_composite_bbox_1x": [
+         12,
+         6,
+         86,
+         50
+        ],
+        "src_composite_area_1x": 1308.0,
+        "src_composite_fill_frac": 0.4017,
+        "gen_fill_frac": 0.549,
+        "scale_k": 0.8554,
+        "hi_figure_bbox": [
+         31,
+         142,
+         384,
+         352
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 118,
+       "style_stats": {
+        "adjacent_pairs": 41552,
+        "flat_pair_frac": 0.8768,
+        "blurred_pair_frac": 0.0685,
+        "hard_step_frac_ge24": 0.0366,
+        "soft_share_of_nonzero": 0.5563,
+        "mean_abs_luma_step": 3.71,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1323,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5292,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2924,
+        "unique_indexed_colours": 118,
+        "unique_raw_colours": 118,
+        "block_px": {
+         "fixed_real_colour_palette": 21168
+        }
+       },
+       "motion": {
+        "frame": 2,
+        "generated": {
+         "bbox_x4": [
+          72,
+          48,
+          324,
+          200
+         ],
+         "centroid_1x": [
+          54.15,
+          28.99
+         ],
+         "area_x4": 21168,
+         "area_1x": 1323.0,
+         "tip_x4": [
+          72.0,
+          143.0
+         ],
+         "tip_dist_x4": 147.1,
+         "tip_dist_norm": 0.7072,
+         "tip_angle_deg": 169.41
+        },
+        "source_composite": {
+         "bbox_x4": [
+          48,
+          24,
+          344,
+          200
+         ],
+         "centroid_1x": [
+          53.68,
+          22.89
+         ],
+         "area_x4": 20928,
+         "area_1x": 1308.0,
+         "tip_dist_x4": 179.87,
+         "tip_dist_norm": 0.8648,
+         "tip_angle_deg": -157.94
+        },
+        "iou_vs_source_composite": 0.4731,
+        "centroid_err_1x_px": 6.118,
+        "bbox_abs_err_1x_px": [
+         6.0,
+         6.0,
+         5.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -327.35,
+        "axe_tip_dist_err_norm": -0.1576
+       }
+      },
+      {
+       "frame": 3,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_03.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        253.0
+       ],
+       "hi_figure_bbox": [
+        18,
+        132,
+        384,
+        352
+       ],
+       "hi_figure_height": 220,
+       "placement_1x": {
+        "ox": 15,
+        "oy": 10,
+        "nw": 65,
+        "nh": 40
+       },
+       "scale_norm": {
+        "ox": 15,
+        "oy": 10,
+        "nw": 65,
+        "nh": 40,
+        "src_composite_bbox_1x": [
+         9,
+         3,
+         86,
+         50
+        ],
+        "src_composite_area_1x": 1308.0,
+        "src_composite_fill_frac": 0.3614,
+        "gen_fill_frac": 0.5109,
+        "scale_k": 0.8411,
+        "hi_figure_bbox": [
+         18,
+         132,
+         384,
+         352
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 115,
+       "style_stats": {
+        "adjacent_pairs": 41364,
+        "flat_pair_frac": 0.8842,
+        "blurred_pair_frac": 0.0592,
+        "hard_step_frac_ge24": 0.0391,
+        "soft_share_of_nonzero": 0.5109,
+        "mean_abs_luma_step": 3.75,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1319,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5276,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2916,
+        "unique_indexed_colours": 115,
+        "unique_raw_colours": 115,
+        "block_px": {
+         "fixed_real_colour_palette": 21104
+        }
+       },
+       "motion": {
+        "frame": 3,
+        "generated": {
+         "bbox_x4": [
+          60,
+          40,
+          320,
+          200
+         ],
+         "centroid_1x": [
+          51.67,
+          27.3
+         ],
+         "area_x4": 21104,
+         "area_1x": 1319.0,
+         "tip_x4": [
+          60.0,
+          104.0
+         ],
+         "tip_dist_x4": 146.79,
+         "tip_dist_norm": 0.7057,
+         "tip_angle_deg": -177.97
+        },
+        "source_composite": {
+         "bbox_x4": [
+          36,
+          12,
+          344,
+          200
+         ],
+         "centroid_1x": [
+          52.96,
+          21.99
+         ],
+         "area_x4": 20928,
+         "area_1x": 1308.0,
+         "tip_dist_x4": 191.55,
+         "tip_dist_norm": 0.9209,
+         "tip_angle_deg": -156.64
+        },
+        "iou_vs_source_composite": 0.4808,
+        "centroid_err_1x_px": 5.464,
+        "bbox_abs_err_1x_px": [
+         6.0,
+         7.0,
+         6.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 21.33,
+        "axe_tip_dist_err_norm": -0.2152
+       }
+      },
+      {
+       "frame": 4,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_04.png",
+       "bg_estimate_rgb": [
+        255.0,
+        255.0,
+        253.0
+       ],
+       "hi_figure_bbox": [
+        13,
+        131,
+        384,
+        352
+       ],
+       "hi_figure_height": 221,
+       "placement_1x": {
+        "ox": 10,
+        "oy": 11,
+        "nw": 64,
+        "nh": 40
+       },
+       "scale_norm": {
+        "ox": 10,
+        "oy": 11,
+        "nw": 64,
+        "nh": 40,
+        "src_composite_bbox_1x": [
+         2,
+         0,
+         83,
+         51
+        ],
+        "src_composite_area_1x": 1290.0,
+        "src_composite_fill_frac": 0.3123,
+        "gen_fill_frac": 0.5039,
+        "scale_k": 0.7872,
+        "hi_figure_bbox": [
+         13,
+         131,
+         384,
+         352
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 129,
+       "style_stats": {
+        "adjacent_pairs": 40376,
+        "flat_pair_frac": 0.8856,
+        "blurred_pair_frac": 0.054,
+        "hard_step_frac_ge24": 0.0422,
+        "soft_share_of_nonzero": 0.4719,
+        "mean_abs_luma_step": 3.87,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1288,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5152,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2847,
+        "unique_indexed_colours": 129,
+        "unique_raw_colours": 129,
+        "block_px": {
+         "fixed_real_colour_palette": 20608
+        }
+       },
+       "motion": {
+        "frame": 4,
+        "generated": {
+         "bbox_x4": [
+          40,
+          44,
+          296,
+          204
+         ],
+         "centroid_1x": [
+          46.44,
+          28.13
+         ],
+         "area_x4": 20608,
+         "area_1x": 1288.0,
+         "tip_x4": [
+          40.0,
+          96.0
+         ],
+         "tip_dist_x4": 146.69,
+         "tip_dist_norm": 0.7052,
+         "tip_angle_deg": -173.53
+        },
+        "source_composite": {
+         "bbox_x4": [
+          8,
+          0,
+          332,
+          204
+         ],
+         "centroid_1x": [
+          48.22,
+          18.83
+         ],
+         "area_x4": 20640,
+         "area_1x": 1290.0,
+         "tip_dist_x4": 195.93,
+         "tip_dist_norm": 0.942,
+         "tip_angle_deg": -157.39
+        },
+        "iou_vs_source_composite": 0.3254,
+        "centroid_err_1x_px": 9.469,
+        "bbox_abs_err_1x_px": [
+         8.0,
+         11.0,
+         9.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 16.14,
+        "axe_tip_dist_err_norm": -0.2368
+       }
+      },
+      {
+       "frame": 5,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_05.png",
+       "bg_estimate_rgb": [
+        255.0,
+        254.0,
+        251.0
+       ],
+       "hi_figure_bbox": [
+        0,
+        121,
+        376,
+        354
+       ],
+       "hi_figure_height": 233,
+       "placement_1x": {
+        "ox": 8,
+        "oy": 10,
+        "nw": 67,
+        "nh": 40
+       },
+       "scale_norm": {
+        "ox": 8,
+        "oy": 10,
+        "nw": 67,
+        "nh": 40,
+        "src_composite_bbox_1x": [
+         0,
+         0,
+         83,
+         50
+        ],
+        "src_composite_area_1x": 1292.0,
+        "src_composite_fill_frac": 0.3113,
+        "gen_fill_frac": 0.4746,
+        "scale_k": 0.8099,
+        "hi_figure_bbox": [
+         0,
+         121,
+         376,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 117,
+       "style_stats": {
+        "adjacent_pairs": 39448,
+        "flat_pair_frac": 0.8672,
+        "blurred_pair_frac": 0.0699,
+        "hard_step_frac_ge24": 0.0446,
+        "soft_share_of_nonzero": 0.526,
+        "mean_abs_luma_step": 4.23,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1260,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5040,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2785,
+        "unique_indexed_colours": 117,
+        "unique_raw_colours": 117,
+        "block_px": {
+         "fixed_real_colour_palette": 20160
+        }
+       },
+       "motion": {
+        "frame": 5,
+        "generated": {
+         "bbox_x4": [
+          32,
+          40,
+          296,
+          200
+         ],
+         "centroid_1x": [
+          45.44,
+          26.19
+         ],
+         "area_x4": 20160,
+         "area_1x": 1260.0,
+         "tip_x4": [
+          32.0,
+          80.0
+         ],
+         "tip_dist_x4": 151.79,
+         "tip_dist_norm": 0.7298,
+         "tip_angle_deg": -170.6
+        },
+        "source_composite": {
+         "bbox_x4": [
+          0,
+          0,
+          332,
+          200
+         ],
+         "centroid_1x": [
+          45.55,
+          17.9
+         ],
+         "area_x4": 20672,
+         "area_1x": 1292.0,
+         "tip_dist_x4": 192.06,
+         "tip_dist_norm": 0.9234,
+         "tip_angle_deg": -158.11
+        },
+        "iou_vs_source_composite": 0.3524,
+        "centroid_err_1x_px": 8.291,
+        "bbox_abs_err_1x_px": [
+         8.0,
+         10.0,
+         9.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 12.49,
+        "axe_tip_dist_err_norm": -0.1936
+       }
+      },
+      {
+       "frame": 6,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_06.png",
+       "bg_estimate_rgb": [
+        254.0,
+        253.0,
+        251.0
+       ],
+       "hi_figure_bbox": [
+        6,
+        128,
+        384,
+        354
+       ],
+       "hi_figure_height": 226,
+       "placement_1x": {
+        "ox": 8,
+        "oy": 12,
+        "nw": 69,
+        "nh": 39
+       },
+       "scale_norm": {
+        "ox": 8,
+        "oy": 12,
+        "nw": 69,
+        "nh": 39,
+        "src_composite_bbox_1x": [
+         0,
+         4,
+         84,
+         51
+        ],
+        "src_composite_area_1x": 1298.0,
+        "src_composite_fill_frac": 0.3288,
+        "gen_fill_frac": 0.488,
+        "scale_k": 0.8208,
+        "hi_figure_bbox": [
+         6,
+         128,
+         384,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 138,
+       "style_stats": {
+        "adjacent_pairs": 40724,
+        "flat_pair_frac": 0.8669,
+        "blurred_pair_frac": 0.0669,
+        "hard_step_frac_ge24": 0.0435,
+        "soft_share_of_nonzero": 0.5026,
+        "mean_abs_luma_step": 4.13,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1301,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5204,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2876,
+        "unique_indexed_colours": 138,
+        "unique_raw_colours": 138,
+        "block_px": {
+         "fixed_real_colour_palette": 20816
+        }
+       },
+       "motion": {
+        "frame": 6,
+        "generated": {
+         "bbox_x4": [
+          32,
+          48,
+          308,
+          204
+         ],
+         "centroid_1x": [
+          46.19,
+          28.33
+         ],
+         "area_x4": 20816,
+         "area_1x": 1301.0,
+         "tip_x4": [
+          32.0,
+          96.0
+         ],
+         "tip_dist_x4": 153.73,
+         "tip_dist_norm": 0.7391,
+         "tip_angle_deg": -173.53
+        },
+        "source_composite": {
+         "bbox_x4": [
+          0,
+          16,
+          336,
+          204
+         ],
+         "centroid_1x": [
+          47.89,
+          19.32
+         ],
+         "area_x4": 20768,
+         "area_1x": 1298.0,
+         "tip_dist_x4": 198.82,
+         "tip_dist_norm": 0.9559,
+         "tip_angle_deg": -164.46
+        },
+        "iou_vs_source_composite": 0.3376,
+        "centroid_err_1x_px": 9.169,
+        "bbox_abs_err_1x_px": [
+         8.0,
+         8.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 9.07,
+        "axe_tip_dist_err_norm": -0.2168
+       }
+      },
+      {
+       "frame": 7,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_07.png",
+       "bg_estimate_rgb": [
+        254.0,
+        252.0,
+        250.0
+       ],
+       "hi_figure_bbox": [
+        15,
+        135,
+        384,
+        354
+       ],
+       "hi_figure_height": 219,
+       "placement_1x": {
+        "ox": 8,
+        "oy": 12,
+        "nw": 69,
+        "nh": 38
+       },
+       "scale_norm": {
+        "ox": 8,
+        "oy": 12,
+        "nw": 69,
+        "nh": 38,
+        "src_composite_bbox_1x": [
+         2,
+         5,
+         84,
+         50
+        ],
+        "src_composite_area_1x": 1322.0,
+        "src_composite_fill_frac": 0.3583,
+        "gen_fill_frac": 0.5095,
+        "scale_k": 0.8386,
+        "hi_figure_bbox": [
+         15,
+         135,
+         384,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 116,
+       "style_stats": {
+        "adjacent_pairs": 41208,
+        "flat_pair_frac": 0.8597,
+        "blurred_pair_frac": 0.0766,
+        "hard_step_frac_ge24": 0.0434,
+        "soft_share_of_nonzero": 0.546,
+        "mean_abs_luma_step": 3.83,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1316,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5264,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2909,
+        "unique_indexed_colours": 116,
+        "unique_raw_colours": 116,
+        "block_px": {
+         "fixed_real_colour_palette": 21056
+        }
+       },
+       "motion": {
+        "frame": 7,
+        "generated": {
+         "bbox_x4": [
+          32,
+          48,
+          308,
+          200
+         ],
+         "centroid_1x": [
+          46.94,
+          28.38
+         ],
+         "area_x4": 21056,
+         "area_1x": 1316.0,
+         "tip_x4": [
+          32.0,
+          123.0
+         ],
+         "tip_dist_x4": 156.07,
+         "tip_dist_norm": 0.7503,
+         "tip_angle_deg": 176.51
+        },
+        "source_composite": {
+         "bbox_x4": [
+          8,
+          20,
+          336,
+          200
+         ],
+         "centroid_1x": [
+          49.36,
+          20.91
+         ],
+         "area_x4": 21152,
+         "area_1x": 1322.0,
+         "tip_dist_x4": 192.78,
+         "tip_dist_norm": 0.9268,
+         "tip_angle_deg": -169.35
+        },
+        "iou_vs_source_composite": 0.398,
+        "centroid_err_1x_px": 7.852,
+        "bbox_abs_err_1x_px": [
+         6.0,
+         7.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -345.86,
+        "axe_tip_dist_err_norm": -0.1765
+       }
+      },
+      {
+       "frame": 8,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_08.png",
+       "bg_estimate_rgb": [
+        253.0,
+        252.0,
+        250.0
+       ],
+       "hi_figure_bbox": [
+        17,
+        138,
+        384,
+        354
+       ],
+       "hi_figure_height": 216,
+       "placement_1x": {
+        "ox": 9,
+        "oy": 13,
+        "nw": 69,
+        "nh": 37
+       },
+       "scale_norm": {
+        "ox": 9,
+        "oy": 13,
+        "nw": 69,
+        "nh": 37,
+        "src_composite_bbox_1x": [
+         2,
+         5,
+         85,
+         50
+        ],
+        "src_composite_area_1x": 1315.0,
+        "src_composite_fill_frac": 0.3521,
+        "gen_fill_frac": 0.5121,
+        "scale_k": 0.8291,
+        "hi_figure_bbox": [
+         17,
+         138,
+         384,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 125,
+       "style_stats": {
+        "adjacent_pairs": 40576,
+        "flat_pair_frac": 0.8565,
+        "blurred_pair_frac": 0.0774,
+        "hard_step_frac_ge24": 0.0471,
+        "soft_share_of_nonzero": 0.5391,
+        "mean_abs_luma_step": 4.25,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1295,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5180,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2863,
+        "unique_indexed_colours": 125,
+        "unique_raw_colours": 125,
+        "block_px": {
+         "fixed_real_colour_palette": 20720
+        }
+       },
+       "motion": {
+        "frame": 8,
+        "generated": {
+         "bbox_x4": [
+          36,
+          52,
+          312,
+          200
+         ],
+         "centroid_1x": [
+          48.15,
+          29.32
+         ],
+         "area_x4": 20720,
+         "area_1x": 1295.0,
+         "tip_x4": [
+          36.0,
+          135.0
+         ],
+         "tip_dist_x4": 157.59,
+         "tip_dist_norm": 0.7577,
+         "tip_angle_deg": 173.54
+        },
+        "source_composite": {
+         "bbox_x4": [
+          8,
+          20,
+          340,
+          200
+         ],
+         "centroid_1x": [
+          50.6,
+          22.32
+         ],
+         "area_x4": 21040,
+         "area_1x": 1315.0,
+         "tip_dist_x4": 194.62,
+         "tip_dist_norm": 0.9357,
+         "tip_angle_deg": -177.26
+        },
+        "iou_vs_source_composite": 0.4131,
+        "centroid_err_1x_px": 7.416,
+        "bbox_abs_err_1x_px": [
+         7.0,
+         8.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -350.8,
+        "axe_tip_dist_err_norm": -0.178
+       }
+      },
+      {
+       "frame": 9,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_09.png",
+       "bg_estimate_rgb": [
+        253.0,
+        252.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        19,
+        144,
+        384,
+        355
+       ],
+       "hi_figure_height": 211,
+       "placement_1x": {
+        "ox": 12,
+        "oy": 12,
+        "nw": 66,
+        "nh": 38
+       },
+       "scale_norm": {
+        "ox": 12,
+        "oy": 12,
+        "nw": 66,
+        "nh": 38,
+        "src_composite_bbox_1x": [
+         6,
+         5,
+         85,
+         50
+        ],
+        "src_composite_area_1x": 1298.0,
+        "src_composite_fill_frac": 0.3651,
+        "gen_fill_frac": 0.5253,
+        "scale_k": 0.8337,
+        "hi_figure_bbox": [
+         19,
+         144,
+         384,
+         355
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 141,
+       "style_stats": {
+        "adjacent_pairs": 41244,
+        "flat_pair_frac": 0.8612,
+        "blurred_pair_frac": 0.0688,
+        "hard_step_frac_ge24": 0.0495,
+        "soft_share_of_nonzero": 0.4955,
+        "mean_abs_luma_step": 4.79,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1315,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5260,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2907,
+        "unique_indexed_colours": 141,
+        "unique_raw_colours": 141,
+        "block_px": {
+         "fixed_real_colour_palette": 21040
+        }
+       },
+       "motion": {
+        "frame": 9,
+        "generated": {
+         "bbox_x4": [
+          48,
+          48,
+          312,
+          200
+         ],
+         "centroid_1x": [
+          48.96,
+          29.36
+         ],
+         "area_x4": 21040,
+         "area_1x": 1315.0,
+         "tip_x4": [
+          48.0,
+          151.0
+         ],
+         "tip_dist_x4": 151.6,
+         "tip_dist_norm": 0.7288,
+         "tip_angle_deg": 167.21
+        },
+        "source_composite": {
+         "bbox_x4": [
+          24,
+          20,
+          340,
+          200
+         ],
+         "centroid_1x": [
+          51.49,
+          22.97
+         ],
+         "area_x4": 20768,
+         "area_1x": 1298.0,
+         "tip_dist_x4": 184.59,
+         "tip_dist_norm": 0.8875,
+         "tip_angle_deg": 170.3
+        },
+        "iou_vs_source_composite": 0.4436,
+        "centroid_err_1x_px": 6.873,
+        "bbox_abs_err_1x_px": [
+         6.0,
+         7.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 3.09,
+        "axe_tip_dist_err_norm": -0.1587
+       }
+      },
+      {
+       "frame": 10,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_10.png",
+       "bg_estimate_rgb": [
+        253.0,
+        252.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        16,
+        140,
+        384,
+        354
+       ],
+       "hi_figure_height": 214,
+       "placement_1x": {
+        "ox": 12,
+        "oy": 12,
+        "nw": 66,
+        "nh": 38
+       },
+       "scale_norm": {
+        "ox": 12,
+        "oy": 12,
+        "nw": 66,
+        "nh": 38,
+        "src_composite_bbox_1x": [
+         6,
+         5,
+         85,
+         50
+        ],
+        "src_composite_area_1x": 1280.0,
+        "src_composite_fill_frac": 0.3601,
+        "gen_fill_frac": 0.5149,
+        "scale_k": 0.8362,
+        "hi_figure_bbox": [
+         16,
+         140,
+         384,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 138,
+       "style_stats": {
+        "adjacent_pairs": 40484,
+        "flat_pair_frac": 0.8641,
+        "blurred_pair_frac": 0.0656,
+        "hard_step_frac_ge24": 0.0488,
+        "soft_share_of_nonzero": 0.4829,
+        "mean_abs_luma_step": 4.52,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1292,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5168,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2856,
+        "unique_indexed_colours": 138,
+        "unique_raw_colours": 138,
+        "block_px": {
+         "fixed_real_colour_palette": 20672
+        }
+       },
+       "motion": {
+        "frame": 10,
+        "generated": {
+         "bbox_x4": [
+          48,
+          48,
+          312,
+          200
+         ],
+         "centroid_1x": [
+          48.82,
+          29.13
+         ],
+         "area_x4": 20672,
+         "area_1x": 1292.0,
+         "tip_x4": [
+          48.0,
+          100.0
+         ],
+         "tip_dist_x4": 148.2,
+         "tip_dist_norm": 0.7125,
+         "tip_angle_deg": -173.6
+        },
+        "source_composite": {
+         "bbox_x4": [
+          24,
+          20,
+          340,
+          200
+         ],
+         "centroid_1x": [
+          51.71,
+          23.0
+         ],
+         "area_x4": 20480,
+         "area_1x": 1280.0,
+         "tip_dist_x4": 186.94,
+         "tip_dist_norm": 0.8988,
+         "tip_angle_deg": 167.95
+        },
+        "iou_vs_source_composite": 0.4564,
+        "centroid_err_1x_px": 6.777,
+        "bbox_abs_err_1x_px": [
+         6.0,
+         7.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": 341.55,
+        "axe_tip_dist_err_norm": -0.1863
+       }
+      },
+      {
+       "frame": 11,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_11.png",
+       "bg_estimate_rgb": [
+        253.0,
+        252.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        3,
+        144,
+        384,
+        354
+       ],
+       "hi_figure_height": 210,
+       "placement_1x": {
+        "ox": 12,
+        "oy": 13,
+        "nw": 66,
+        "nh": 38
+       },
+       "scale_norm": {
+        "ox": 12,
+        "oy": 13,
+        "nw": 66,
+        "nh": 38,
+        "src_composite_bbox_1x": [
+         5,
+         5,
+         85,
+         51
+        ],
+        "src_composite_area_1x": 1280.0,
+        "src_composite_fill_frac": 0.3478,
+        "gen_fill_frac": 0.5065,
+        "scale_k": 0.8287,
+        "hi_figure_bbox": [
+         3,
+         144,
+         384,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 137,
+       "style_stats": {
+        "adjacent_pairs": 39600,
+        "flat_pair_frac": 0.8593,
+        "blurred_pair_frac": 0.074,
+        "hard_step_frac_ge24": 0.0481,
+        "soft_share_of_nonzero": 0.5262,
+        "mean_abs_luma_step": 4.59,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1264,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5056,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2794,
+        "unique_indexed_colours": 137,
+        "unique_raw_colours": 137,
+        "block_px": {
+         "fixed_real_colour_palette": 20224
+        }
+       },
+       "motion": {
+        "frame": 11,
+        "generated": {
+         "bbox_x4": [
+          48,
+          52,
+          312,
+          204
+         ],
+         "centroid_1x": [
+          49.08,
+          30.04
+         ],
+         "area_x4": 20224,
+         "area_1x": 1264.0,
+         "tip_x4": [
+          48.0,
+          135.0
+         ],
+         "tip_dist_x4": 149.05,
+         "tip_dist_norm": 0.7166,
+         "tip_angle_deg": 174.28
+        },
+        "source_composite": {
+         "bbox_x4": [
+          20,
+          20,
+          340,
+          204
+         ],
+         "centroid_1x": [
+          50.61,
+          22.4
+         ],
+         "area_x4": 20480,
+         "area_1x": 1280.0,
+         "tip_dist_x4": 182.68,
+         "tip_dist_norm": 0.8783,
+         "tip_angle_deg": -176.99
+        },
+        "iou_vs_source_composite": 0.3804,
+        "centroid_err_1x_px": 7.792,
+        "bbox_abs_err_1x_px": [
+         7.0,
+         8.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -351.27,
+        "axe_tip_dist_err_norm": -0.1617
+       }
+      },
+      {
+       "frame": 12,
+       "raw_file": "/Users/bartschneider/hd-exp/sprite-pilot/motion-transfer-2/raw/arm1/attack_dir2/frame_12.png",
+       "bg_estimate_rgb": [
+        253.0,
+        252.0,
+        249.0
+       ],
+       "hi_figure_bbox": [
+        13,
+        145,
+        384,
+        354
+       ],
+       "hi_figure_height": 209,
+       "placement_1x": {
+        "ox": 10,
+        "oy": 12,
+        "nw": 66,
+        "nh": 39
+       },
+       "scale_norm": {
+        "ox": 10,
+        "oy": 12,
+        "nw": 66,
+        "nh": 39,
+        "src_composite_bbox_1x": [
+         2,
+         4,
+         83,
+         51
+        ],
+        "src_composite_area_1x": 1316.0,
+        "src_composite_fill_frac": 0.3457,
+        "gen_fill_frac": 0.5146,
+        "scale_k": 0.8196,
+        "hi_figure_bbox": [
+         13,
+         145,
+         384,
+         354
+        ]
+       },
+       "clipping_x4_px": 0,
+       "unique_indexed_colours": 130,
+       "style_stats": {
+        "adjacent_pairs": 41304,
+        "flat_pair_frac": 0.8584,
+        "blurred_pair_frac": 0.0752,
+        "hard_step_frac_ge24": 0.0472,
+        "soft_share_of_nonzero": 0.5308,
+        "mean_abs_luma_step": 4.24,
+        "median_abs_luma_step": 0.0,
+        "uniform_4x4_all_opaque_blocks": 1318,
+        "uniform_4x4_frac": 1.0,
+        "uniform_2x2_all_opaque_blocks": 5272,
+        "uniform_2x2_frac": 1.0,
+        "opaque_frac_canvas": 0.2913,
+        "unique_indexed_colours": 130,
+        "unique_raw_colours": 130,
+        "block_px": {
+         "fixed_real_colour_palette": 21088
+        }
+       },
+       "motion": {
+        "frame": 12,
+        "generated": {
+         "bbox_x4": [
+          40,
+          48,
+          304,
+          204
+         ],
+         "centroid_1x": [
+          46.67,
+          29.78
+         ],
+         "area_x4": 21088,
+         "area_1x": 1318.0,
+         "tip_x4": [
+          40.0,
+          151.0
+         ],
+         "tip_dist_x4": 150.13,
+         "tip_dist_norm": 0.7218,
+         "tip_angle_deg": 167.73
+        },
+        "source_composite": {
+         "bbox_x4": [
+          8,
+          16,
+          332,
+          204
+         ],
+         "centroid_1x": [
+          49.6,
+          20.92
+         ],
+         "area_x4": 21056,
+         "area_1x": 1316.0,
+         "tip_dist_x4": 191.05,
+         "tip_dist_norm": 0.9185,
+         "tip_angle_deg": -175.29
+        },
+        "iou_vs_source_composite": 0.3453,
+        "centroid_err_1x_px": 9.332,
+        "bbox_abs_err_1x_px": [
+         8.0,
+         8.0,
+         7.0,
+         0.0
+        ],
+        "axe_tip_angle_err_deg": -343.02,
+        "axe_tip_dist_err_norm": -0.1967
+       }
+      }
+     ],
+     "motion": {
+      "n_frames": 13,
+      "iou_vs_source_composite_mean": 0.3994,
+      "iou_vs_source_composite_min": 0.3254,
+      "centroid_err_vs_source_composite_1x_px": {
+       "mean": 7.726,
+       "max": 9.466
+      },
+      "centroid_traj_corr_x": 0.9081,
+      "centroid_traj_corr_y": 0.6804,
+      "bbox_traj_corr_vs_source_composite": {
+       "x0": 0.9725,
+       "y0": 0.752,
+       "x1": 0.9335,
+       "y1": 1.0
+      },
+      "bbox_mae_vs_source_composite_1x_px": {
+       "x0": 7.0,
+       "y0": 7.92,
+       "x1": 7.08,
+       "y1": 0.0
+      },
+      "gen_area_1x_mean": 1300.46,
+      "source_composite_area_1x_mean": 1302.0,
+      "gen_area_rel_std": 0.0152,
+      "source_composite_area_rel_std": 0.01,
+      "silhouette_consec_iou_mean": 0.749,
+      "source_composite_consec_iou_mean": 0.7679,
+      "axe_swing": {
+       "gen_angle_deg_range_circular": 22.97,
+       "source_angle_deg_range_circular": 35.41,
+       "gen_dist_norm_range": 0.0611,
+       "source_dist_norm_range": 0.0911,
+       "angle_traj_corr": 0.0229,
+       "dist_traj_corr": 0.5089,
+       "gen_dist_traj_norm": [
+        0.6966,
+        0.7252,
+        0.7072,
+        0.7057,
+        0.7052,
+        0.7298,
+        0.7391,
+        0.7503,
+        0.7577,
+        0.7288,
+        0.7125,
+        0.7166,
+        0.7218
+       ],
+       "source_dist_traj_norm": [
+        0.8748,
+        0.888,
+        0.8648,
+        0.9209,
+        0.942,
+        0.9234,
+        0.9559,
+        0.9268,
+        0.9357,
+        0.8875,
+        0.8988,
+        0.8783,
+        0.9185
+       ]
+      }
+     },
+     "raw_shape": {
+      "n_frames": 13,
+      "aspect_ratio_min": 1.614,
+      "aspect_ratio_max": 1.814,
+      "aspect_ratio_range": 0.201,
+      "aspect_ratio_rel_std": 0.0299,
+      "height_rel_std": 0.0337,
+      "width_rel_std": 0.0262,
+      "area_rel_std": 0.0125,
+      "fill_fraction_range": 0.091
+     },
+     "consistency": {
+      "generated": {
+       "allpairs_mad_pct": 10.8148,
+       "allpairs_corr": 0.2574,
+       "consec_mad_pct": 9.2569,
+       "consec_corr": 0.3658,
+       "n_pairs": 78,
+       "n_consec": 13
+      },
+      "source": {
+       "allpairs_mad_pct": 11.6456,
+       "allpairs_corr": 0.3586,
+       "consec_mad_pct": 8.9892,
+       "consec_corr": 0.5564,
+       "n_pairs": 78,
+       "n_consec": 13
+      },
+      "note": "RGB MAD (% full 8-bit range) / luma correlation over common opaque silhouette pixels; all-pairs and consecutive incl. loop wrap"
+     },
+     "face_body_metrics": {
+      "applicable": false,
+      "note": "beetle has no human face/head-core (no hair/skin palette ranges); sprite_face source-head metrics are n/a \u2014 silhouette consistency replaces them"
+     },
+     "clipping_x4_total": 0,
+     "clipping_x4_max_frame": 0
+    }
+   },
+   "palette_validation": {
+    "frames": 26,
+    "px_x4": 526832,
+    "membership_violations": 0,
+    "transparent_violations": 0,
+    "shadow_index_violations": 0,
+    "setrange_applicable": false,
+    "setrange_changed_outside": 0,
+    "setrange_missed": 0,
+    "note": "beetle palette is fixed real-colour (MBETA1.pal, m_falseColor=FALSE): no runtime SetRange ranges exist; every opaque pixel must be a non-zero, non-shadow palette index and every transparent pixel index 0"
+   }
+  }
+ }
+}

@@ -1,0 +1,10503 @@
+{
+ "creature": "human_fighter_axe",
+ "sampling": "source 1x frames from manifest",
+ "palette": {
+  "name": "hmf_l",
+  "values": [
+   30,
+   27,
+   66,
+   84,
+   23,
+   30,
+   0
+  ]
+ },
+ "draw_rule": "frame top-left = (anchor_x - center_x, anchor_y - center_y); weapon over body; index 0 transparent, index 1 shadow kept opaque",
+ "actions": {
+  "walk": {
+   "bam_sequence": "walk",
+   "layers": [
+    {
+     "resource": "CDMB1G11",
+     "role": "body"
+    },
+    {
+     "resource": "WQLAXG1",
+     "role": "weapon_axe"
+    }
+   ],
+   "frame_count": 10,
+   "dirs": [
+    {
+     "dir": 0,
+     "compass": "S",
+     "bounds_anchor_rel": [
+      -19,
+      -36,
+      18,
+      13
+     ],
+     "canvas_size": [
+      37,
+      49
+     ],
+     "anchor_in_canvas": [
+      19,
+      36
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.6,
+         -16.4
+        ],
+        "bbox": [
+         -17,
+         -34,
+         15,
+         9
+        ],
+        "size": [
+         32,
+         43
+        ],
+        "px": 562,
+        "axis_deg": 98.9,
+        "major_len": 38.6,
+        "minor_len": 25.8,
+        "aspect": 1.49
+       },
+       "weapon": {
+        "centroid": [
+         -11.4,
+         -15.0
+        ],
+        "bbox": [
+         -14,
+         -25,
+         -9,
+         -7
+        ],
+        "size": [
+         5,
+         18
+        ],
+        "px": 39,
+        "axis_deg": 98.5,
+        "major_len": 20.6,
+        "minor_len": 3.0,
+        "aspect": 6.85
+       },
+       "shadow_px": 177,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -0.4,
+         -14.5
+        ],
+        "bbox": [
+         -17,
+         -31,
+         16,
+         11
+        ],
+        "size": [
+         33,
+         42
+        ],
+        "px": 569,
+        "axis_deg": 95.2,
+        "major_len": 38.0,
+        "minor_len": 26.2,
+        "aspect": 1.45
+       },
+       "weapon": {
+        "centroid": [
+         -11.5,
+         -15.2
+        ],
+        "bbox": [
+         -13,
+         -24,
+         -10,
+         -7
+        ],
+        "size": [
+         3,
+         17
+        ],
+        "px": 32,
+        "axis_deg": 94.7,
+        "major_len": 18.7,
+        "minor_len": 2.4,
+        "aspect": 7.83
+       },
+       "shadow_px": 167,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.1,
+         -15.3
+        ],
+        "bbox": [
+         -17,
+         -30,
+         16,
+         5
+        ],
+        "size": [
+         33,
+         35
+        ],
+        "px": 525,
+        "axis_deg": 79.9,
+        "major_len": 31.8,
+        "minor_len": 27.0,
+        "aspect": 1.18
+       },
+       "weapon": {
+        "centroid": [
+         -11.5,
+         -15.8
+        ],
+        "bbox": [
+         -13,
+         -22,
+         -10,
+         -8
+        ],
+        "size": [
+         3,
+         14
+        ],
+        "px": 20,
+        "axis_deg": 93.4,
+        "major_len": 15.8,
+        "minor_len": 2.0,
+        "aspect": 7.95
+       },
+       "shadow_px": 187,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         -0.3,
+         -16.1
+        ],
+        "bbox": [
+         -17,
+         -31,
+         15,
+         1
+        ],
+        "size": [
+         32,
+         32
+        ],
+        "px": 535,
+        "axis_deg": 70.6,
+        "major_len": 30.5,
+        "minor_len": 26.4,
+        "aspect": 1.16
+       },
+       "weapon": {
+        "centroid": [
+         -11.7,
+         -14.0
+        ],
+        "bbox": [
+         -13,
+         -21,
+         -10,
+         -7
+        ],
+        "size": [
+         3,
+         14
+        ],
+        "px": 24,
+        "axis_deg": 96.0,
+        "major_len": 16.3,
+        "minor_len": 2.0,
+        "aspect": 8.3
+       },
+       "shadow_px": 174,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.2,
+         -16.5
+        ],
+        "bbox": [
+         -16,
+         -33,
+         15,
+         6
+        ],
+        "size": [
+         31,
+         39
+        ],
+        "px": 538,
+        "axis_deg": 79.4,
+        "major_len": 34.4,
+        "minor_len": 25.3,
+        "aspect": 1.36
+       },
+       "weapon": {
+        "centroid": [
+         -11.2,
+         -13.3
+        ],
+        "bbox": [
+         -13,
+         -20,
+         -10,
+         -5
+        ],
+        "size": [
+         3,
+         15
+        ],
+        "px": 25,
+        "axis_deg": 93.5,
+        "major_len": 16.8,
+        "minor_len": 1.9,
+        "aspect": 8.68
+       },
+       "shadow_px": 180,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         0.4,
+         -16.1
+        ],
+        "bbox": [
+         -14,
+         -34,
+         14,
+         9
+        ],
+        "size": [
+         28,
+         43
+        ],
+        "px": 550,
+        "axis_deg": 82.3,
+        "major_len": 39.2,
+        "minor_len": 23.8,
+        "aspect": 1.65
+       },
+       "weapon": {
+        "centroid": [
+         -10.0,
+         -11.7
+        ],
+        "bbox": [
+         -11,
+         -19,
+         -9,
+         -4
+        ],
+        "size": [
+         2,
+         15
+        ],
+        "px": 29,
+        "axis_deg": 90.4,
+        "major_len": 16.8,
+        "minor_len": 2.0,
+        "aspect": 8.4
+       },
+       "shadow_px": 199,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         0.2,
+         -15.0
+        ],
+        "bbox": [
+         -14,
+         -33,
+         13,
+         10
+        ],
+        "size": [
+         27,
+         43
+        ],
+        "px": 555,
+        "axis_deg": 82.8,
+        "major_len": 39.4,
+        "minor_len": 23.3,
+        "aspect": 1.69
+       },
+       "weapon": {
+        "centroid": [
+         -8.7,
+         -10.0
+        ],
+        "bbox": [
+         -11,
+         -19,
+         -7,
+         -3
+        ],
+        "size": [
+         4,
+         16
+        ],
+        "px": 35,
+        "axis_deg": 83.9,
+        "major_len": 18.0,
+        "minor_len": 3.0,
+        "aspect": 5.98
+       },
+       "shadow_px": 171,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -0.5,
+         -15.6
+        ],
+        "bbox": [
+         -15,
+         -31,
+         13,
+         4
+        ],
+        "size": [
+         28,
+         35
+        ],
+        "px": 502,
+        "axis_deg": 82.5,
+        "major_len": 31.2,
+        "minor_len": 24.6,
+        "aspect": 1.27
+       },
+       "weapon": {
+        "centroid": [
+         -9.0,
+         -10.6
+        ],
+        "bbox": [
+         -11,
+         -19,
+         -7,
+         -3
+        ],
+        "size": [
+         4,
+         16
+        ],
+        "px": 31,
+        "axis_deg": 84.9,
+        "major_len": 17.3,
+        "minor_len": 2.6,
+        "aspect": 6.6
+       },
+       "shadow_px": 181,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -0.6,
+         -15.9
+        ],
+        "bbox": [
+         -15,
+         -30,
+         13,
+         1
+        ],
+        "size": [
+         28,
+         31
+        ],
+        "px": 485,
+        "axis_deg": 86.2,
+        "major_len": 28.3,
+        "minor_len": 24.8,
+        "aspect": 1.14
+       },
+       "weapon": {
+        "centroid": [
+         -10.2,
+         -12.7
+        ],
+        "bbox": [
+         -12,
+         -21,
+         -9,
+         -4
+        ],
+        "size": [
+         3,
+         17
+        ],
+        "px": 27,
+        "axis_deg": 89.0,
+        "major_len": 18.8,
+        "minor_len": 2.1,
+        "aspect": 8.94
+       },
+       "shadow_px": 202,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -0.6,
+         -16.8
+        ],
+        "bbox": [
+         -16,
+         -32,
+         15,
+         3
+        ],
+        "size": [
+         31,
+         35
+        ],
+        "px": 510,
+        "axis_deg": 114.6,
+        "major_len": 31.0,
+        "minor_len": 26.1,
+        "aspect": 1.19
+       },
+       "weapon": {
+        "centroid": [
+         -10.7,
+         -13.2
+        ],
+        "bbox": [
+         -12,
+         -22,
+         -9,
+         -5
+        ],
+        "size": [
+         3,
+         17
+        ],
+        "px": 28,
+        "axis_deg": 94.0,
+        "major_len": 20.0,
+        "minor_len": 2.0,
+        "aspect": 10.14
+       },
+       "shadow_px": 203,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 1,
+     "compass": "SSW",
+     "bounds_anchor_rel": [
+      -24,
+      -36,
+      18,
+      13
+     ],
+     "canvas_size": [
+      42,
+      49
+     ],
+     "anchor_in_canvas": [
+      24,
+      36
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.4,
+         -16.2
+        ],
+        "bbox": [
+         -14,
+         -34,
+         13,
+         8
+        ],
+        "size": [
+         27,
+         42
+        ],
+        "px": 548,
+        "axis_deg": 99.0,
+        "major_len": 37.5,
+        "minor_len": 23.8,
+        "aspect": 1.58
+       },
+       "weapon": {
+        "centroid": [
+         -12.8,
+         -17.6
+        ],
+        "bbox": [
+         -17,
+         -30,
+         -5,
+         -11
+        ],
+        "size": [
+         12,
+         19
+        ],
+        "px": 45,
+        "axis_deg": 118.8,
+        "major_len": 21.2,
+        "minor_len": 4.2,
+        "aspect": 5.03
+       },
+       "shadow_px": 189,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -0.1,
+         -14.0
+        ],
+        "bbox": [
+         -13,
+         -31,
+         13,
+         9
+        ],
+        "size": [
+         26,
+         40
+        ],
+        "px": 550,
+        "axis_deg": 96.7,
+        "major_len": 37.0,
+        "minor_len": 24.1,
+        "aspect": 1.53
+       },
+       "weapon": {
+        "centroid": [
+         -14.7,
+         -17.2
+        ],
+        "bbox": [
+         -19,
+         -29,
+         -6,
+         -11
+        ],
+        "size": [
+         13,
+         18
+        ],
+        "px": 45,
+        "axis_deg": 122.1,
+        "major_len": 20.2,
+        "minor_len": 4.4,
+        "aspect": 4.65
+       },
+       "shadow_px": 170,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         0.4,
+         -14.5
+        ],
+        "bbox": [
+         -13,
+         -30,
+         13,
+         5
+        ],
+        "size": [
+         26,
+         35
+        ],
+        "px": 505,
+        "axis_deg": 76.6,
+        "major_len": 32.6,
+        "minor_len": 22.8,
+        "aspect": 1.43
+       },
+       "weapon": {
+        "centroid": [
+         -16.8,
+         -17.5
+        ],
+        "bbox": [
+         -21,
+         -25,
+         -10,
+         -12
+        ],
+        "size": [
+         11,
+         13
+        ],
+        "px": 35,
+        "axis_deg": 123.6,
+        "major_len": 16.1,
+        "minor_len": 4.3,
+        "aspect": 3.72
+       },
+       "shadow_px": 187,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         0.7,
+         -15.7
+        ],
+        "bbox": [
+         -16,
+         -31,
+         14,
+         2
+        ],
+        "size": [
+         30,
+         33
+        ],
+        "px": 511,
+        "axis_deg": 61.6,
+        "major_len": 33.0,
+        "minor_len": 22.4,
+        "aspect": 1.48
+       },
+       "weapon": {
+        "centroid": [
+         -17.1,
+         -17.1
+        ],
+        "bbox": [
+         -21,
+         -26,
+         -9,
+         -11
+        ],
+        "size": [
+         12,
+         15
+        ],
+        "px": 36,
+        "axis_deg": 125.6,
+        "major_len": 18.2,
+        "minor_len": 3.6,
+        "aspect": 5.0
+       },
+       "shadow_px": 177,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.8,
+         -16.4
+        ],
+        "bbox": [
+         -17,
+         -33,
+         15,
+         7
+        ],
+        "size": [
+         32,
+         40
+        ],
+        "px": 525,
+        "axis_deg": 73.5,
+        "major_len": 36.1,
+        "minor_len": 24.9,
+        "aspect": 1.45
+       },
+       "weapon": {
+        "centroid": [
+         -17.2,
+         -15.9
+        ],
+        "bbox": [
+         -22,
+         -25,
+         -9,
+         -9
+        ],
+        "size": [
+         13,
+         16
+        ],
+        "px": 39,
+        "axis_deg": 126.2,
+        "major_len": 19.8,
+        "minor_len": 3.7,
+        "aspect": 5.4
+       },
+       "shadow_px": 163,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         0.5,
+         -16.3
+        ],
+        "bbox": [
+         -16,
+         -34,
+         16,
+         9
+        ],
+        "size": [
+         32,
+         43
+        ],
+        "px": 562,
+        "axis_deg": 84.0,
+        "major_len": 39.1,
+        "minor_len": 25.8,
+        "aspect": 1.51
+       },
+       "weapon": {
+        "centroid": [
+         -17.0,
+         -14.4
+        ],
+        "bbox": [
+         -21,
+         -24,
+         -10,
+         -7
+        ],
+        "size": [
+         11,
+         17
+        ],
+        "px": 30,
+        "axis_deg": 120.7,
+        "major_len": 19.5,
+        "minor_len": 2.7,
+        "aspect": 7.3
+       },
+       "shadow_px": 170,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         0.3,
+         -15.3
+        ],
+        "bbox": [
+         -16,
+         -33,
+         16,
+         11
+        ],
+        "size": [
+         32,
+         44
+        ],
+        "px": 562,
+        "axis_deg": 85.5,
+        "major_len": 40.0,
+        "minor_len": 25.2,
+        "aspect": 1.59
+       },
+       "weapon": {
+        "centroid": [
+         -15.9,
+         -14.5
+        ],
+        "bbox": [
+         -20,
+         -23,
+         -11,
+         -7
+        ],
+        "size": [
+         9,
+         16
+        ],
+        "px": 28,
+        "axis_deg": 116.5,
+        "major_len": 19.6,
+        "minor_len": 2.0,
+        "aspect": 9.55
+       },
+       "shadow_px": 157,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         0.2,
+         -15.4
+        ],
+        "bbox": [
+         -16,
+         -31,
+         16,
+         5
+        ],
+        "size": [
+         32,
+         36
+        ],
+        "px": 530,
+        "axis_deg": 66.2,
+        "major_len": 32.6,
+        "minor_len": 24.9,
+        "aspect": 1.31
+       },
+       "weapon": {
+        "centroid": [
+         -16.3,
+         -14.2
+        ],
+        "bbox": [
+         -20,
+         -22,
+         -12,
+         -7
+        ],
+        "size": [
+         8,
+         15
+        ],
+        "px": 26,
+        "axis_deg": 114.1,
+        "major_len": 18.9,
+        "minor_len": 2.1,
+        "aspect": 9.08
+       },
+       "shadow_px": 178,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         0.4,
+         -15.5
+        ],
+        "bbox": [
+         -15,
+         -30,
+         15,
+         2
+        ],
+        "size": [
+         30,
+         32
+        ],
+        "px": 503,
+        "axis_deg": 56.0,
+        "major_len": 30.4,
+        "minor_len": 23.7,
+        "aspect": 1.28
+       },
+       "weapon": {
+        "centroid": [
+         -15.8,
+         -15.4
+        ],
+        "bbox": [
+         -20,
+         -26,
+         -9,
+         -8
+        ],
+        "size": [
+         11,
+         18
+        ],
+        "px": 35,
+        "axis_deg": 117.6,
+        "major_len": 21.0,
+        "minor_len": 2.9,
+        "aspect": 7.29
+       },
+       "shadow_px": 202,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         0.3,
+         -16.4
+        ],
+        "bbox": [
+         -14,
+         -32,
+         15,
+         2
+        ],
+        "size": [
+         29,
+         34
+        ],
+        "px": 511,
+        "axis_deg": 82.7,
+        "major_len": 29.9,
+        "minor_len": 25.2,
+        "aspect": 1.19
+       },
+       "weapon": {
+        "centroid": [
+         -14.4,
+         -15.5
+        ],
+        "bbox": [
+         -18,
+         -28,
+         -7,
+         -8
+        ],
+        "size": [
+         11,
+         20
+        ],
+        "px": 40,
+        "axis_deg": 116.7,
+        "major_len": 20.9,
+        "minor_len": 3.6,
+        "aspect": 5.88
+       },
+       "shadow_px": 206,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 2,
+     "compass": "SW",
+     "bounds_anchor_rel": [
+      -30,
+      -36,
+      19,
+      14
+     ],
+     "canvas_size": [
+      49,
+      50
+     ],
+     "anchor_in_canvas": [
+      30,
+      36
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.4,
+         -15.8
+        ],
+        "bbox": [
+         -12,
+         -34,
+         13,
+         5
+        ],
+        "size": [
+         25,
+         39
+        ],
+        "px": 507,
+        "axis_deg": 102.4,
+        "major_len": 36.0,
+        "minor_len": 22.1,
+        "aspect": 1.63
+       },
+       "weapon": {
+        "centroid": [
+         -12.9,
+         -20.3
+        ],
+        "bbox": [
+         -19,
+         -29,
+         -4,
+         -15
+        ],
+        "size": [
+         15,
+         14
+        ],
+        "px": 53,
+        "axis_deg": 135.7,
+        "major_len": 18.6,
+        "minor_len": 5.4,
+        "aspect": 3.45
+       },
+       "shadow_px": 197,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -0.5,
+         -13.7
+        ],
+        "bbox": [
+         -12,
+         -32,
+         13,
+         7
+        ],
+        "size": [
+         25,
+         39
+        ],
+        "px": 494,
+        "axis_deg": 97.1,
+        "major_len": 35.5,
+        "minor_len": 22.0,
+        "aspect": 1.61
+       },
+       "weapon": {
+        "centroid": [
+         -15.6,
+         -21.1
+        ],
+        "bbox": [
+         -22,
+         -28,
+         -6,
+         -16
+        ],
+        "size": [
+         16,
+         12
+        ],
+        "px": 54,
+        "axis_deg": 140.1,
+        "major_len": 19.0,
+        "minor_len": 5.3,
+        "aspect": 3.61
+       },
+       "shadow_px": 171,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         0.1,
+         -14.1
+        ],
+        "bbox": [
+         -11,
+         -31,
+         11,
+         3
+        ],
+        "size": [
+         22,
+         34
+        ],
+        "px": 454,
+        "axis_deg": 74.7,
+        "major_len": 32.6,
+        "minor_len": 19.6,
+        "aspect": 1.67
+       },
+       "weapon": {
+        "centroid": [
+         -18.9,
+         -22.4
+        ],
+        "bbox": [
+         -25,
+         -29,
+         -6,
+         -17
+        ],
+        "size": [
+         19,
+         12
+        ],
+        "px": 57,
+        "axis_deg": 149.0,
+        "major_len": 19.9,
+        "minor_len": 5.8,
+        "aspect": 3.44
+       },
+       "shadow_px": 170,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         1.1,
+         -15.0
+        ],
+        "bbox": [
+         -12,
+         -32,
+         12,
+         3
+        ],
+        "size": [
+         24,
+         35
+        ],
+        "px": 461,
+        "axis_deg": 67.6,
+        "major_len": 35.4,
+        "minor_len": 17.6,
+        "aspect": 2.01
+       },
+       "weapon": {
+        "centroid": [
+         -19.8,
+         -21.8
+        ],
+        "bbox": [
+         -26,
+         -28,
+         -7,
+         -17
+        ],
+        "size": [
+         19,
+         11
+        ],
+        "px": 53,
+        "axis_deg": 150.5,
+        "major_len": 20.4,
+        "minor_len": 5.2,
+        "aspect": 3.89
+       },
+       "shadow_px": 165,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.9,
+         -15.5
+        ],
+        "bbox": [
+         -16,
+         -33,
+         15,
+         7
+        ],
+        "size": [
+         31,
+         40
+        ],
+        "px": 527,
+        "axis_deg": 72.3,
+        "major_len": 37.6,
+        "minor_len": 22.7,
+        "aspect": 1.66
+       },
+       "weapon": {
+        "centroid": [
+         -20.6,
+         -20.3
+        ],
+        "bbox": [
+         -27,
+         -27,
+         -7,
+         -15
+        ],
+        "size": [
+         20,
+         12
+        ],
+        "px": 53,
+        "axis_deg": 149.1,
+        "major_len": 22.0,
+        "minor_len": 5.1,
+        "aspect": 4.3
+       },
+       "shadow_px": 148,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         0.4,
+         -15.9
+        ],
+        "bbox": [
+         -17,
+         -34,
+         16,
+         8
+        ],
+        "size": [
+         33,
+         42
+        ],
+        "px": 555,
+        "axis_deg": 83.7,
+        "major_len": 39.2,
+        "minor_len": 26.4,
+        "aspect": 1.49
+       },
+       "weapon": {
+        "centroid": [
+         -21.2,
+         -19.0
+        ],
+        "bbox": [
+         -28,
+         -27,
+         -9,
+         -14
+        ],
+        "size": [
+         19,
+         13
+        ],
+        "px": 46,
+        "axis_deg": 144.4,
+        "major_len": 21.0,
+        "minor_len": 4.1,
+        "aspect": 5.17
+       },
+       "shadow_px": 179,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         0.4,
+         -15.1
+        ],
+        "bbox": [
+         -17,
+         -33,
+         17,
+         10
+        ],
+        "size": [
+         34,
+         43
+        ],
+        "px": 556,
+        "axis_deg": 84.9,
+        "major_len": 39.3,
+        "minor_len": 26.2,
+        "aspect": 1.5
+       },
+       "weapon": {
+        "centroid": [
+         -21.1,
+         -18.0
+        ],
+        "bbox": [
+         -27,
+         -27,
+         -10,
+         -12
+        ],
+        "size": [
+         17,
+         15
+        ],
+        "px": 41,
+        "axis_deg": 138.7,
+        "major_len": 21.1,
+        "minor_len": 3.8,
+        "aspect": 5.52
+       },
+       "shadow_px": 164,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         0.8,
+         -14.9
+        ],
+        "bbox": [
+         -15,
+         -31,
+         16,
+         5
+        ],
+        "size": [
+         31,
+         36
+        ],
+        "px": 508,
+        "axis_deg": 65.5,
+        "major_len": 34.8,
+        "minor_len": 22.8,
+        "aspect": 1.53
+       },
+       "weapon": {
+        "centroid": [
+         -20.8,
+         -18.2
+        ],
+        "bbox": [
+         -27,
+         -27,
+         -9,
+         -12
+        ],
+        "size": [
+         18,
+         15
+        ],
+        "px": 44,
+        "axis_deg": 138.7,
+        "major_len": 21.3,
+        "minor_len": 4.1,
+        "aspect": 5.23
+       },
+       "shadow_px": 164,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         1.2,
+         -14.7
+        ],
+        "bbox": [
+         -13,
+         -31,
+         15,
+         3
+        ],
+        "size": [
+         28,
+         34
+        ],
+        "px": 492,
+        "axis_deg": 57.9,
+        "major_len": 33.2,
+        "minor_len": 20.6,
+        "aspect": 1.61
+       },
+       "weapon": {
+        "centroid": [
+         -19.0,
+         -19.3
+        ],
+        "bbox": [
+         -25,
+         -28,
+         -7,
+         -13
+        ],
+        "size": [
+         18,
+         15
+        ],
+        "px": 50,
+        "axis_deg": 139.8,
+        "major_len": 22.6,
+        "minor_len": 4.5,
+        "aspect": 5.01
+       },
+       "shadow_px": 200,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         0.4,
+         -15.9
+        ],
+        "bbox": [
+         -11,
+         -32,
+         13,
+         1
+        ],
+        "size": [
+         24,
+         33
+        ],
+        "px": 475,
+        "axis_deg": 71.7,
+        "major_len": 30.6,
+        "minor_len": 21.8,
+        "aspect": 1.4
+       },
+       "weapon": {
+        "centroid": [
+         -16.2,
+         -19.1
+        ],
+        "bbox": [
+         -22,
+         -29,
+         -4,
+         -13
+        ],
+        "size": [
+         18,
+         16
+        ],
+        "px": 55,
+        "axis_deg": 136.6,
+        "major_len": 20.7,
+        "minor_len": 5.2,
+        "aspect": 3.98
+       },
+       "shadow_px": 206,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 3,
+     "compass": "SWW",
+     "bounds_anchor_rel": [
+      -32,
+      -37,
+      20,
+      15
+     ],
+     "canvas_size": [
+      52,
+      52
+     ],
+     "anchor_in_canvas": [
+      32,
+      37
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         0.4,
+         -15.7
+        ],
+        "bbox": [
+         -12,
+         -35,
+         18,
+         2
+        ],
+        "size": [
+         30,
+         37
+        ],
+        "px": 518,
+        "axis_deg": 89.5,
+        "major_len": 33.8,
+        "minor_len": 26.5,
+        "aspect": 1.27
+       },
+       "weapon": {
+        "centroid": [
+         -11.4,
+         -22.8
+        ],
+        "bbox": [
+         -17,
+         -28,
+         -3,
+         -19
+        ],
+        "size": [
+         14,
+         9
+        ],
+        "px": 55,
+        "axis_deg": 149.8,
+        "major_len": 14.2,
+        "minor_len": 6.2,
+        "aspect": 2.28
+       },
+       "shadow_px": 214,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -0.4,
+         -13.9
+        ],
+        "bbox": [
+         -13,
+         -33,
+         15,
+         4
+        ],
+        "size": [
+         28,
+         37
+        ],
+        "px": 498,
+        "axis_deg": 83.1,
+        "major_len": 35.1,
+        "minor_len": 24.3,
+        "aspect": 1.44
+       },
+       "weapon": {
+        "centroid": [
+         -14.0,
+         -24.9
+        ],
+        "bbox": [
+         -21,
+         -30,
+         -3,
+         -21
+        ],
+        "size": [
+         18,
+         9
+        ],
+        "px": 62,
+        "axis_deg": 158.7,
+        "major_len": 19.8,
+        "minor_len": 6.0,
+        "aspect": 3.27
+       },
+       "shadow_px": 181,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.1,
+         -14.5
+        ],
+        "bbox": [
+         -12,
+         -32,
+         12,
+         2
+        ],
+        "size": [
+         24,
+         34
+        ],
+        "px": 456,
+        "axis_deg": 71.7,
+        "major_len": 36.8,
+        "minor_len": 18.1,
+        "aspect": 2.04
+       },
+       "weapon": {
+        "centroid": [
+         -17.9,
+         -27.2
+        ],
+        "bbox": [
+         -26,
+         -30,
+         -2,
+         -23
+        ],
+        "size": [
+         24,
+         7
+        ],
+        "px": 71,
+        "axis_deg": 166.6,
+        "major_len": 21.7,
+        "minor_len": 6.3,
+        "aspect": 3.42
+       },
+       "shadow_px": 161,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         -0.0,
+         -15.1
+        ],
+        "bbox": [
+         -12,
+         -33,
+         9,
+         4
+        ],
+        "size": [
+         21,
+         37
+        ],
+        "px": 414,
+        "axis_deg": 72.2,
+        "major_len": 38.2,
+        "minor_len": 14.8,
+        "aspect": 2.57
+       },
+       "weapon": {
+        "centroid": [
+         -19.1,
+         -26.6
+        ],
+        "bbox": [
+         -27,
+         -30,
+         -3,
+         -23
+        ],
+        "size": [
+         24,
+         7
+        ],
+        "px": 66,
+        "axis_deg": 169.7,
+        "major_len": 23.7,
+        "minor_len": 6.0,
+        "aspect": 3.94
+       },
+       "shadow_px": 135,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.9,
+         -14.9
+        ],
+        "bbox": [
+         -13,
+         -34,
+         16,
+         6
+        ],
+        "size": [
+         29,
+         40
+        ],
+        "px": 507,
+        "axis_deg": 74.3,
+        "major_len": 39.2,
+        "minor_len": 20.7,
+        "aspect": 1.89
+       },
+       "weapon": {
+        "centroid": [
+         -20.2,
+         -25.6
+        ],
+        "bbox": [
+         -29,
+         -29,
+         -4,
+         -22
+        ],
+        "size": [
+         25,
+         7
+        ],
+        "px": 65,
+        "axis_deg": 166.7,
+        "major_len": 23.9,
+        "minor_len": 5.5,
+        "aspect": 4.33
+       },
+       "shadow_px": 155,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         0.6,
+         -15.1
+        ],
+        "bbox": [
+         -15,
+         -35,
+         18,
+         7
+        ],
+        "size": [
+         33,
+         42
+        ],
+        "px": 553,
+        "axis_deg": 86.0,
+        "major_len": 39.2,
+        "minor_len": 27.0,
+        "aspect": 1.45
+       },
+       "weapon": {
+        "centroid": [
+         -21.2,
+         -24.5
+        ],
+        "bbox": [
+         -30,
+         -29,
+         -6,
+         -20
+        ],
+        "size": [
+         24,
+         9
+        ],
+        "px": 63,
+        "axis_deg": 163.4,
+        "major_len": 25.4,
+        "minor_len": 5.3,
+        "aspect": 4.76
+       },
+       "shadow_px": 193,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         0.2,
+         -14.8
+        ],
+        "bbox": [
+         -15,
+         -34,
+         16,
+         8
+        ],
+        "size": [
+         31,
+         42
+        ],
+        "px": 527,
+        "axis_deg": 87.3,
+        "major_len": 39.8,
+        "minor_len": 24.8,
+        "aspect": 1.6
+       },
+       "weapon": {
+        "centroid": [
+         -22.6,
+         -23.5
+        ],
+        "bbox": [
+         -30,
+         -29,
+         -7,
+         -19
+        ],
+        "size": [
+         23,
+         10
+        ],
+        "px": 55,
+        "axis_deg": 158.1,
+        "major_len": 22.8,
+        "minor_len": 4.8,
+        "aspect": 4.77
+       },
+       "shadow_px": 177,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         1.0,
+         -14.3
+        ],
+        "bbox": [
+         -12,
+         -32,
+         15,
+         6
+        ],
+        "size": [
+         27,
+         38
+        ],
+        "px": 485,
+        "axis_deg": 69.1,
+        "major_len": 37.8,
+        "minor_len": 19.2,
+        "aspect": 1.97
+       },
+       "weapon": {
+        "centroid": [
+         -21.9,
+         -23.8
+        ],
+        "bbox": [
+         -30,
+         -30,
+         -7,
+         -19
+        ],
+        "size": [
+         23,
+         11
+        ],
+        "px": 58,
+        "axis_deg": 157.3,
+        "major_len": 23.1,
+        "minor_len": 5.0,
+        "aspect": 4.65
+       },
+       "shadow_px": 156,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         0.9,
+         -14.0
+        ],
+        "bbox": [
+         -12,
+         -32,
+         14,
+         5
+        ],
+        "size": [
+         26,
+         37
+        ],
+        "px": 469,
+        "axis_deg": 63.5,
+        "major_len": 37.7,
+        "minor_len": 17.2,
+        "aspect": 2.19
+       },
+       "weapon": {
+        "centroid": [
+         -19.1,
+         -24.1
+        ],
+        "bbox": [
+         -27,
+         -30,
+         -4,
+         -19
+        ],
+        "size": [
+         23,
+         11
+        ],
+        "px": 64,
+        "axis_deg": 157.3,
+        "major_len": 24.1,
+        "minor_len": 5.6,
+        "aspect": 4.32
+       },
+       "shadow_px": 171,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         0.7,
+         -15.3
+        ],
+        "bbox": [
+         -11,
+         -33,
+         16,
+         0
+        ],
+        "size": [
+         27,
+         33
+        ],
+        "px": 467,
+        "axis_deg": 62.1,
+        "major_len": 35.8,
+        "minor_len": 19.4,
+        "aspect": 1.85
+       },
+       "weapon": {
+        "centroid": [
+         -15.4,
+         -23.2
+        ],
+        "bbox": [
+         -23,
+         -29,
+         -4,
+         -19
+        ],
+        "size": [
+         19,
+         10
+        ],
+        "px": 60,
+        "axis_deg": 154.8,
+        "major_len": 20.1,
+        "minor_len": 5.8,
+        "aspect": 3.46
+       },
+       "shadow_px": 200,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 4,
+     "compass": "W",
+     "bounds_anchor_rel": [
+      -30,
+      -37,
+      22,
+      14
+     ],
+     "canvas_size": [
+      52,
+      51
+     ],
+     "anchor_in_canvas": [
+      30,
+      37
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         1.5,
+         -15.9
+        ],
+        "bbox": [
+         -12,
+         -35,
+         20,
+         -1
+        ],
+        "size": [
+         32,
+         34
+        ],
+        "px": 510,
+        "axis_deg": 69.8,
+        "major_len": 36.8,
+        "minor_len": 27.0,
+        "aspect": 1.36
+       },
+       "weapon": {
+        "centroid": [
+         -7.2,
+         -25.5
+        ],
+        "bbox": [
+         -14,
+         -29,
+         10,
+         -22
+        ],
+        "size": [
+         24,
+         7
+        ],
+        "px": 50,
+        "axis_deg": 170.6,
+        "major_len": 22.8,
+        "minor_len": 6.6,
+        "aspect": 3.44
+       },
+       "shadow_px": 236,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         0.4,
+         -14.8
+        ],
+        "bbox": [
+         -13,
+         -34,
+         16,
+         1
+        ],
+        "size": [
+         29,
+         35
+        ],
+        "px": 509,
+        "axis_deg": 78.1,
+        "major_len": 38.0,
+        "minor_len": 24.1,
+        "aspect": 1.58
+       },
+       "weapon": {
+        "centroid": [
+         -12.2,
+         -27.8
+        ],
+        "bbox": [
+         -18,
+         -31,
+         -3,
+         -24
+        ],
+        "size": [
+         15,
+         7
+        ],
+        "px": 59,
+        "axis_deg": 176.2,
+        "major_len": 13.6,
+        "minor_len": 7.4,
+        "aspect": 1.84
+       },
+       "shadow_px": 195,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         0.0,
+         -15.4
+        ],
+        "bbox": [
+         -13,
+         -33,
+         12,
+         3
+        ],
+        "size": [
+         25,
+         36
+        ],
+        "px": 492,
+        "axis_deg": 78.0,
+        "major_len": 38.8,
+        "minor_len": 18.9,
+        "aspect": 2.06
+       },
+       "weapon": {
+        "centroid": [
+         -14.9,
+         -31.1
+        ],
+        "bbox": [
+         -22,
+         -35,
+         -3,
+         -28
+        ],
+        "size": [
+         19,
+         7
+        ],
+        "px": 63,
+        "axis_deg": 2.2,
+        "major_len": 20.1,
+        "minor_len": 6.2,
+        "aspect": 3.24
+       },
+       "shadow_px": 154,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         0.2,
+         -15.2
+        ],
+        "bbox": [
+         -12,
+         -34,
+         10,
+         5
+        ],
+        "size": [
+         22,
+         39
+        ],
+        "px": 454,
+        "axis_deg": 75.2,
+        "major_len": 40.4,
+        "minor_len": 15.7,
+        "aspect": 2.57
+       },
+       "weapon": {
+        "centroid": [
+         -16.2,
+         -30.9
+        ],
+        "bbox": [
+         -24,
+         -34,
+         -4,
+         -28
+        ],
+        "size": [
+         20,
+         6
+        ],
+        "px": 63,
+        "axis_deg": 2.7,
+        "major_len": 20.6,
+        "minor_len": 5.7,
+        "aspect": 3.59
+       },
+       "shadow_px": 129,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         1.2,
+         -14.5
+        ],
+        "bbox": [
+         -11,
+         -35,
+         18,
+         5
+        ],
+        "size": [
+         29,
+         40
+        ],
+        "px": 533,
+        "axis_deg": 73.4,
+        "major_len": 41.2,
+        "minor_len": 22.1,
+        "aspect": 1.86
+       },
+       "weapon": {
+        "centroid": [
+         -17.7,
+         -30.1
+        ],
+        "bbox": [
+         -25,
+         -33,
+         -6,
+         -27
+        ],
+        "size": [
+         19,
+         6
+        ],
+        "px": 62,
+        "axis_deg": 0.5,
+        "major_len": 19.7,
+        "minor_len": 5.7,
+        "aspect": 3.46
+       },
+       "shadow_px": 146,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         1.1,
+         -15.0
+        ],
+        "bbox": [
+         -13,
+         -35,
+         20,
+         4
+        ],
+        "size": [
+         33,
+         39
+        ],
+        "px": 561,
+        "axis_deg": 78.8,
+        "major_len": 38.9,
+        "minor_len": 28.7,
+        "aspect": 1.35
+       },
+       "weapon": {
+        "centroid": [
+         -18.7,
+         -29.4
+        ],
+        "bbox": [
+         -27,
+         -32,
+         -3,
+         -26
+        ],
+        "size": [
+         24,
+         6
+        ],
+        "px": 66,
+        "axis_deg": 178.4,
+        "major_len": 24.0,
+        "minor_len": 5.6,
+        "aspect": 4.29
+       },
+       "shadow_px": 209,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         0.5,
+         -14.6
+        ],
+        "bbox": [
+         -13,
+         -34,
+         18,
+         6
+        ],
+        "size": [
+         31,
+         40
+        ],
+        "px": 529,
+        "axis_deg": 83.5,
+        "major_len": 39.4,
+        "minor_len": 26.1,
+        "aspect": 1.51
+       },
+       "weapon": {
+        "centroid": [
+         -19.3,
+         -29.0
+        ],
+        "bbox": [
+         -28,
+         -31,
+         -4,
+         -26
+        ],
+        "size": [
+         24,
+         5
+        ],
+        "px": 67,
+        "axis_deg": 174.1,
+        "major_len": 24.3,
+        "minor_len": 4.9,
+        "aspect": 4.94
+       },
+       "shadow_px": 190,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         0.5,
+         -14.4
+        ],
+        "bbox": [
+         -12,
+         -33,
+         14,
+         6
+        ],
+        "size": [
+         26,
+         39
+        ],
+        "px": 475,
+        "axis_deg": 73.5,
+        "major_len": 40.4,
+        "minor_len": 18.0,
+        "aspect": 2.24
+       },
+       "weapon": {
+        "centroid": [
+         -18.6,
+         -29.0
+        ],
+        "bbox": [
+         -28,
+         -31,
+         -3,
+         -26
+        ],
+        "size": [
+         25,
+         5
+        ],
+        "px": 69,
+        "axis_deg": 174.2,
+        "major_len": 24.6,
+        "minor_len": 4.9,
+        "aspect": 5.03
+       },
+       "shadow_px": 144,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         0.5,
+         -14.4
+        ],
+        "bbox": [
+         -13,
+         -33,
+         11,
+         6
+        ],
+        "size": [
+         24,
+         39
+        ],
+        "px": 461,
+        "axis_deg": 71.8,
+        "major_len": 41.4,
+        "minor_len": 15.5,
+        "aspect": 2.68
+       },
+       "weapon": {
+        "centroid": [
+         -17.1,
+         -28.3
+        ],
+        "bbox": [
+         -24,
+         -31,
+         -5,
+         -25
+        ],
+        "size": [
+         19,
+         6
+        ],
+        "px": 60,
+        "axis_deg": 170.8,
+        "major_len": 19.2,
+        "minor_len": 6.0,
+        "aspect": 3.18
+       },
+       "shadow_px": 141,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         1.5,
+         -15.7
+        ],
+        "bbox": [
+         -12,
+         -34,
+         18,
+         2
+        ],
+        "size": [
+         30,
+         36
+        ],
+        "px": 470,
+        "axis_deg": 63.0,
+        "major_len": 41.0,
+        "minor_len": 18.0,
+        "aspect": 2.27
+       },
+       "weapon": {
+        "centroid": [
+         -13.3,
+         -26.4
+        ],
+        "bbox": [
+         -19,
+         -29,
+         -2,
+         -23
+        ],
+        "size": [
+         17,
+         6
+        ],
+        "px": 57,
+        "axis_deg": 167.9,
+        "major_len": 15.4,
+        "minor_len": 6.6,
+        "aspect": 2.35
+       },
+       "shadow_px": 200,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 5,
+     "compass": "NWW",
+     "bounds_anchor_rel": [
+      -25,
+      -41,
+      23,
+      14
+     ],
+     "canvas_size": [
+      48,
+      55
+     ],
+     "anchor_in_canvas": [
+      25,
+      41
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         1.5,
+         -16.1
+        ],
+        "bbox": [
+         -14,
+         -36,
+         20,
+         2
+        ],
+        "size": [
+         34,
+         38
+        ],
+        "px": 565,
+        "axis_deg": 69.0,
+        "major_len": 39.4,
+        "minor_len": 26.6,
+        "aspect": 1.48
+       },
+       "weapon": {
+        "centroid": [
+         2.9,
+         -26.9
+        ],
+        "bbox": [
+         -8,
+         -30,
+         13,
+         -25
+        ],
+        "size": [
+         21,
+         5
+        ],
+        "px": 11,
+        "axis_deg": 7.0,
+        "major_len": 34.4,
+        "minor_len": 4.3,
+        "aspect": 8.06
+       },
+       "shadow_px": 235,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         0.5,
+         -15.1
+        ],
+        "bbox": [
+         -13,
+         -35,
+         15,
+         4
+        ],
+        "size": [
+         28,
+         39
+        ],
+        "px": 555,
+        "axis_deg": 81.6,
+        "major_len": 38.4,
+        "minor_len": 24.5,
+        "aspect": 1.57
+       },
+       "weapon": {
+        "centroid": [
+         -6.4,
+         -30.0
+        ],
+        "bbox": [
+         -12,
+         -34,
+         10,
+         -26
+        ],
+        "size": [
+         22,
+         8
+        ],
+        "px": 37,
+        "axis_deg": 12.9,
+        "major_len": 24.6,
+        "minor_len": 6.4,
+        "aspect": 3.85
+       },
+       "shadow_px": 192,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.1,
+         -16.2
+        ],
+        "bbox": [
+         -12,
+         -34,
+         14,
+         5
+        ],
+        "size": [
+         26,
+         39
+        ],
+        "px": 549,
+        "axis_deg": 87.5,
+        "major_len": 38.0,
+        "minor_len": 21.7,
+        "aspect": 1.75
+       },
+       "weapon": {
+        "centroid": [
+         -11.3,
+         -34.5
+        ],
+        "bbox": [
+         -17,
+         -39,
+         -4,
+         -31
+        ],
+        "size": [
+         13,
+         8
+        ],
+        "px": 48,
+        "axis_deg": 22.9,
+        "major_len": 11.9,
+        "minor_len": 6.2,
+        "aspect": 1.91
+       },
+       "shadow_px": 173,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         0.4,
+         -15.3
+        ],
+        "bbox": [
+         -12,
+         -35,
+         12,
+         5
+        ],
+        "size": [
+         24,
+         40
+        ],
+        "px": 560,
+        "axis_deg": 79.8,
+        "major_len": 41.1,
+        "minor_len": 18.7,
+        "aspect": 2.2
+       },
+       "weapon": {
+        "centroid": [
+         -12.2,
+         -34.5
+        ],
+        "bbox": [
+         -18,
+         -39,
+         -4,
+         -31
+        ],
+        "size": [
+         14,
+         8
+        ],
+        "px": 51,
+        "axis_deg": 20.5,
+        "major_len": 13.1,
+        "minor_len": 6.0,
+        "aspect": 2.18
+       },
+       "shadow_px": 120,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         1.2,
+         -14.6
+        ],
+        "bbox": [
+         -11,
+         -36,
+         18,
+         4
+        ],
+        "size": [
+         29,
+         40
+        ],
+        "px": 554,
+        "axis_deg": 74.7,
+        "major_len": 42.5,
+        "minor_len": 23.2,
+        "aspect": 1.83
+       },
+       "weapon": {
+        "centroid": [
+         -13.4,
+         -33.9
+        ],
+        "bbox": [
+         -19,
+         -38,
+         -4,
+         -30
+        ],
+        "size": [
+         15,
+         8
+        ],
+        "px": 48,
+        "axis_deg": 18.0,
+        "major_len": 15.1,
+        "minor_len": 5.6,
+        "aspect": 2.69
+       },
+       "shadow_px": 169,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         1.3,
+         -15.1
+        ],
+        "bbox": [
+         -13,
+         -36,
+         21,
+         3
+        ],
+        "size": [
+         34,
+         39
+        ],
+        "px": 567,
+        "axis_deg": 72.9,
+        "major_len": 40.3,
+        "minor_len": 28.2,
+        "aspect": 1.43
+       },
+       "weapon": {
+        "centroid": [
+         -14.2,
+         -33.5
+        ],
+        "bbox": [
+         -21,
+         -37,
+         -4,
+         -30
+        ],
+        "size": [
+         17,
+         7
+        ],
+        "px": 49,
+        "axis_deg": 13.1,
+        "major_len": 18.1,
+        "minor_len": 5.1,
+        "aspect": 3.58
+       },
+       "shadow_px": 214,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         1.0,
+         -14.7
+        ],
+        "bbox": [
+         -13,
+         -35,
+         19,
+         3
+        ],
+        "size": [
+         32,
+         38
+        ],
+        "px": 541,
+        "axis_deg": 77.7,
+        "major_len": 39.7,
+        "minor_len": 26.2,
+        "aspect": 1.51
+       },
+       "weapon": {
+        "centroid": [
+         -16.0,
+         -33.2
+        ],
+        "bbox": [
+         -23,
+         -37,
+         -5,
+         -30
+        ],
+        "size": [
+         18,
+         7
+        ],
+        "px": 55,
+        "axis_deg": 9.0,
+        "major_len": 19.1,
+        "minor_len": 5.0,
+        "aspect": 3.82
+       },
+       "shadow_px": 200,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         0.8,
+         -14.4
+        ],
+        "bbox": [
+         -12,
+         -34,
+         15,
+         6
+        ],
+        "size": [
+         27,
+         40
+        ],
+        "px": 516,
+        "axis_deg": 77.8,
+        "major_len": 41.1,
+        "minor_len": 19.0,
+        "aspect": 2.17
+       },
+       "weapon": {
+        "centroid": [
+         -14.8,
+         -33.0
+        ],
+        "bbox": [
+         -22,
+         -36,
+         -4,
+         -30
+        ],
+        "size": [
+         18,
+         6
+        ],
+        "px": 52,
+        "axis_deg": 6.4,
+        "major_len": 18.8,
+        "minor_len": 5.2,
+        "aspect": 3.61
+       },
+       "shadow_px": 138,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         0.6,
+         -14.8
+        ],
+        "bbox": [
+         -12,
+         -34,
+         12,
+         7
+        ],
+        "size": [
+         24,
+         41
+        ],
+        "px": 511,
+        "axis_deg": 77.3,
+        "major_len": 42.5,
+        "minor_len": 16.7,
+        "aspect": 2.55
+       },
+       "weapon": {
+        "centroid": [
+         -12.8,
+         -32.0
+        ],
+        "bbox": [
+         -19,
+         -35,
+         -4,
+         -29
+        ],
+        "size": [
+         15,
+         6
+        ],
+        "px": 48,
+        "axis_deg": 7.7,
+        "major_len": 13.7,
+        "minor_len": 5.7,
+        "aspect": 2.39
+       },
+       "shadow_px": 128,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         1.7,
+         -15.3
+        ],
+        "bbox": [
+         -12,
+         -35,
+         17,
+         6
+        ],
+        "size": [
+         29,
+         41
+        ],
+        "px": 498,
+        "axis_deg": 72.2,
+        "major_len": 42.7,
+        "minor_len": 19.3,
+        "aspect": 2.22
+       },
+       "weapon": {
+        "centroid": [
+         -8.5,
+         -28.8
+        ],
+        "bbox": [
+         -14,
+         -32,
+         8,
+         -25
+        ],
+        "size": [
+         22,
+         7
+        ],
+        "px": 45,
+        "axis_deg": 8.3,
+        "major_len": 16.3,
+        "minor_len": 6.4,
+        "aspect": 2.55
+       },
+       "shadow_px": 201,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 6,
+     "compass": "NW",
+     "bounds_anchor_rel": [
+      -18,
+      -44,
+      20,
+      15
+     ],
+     "canvas_size": [
+      38,
+      59
+     ],
+     "anchor_in_canvas": [
+      18,
+      44
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         1.3,
+         -16.6
+        ],
+        "bbox": [
+         -16,
+         -36,
+         18,
+         7
+        ],
+        "size": [
+         34,
+         43
+        ],
+        "px": 583,
+        "axis_deg": 69.4,
+        "major_len": 41.8,
+        "minor_len": 26.0,
+        "aspect": 1.61
+       },
+       "weapon": {
+        "centroid": [
+         10.8,
+         -23.8
+        ],
+        "bbox": [
+         7,
+         -26,
+         14,
+         -22
+        ],
+        "size": [
+         7,
+         4
+        ],
+        "px": 8,
+        "axis_deg": 28.5,
+        "major_len": 9.5,
+        "minor_len": 1.7,
+        "aspect": 5.61
+       },
+       "shadow_px": 222,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         0.4,
+         -16.0
+        ],
+        "bbox": [
+         -16,
+         -35,
+         17,
+         7
+        ],
+        "size": [
+         33,
+         42
+        ],
+        "px": 593,
+        "axis_deg": 81.3,
+        "major_len": 39.0,
+        "minor_len": 26.2,
+        "aspect": 1.49
+       },
+       "weapon": {
+        "centroid": [
+         9.9,
+         -25.3
+        ],
+        "bbox": [
+         7,
+         -28,
+         12,
+         -24
+        ],
+        "size": [
+         5,
+         4
+        ],
+        "px": 5,
+        "axis_deg": 39.8,
+        "major_len": 6.9,
+        "minor_len": 2.0,
+        "aspect": 3.37
+       },
+       "shadow_px": 195,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.3,
+         -16.7
+        ],
+        "bbox": [
+         -15,
+         -36,
+         17,
+         6
+        ],
+        "size": [
+         32,
+         42
+        ],
+        "px": 597,
+        "axis_deg": 94.1,
+        "major_len": 36.2,
+        "minor_len": 25.2,
+        "aspect": 1.44
+       },
+       "weapon": {
+        "centroid": [
+         1.4,
+         -31.5
+        ],
+        "bbox": [
+         -8,
+         -39,
+         9,
+         -26
+        ],
+        "size": [
+         17,
+         13
+        ],
+        "px": 7,
+        "axis_deg": 34.2,
+        "major_len": 37.1,
+        "minor_len": 2.3,
+        "aspect": 15.95
+       },
+       "shadow_px": 182,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         0.4,
+         -15.2
+        ],
+        "bbox": [
+         -12,
+         -36,
+         14,
+         5
+        ],
+        "size": [
+         26,
+         41
+        ],
+        "px": 630,
+        "axis_deg": 84.2,
+        "major_len": 40.9,
+        "minor_len": 22.1,
+        "aspect": 1.85
+       },
+       "weapon": {
+        "centroid": [
+         -4.9,
+         -36.7
+        ],
+        "bbox": [
+         -9,
+         -42,
+         8,
+         -27
+        ],
+        "size": [
+         17,
+         15
+        ],
+        "px": 5,
+        "axis_deg": 38.1,
+        "major_len": 31.3,
+        "minor_len": 5.7,
+        "aspect": 5.49
+       },
+       "shadow_px": 117,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.9,
+         -15.0
+        ],
+        "bbox": [
+         -10,
+         -36,
+         16,
+         7
+        ],
+        "size": [
+         26,
+         43
+        ],
+        "px": 592,
+        "axis_deg": 77.2,
+        "major_len": 43.3,
+        "minor_len": 22.6,
+        "aspect": 1.92
+       },
+       "weapon": {
+        "centroid": [
+         -6.9,
+         -37.1
+        ],
+        "bbox": [
+         -10,
+         -41,
+         7,
+         -27
+        ],
+        "size": [
+         17,
+         14
+        ],
+        "px": 9,
+        "axis_deg": 36.9,
+        "major_len": 23.8,
+        "minor_len": 4.5,
+        "aspect": 5.31
+       },
+       "shadow_px": 172,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         1.4,
+         -15.2
+        ],
+        "bbox": [
+         -12,
+         -37,
+         18,
+         7
+        ],
+        "size": [
+         30,
+         44
+        ],
+        "px": 571,
+        "axis_deg": 70.3,
+        "major_len": 43.0,
+        "minor_len": 25.5,
+        "aspect": 1.69
+       },
+       "weapon": {
+        "centroid": [
+         -9.6,
+         -37.1
+        ],
+        "bbox": [
+         -13,
+         -41,
+         -6,
+         -33
+        ],
+        "size": [
+         7,
+         8
+        ],
+        "px": 21,
+        "axis_deg": 53.8,
+        "major_len": 10.1,
+        "minor_len": 2.9,
+        "aspect": 3.54
+       },
+       "shadow_px": 239,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         1.2,
+         -15.3
+        ],
+        "bbox": [
+         -12,
+         -36,
+         18,
+         6
+        ],
+        "size": [
+         30,
+         42
+        ],
+        "px": 570,
+        "axis_deg": 73.1,
+        "major_len": 42.0,
+        "minor_len": 24.3,
+        "aspect": 1.73
+       },
+       "weapon": {
+        "centroid": [
+         -10.9,
+         -36.8
+        ],
+        "bbox": [
+         -15,
+         -41,
+         -7,
+         -33
+        ],
+        "size": [
+         8,
+         8
+        ],
+        "px": 27,
+        "axis_deg": 45.9,
+        "major_len": 10.6,
+        "minor_len": 3.3,
+        "aspect": 3.21
+       },
+       "shadow_px": 219,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         0.7,
+         -14.8
+        ],
+        "bbox": [
+         -10,
+         -35,
+         14,
+         6
+        ],
+        "size": [
+         24,
+         41
+        ],
+        "px": 556,
+        "axis_deg": 79.9,
+        "major_len": 41.4,
+        "minor_len": 20.2,
+        "aspect": 2.05
+       },
+       "weapon": {
+        "centroid": [
+         -10.0,
+         -36.3
+        ],
+        "bbox": [
+         -14,
+         -40,
+         -6,
+         -33
+        ],
+        "size": [
+         8,
+         7
+        ],
+        "px": 27,
+        "axis_deg": 42.6,
+        "major_len": 9.0,
+        "minor_len": 4.2,
+        "aspect": 2.14
+       },
+       "shadow_px": 151,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         0.5,
+         -14.9
+        ],
+        "bbox": [
+         -10,
+         -35,
+         11,
+         8
+        ],
+        "size": [
+         21,
+         43
+        ],
+        "px": 561,
+        "axis_deg": 83.6,
+        "major_len": 41.8,
+        "minor_len": 18.8,
+        "aspect": 2.22
+       },
+       "weapon": {
+        "centroid": [
+         -8.2,
+         -34.9
+        ],
+        "bbox": [
+         -11,
+         -39,
+         -6,
+         -31
+        ],
+        "size": [
+         5,
+         8
+        ],
+        "px": 19,
+        "axis_deg": 59.8,
+        "major_len": 8.2,
+        "minor_len": 3.4,
+        "aspect": 2.42
+       },
+       "shadow_px": 126,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         0.8,
+         -15.6
+        ],
+        "bbox": [
+         -12,
+         -36,
+         14,
+         9
+        ],
+        "size": [
+         26,
+         45
+        ],
+        "px": 589,
+        "axis_deg": 78.2,
+        "major_len": 42.6,
+        "minor_len": 22.1,
+        "aspect": 1.93
+       },
+       "weapon": {
+        "centroid": [
+         9.0,
+         -25.5
+        ],
+        "bbox": [
+         8,
+         -27,
+         10,
+         -24
+        ],
+        "size": [
+         2,
+         3
+        ],
+        "px": 4,
+        "axis_deg": 58.3,
+        "major_len": 3.2,
+        "minor_len": 1.2,
+        "aspect": 2.62
+       },
+       "shadow_px": 194,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 7,
+     "compass": "NNW",
+     "bounds_anchor_rel": [
+      -19,
+      -39,
+      20,
+      17
+     ],
+     "canvas_size": [
+      39,
+      56
+     ],
+     "anchor_in_canvas": [
+      19,
+      39
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         0.9,
+         -15.8
+        ],
+        "bbox": [
+         -17,
+         -37,
+         17,
+         10
+        ],
+        "size": [
+         34,
+         47
+        ],
+        "px": 592,
+        "axis_deg": 74.4,
+        "major_len": 43.6,
+        "minor_len": 25.1,
+        "aspect": 1.73
+       },
+       "weapon": {
+        "centroid": [
+         8.0,
+         -24.4
+        ],
+        "bbox": [
+         5,
+         -30,
+         13,
+         -19
+        ],
+        "size": [
+         8,
+         11
+        ],
+        "px": 23,
+        "axis_deg": 55.7,
+        "major_len": 12.2,
+        "minor_len": 4.3,
+        "aspect": 2.87
+       },
+       "shadow_px": 203,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         0.2,
+         -15.4
+        ],
+        "bbox": [
+         -17,
+         -36,
+         18,
+         10
+        ],
+        "size": [
+         35,
+         46
+        ],
+        "px": 620,
+        "axis_deg": 82.8,
+        "major_len": 40.3,
+        "minor_len": 26.2,
+        "aspect": 1.54
+       },
+       "weapon": {
+        "centroid": [
+         8.1,
+         -26.8
+        ],
+        "bbox": [
+         5,
+         -32,
+         12,
+         -21
+        ],
+        "size": [
+         7,
+         11
+        ],
+        "px": 16,
+        "axis_deg": 58.3,
+        "major_len": 15.1,
+        "minor_len": 2.0,
+        "aspect": 7.36
+       },
+       "shadow_px": 178,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.1,
+         -16.0
+        ],
+        "bbox": [
+         -16,
+         -36,
+         18,
+         6
+        ],
+        "size": [
+         34,
+         42
+        ],
+        "px": 634,
+        "axis_deg": 93.1,
+        "major_len": 36.5,
+        "minor_len": 26.6,
+        "aspect": 1.37
+       },
+       "weapon": {
+        "centroid": [
+         8.0,
+         -28.7
+        ],
+        "bbox": [
+         5,
+         -33,
+         11,
+         -24
+        ],
+        "size": [
+         6,
+         9
+        ],
+        "px": 11,
+        "axis_deg": 61.5,
+        "major_len": 13.7,
+        "minor_len": 1.7,
+        "aspect": 7.92
+       },
+       "shadow_px": 157,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         0.1,
+         -14.9
+        ],
+        "bbox": [
+         -15,
+         -36,
+         16,
+         7
+        ],
+        "size": [
+         31,
+         43
+        ],
+        "px": 665,
+        "axis_deg": 86.4,
+        "major_len": 40.0,
+        "minor_len": 25.1,
+        "aspect": 1.59
+       },
+       "weapon": {
+        "centroid": [
+         7.8,
+         -28.1
+        ],
+        "bbox": [
+         5,
+         -33,
+         10,
+         -24
+        ],
+        "size": [
+         5,
+         9
+        ],
+        "px": 9,
+        "axis_deg": 62.6,
+        "major_len": 12.6,
+        "minor_len": 1.6,
+        "aspect": 7.71
+       },
+       "shadow_px": 115,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.2,
+         -14.9
+        ],
+        "bbox": [
+         -13,
+         -37,
+         12,
+         9
+        ],
+        "size": [
+         25,
+         46
+        ],
+        "px": 629,
+        "axis_deg": 82.3,
+        "major_len": 42.2,
+        "minor_len": 23.2,
+        "aspect": 1.82
+       },
+       "weapon": {
+        "centroid": [
+         7.4,
+         -28.2
+        ],
+        "bbox": [
+         5,
+         -33,
+         10,
+         -25
+        ],
+        "size": [
+         5,
+         8
+        ],
+        "px": 8,
+        "axis_deg": 60.6,
+        "major_len": 12.0,
+        "minor_len": 1.9,
+        "aspect": 6.3
+       },
+       "shadow_px": 150,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         0.9,
+         -14.9
+        ],
+        "bbox": [
+         -11,
+         -37,
+         13,
+         11
+        ],
+        "size": [
+         24,
+         48
+        ],
+        "px": 594,
+        "axis_deg": 75.6,
+        "major_len": 44.3,
+        "minor_len": 22.4,
+        "aspect": 1.98
+       },
+       "weapon": {
+        "centroid": [
+         7.8,
+         -27.8
+        ],
+        "bbox": [
+         7,
+         -29,
+         9,
+         -27
+        ],
+        "size": [
+         2,
+         2
+        ],
+        "px": 3,
+        "axis_deg": 45.0,
+        "major_len": 2.3,
+        "minor_len": 1.3,
+        "aspect": 1.73
+       },
+       "shadow_px": 191,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         0.8,
+         -14.9
+        ],
+        "bbox": [
+         -11,
+         -37,
+         14,
+         10
+        ],
+        "size": [
+         25,
+         47
+        ],
+        "px": 595,
+        "axis_deg": 76.4,
+        "major_len": 43.4,
+        "minor_len": 22.1,
+        "aspect": 1.96
+       },
+       "weapon": {
+        "centroid": [
+         7.1,
+         -28.7
+        ],
+        "bbox": [
+         6,
+         -30,
+         8,
+         -27
+        ],
+        "size": [
+         2,
+         3
+        ],
+        "px": 5,
+        "axis_deg": 71.6,
+        "major_len": 3.1,
+        "minor_len": 1.8,
+        "aspect": 1.73
+       },
+       "shadow_px": 179,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         0.3,
+         -14.3
+        ],
+        "bbox": [
+         -11,
+         -36,
+         12,
+         6
+        ],
+        "size": [
+         23,
+         42
+        ],
+        "px": 621,
+        "axis_deg": 84.9,
+        "major_len": 41.1,
+        "minor_len": 22.0,
+        "aspect": 1.87
+       },
+       "weapon": {
+        "centroid": [
+         7.8,
+         -28.8
+        ],
+        "bbox": [
+         7,
+         -30,
+         9,
+         -28
+        ],
+        "size": [
+         2,
+         2
+        ],
+        "px": 3,
+        "axis_deg": 45.0,
+        "major_len": 2.3,
+        "minor_len": 1.3,
+        "aspect": 1.73
+       },
+       "shadow_px": 129,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -0.0,
+         -14.5
+        ],
+        "bbox": [
+         -11,
+         -36,
+         13,
+         8
+        ],
+        "size": [
+         24,
+         44
+        ],
+        "px": 633,
+        "axis_deg": 89.9,
+        "major_len": 40.2,
+        "minor_len": 22.3,
+        "aspect": 1.8
+       },
+       "weapon": {
+        "centroid": [
+         7.5,
+         -28.5
+        ],
+        "bbox": [
+         5,
+         -32,
+         10,
+         -26
+        ],
+        "size": [
+         5,
+         6
+        ],
+        "px": 5,
+        "axis_deg": 51.6,
+        "major_len": 10.7,
+        "minor_len": 1.3,
+        "aspect": 8.14
+       },
+       "shadow_px": 126,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         0.2,
+         -15.1
+        ],
+        "bbox": [
+         -15,
+         -37,
+         16,
+         10
+        ],
+        "size": [
+         31,
+         47
+        ],
+        "px": 640,
+        "axis_deg": 85.5,
+        "major_len": 41.5,
+        "minor_len": 24.3,
+        "aspect": 1.71
+       },
+       "weapon": {
+        "centroid": [
+         8.0,
+         -26.1
+        ],
+        "bbox": [
+         5,
+         -30,
+         11,
+         -22
+        ],
+        "size": [
+         6,
+         8
+        ],
+        "px": 8,
+        "axis_deg": 53.8,
+        "major_len": 12.1,
+        "minor_len": 1.2,
+        "aspect": 9.91
+       },
+       "shadow_px": 164,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 8,
+     "compass": "N",
+     "bounds_anchor_rel": [
+      -18,
+      -43,
+      19,
+      18
+     ],
+     "canvas_size": [
+      37,
+      61
+     ],
+     "anchor_in_canvas": [
+      18,
+      43
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         0.6,
+         -15.1
+        ],
+        "bbox": [
+         -15,
+         -37,
+         17,
+         12
+        ],
+        "size": [
+         32,
+         49
+        ],
+        "px": 652,
+        "axis_deg": 86.8,
+        "major_len": 43.3,
+        "minor_len": 24.2,
+        "aspect": 1.78
+       },
+       "weapon": {
+        "centroid": [
+         10.1,
+         -20.9
+        ],
+        "bbox": [
+         8,
+         -28,
+         12,
+         -16
+        ],
+        "size": [
+         4,
+         12
+        ],
+        "px": 5,
+        "axis_deg": 103.0,
+        "major_len": 20.5,
+        "minor_len": 1.3,
+        "aspect": 15.54
+       },
+       "shadow_px": 186,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         0.1,
+         -14.8
+        ],
+        "bbox": [
+         -15,
+         -36,
+         17,
+         11
+        ],
+        "size": [
+         32,
+         47
+        ],
+        "px": 637,
+        "axis_deg": 91.2,
+        "major_len": 40.6,
+        "minor_len": 24.6,
+        "aspect": 1.65
+       },
+       "weapon": {
+        "centroid": [
+         10.5,
+         -26.8
+        ],
+        "bbox": [
+         9,
+         -34,
+         12,
+         -18
+        ],
+        "size": [
+         3,
+         16
+        ],
+        "px": 10,
+        "axis_deg": 93.6,
+        "major_len": 25.7,
+        "minor_len": 1.9,
+        "aspect": 13.27
+       },
+       "shadow_px": 164,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.1,
+         -15.3
+        ],
+        "bbox": [
+         -16,
+         -36,
+         17,
+         5
+        ],
+        "size": [
+         33,
+         41
+        ],
+        "px": 639,
+        "axis_deg": 90.6,
+        "major_len": 37.1,
+        "minor_len": 25.8,
+        "aspect": 1.44
+       },
+       "weapon": {
+        "centroid": [
+         10.4,
+         -30.8
+        ],
+        "bbox": [
+         9,
+         -40,
+         12,
+         -21
+        ],
+        "size": [
+         3,
+         19
+        ],
+        "px": 12,
+        "axis_deg": 89.4,
+        "major_len": 29.0,
+        "minor_len": 1.9,
+        "aspect": 14.86
+       },
+       "shadow_px": 144,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         0.1,
+         -15.0
+        ],
+        "bbox": [
+         -15,
+         -37,
+         17,
+         8
+        ],
+        "size": [
+         32,
+         45
+        ],
+        "px": 651,
+        "axis_deg": 87.9,
+        "major_len": 39.5,
+        "minor_len": 25.7,
+        "aspect": 1.53
+       },
+       "weapon": {
+        "centroid": [
+         10.1,
+         -33.0
+        ],
+        "bbox": [
+         9,
+         -41,
+         12,
+         -22
+        ],
+        "size": [
+         3,
+         19
+        ],
+        "px": 17,
+        "axis_deg": 88.9,
+        "major_len": 29.0,
+        "minor_len": 2.3,
+        "aspect": 12.68
+       },
+       "shadow_px": 128,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         -0.4,
+         -14.9
+        ],
+        "bbox": [
+         -15,
+         -37,
+         15,
+         10
+        ],
+        "size": [
+         30,
+         47
+        ],
+        "px": 643,
+        "axis_deg": 87.7,
+        "major_len": 42.2,
+        "minor_len": 23.7,
+        "aspect": 1.78
+       },
+       "weapon": {
+        "centroid": [
+         9.9,
+         -32.9
+        ],
+        "bbox": [
+         9,
+         -41,
+         11,
+         -23
+        ],
+        "size": [
+         2,
+         18
+        ],
+        "px": 14,
+        "axis_deg": 88.5,
+        "major_len": 23.9,
+        "minor_len": 1.9,
+        "aspect": 12.76
+       },
+       "shadow_px": 152,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -0.4,
+         -14.7
+        ],
+        "bbox": [
+         -15,
+         -37,
+         13,
+         13
+        ],
+        "size": [
+         28,
+         50
+        ],
+        "px": 630,
+        "axis_deg": 84.8,
+        "major_len": 44.8,
+        "minor_len": 22.4,
+        "aspect": 2.0
+       },
+       "weapon": {
+        "centroid": [
+         9.8,
+         -27.3
+        ],
+        "bbox": [
+         8,
+         -38,
+         11,
+         -24
+        ],
+        "size": [
+         3,
+         14
+        ],
+        "px": 6,
+        "axis_deg": 82.9,
+        "major_len": 18.5,
+        "minor_len": 1.9,
+        "aspect": 9.67
+       },
+       "shadow_px": 171,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -0.3,
+         -14.5
+        ],
+        "bbox": [
+         -14,
+         -37,
+         13,
+         12
+        ],
+        "size": [
+         27,
+         49
+        ],
+        "px": 629,
+        "axis_deg": 84.4,
+        "major_len": 43.1,
+        "minor_len": 22.5,
+        "aspect": 1.92
+       },
+       "weapon": {
+        "centroid": [
+         9.8,
+         -26.8
+        ],
+        "bbox": [
+         9,
+         -28,
+         11,
+         -26
+        ],
+        "size": [
+         2,
+         2
+        ],
+        "px": 3,
+        "axis_deg": 45.0,
+        "major_len": 2.3,
+        "minor_len": 1.3,
+        "aspect": 1.73
+       },
+       "shadow_px": 155,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -0.3,
+         -14.0
+        ],
+        "bbox": [
+         -14,
+         -36,
+         14,
+         8
+        ],
+        "size": [
+         28,
+         44
+        ],
+        "px": 649,
+        "axis_deg": 89.8,
+        "major_len": 40.2,
+        "minor_len": 23.7,
+        "aspect": 1.7
+       },
+       "weapon": {
+        "centroid": [
+         10.1,
+         -26.7
+        ],
+        "bbox": [
+         9,
+         -28,
+         11,
+         -25
+        ],
+        "size": [
+         2,
+         3
+        ],
+        "px": 5,
+        "axis_deg": 71.6,
+        "major_len": 3.1,
+        "minor_len": 1.8,
+        "aspect": 1.73
+       },
+       "shadow_px": 132,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -0.4,
+         -14.2
+        ],
+        "bbox": [
+         -14,
+         -36,
+         15,
+         8
+        ],
+        "size": [
+         29,
+         44
+        ],
+        "px": 662,
+        "axis_deg": 94.3,
+        "major_len": 38.9,
+        "minor_len": 24.8,
+        "aspect": 1.57
+       },
+       "weapon": {
+        "centroid": [
+         10.0,
+         -24.0
+        ],
+        "bbox": [
+         9,
+         -25,
+         11,
+         -23
+        ],
+        "size": [
+         2,
+         2
+        ],
+        "px": 4,
+        "axis_deg": 0.0,
+        "major_len": 2.0,
+        "minor_len": 2.0,
+        "aspect": 1.0
+       },
+       "shadow_px": 135,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -0.1,
+         -14.7
+        ],
+        "bbox": [
+         -16,
+         -37,
+         16,
+         10
+        ],
+        "size": [
+         32,
+         47
+        ],
+        "px": 670,
+        "axis_deg": 91.7,
+        "major_len": 41.0,
+        "minor_len": 25.2,
+        "aspect": 1.63
+       },
+       "weapon": {
+        "centroid": [
+         9.8,
+         -20.5
+        ],
+        "bbox": [
+         9,
+         -22,
+         11,
+         -19
+        ],
+        "size": [
+         2,
+         3
+        ],
+        "px": 4,
+        "axis_deg": 90.0,
+        "major_len": 2.8,
+        "minor_len": 1.7,
+        "aspect": 1.63
+       },
+       "shadow_px": 158,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  "attack": {
+   "bam_sequence": "attack_slash",
+   "layers": [
+    {
+     "resource": "CDMB1A1",
+     "role": "body"
+    },
+    {
+     "resource": "WQLAXA1",
+     "role": "weapon_axe"
+    }
+   ],
+   "frame_count": 14,
+   "dirs": [
+    {
+     "dir": 0,
+     "compass": "S",
+     "bounds_anchor_rel": [
+      -34,
+      -73,
+      22,
+      27
+     ],
+     "canvas_size": [
+      56,
+      100
+     ],
+     "anchor_in_canvas": [
+      34,
+      73
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.1,
+         -12.6
+        ],
+        "bbox": [
+         -16,
+         -31,
+         13,
+         8
+        ],
+        "size": [
+         29,
+         39
+        ],
+        "px": 624,
+        "axis_deg": 85.2,
+        "major_len": 37.4,
+        "minor_len": 25.2,
+        "aspect": 1.49
+       },
+       "weapon": {
+        "centroid": [
+         -21.3,
+         -15.4
+        ],
+        "bbox": [
+         -25,
+         -24,
+         -14,
+         -10
+        ],
+        "size": [
+         11,
+         14
+        ],
+        "px": 32,
+        "axis_deg": 127.6,
+        "major_len": 17.0,
+        "minor_len": 3.8,
+        "aspect": 4.48
+       },
+       "shadow_px": 125,
+       "weapon_body_gap": 2.83
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -1.1,
+         -14.0
+        ],
+        "bbox": [
+         -18,
+         -35,
+         11,
+         8
+        ],
+        "size": [
+         29,
+         43
+        ],
+        "px": 646,
+        "axis_deg": 81.1,
+        "major_len": 41.5,
+        "minor_len": 24.1,
+        "aspect": 1.73
+       },
+       "weapon": {
+        "centroid": [
+         -19.4,
+         -40.9
+        ],
+        "bbox": [
+         -22,
+         -51,
+         -16,
+         -26
+        ],
+        "size": [
+         6,
+         25
+        ],
+        "px": 57,
+        "axis_deg": 82.2,
+        "major_len": 25.1,
+        "minor_len": 4.0,
+        "aspect": 6.24
+       },
+       "shadow_px": 128,
+       "weapon_body_gap": 5.39
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -1.8,
+         -16.1
+        ],
+        "bbox": [
+         -20,
+         -39,
+         11,
+         8
+        ],
+        "size": [
+         31,
+         47
+        ],
+        "px": 650,
+        "axis_deg": 76.4,
+        "major_len": 47.8,
+        "minor_len": 22.6,
+        "aspect": 2.12
+       },
+       "weapon": {
+        "centroid": [
+         -10.0,
+         -63.2
+        ],
+        "bbox": [
+         -11,
+         -71,
+         -9,
+         -54
+        ],
+        "size": [
+         2,
+         17
+        ],
+        "px": 26,
+        "axis_deg": 91.6,
+        "major_len": 17.7,
+        "minor_len": 1.9,
+        "aspect": 9.16
+       },
+       "shadow_px": 116,
+       "weapon_body_gap": 16.76
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         -1.8,
+         -17.2
+        ],
+        "bbox": [
+         -18,
+         -40,
+         11,
+         8
+        ],
+        "size": [
+         29,
+         48
+        ],
+        "px": 641,
+        "axis_deg": 76.8,
+        "major_len": 51.7,
+        "minor_len": 20.2,
+        "aspect": 2.57
+       },
+       "weapon": {
+        "centroid": [
+         -5.8,
+         -66.1
+        ],
+        "bbox": [
+         -11,
+         -70,
+         -3,
+         -62
+        ],
+        "size": [
+         8,
+         8
+        ],
+        "px": 18,
+        "axis_deg": 139.8,
+        "major_len": 8.9,
+        "minor_len": 6.2,
+        "aspect": 1.43
+       },
+       "shadow_px": 112,
+       "weapon_body_gap": 23.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         -1.3,
+         -16.3
+        ],
+        "bbox": [
+         -15,
+         -43,
+         11,
+         8
+        ],
+        "size": [
+         26,
+         51
+        ],
+        "px": 642,
+        "axis_deg": 75.7,
+        "major_len": 51.5,
+        "minor_len": 20.3,
+        "aspect": 2.54
+       },
+       "weapon": {
+        "centroid": [
+         -10.1,
+         -65.6
+        ],
+        "bbox": [
+         -14,
+         -69,
+         -8,
+         -62
+        ],
+        "size": [
+         6,
+         7
+        ],
+        "px": 17,
+        "axis_deg": 121.5,
+        "major_len": 7.9,
+        "minor_len": 5.6,
+        "aspect": 1.41
+       },
+       "shadow_px": 111,
+       "weapon_body_gap": 20.1
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -0.4,
+         -15.1
+        ],
+        "bbox": [
+         -12,
+         -41,
+         12,
+         8
+        ],
+        "size": [
+         24,
+         49
+        ],
+        "px": 658,
+        "axis_deg": 79.3,
+        "major_len": 47.6,
+        "minor_len": 21.7,
+        "aspect": 2.19
+       },
+       "weapon": {
+        "centroid": [
+         -15.7,
+         -63.5
+        ],
+        "bbox": [
+         -17,
+         -68,
+         -15,
+         -60
+        ],
+        "size": [
+         2,
+         8
+        ],
+        "px": 9,
+        "axis_deg": 95.2,
+        "major_len": 10.0,
+        "minor_len": 1.4,
+        "aspect": 7.16
+       },
+       "shadow_px": 107,
+       "weapon_body_gap": 21.19
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         0.9,
+         -11.5
+        ],
+        "bbox": [
+         -11,
+         -32,
+         15,
+         8
+        ],
+        "size": [
+         26,
+         40
+        ],
+        "px": 589,
+        "axis_deg": 85.1,
+        "major_len": 36.6,
+        "minor_len": 24.6,
+        "aspect": 1.48
+       },
+       "weapon": {
+        "centroid": [
+         -22.5,
+         -58.2
+        ],
+        "bbox": [
+         -27,
+         -67,
+         -16,
+         -47
+        ],
+        "size": [
+         11,
+         20
+        ],
+        "px": 37,
+        "axis_deg": 63.4,
+        "major_len": 24.7,
+        "minor_len": 2.6,
+        "aspect": 9.56
+       },
+       "shadow_px": 159,
+       "weapon_body_gap": 20.62
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         2.7,
+         -7.7
+        ],
+        "bbox": [
+         -9,
+         -22,
+         19,
+         8
+        ],
+        "size": [
+         28,
+         30
+        ],
+        "px": 499,
+        "axis_deg": 122.8,
+        "major_len": 32.0,
+        "minor_len": 22.3,
+        "aspect": 1.44
+       },
+       "weapon": {
+        "centroid": [
+         4.4,
+         13.3
+        ],
+        "bbox": [
+         2,
+         3,
+         6,
+         25
+        ],
+        "size": [
+         4,
+         22
+        ],
+        "px": 39,
+        "axis_deg": 84.6,
+        "major_len": 24.6,
+        "minor_len": 2.1,
+        "aspect": 11.66
+       },
+       "shadow_px": 222,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         3.4,
+         -7.1
+        ],
+        "bbox": [
+         -9,
+         -21,
+         20,
+         8
+        ],
+        "size": [
+         29,
+         29
+        ],
+        "px": 478,
+        "axis_deg": 128.4,
+        "major_len": 30.3,
+        "minor_len": 23.0,
+        "aspect": 1.32
+       },
+       "weapon": {
+        "centroid": [
+         -7.4,
+         5.0
+        ],
+        "bbox": [
+         -9,
+         -9,
+         -6,
+         15
+        ],
+        "size": [
+         3,
+         24
+        ],
+        "px": 35,
+        "axis_deg": 94.9,
+        "major_len": 24.0,
+        "minor_len": 2.0,
+        "aspect": 11.93
+       },
+       "shadow_px": 200,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         2.9,
+         -7.4
+        ],
+        "bbox": [
+         -10,
+         -21,
+         19,
+         8
+        ],
+        "size": [
+         29,
+         29
+        ],
+        "px": 478,
+        "axis_deg": 130.6,
+        "major_len": 31.4,
+        "minor_len": 22.1,
+        "aspect": 1.42
+       },
+       "weapon": {
+        "centroid": [
+         -18.3,
+         -13.1
+        ],
+        "bbox": [
+         -23,
+         -22,
+         -11,
+         -6
+        ],
+        "size": [
+         12,
+         16
+        ],
+        "px": 29,
+        "axis_deg": 127.0,
+        "major_len": 21.4,
+        "minor_len": 2.4,
+        "aspect": 8.74
+       },
+       "shadow_px": 205,
+       "weapon_body_gap": 9.22
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         1.7,
+         -7.9
+        ],
+        "bbox": [
+         -15,
+         -21,
+         16,
+         8
+        ],
+        "size": [
+         31,
+         29
+        ],
+        "px": 515,
+        "axis_deg": 137.2,
+        "major_len": 30.5,
+        "minor_len": 24.8,
+        "aspect": 1.23
+       },
+       "weapon": {
+        "centroid": [
+         -22.8,
+         -28.9
+        ],
+        "bbox": [
+         -30,
+         -34,
+         -14,
+         -24
+        ],
+        "size": [
+         16,
+         10
+        ],
+        "px": 26,
+        "axis_deg": 150.6,
+        "major_len": 19.0,
+        "minor_len": 2.3,
+        "aspect": 8.09
+       },
+       "shadow_px": 213,
+       "weapon_body_gap": 17.8
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         0.4,
+         -9.7
+        ],
+        "bbox": [
+         -17,
+         -24,
+         15,
+         8
+        ],
+        "size": [
+         32,
+         32
+        ],
+        "px": 567,
+        "axis_deg": 59.9,
+        "major_len": 31.9,
+        "minor_len": 28.3,
+        "aspect": 1.13
+       },
+       "weapon": {
+        "centroid": [
+         -22.1,
+         -34.5
+        ],
+        "bbox": [
+         -31,
+         -41,
+         -11,
+         -29
+        ],
+        "size": [
+         20,
+         12
+        ],
+        "px": 27,
+        "axis_deg": 149.3,
+        "major_len": 26.9,
+        "minor_len": 1.6,
+        "aspect": 16.29
+       },
+       "shadow_px": 198,
+       "weapon_body_gap": 12.21
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -0.2,
+         -11.5
+        ],
+        "bbox": [
+         -18,
+         -28,
+         13,
+         8
+        ],
+        "size": [
+         31,
+         36
+        ],
+        "px": 606,
+        "axis_deg": 67.0,
+        "major_len": 36.8,
+        "minor_len": 26.8,
+        "aspect": 1.37
+       },
+       "weapon": {
+        "centroid": [
+         -24.3,
+         -30.8
+        ],
+        "bbox": [
+         -32,
+         -37,
+         -14,
+         -26
+        ],
+        "size": [
+         18,
+         11
+        ],
+        "px": 39,
+        "axis_deg": 151.3,
+        "major_len": 21.9,
+        "minor_len": 2.9,
+        "aspect": 7.49
+       },
+       "shadow_px": 178,
+       "weapon_body_gap": 6.71
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         0.2,
+         -12.4
+        ],
+        "bbox": [
+         -16,
+         -29,
+         13,
+         8
+        ],
+        "size": [
+         29,
+         37
+        ],
+        "px": 614,
+        "axis_deg": 77.1,
+        "major_len": 37.9,
+        "minor_len": 25.7,
+        "aspect": 1.47
+       },
+       "weapon": {
+        "centroid": [
+         -23.8,
+         -22.1
+        ],
+        "bbox": [
+         -30,
+         -30,
+         -15,
+         -16
+        ],
+        "size": [
+         15,
+         14
+        ],
+        "px": 40,
+        "axis_deg": 135.4,
+        "major_len": 20.3,
+        "minor_len": 3.2,
+        "aspect": 6.28
+       },
+       "shadow_px": 162,
+       "weapon_body_gap": 3.61
+      }
+     ]
+    },
+    {
+     "dir": 1,
+     "compass": "SSW",
+     "bounds_anchor_rel": [
+      -33,
+      -75,
+      16,
+      26
+     ],
+     "canvas_size": [
+      49,
+      101
+     ],
+     "anchor_in_canvas": [
+      33,
+      75
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.8,
+         -12.1
+        ],
+        "bbox": [
+         -14,
+         -31,
+         10,
+         9
+        ],
+        "size": [
+         24,
+         40
+        ],
+        "px": 578,
+        "axis_deg": 83.3,
+        "major_len": 38.8,
+        "minor_len": 22.2,
+        "aspect": 1.75
+       },
+       "weapon": {
+        "centroid": [
+         -24.3,
+         -21.5
+        ],
+        "bbox": [
+         -31,
+         -28,
+         -11,
+         -17
+        ],
+        "size": [
+         20,
+         11
+        ],
+        "px": 54,
+        "axis_deg": 152.2,
+        "major_len": 20.8,
+        "minor_len": 5.4,
+        "aspect": 3.9
+       },
+       "shadow_px": 112,
+       "weapon_body_gap": 2.83
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -1.1,
+         -13.7
+        ],
+        "bbox": [
+         -17,
+         -35,
+         9,
+         9
+        ],
+        "size": [
+         26,
+         44
+        ],
+        "px": 612,
+        "axis_deg": 81.7,
+        "major_len": 42.9,
+        "minor_len": 22.3,
+        "aspect": 1.92
+       },
+       "weapon": {
+        "centroid": [
+         -22.3,
+         -46.5
+        ],
+        "bbox": [
+         -26,
+         -55,
+         -19,
+         -30
+        ],
+        "size": [
+         7,
+         25
+        ],
+        "px": 72,
+        "axis_deg": 82.3,
+        "major_len": 22.6,
+        "minor_len": 6.5,
+        "aspect": 3.46
+       },
+       "shadow_px": 117,
+       "weapon_body_gap": 9.85
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -1.2,
+         -16.3
+        ],
+        "bbox": [
+         -18,
+         -40,
+         9,
+         9
+        ],
+        "size": [
+         27,
+         49
+        ],
+        "px": 635,
+        "axis_deg": 80.4,
+        "major_len": 49.5,
+        "minor_len": 21.1,
+        "aspect": 2.34
+       },
+       "weapon": {
+        "centroid": [
+         -3.1,
+         -65.3
+        ],
+        "bbox": [
+         -10,
+         -73,
+         1,
+         -56
+        ],
+        "size": [
+         11,
+         17
+        ],
+        "px": 32,
+        "axis_deg": 122.7,
+        "major_len": 23.0,
+        "minor_len": 3.3,
+        "aspect": 6.99
+       },
+       "shadow_px": 102,
+       "weapon_body_gap": 18.03
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         -1.0,
+         -17.3
+        ],
+        "bbox": [
+         -13,
+         -42,
+         9,
+         8
+        ],
+        "size": [
+         22,
+         50
+        ],
+        "px": 632,
+        "axis_deg": 82.5,
+        "major_len": 53.6,
+        "minor_len": 18.9,
+        "aspect": 2.84
+       },
+       "weapon": {
+        "centroid": [
+         5.3,
+         -65.9
+        ],
+        "bbox": [
+         -4,
+         -69,
+         10,
+         -62
+        ],
+        "size": [
+         14,
+         7
+        ],
+        "px": 37,
+        "axis_deg": 179.5,
+        "major_len": 14.9,
+        "minor_len": 6.7,
+        "aspect": 2.24
+       },
+       "shadow_px": 94,
+       "weapon_body_gap": 22.8
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         -1.0,
+         -16.6
+        ],
+        "bbox": [
+         -11,
+         -45,
+         9,
+         9
+        ],
+        "size": [
+         20,
+         54
+        ],
+        "px": 640,
+        "axis_deg": 80.9,
+        "major_len": 53.4,
+        "minor_len": 18.7,
+        "aspect": 2.86
+       },
+       "weapon": {
+        "centroid": [
+         1.2,
+         -66.5
+        ],
+        "bbox": [
+         -8,
+         -70,
+         6,
+         -63
+        ],
+        "size": [
+         14,
+         7
+        ],
+        "px": 34,
+        "axis_deg": 174.5,
+        "major_len": 13.5,
+        "minor_len": 6.9,
+        "aspect": 1.95
+       },
+       "shadow_px": 95,
+       "weapon_body_gap": 20.62
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -0.9,
+         -15.1
+        ],
+        "bbox": [
+         -11,
+         -42,
+         10,
+         9
+        ],
+        "size": [
+         21,
+         51
+        ],
+        "px": 632,
+        "axis_deg": 81.5,
+        "major_len": 49.8,
+        "minor_len": 19.3,
+        "aspect": 2.58
+       },
+       "weapon": {
+        "centroid": [
+         -5.4,
+         -66.1
+        ],
+        "bbox": [
+         -12,
+         -70,
+         -2,
+         -63
+        ],
+        "size": [
+         10,
+         7
+        ],
+        "px": 25,
+        "axis_deg": 142.3,
+        "major_len": 11.3,
+        "minor_len": 6.0,
+        "aspect": 1.9
+       },
+       "shadow_px": 99,
+       "weapon_body_gap": 22.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -1.4,
+         -11.3
+        ],
+        "bbox": [
+         -13,
+         -33,
+         10,
+         9
+        ],
+        "size": [
+         23,
+         42
+        ],
+        "px": 564,
+        "axis_deg": 72.8,
+        "major_len": 39.4,
+        "minor_len": 21.6,
+        "aspect": 1.83
+       },
+       "weapon": {
+        "centroid": [
+         -20.2,
+         -61.4
+        ],
+        "bbox": [
+         -22,
+         -72,
+         -19,
+         -51
+        ],
+        "size": [
+         3,
+         21
+        ],
+        "px": 35,
+        "axis_deg": 91.2,
+        "major_len": 22.9,
+        "minor_len": 2.3,
+        "aspect": 10.02
+       },
+       "shadow_px": 155,
+       "weapon_body_gap": 23.32
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -0.8,
+         -7.3
+        ],
+        "bbox": [
+         -14,
+         -22,
+         12,
+         9
+        ],
+        "size": [
+         26,
+         31
+        ],
+        "px": 488,
+        "axis_deg": 105.5,
+        "major_len": 27.5,
+        "minor_len": 25.1,
+        "aspect": 1.09
+       },
+       "weapon": {
+        "centroid": [
+         -13.8,
+         14.1
+        ],
+        "bbox": [
+         -18,
+         -2,
+         -7,
+         24
+        ],
+        "size": [
+         11,
+         26
+        ],
+        "px": 57,
+        "axis_deg": 109.0,
+        "major_len": 27.6,
+        "minor_len": 4.1,
+        "aspect": 6.7
+       },
+       "shadow_px": 240,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         0.1,
+         -6.2
+        ],
+        "bbox": [
+         -12,
+         -20,
+         14,
+         9
+        ],
+        "size": [
+         26,
+         29
+        ],
+        "px": 449,
+        "axis_deg": 119.8,
+        "major_len": 26.5,
+        "minor_len": 24.1,
+        "aspect": 1.1
+       },
+       "weapon": {
+        "centroid": [
+         -14.1,
+         3.1
+        ],
+        "bbox": [
+         -17,
+         -6,
+         -11,
+         11
+        ],
+        "size": [
+         6,
+         17
+        ],
+        "px": 32,
+        "axis_deg": 104.8,
+        "major_len": 19.0,
+        "minor_len": 2.4,
+        "aspect": 7.92
+       },
+       "shadow_px": 225,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -0.1,
+         -6.5
+        ],
+        "bbox": [
+         -12,
+         -21,
+         12,
+         9
+        ],
+        "size": [
+         24,
+         30
+        ],
+        "px": 444,
+        "axis_deg": 111.8,
+        "major_len": 27.1,
+        "minor_len": 23.3,
+        "aspect": 1.16
+       },
+       "weapon": {
+        "centroid": [
+         -17.9,
+         -18.6
+        ],
+        "bbox": [
+         -22,
+         -25,
+         -13,
+         -13
+        ],
+        "size": [
+         9,
+         12
+        ],
+        "px": 16,
+        "axis_deg": 126.3,
+        "major_len": 18.5,
+        "minor_len": 1.8,
+        "aspect": 10.29
+       },
+       "shadow_px": 215,
+       "weapon_body_gap": 10.3
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -1.0,
+         -7.4
+        ],
+        "bbox": [
+         -15,
+         -21,
+         11,
+         9
+        ],
+        "size": [
+         26,
+         30
+        ],
+        "px": 482,
+        "axis_deg": 74.5,
+        "major_len": 28.1,
+        "minor_len": 24.9,
+        "aspect": 1.13
+       },
+       "weapon": {
+        "centroid": [
+         -18.9,
+         -34.3
+        ],
+        "bbox": [
+         -25,
+         -38,
+         -13,
+         -31
+        ],
+        "size": [
+         12,
+         7
+        ],
+        "px": 13,
+        "axis_deg": 153.7,
+        "major_len": 18.0,
+        "minor_len": 1.9,
+        "aspect": 9.42
+       },
+       "shadow_px": 214,
+       "weapon_body_gap": 17.89
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -1.7,
+         -9.7
+        ],
+        "bbox": [
+         -16,
+         -27,
+         10,
+         9
+        ],
+        "size": [
+         26,
+         36
+        ],
+        "px": 548,
+        "axis_deg": 64.7,
+        "major_len": 35.0,
+        "minor_len": 23.6,
+        "aspect": 1.48
+       },
+       "weapon": {
+        "centroid": [
+         -17.0,
+         -38.6
+        ],
+        "bbox": [
+         -24,
+         -43,
+         -7,
+         -36
+        ],
+        "size": [
+         17,
+         7
+        ],
+        "px": 24,
+        "axis_deg": 158.2,
+        "major_len": 20.5,
+        "minor_len": 2.4,
+        "aspect": 8.48
+       },
+       "shadow_px": 196,
+       "weapon_body_gap": 11.7
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -1.7,
+         -11.5
+        ],
+        "bbox": [
+         -15,
+         -31,
+         10,
+         9
+        ],
+        "size": [
+         25,
+         40
+        ],
+        "px": 582,
+        "axis_deg": 70.3,
+        "major_len": 39.6,
+        "minor_len": 22.4,
+        "aspect": 1.77
+       },
+       "weapon": {
+        "centroid": [
+         -18.5,
+         -35.7
+        ],
+        "bbox": [
+         -26,
+         -41,
+         -3,
+         -33
+        ],
+        "size": [
+         23,
+         8
+        ],
+        "px": 40,
+        "axis_deg": 164.2,
+        "major_len": 21.4,
+        "minor_len": 3.6,
+        "aspect": 5.88
+       },
+       "shadow_px": 170,
+       "weapon_body_gap": 5.66
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         -0.8,
+         -11.8
+        ],
+        "bbox": [
+         -12,
+         -30,
+         11,
+         9
+        ],
+        "size": [
+         23,
+         39
+        ],
+        "px": 569,
+        "axis_deg": 79.9,
+        "major_len": 39.2,
+        "minor_len": 21.7,
+        "aspect": 1.81
+       },
+       "weapon": {
+        "centroid": [
+         -20.2,
+         -27.6
+        ],
+        "bbox": [
+         -27,
+         -34,
+         -10,
+         -23
+        ],
+        "size": [
+         17,
+         11
+        ],
+        "px": 51,
+        "axis_deg": 150.1,
+        "major_len": 20.4,
+        "minor_len": 4.4,
+        "aspect": 4.64
+       },
+       "shadow_px": 132,
+       "weapon_body_gap": 2.24
+      }
+     ]
+    },
+    {
+     "dir": 2,
+     "compass": "SW",
+     "bounds_anchor_rel": [
+      -39,
+      -77,
+      25,
+      22
+     ],
+     "canvas_size": [
+      64,
+      99
+     ],
+     "anchor_in_canvas": [
+      39,
+      77
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.9,
+         -11.5
+        ],
+        "bbox": [
+         -12,
+         -31,
+         9,
+         10
+        ],
+        "size": [
+         21,
+         41
+        ],
+        "px": 523,
+        "axis_deg": 84.5,
+        "major_len": 39.3,
+        "minor_len": 19.2,
+        "aspect": 2.05
+       },
+       "weapon": {
+        "centroid": [
+         -23.1,
+         -27.6
+        ],
+        "bbox": [
+         -31,
+         -30,
+         -8,
+         -24
+        ],
+        "size": [
+         23,
+         6
+        ],
+        "px": 67,
+        "axis_deg": 169.6,
+        "major_len": 21.7,
+        "minor_len": 5.8,
+        "aspect": 3.77
+       },
+       "shadow_px": 97,
+       "weapon_body_gap": 2.0
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -1.1,
+         -13.7
+        ],
+        "bbox": [
+         -14,
+         -36,
+         9,
+         10
+        ],
+        "size": [
+         23,
+         46
+        ],
+        "px": 577,
+        "axis_deg": 85.1,
+        "major_len": 44.1,
+        "minor_len": 19.8,
+        "aspect": 2.23
+       },
+       "weapon": {
+        "centroid": [
+         -21.6,
+         -51.6
+        ],
+        "bbox": [
+         -26,
+         -59,
+         -18,
+         -35
+        ],
+        "size": [
+         8,
+         24
+        ],
+        "px": 77,
+        "axis_deg": 82.5,
+        "major_len": 21.1,
+        "minor_len": 8.2,
+        "aspect": 2.58
+       },
+       "shadow_px": 104,
+       "weapon_body_gap": 11.66
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.7,
+         -16.5
+        ],
+        "bbox": [
+         -13,
+         -40,
+         8,
+         10
+        ],
+        "size": [
+         21,
+         50
+        ],
+        "px": 627,
+        "axis_deg": 87.3,
+        "major_len": 50.6,
+        "minor_len": 19.8,
+        "aspect": 2.55
+       },
+       "weapon": {
+        "centroid": [
+         4.9,
+         -65.8
+        ],
+        "bbox": [
+         -8,
+         -72,
+         12,
+         -57
+        ],
+        "size": [
+         20,
+         15
+        ],
+        "px": 54,
+        "axis_deg": 144.0,
+        "major_len": 25.2,
+        "minor_len": 5.1,
+        "aspect": 4.97
+       },
+       "shadow_px": 91,
+       "weapon_body_gap": 19.31
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         -0.2,
+         -17.6
+        ],
+        "bbox": [
+         -13,
+         -44,
+         8,
+         10
+        ],
+        "size": [
+         21,
+         54
+        ],
+        "px": 625,
+        "axis_deg": 90.0,
+        "major_len": 54.0,
+        "minor_len": 18.5,
+        "aspect": 2.91
+       },
+       "weapon": {
+        "centroid": [
+         16.1,
+         -63.7
+        ],
+        "bbox": [
+         3,
+         -68,
+         23,
+         -59
+        ],
+        "size": [
+         20,
+         9
+        ],
+        "px": 54,
+        "axis_deg": 9.1,
+        "major_len": 20.1,
+        "minor_len": 7.0,
+        "aspect": 2.89
+       },
+       "shadow_px": 73,
+       "weapon_body_gap": 23.71
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         -0.8,
+         -17.0
+        ],
+        "bbox": [
+         -13,
+         -46,
+         8,
+         10
+        ],
+        "size": [
+         21,
+         56
+        ],
+        "px": 633,
+        "axis_deg": 86.5,
+        "major_len": 54.0,
+        "minor_len": 17.7,
+        "aspect": 3.06
+       },
+       "weapon": {
+        "centroid": [
+         12.0,
+         -65.1
+        ],
+        "bbox": [
+         0,
+         -69,
+         19,
+         -61
+        ],
+        "size": [
+         19,
+         8
+        ],
+        "px": 55,
+        "axis_deg": 8.7,
+        "major_len": 20.1,
+        "minor_len": 6.6,
+        "aspect": 3.04
+       },
+       "shadow_px": 81,
+       "weapon_body_gap": 21.19
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -1.4,
+         -15.4
+        ],
+        "bbox": [
+         -12,
+         -43,
+         8,
+         10
+        ],
+        "size": [
+         20,
+         53
+        ],
+        "px": 605,
+        "axis_deg": 85.7,
+        "major_len": 50.9,
+        "minor_len": 17.2,
+        "aspect": 2.95
+       },
+       "weapon": {
+        "centroid": [
+         5.3,
+         -66.0
+        ],
+        "bbox": [
+         -6,
+         -70,
+         11,
+         -63
+        ],
+        "size": [
+         17,
+         7
+        ],
+        "px": 45,
+        "axis_deg": 167.0,
+        "major_len": 16.5,
+        "minor_len": 6.6,
+        "aspect": 2.5
+       },
+       "shadow_px": 97,
+       "weapon_body_gap": 21.59
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -3.2,
+         -12.3
+        ],
+        "bbox": [
+         -15,
+         -35,
+         8,
+         10
+        ],
+        "size": [
+         23,
+         45
+        ],
+        "px": 578,
+        "axis_deg": 70.0,
+        "major_len": 42.5,
+        "minor_len": 19.9,
+        "aspect": 2.14
+       },
+       "weapon": {
+        "centroid": [
+         -14.4,
+         -67.7
+        ],
+        "bbox": [
+         -22,
+         -75,
+         -10,
+         -55
+        ],
+        "size": [
+         12,
+         20
+        ],
+        "px": 48,
+        "axis_deg": 116.3,
+        "major_len": 21.9,
+        "minor_len": 5.0,
+        "aspect": 4.41
+       },
+       "shadow_px": 151,
+       "weapon_body_gap": 23.71
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -5.2,
+         -7.5
+        ],
+        "bbox": [
+         -21,
+         -21,
+         7,
+         10
+        ],
+        "size": [
+         28,
+         31
+        ],
+        "px": 531,
+        "axis_deg": 36.9,
+        "major_len": 31.0,
+        "minor_len": 25.9,
+        "aspect": 1.2
+       },
+       "weapon": {
+        "centroid": [
+         -30.1,
+         8.5
+        ],
+        "bbox": [
+         -37,
+         -5,
+         -17,
+         16
+        ],
+        "size": [
+         20,
+         21
+        ],
+        "px": 69,
+        "axis_deg": 131.0,
+        "major_len": 25.5,
+        "minor_len": 6.0,
+        "aspect": 4.27
+       },
+       "shadow_px": 237,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -4.1,
+         -6.3
+        ],
+        "bbox": [
+         -17,
+         -20,
+         7,
+         10
+        ],
+        "size": [
+         24,
+         30
+        ],
+        "px": 456,
+        "axis_deg": 59.0,
+        "major_len": 27.8,
+        "minor_len": 23.7,
+        "aspect": 1.17
+       },
+       "weapon": {
+        "centroid": [
+         -18.1,
+         -1.1
+        ],
+        "bbox": [
+         -22,
+         -14,
+         -13,
+         5
+        ],
+        "size": [
+         9,
+         19
+        ],
+        "px": 40,
+        "axis_deg": 109.7,
+        "major_len": 17.2,
+        "minor_len": 4.2,
+        "aspect": 4.1
+       },
+       "shadow_px": 219,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -3.2,
+         -6.7
+        ],
+        "bbox": [
+         -16,
+         -21,
+         7,
+         10
+        ],
+        "size": [
+         23,
+         31
+        ],
+        "px": 428,
+        "axis_deg": 66.0,
+        "major_len": 28.5,
+        "minor_len": 21.6,
+        "aspect": 1.32
+       },
+       "weapon": {
+        "centroid": [
+         -13.8,
+         -27.5
+        ],
+        "bbox": [
+         -15,
+         -29,
+         -13,
+         -26
+        ],
+        "size": [
+         2,
+         3
+        ],
+        "px": 4,
+        "axis_deg": 90.0,
+        "major_len": 2.8,
+        "minor_len": 1.7,
+        "aspect": 1.63
+       },
+       "shadow_px": 213,
+       "weapon_body_gap": 10.77
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -3.2,
+         -7.7
+        ],
+        "bbox": [
+         -16,
+         -21,
+         7,
+         10
+        ],
+        "size": [
+         23,
+         31
+        ],
+        "px": 454,
+        "axis_deg": 65.4,
+        "major_len": 31.2,
+        "minor_len": 20.6,
+        "aspect": 1.51
+       },
+       "weapon": {
+        "centroid": [
+         -11.8,
+         -39.0
+        ],
+        "bbox": [
+         -13,
+         -40,
+         -10,
+         -38
+        ],
+        "size": [
+         3,
+         2
+        ],
+        "px": 4,
+        "axis_deg": 14.9,
+        "major_len": 3.4,
+        "minor_len": 1.9,
+        "aspect": 1.82
+       },
+       "shadow_px": 194,
+       "weapon_body_gap": 19.0
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -3.4,
+         -10.3
+        ],
+        "bbox": [
+         -15,
+         -30,
+         8,
+         10
+        ],
+        "size": [
+         23,
+         40
+        ],
+        "px": 527,
+        "axis_deg": 68.9,
+        "major_len": 37.7,
+        "minor_len": 19.8,
+        "aspect": 1.9
+       },
+       "weapon": {
+        "centroid": [
+         -10.1,
+         -41.8
+        ],
+        "bbox": [
+         -15,
+         -45,
+         -3,
+         -40
+        ],
+        "size": [
+         12,
+         5
+        ],
+        "px": 10,
+        "axis_deg": 162.2,
+        "major_len": 17.6,
+        "minor_len": 1.9,
+        "aspect": 9.35
+       },
+       "shadow_px": 172,
+       "weapon_body_gap": 11.4
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -2.6,
+         -12.0
+        ],
+        "bbox": [
+         -13,
+         -33,
+         8,
+         10
+        ],
+        "size": [
+         21,
+         43
+        ],
+        "px": 568,
+        "axis_deg": 74.4,
+        "major_len": 41.5,
+        "minor_len": 19.6,
+        "aspect": 2.11
+       },
+       "weapon": {
+        "centroid": [
+         -4.4,
+         -39.8
+        ],
+        "bbox": [
+         -17,
+         -41,
+         4,
+         -39
+        ],
+        "size": [
+         21,
+         2
+        ],
+        "px": 8,
+        "axis_deg": 178.8,
+        "major_len": 34.6,
+        "minor_len": 1.6,
+        "aspect": 22.09
+       },
+       "shadow_px": 141,
+       "weapon_body_gap": 8.94
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         -1.4,
+         -11.5
+        ],
+        "bbox": [
+         -12,
+         -32,
+         9,
+         10
+        ],
+        "size": [
+         21,
+         42
+        ],
+        "px": 531,
+        "axis_deg": 81.7,
+        "major_len": 39.4,
+        "minor_len": 19.4,
+        "aspect": 2.03
+       },
+       "weapon": {
+        "centroid": [
+         -16.2,
+         -31.2
+        ],
+        "bbox": [
+         -22,
+         -34,
+         -9,
+         -28
+        ],
+        "size": [
+         13,
+         6
+        ],
+        "px": 45,
+        "axis_deg": 166.1,
+        "major_len": 11.8,
+        "minor_len": 5.4,
+        "aspect": 2.18
+       },
+       "shadow_px": 116,
+       "weapon_body_gap": 4.24
+      }
+     ]
+    },
+    {
+     "dir": 3,
+     "compass": "SWW",
+     "bounds_anchor_rel": [
+      -50,
+      -78,
+      35,
+      21
+     ],
+     "canvas_size": [
+      85,
+      99
+     ],
+     "anchor_in_canvas": [
+      50,
+      78
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -2.0,
+         -12.3
+        ],
+        "bbox": [
+         -12,
+         -32,
+         8,
+         10
+        ],
+        "size": [
+         20,
+         42
+        ],
+        "px": 526,
+        "axis_deg": 87.1,
+        "major_len": 41.0,
+        "minor_len": 17.9,
+        "aspect": 2.29
+       },
+       "weapon": {
+        "centroid": [
+         -19.8,
+         -32.7
+        ],
+        "bbox": [
+         -27,
+         -36,
+         -8,
+         -30
+        ],
+        "size": [
+         19,
+         6
+        ],
+        "px": 59,
+        "axis_deg": 3.4,
+        "major_len": 19.7,
+        "minor_len": 5.5,
+        "aspect": 3.55
+       },
+       "shadow_px": 86,
+       "weapon_body_gap": 2.24
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -1.4,
+         -14.1
+        ],
+        "bbox": [
+         -15,
+         -36,
+         8,
+         10
+        ],
+        "size": [
+         23,
+         46
+        ],
+        "px": 564,
+        "axis_deg": 90.3,
+        "major_len": 44.8,
+        "minor_len": 18.5,
+        "aspect": 2.43
+       },
+       "weapon": {
+        "centroid": [
+         -17.6,
+         -55.3
+        ],
+        "bbox": [
+         -22,
+         -63,
+         -14,
+         -39
+        ],
+        "size": [
+         8,
+         24
+        ],
+        "px": 79,
+        "axis_deg": 82.8,
+        "major_len": 21.8,
+        "minor_len": 8.4,
+        "aspect": 2.61
+       },
+       "shadow_px": 87,
+       "weapon_body_gap": 13.42
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         -0.1,
+         -17.0
+        ],
+        "bbox": [
+         -15,
+         -39,
+         10,
+         10
+        ],
+        "size": [
+         25,
+         49
+        ],
+        "px": 616,
+        "axis_deg": 94.6,
+        "major_len": 49.9,
+        "minor_len": 19.4,
+        "aspect": 2.57
+       },
+       "weapon": {
+        "centroid": [
+         12.6,
+         -64.2
+        ],
+        "bbox": [
+         -4,
+         -69,
+         21,
+         -58
+        ],
+        "size": [
+         25,
+         11
+        ],
+        "px": 71,
+        "axis_deg": 160.0,
+        "major_len": 26.2,
+        "minor_len": 6.1,
+        "aspect": 4.27
+       },
+       "shadow_px": 84,
+       "weapon_body_gap": 20.88
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         0.6,
+         -18.2
+        ],
+        "bbox": [
+         -14,
+         -44,
+         11,
+         10
+        ],
+        "size": [
+         25,
+         54
+        ],
+        "px": 644,
+        "axis_deg": 96.9,
+        "major_len": 52.8,
+        "minor_len": 19.5,
+        "aspect": 2.7
+       },
+       "weapon": {
+        "centroid": [
+         24.9,
+         -59.7
+        ],
+        "bbox": [
+         10,
+         -67,
+         33,
+         -54
+        ],
+        "size": [
+         23,
+         13
+        ],
+        "px": 64,
+        "axis_deg": 19.3,
+        "major_len": 24.6,
+        "minor_len": 6.4,
+        "aspect": 3.86
+       },
+       "shadow_px": 92,
+       "weapon_body_gap": 22.2
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         -0.6,
+         -17.7
+        ],
+        "bbox": [
+         -16,
+         -46,
+         9,
+         10
+        ],
+        "size": [
+         25,
+         56
+        ],
+        "px": 641,
+        "axis_deg": 93.5,
+        "major_len": 53.1,
+        "minor_len": 18.9,
+        "aspect": 2.8
+       },
+       "weapon": {
+        "centroid": [
+         21.9,
+         -61.7
+        ],
+        "bbox": [
+         7,
+         -68,
+         30,
+         -56
+        ],
+        "size": [
+         23,
+         12
+        ],
+        "px": 66,
+        "axis_deg": 17.3,
+        "major_len": 23.7,
+        "minor_len": 6.8,
+        "aspect": 3.47
+       },
+       "shadow_px": 84,
+       "weapon_body_gap": 20.12
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -2.0,
+         -15.8
+        ],
+        "bbox": [
+         -14,
+         -43,
+         6,
+         10
+        ],
+        "size": [
+         20,
+         53
+        ],
+        "px": 594,
+        "axis_deg": 90.6,
+        "major_len": 50.6,
+        "minor_len": 17.0,
+        "aspect": 2.98
+       },
+       "weapon": {
+        "centroid": [
+         15.3,
+         -63.8
+        ],
+        "bbox": [
+         0,
+         -67,
+         23,
+         -60
+        ],
+        "size": [
+         23,
+         7
+        ],
+        "px": 63,
+        "axis_deg": 3.1,
+        "major_len": 22.3,
+        "minor_len": 6.8,
+        "aspect": 3.27
+       },
+       "shadow_px": 80,
+       "weapon_body_gap": 21.59
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -4.7,
+         -13.3
+        ],
+        "bbox": [
+         -17,
+         -37,
+         7,
+         10
+        ],
+        "size": [
+         24,
+         47
+        ],
+        "px": 578,
+        "axis_deg": 70.5,
+        "major_len": 44.2,
+        "minor_len": 18.9,
+        "aspect": 2.34
+       },
+       "weapon": {
+        "centroid": [
+         -7.0,
+         -69.5
+        ],
+        "bbox": [
+         -20,
+         -76,
+         -1,
+         -59
+        ],
+        "size": [
+         19,
+         17
+        ],
+        "px": 64,
+        "axis_deg": 137.1,
+        "major_len": 24.6,
+        "minor_len": 6.0,
+        "aspect": 4.08
+       },
+       "shadow_px": 142,
+       "weapon_body_gap": 23.77
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -7.3,
+         -9.5
+        ],
+        "bbox": [
+         -26,
+         -22,
+         5,
+         10
+        ],
+        "size": [
+         31,
+         32
+        ],
+        "px": 539,
+        "axis_deg": 41.1,
+        "major_len": 35.3,
+        "minor_len": 24.8,
+        "aspect": 1.42
+       },
+       "weapon": {
+        "centroid": [
+         -39.4,
+         -1.7
+        ],
+        "bbox": [
+         -48,
+         -11,
+         -23,
+         4
+        ],
+        "size": [
+         25,
+         15
+        ],
+        "px": 78,
+        "axis_deg": 148.4,
+        "major_len": 26.2,
+        "minor_len": 6.6,
+        "aspect": 3.95
+       },
+       "shadow_px": 219,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -6.2,
+         -8.1
+        ],
+        "bbox": [
+         -20,
+         -20,
+         5,
+         10
+        ],
+        "size": [
+         25,
+         30
+        ],
+        "px": 457,
+        "axis_deg": 58.8,
+        "major_len": 31.1,
+        "minor_len": 21.8,
+        "aspect": 1.43
+       },
+       "weapon": {
+        "centroid": [
+         -19.4,
+         -6.0
+        ],
+        "bbox": [
+         -24,
+         -18,
+         -14,
+         -1
+        ],
+        "size": [
+         10,
+         17
+        ],
+        "px": 44,
+        "axis_deg": 111.9,
+        "major_len": 16.8,
+        "minor_len": 5.9,
+        "aspect": 2.86
+       },
+       "shadow_px": 211,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -5.4,
+         -8.0
+        ],
+        "bbox": [
+         -18,
+         -21,
+         5,
+         10
+        ],
+        "size": [
+         23,
+         31
+        ],
+        "px": 423,
+        "axis_deg": 64.4,
+        "major_len": 31.6,
+        "minor_len": 19.6,
+        "aspect": 1.61
+       },
+       "weapon": {
+        "centroid": [
+         -11.2,
+         -30.2
+        ],
+        "bbox": [
+         -12,
+         -31,
+         -10,
+         -29
+        ],
+        "size": [
+         2,
+         2
+        ],
+        "px": 3,
+        "axis_deg": 135.0,
+        "major_len": 2.3,
+        "minor_len": 1.3,
+        "aspect": 1.73
+       },
+       "shadow_px": 192,
+       "weapon_body_gap": 10.77
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -4.9,
+         -9.0
+        ],
+        "bbox": [
+         -17,
+         -22,
+         5,
+         10
+        ],
+        "size": [
+         22,
+         32
+        ],
+        "px": 463,
+        "axis_deg": 66.8,
+        "major_len": 33.1,
+        "minor_len": 19.9,
+        "aspect": 1.66
+       },
+       "weapon": {
+        "centroid": [
+         -5.0,
+         -40.0
+        ],
+        "bbox": [
+         -9,
+         -43,
+         -1,
+         -38
+        ],
+        "size": [
+         8,
+         5
+        ],
+        "px": 11,
+        "axis_deg": 24.6,
+        "major_len": 10.4,
+        "minor_len": 2.5,
+        "aspect": 4.1
+       },
+       "shadow_px": 177,
+       "weapon_body_gap": 17.03
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -4.5,
+         -11.3
+        ],
+        "bbox": [
+         -17,
+         -31,
+         6,
+         10
+        ],
+        "size": [
+         23,
+         41
+        ],
+        "px": 536,
+        "axis_deg": 74.5,
+        "major_len": 38.1,
+        "minor_len": 19.8,
+        "aspect": 1.92
+       },
+       "weapon": {
+        "centroid": [
+         0.9,
+         -42.4
+        ],
+        "bbox": [
+         -2,
+         -45,
+         3,
+         -40
+        ],
+        "size": [
+         5,
+         5
+        ],
+        "px": 11,
+        "axis_deg": 31.7,
+        "major_len": 6.4,
+        "minor_len": 4.7,
+        "aspect": 1.35
+       },
+       "shadow_px": 149,
+       "weapon_body_gap": 10.77
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -3.6,
+         -12.9
+        ],
+        "bbox": [
+         -16,
+         -34,
+         7,
+         10
+        ],
+        "size": [
+         23,
+         44
+        ],
+        "px": 569,
+        "axis_deg": 80.8,
+        "major_len": 41.8,
+        "minor_len": 19.7,
+        "aspect": 2.12
+       },
+       "weapon": {
+        "centroid": [
+         -0.1,
+         -40.7
+        ],
+        "bbox": [
+         -6,
+         -43,
+         10,
+         -38
+        ],
+        "size": [
+         16,
+         5
+        ],
+        "px": 13,
+        "axis_deg": 12.4,
+        "major_len": 24.0,
+        "minor_len": 2.3,
+        "aspect": 10.25
+       },
+       "shadow_px": 127,
+       "weapon_body_gap": 7.0
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         -2.5,
+         -12.8
+        ],
+        "bbox": [
+         -14,
+         -32,
+         8,
+         10
+        ],
+        "size": [
+         22,
+         42
+        ],
+        "px": 562,
+        "axis_deg": 85.9,
+        "major_len": 41.3,
+        "minor_len": 19.3,
+        "aspect": 2.14
+       },
+       "weapon": {
+        "centroid": [
+         -7.1,
+         -34.1
+        ],
+        "bbox": [
+         -13,
+         -37,
+         8,
+         -31
+        ],
+        "size": [
+         21,
+         6
+        ],
+        "px": 27,
+        "axis_deg": 1.4,
+        "major_len": 25.9,
+        "minor_len": 5.3,
+        "aspect": 4.86
+       },
+       "shadow_px": 103,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 4,
+     "compass": "W",
+     "bounds_anchor_rel": [
+      -52,
+      -78,
+      41,
+      16
+     ],
+     "canvas_size": [
+      93,
+      94
+     ],
+     "anchor_in_canvas": [
+      52,
+      78
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -2.6,
+         -14.2
+        ],
+        "bbox": [
+         -16,
+         -33,
+         7,
+         9
+        ],
+        "size": [
+         23,
+         42
+        ],
+        "px": 525,
+        "axis_deg": 91.4,
+        "major_len": 41.8,
+        "minor_len": 18.3,
+        "aspect": 2.28
+       },
+       "weapon": {
+        "centroid": [
+         -14.6,
+         -36.9
+        ],
+        "bbox": [
+         -20,
+         -41,
+         -7,
+         -33
+        ],
+        "size": [
+         13,
+         8
+        ],
+        "px": 44,
+        "axis_deg": 23.6,
+        "major_len": 12.0,
+        "minor_len": 5.5,
+        "aspect": 2.17
+       },
+       "shadow_px": 107,
+       "weapon_body_gap": 3.16
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -1.6,
+         -15.6
+        ],
+        "bbox": [
+         -16,
+         -36,
+         9,
+         9
+        ],
+        "size": [
+         25,
+         45
+        ],
+        "px": 559,
+        "axis_deg": 94.9,
+        "major_len": 43.9,
+        "minor_len": 19.1,
+        "aspect": 2.3
+       },
+       "weapon": {
+        "centroid": [
+         -11.4,
+         -58.0
+        ],
+        "bbox": [
+         -16,
+         -66,
+         -8,
+         -42
+        ],
+        "size": [
+         8,
+         24
+        ],
+        "px": 75,
+        "axis_deg": 83.5,
+        "major_len": 22.0,
+        "minor_len": 7.5,
+        "aspect": 2.95
+       },
+       "shadow_px": 109,
+       "weapon_body_gap": 11.31
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         0.5,
+         -17.6
+        ],
+        "bbox": [
+         -14,
+         -38,
+         13,
+         9
+        ],
+        "size": [
+         27,
+         47
+        ],
+        "px": 596,
+        "axis_deg": 101.0,
+        "major_len": 48.1,
+        "minor_len": 19.9,
+        "aspect": 2.42
+       },
+       "weapon": {
+        "centroid": [
+         18.1,
+         -61.2
+        ],
+        "bbox": [
+         0,
+         -65,
+         28,
+         -58
+        ],
+        "size": [
+         28,
+         7
+        ],
+        "px": 81,
+        "axis_deg": 172.1,
+        "major_len": 28.0,
+        "minor_len": 6.8,
+        "aspect": 4.11
+       },
+       "shadow_px": 114,
+       "weapon_body_gap": 21.0
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         1.2,
+         -18.6
+        ],
+        "bbox": [
+         -14,
+         -43,
+         14,
+         9
+        ],
+        "size": [
+         28,
+         52
+        ],
+        "px": 625,
+        "axis_deg": 104.0,
+        "major_len": 50.6,
+        "minor_len": 21.1,
+        "aspect": 2.4
+       },
+       "weapon": {
+        "centroid": [
+         30.5,
+         -54.0
+        ],
+        "bbox": [
+         15,
+         -64,
+         39,
+         -47
+        ],
+        "size": [
+         24,
+         17
+        ],
+        "px": 72,
+        "axis_deg": 29.6,
+        "major_len": 28.6,
+        "minor_len": 6.1,
+        "aspect": 4.69
+       },
+       "shadow_px": 127,
+       "weapon_body_gap": 19.72
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         -0.3,
+         -19.1
+        ],
+        "bbox": [
+         -17,
+         -45,
+         12,
+         9
+        ],
+        "size": [
+         29,
+         54
+        ],
+        "px": 637,
+        "axis_deg": 100.2,
+        "major_len": 51.0,
+        "minor_len": 21.6,
+        "aspect": 2.37
+       },
+       "weapon": {
+        "centroid": [
+         29.3,
+         -56.2
+        ],
+        "bbox": [
+         13,
+         -66,
+         37,
+         -50
+        ],
+        "size": [
+         24,
+         16
+        ],
+        "px": 76,
+        "axis_deg": 27.1,
+        "major_len": 26.0,
+        "minor_len": 6.8,
+        "aspect": 3.8
+       },
+       "shadow_px": 125,
+       "weapon_body_gap": 19.21
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -2.5,
+         -17.7
+        ],
+        "bbox": [
+         -18,
+         -43,
+         7,
+         9
+        ],
+        "size": [
+         25,
+         52
+        ],
+        "px": 579,
+        "axis_deg": 96.0,
+        "major_len": 49.6,
+        "minor_len": 18.8,
+        "aspect": 2.64
+       },
+       "weapon": {
+        "centroid": [
+         23.9,
+         -59.9
+        ],
+        "bbox": [
+         7,
+         -66,
+         32,
+         -55
+        ],
+        "size": [
+         25,
+         11
+        ],
+        "px": 74,
+        "axis_deg": 13.5,
+        "major_len": 25.1,
+        "minor_len": 7.1,
+        "aspect": 3.56
+       },
+       "shadow_px": 111,
+       "weapon_body_gap": 21.02
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -6.3,
+         -15.6
+        ],
+        "bbox": [
+         -21,
+         -40,
+         5,
+         9
+        ],
+        "size": [
+         26,
+         49
+        ],
+        "px": 587,
+        "axis_deg": 74.1,
+        "major_len": 45.7,
+        "minor_len": 19.2,
+        "aspect": 2.38
+       },
+       "weapon": {
+        "centroid": [
+         1.5,
+         -70.1
+        ],
+        "bbox": [
+         -15,
+         -76,
+         10,
+         -62
+        ],
+        "size": [
+         25,
+         14
+        ],
+        "px": 81,
+        "axis_deg": 151.5,
+        "major_len": 25.9,
+        "minor_len": 7.4,
+        "aspect": 3.5
+       },
+       "shadow_px": 138,
+       "weapon_body_gap": 23.02
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -8.9,
+         -12.0
+        ],
+        "bbox": [
+         -28,
+         -26,
+         4,
+         9
+        ],
+        "size": [
+         32,
+         35
+        ],
+        "px": 541,
+        "axis_deg": 47.0,
+        "major_len": 37.6,
+        "minor_len": 23.2,
+        "aspect": 1.62
+       },
+       "weapon": {
+        "centroid": [
+         -42.0,
+         -13.0
+        ],
+        "bbox": [
+         -50,
+         -18,
+         -26,
+         -9
+        ],
+        "size": [
+         24,
+         9
+        ],
+        "px": 71,
+        "axis_deg": 163.6,
+        "major_len": 23.6,
+        "minor_len": 6.5,
+        "aspect": 3.64
+       },
+       "shadow_px": 215,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -7.6,
+         -10.3
+        ],
+        "bbox": [
+         -22,
+         -23,
+         3,
+         9
+        ],
+        "size": [
+         25,
+         32
+        ],
+        "px": 449,
+        "axis_deg": 59.3,
+        "major_len": 33.4,
+        "minor_len": 20.6,
+        "aspect": 1.62
+       },
+       "weapon": {
+        "centroid": [
+         -18.4,
+         -8.8
+        ],
+        "bbox": [
+         -22,
+         -11,
+         -15,
+         -6
+        ],
+        "size": [
+         7,
+         5
+        ],
+        "px": 25,
+        "axis_deg": 178.1,
+        "major_len": 6.8,
+        "minor_len": 4.9,
+        "aspect": 1.4
+       },
+       "shadow_px": 196,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -7.2,
+         -10.0
+        ],
+        "bbox": [
+         -21,
+         -22,
+         3,
+         9
+        ],
+        "size": [
+         24,
+         31
+        ],
+        "px": 438,
+        "axis_deg": 62.5,
+        "major_len": 32.5,
+        "minor_len": 20.8,
+        "aspect": 1.56
+       },
+       "weapon": {
+        "centroid": [
+         -3.2,
+         -28.4
+        ],
+        "bbox": [
+         -8,
+         -34,
+         0,
+         -24
+        ],
+        "size": [
+         8,
+         10
+        ],
+        "px": 8,
+        "axis_deg": 48.9,
+        "major_len": 18.6,
+        "minor_len": 1.8,
+        "aspect": 10.28
+       },
+       "shadow_px": 179,
+       "weapon_body_gap": 4.0
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -6.9,
+         -11.4
+        ],
+        "bbox": [
+         -22,
+         -25,
+         5,
+         9
+        ],
+        "size": [
+         27,
+         34
+        ],
+        "px": 489,
+        "axis_deg": 64.2,
+        "major_len": 34.5,
+        "minor_len": 21.1,
+        "aspect": 1.64
+       },
+       "weapon": {
+        "centroid": [
+         1.8,
+         -40.6
+        ],
+        "bbox": [
+         -4,
+         -44,
+         8,
+         -38
+        ],
+        "size": [
+         12,
+         6
+        ],
+        "px": 16,
+        "axis_deg": 24.7,
+        "major_len": 15.4,
+        "minor_len": 1.7,
+        "aspect": 8.92
+       },
+       "shadow_px": 169,
+       "weapon_body_gap": 17.09
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -6.1,
+         -13.8
+        ],
+        "bbox": [
+         -21,
+         -31,
+         5,
+         9
+        ],
+        "size": [
+         26,
+         40
+        ],
+        "px": 560,
+        "axis_deg": 77.5,
+        "major_len": 38.7,
+        "minor_len": 22.4,
+        "aspect": 1.72
+       },
+       "weapon": {
+        "centroid": [
+         8.6,
+         -41.5
+        ],
+        "bbox": [
+         6,
+         -44,
+         12,
+         -39
+        ],
+        "size": [
+         6,
+         5
+        ],
+        "px": 7,
+        "axis_deg": 35.6,
+        "major_len": 8.9,
+        "minor_len": 1.1,
+        "aspect": 8.03
+       },
+       "shadow_px": 146,
+       "weapon_body_gap": 12.21
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -4.8,
+         -15.0
+        ],
+        "bbox": [
+         -20,
+         -34,
+         8,
+         9
+        ],
+        "size": [
+         28,
+         43
+        ],
+        "px": 584,
+        "axis_deg": 86.5,
+        "major_len": 41.8,
+        "minor_len": 22.4,
+        "aspect": 1.87
+       },
+       "weapon": {
+        "centroid": [
+         10.5,
+         -38.4
+        ],
+        "bbox": [
+         5,
+         -43,
+         15,
+         -35
+        ],
+        "size": [
+         10,
+         8
+        ],
+        "px": 8,
+        "axis_deg": 35.7,
+        "major_len": 18.7,
+        "minor_len": 2.0,
+        "aspect": 9.52
+       },
+       "shadow_px": 127,
+       "weapon_body_gap": 6.4
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         -3.3,
+         -14.8
+        ],
+        "bbox": [
+         -19,
+         -32,
+         11,
+         9
+        ],
+        "size": [
+         30,
+         41
+        ],
+        "px": 569,
+        "axis_deg": 92.9,
+        "major_len": 41.6,
+        "minor_len": 22.1,
+        "aspect": 1.88
+       },
+       "weapon": {
+        "centroid": [
+         6.5,
+         -33.3
+        ],
+        "bbox": [
+         2,
+         -36,
+         14,
+         -31
+        ],
+        "size": [
+         12,
+         5
+        ],
+        "px": 18,
+        "axis_deg": 10.4,
+        "major_len": 14.5,
+        "minor_len": 3.4,
+        "aspect": 4.25
+       },
+       "shadow_px": 135,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 5,
+     "compass": "NWW",
+     "bounds_anchor_rel": [
+      -47,
+      -76,
+      42,
+      12
+     ],
+     "canvas_size": [
+      89,
+      88
+     ],
+     "anchor_in_canvas": [
+      47,
+      76
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -2.8,
+         -15.4
+        ],
+        "bbox": [
+         -17,
+         -34,
+         10,
+         8
+        ],
+        "size": [
+         27,
+         42
+        ],
+        "px": 551,
+        "axis_deg": 98.4,
+        "major_len": 40.5,
+        "minor_len": 20.4,
+        "aspect": 1.99
+       },
+       "weapon": {
+        "centroid": [
+         -4.7,
+         -38.8
+        ],
+        "bbox": [
+         -10,
+         -44,
+         7,
+         -29
+        ],
+        "size": [
+         17,
+         15
+        ],
+        "px": 12,
+        "axis_deg": 38.6,
+        "major_len": 32.2,
+        "minor_len": 3.5,
+        "aspect": 9.08
+       },
+       "shadow_px": 133,
+       "weapon_body_gap": 1.41
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -1.5,
+         -16.4
+        ],
+        "bbox": [
+         -16,
+         -36,
+         11,
+         8
+        ],
+        "size": [
+         27,
+         44
+        ],
+        "px": 561,
+        "axis_deg": 100.1,
+        "major_len": 42.5,
+        "minor_len": 20.0,
+        "aspect": 2.13
+       },
+       "weapon": {
+        "centroid": [
+         -3.5,
+         -59.6
+        ],
+        "bbox": [
+         -7,
+         -67,
+         0,
+         -44
+        ],
+        "size": [
+         7,
+         23
+        ],
+        "px": 66,
+        "axis_deg": 87.4,
+        "major_len": 21.5,
+        "minor_len": 6.6,
+        "aspect": 3.26
+       },
+       "shadow_px": 134,
+       "weapon_body_gap": 9.49
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         0.8,
+         -17.5
+        ],
+        "bbox": [
+         -12,
+         -37,
+         14,
+         8
+        ],
+        "size": [
+         26,
+         45
+        ],
+        "px": 585,
+        "axis_deg": 105.2,
+        "major_len": 44.9,
+        "minor_len": 20.7,
+        "aspect": 2.17
+       },
+       "weapon": {
+        "centroid": [
+         21.5,
+         -57.3
+        ],
+        "bbox": [
+         4,
+         -61,
+         30,
+         -53
+        ],
+        "size": [
+         26,
+         8
+        ],
+        "px": 83,
+        "axis_deg": 4.2,
+        "major_len": 24.9,
+        "minor_len": 7.3,
+        "aspect": 3.41
+       },
+       "shadow_px": 150,
+       "weapon_body_gap": 20.1
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         1.9,
+         -18.7
+        ],
+        "bbox": [
+         -12,
+         -40,
+         16,
+         7
+        ],
+        "size": [
+         28,
+         47
+        ],
+        "px": 609,
+        "axis_deg": 109.0,
+        "major_len": 47.5,
+        "minor_len": 22.1,
+        "aspect": 2.14
+       },
+       "weapon": {
+        "centroid": [
+         32.2,
+         -47.0
+        ],
+        "bbox": [
+         18,
+         -60,
+         40,
+         -39
+        ],
+        "size": [
+         22,
+         21
+        ],
+        "px": 71,
+        "axis_deg": 41.8,
+        "major_len": 28.1,
+        "minor_len": 5.1,
+        "aspect": 5.51
+       },
+       "shadow_px": 154,
+       "weapon_body_gap": 16.28
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.3,
+         -19.6
+        ],
+        "bbox": [
+         -16,
+         -43,
+         15,
+         8
+        ],
+        "size": [
+         31,
+         51
+        ],
+        "px": 653,
+        "axis_deg": 106.2,
+        "major_len": 49.1,
+        "minor_len": 23.4,
+        "aspect": 2.1
+       },
+       "weapon": {
+        "centroid": [
+         33.1,
+         -49.4
+        ],
+        "bbox": [
+         18,
+         -62,
+         40,
+         -42
+        ],
+        "size": [
+         22,
+         20
+        ],
+        "px": 69,
+        "axis_deg": 39.6,
+        "major_len": 24.9,
+        "minor_len": 6.3,
+        "aspect": 3.96
+       },
+       "shadow_px": 135,
+       "weapon_body_gap": 17.69
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -2.5,
+         -18.6
+        ],
+        "bbox": [
+         -19,
+         -42,
+         10,
+         8
+        ],
+        "size": [
+         29,
+         50
+        ],
+        "px": 607,
+        "axis_deg": 102.1,
+        "major_len": 47.9,
+        "minor_len": 21.9,
+        "aspect": 2.19
+       },
+       "weapon": {
+        "centroid": [
+         29.4,
+         -54.4
+        ],
+        "bbox": [
+         13,
+         -64,
+         38,
+         -48
+        ],
+        "size": [
+         25,
+         16
+        ],
+        "px": 82,
+        "axis_deg": 24.9,
+        "major_len": 27.1,
+        "minor_len": 6.8,
+        "aspect": 3.96
+       },
+       "shadow_px": 117,
+       "weapon_body_gap": 20.62
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -6.8,
+         -17.7
+        ],
+        "bbox": [
+         -24,
+         -42,
+         4,
+         8
+        ],
+        "size": [
+         28,
+         50
+        ],
+        "px": 614,
+        "axis_deg": 80.3,
+        "major_len": 46.3,
+        "minor_len": 21.1,
+        "aspect": 2.2
+       },
+       "weapon": {
+        "centroid": [
+         10.3,
+         -69.2
+        ],
+        "bbox": [
+         -8,
+         -74,
+         19,
+         -64
+        ],
+        "size": [
+         27,
+         10
+        ],
+        "px": 89,
+        "axis_deg": 164.4,
+        "major_len": 24.5,
+        "minor_len": 8.0,
+        "aspect": 3.05
+       },
+       "shadow_px": 125,
+       "weapon_body_gap": 23.09
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -9.2,
+         -13.9
+        ],
+        "bbox": [
+         -26,
+         -29,
+         3,
+         8
+        ],
+        "size": [
+         29,
+         37
+        ],
+        "px": 543,
+        "axis_deg": 59.0,
+        "major_len": 38.6,
+        "minor_len": 21.6,
+        "aspect": 1.79
+       },
+       "weapon": {
+        "centroid": [
+         -39.7,
+         -23.2
+        ],
+        "bbox": [
+         -45,
+         -26,
+         -31,
+         -20
+        ],
+        "size": [
+         14,
+         6
+        ],
+        "px": 48,
+        "axis_deg": 175.4,
+        "major_len": 12.0,
+        "minor_len": 6.6,
+        "aspect": 1.82
+       },
+       "shadow_px": 188,
+       "weapon_body_gap": 6.71
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -9.1,
+         -12.2
+        ],
+        "bbox": [
+         -26,
+         -27,
+         3,
+         8
+        ],
+        "size": [
+         29,
+         35
+        ],
+        "px": 485,
+        "axis_deg": 58.4,
+        "major_len": 35.6,
+        "minor_len": 22.2,
+        "aspect": 1.6
+       },
+       "weapon": {
+        "centroid": [
+         -14.2,
+         -13.7
+        ],
+        "bbox": [
+         -18,
+         -24,
+         -10,
+         -10
+        ],
+        "size": [
+         8,
+         14
+        ],
+        "px": 19,
+        "axis_deg": 100.8,
+        "major_len": 11.5,
+        "minor_len": 6.0,
+        "aspect": 1.93
+       },
+       "shadow_px": 169,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -8.6,
+         -12.1
+        ],
+        "bbox": [
+         -25,
+         -26,
+         3,
+         8
+        ],
+        "size": [
+         28,
+         34
+        ],
+        "px": 482,
+        "axis_deg": 59.7,
+        "major_len": 34.6,
+        "minor_len": 21.7,
+        "aspect": 1.59
+       },
+       "weapon": {
+        "centroid": [
+         2.8,
+         -27.2
+        ],
+        "bbox": [
+         -3,
+         -35,
+         8,
+         -23
+        ],
+        "size": [
+         11,
+         12
+        ],
+        "px": 23,
+        "axis_deg": 49.2,
+        "major_len": 17.1,
+        "minor_len": 3.1,
+        "aspect": 5.51
+       },
+       "shadow_px": 156,
+       "weapon_body_gap": 5.0
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -8.0,
+         -13.7
+        ],
+        "bbox": [
+         -25,
+         -29,
+         4,
+         8
+        ],
+        "size": [
+         29,
+         37
+        ],
+        "px": 538,
+        "axis_deg": 66.9,
+        "major_len": 36.8,
+        "minor_len": 22.5,
+        "aspect": 1.63
+       },
+       "weapon": {
+        "centroid": [
+         9.4,
+         -39.4
+        ],
+        "bbox": [
+         2,
+         -44,
+         17,
+         -35
+        ],
+        "size": [
+         15,
+         9
+        ],
+        "px": 19,
+        "axis_deg": 27.1,
+        "major_len": 18.5,
+        "minor_len": 1.6,
+        "aspect": 11.66
+       },
+       "shadow_px": 148,
+       "weapon_body_gap": 17.46
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -6.5,
+         -15.6
+        ],
+        "bbox": [
+         -23,
+         -31,
+         10,
+         8
+        ],
+        "size": [
+         33,
+         39
+        ],
+        "px": 589,
+        "axis_deg": 84.6,
+        "major_len": 39.3,
+        "minor_len": 25.2,
+        "aspect": 1.56
+       },
+       "weapon": {
+        "centroid": [
+         16.7,
+         -38.5
+        ],
+        "bbox": [
+         10,
+         -42,
+         21,
+         -35
+        ],
+        "size": [
+         11,
+         7
+        ],
+        "px": 19,
+        "axis_deg": 29.6,
+        "major_len": 13.6,
+        "minor_len": 3.0,
+        "aspect": 4.51
+       },
+       "shadow_px": 147,
+       "weapon_body_gap": 11.4
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -5.0,
+         -16.4
+        ],
+        "bbox": [
+         -22,
+         -34,
+         13,
+         8
+        ],
+        "size": [
+         35,
+         42
+        ],
+        "px": 597,
+        "axis_deg": 95.7,
+        "major_len": 42.1,
+        "minor_len": 25.0,
+        "aspect": 1.69
+       },
+       "weapon": {
+        "centroid": [
+         17.5,
+         -35.8
+        ],
+        "bbox": [
+         15,
+         -40,
+         20,
+         -31
+        ],
+        "size": [
+         5,
+         9
+        ],
+        "px": 15,
+        "axis_deg": 72.9,
+        "major_len": 10.2,
+        "minor_len": 3.0,
+        "aspect": 3.42
+       },
+       "shadow_px": 149,
+       "weapon_body_gap": 5.39
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         -3.4,
+         -16.1
+        ],
+        "bbox": [
+         -20,
+         -34,
+         16,
+         8
+        ],
+        "size": [
+         36,
+         42
+        ],
+        "px": 607,
+        "axis_deg": 102.4,
+        "major_len": 40.9,
+        "minor_len": 25.1,
+        "aspect": 1.63
+       },
+       "weapon": {
+        "centroid": [
+         13.1,
+         -30.4
+        ],
+        "bbox": [
+         9,
+         -34,
+         18,
+         -27
+        ],
+        "size": [
+         9,
+         7
+        ],
+        "px": 11,
+        "axis_deg": 32.5,
+        "major_len": 14.7,
+        "minor_len": 1.9,
+        "aspect": 7.63
+       },
+       "shadow_px": 153,
+       "weapon_body_gap": 2.24
+      }
+     ]
+    },
+    {
+     "dir": 6,
+     "compass": "NW",
+     "bounds_anchor_rel": [
+      -37,
+      -73,
+      40,
+      9
+     ],
+     "canvas_size": [
+      77,
+      82
+     ],
+     "anchor_in_canvas": [
+      37,
+      73
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -2.0,
+         -15.9
+        ],
+        "bbox": [
+         -16,
+         -35,
+         13,
+         5
+        ],
+        "size": [
+         29,
+         40
+        ],
+        "px": 602,
+        "axis_deg": 102.3,
+        "major_len": 38.6,
+        "minor_len": 22.8,
+        "aspect": 1.69
+       },
+       "weapon": {
+        "centroid": [
+         10.5,
+         -28.0
+        ],
+        "bbox": [
+         9,
+         -29,
+         12,
+         -27
+        ],
+        "size": [
+         3,
+         2
+        ],
+        "px": 4,
+        "axis_deg": 31.7,
+        "major_len": 3.2,
+        "minor_len": 1.2,
+        "aspect": 2.62
+       },
+       "shadow_px": 133,
+       "weapon_body_gap": 2.24
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -1.0,
+         -16.4
+        ],
+        "bbox": [
+         -13,
+         -36,
+         13,
+         5
+        ],
+        "size": [
+         26,
+         41
+        ],
+        "px": 583,
+        "axis_deg": 103.1,
+        "major_len": 40.7,
+        "minor_len": 20.8,
+        "aspect": 1.96
+       },
+       "weapon": {
+        "centroid": [
+         4.5,
+         -60.9
+        ],
+        "bbox": [
+         2,
+         -67,
+         7,
+         -52
+        ],
+        "size": [
+         5,
+         15
+        ],
+        "px": 44,
+        "axis_deg": 86.4,
+        "major_len": 14.0,
+        "minor_len": 4.9,
+        "aspect": 2.86
+       },
+       "shadow_px": 143,
+       "weapon_body_gap": 17.12
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         1.5,
+         -17.5
+        ],
+        "bbox": [
+         -12,
+         -34,
+         16,
+         5
+        ],
+        "size": [
+         28,
+         39
+        ],
+        "px": 614,
+        "axis_deg": 110.7,
+        "major_len": 43.2,
+        "minor_len": 21.4,
+        "aspect": 2.02
+       },
+       "weapon": {
+        "centroid": [
+         21.9,
+         -52.5
+        ],
+        "bbox": [
+         7,
+         -59,
+         29,
+         -47
+        ],
+        "size": [
+         22,
+         12
+        ],
+        "px": 72,
+        "axis_deg": 20.8,
+        "major_len": 20.9,
+        "minor_len": 6.8,
+        "aspect": 3.06
+       },
+       "shadow_px": 151,
+       "weapon_body_gap": 17.89
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         2.2,
+         -18.2
+        ],
+        "bbox": [
+         -12,
+         -37,
+         19,
+         5
+        ],
+        "size": [
+         31,
+         42
+        ],
+        "px": 629,
+        "axis_deg": 113.7,
+        "major_len": 45.1,
+        "minor_len": 22.8,
+        "aspect": 1.97
+       },
+       "weapon": {
+        "centroid": [
+         28.0,
+         -40.9
+        ],
+        "bbox": [
+         18,
+         -56,
+         34,
+         -31
+        ],
+        "size": [
+         16,
+         25
+        ],
+        "px": 59,
+        "axis_deg": 58.3,
+        "major_len": 29.4,
+        "minor_len": 3.3,
+        "aspect": 8.81
+       },
+       "shadow_px": 156,
+       "weapon_body_gap": 9.85
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.8,
+         -19.1
+        ],
+        "bbox": [
+         -12,
+         -40,
+         17,
+         5
+        ],
+        "size": [
+         29,
+         45
+        ],
+        "px": 666,
+        "axis_deg": 110.0,
+        "major_len": 46.4,
+        "minor_len": 23.8,
+        "aspect": 1.95
+       },
+       "weapon": {
+        "centroid": [
+         30.2,
+         -43.2
+        ],
+        "bbox": [
+         20,
+         -59,
+         37,
+         -34
+        ],
+        "size": [
+         17,
+         25
+        ],
+        "px": 67,
+        "axis_deg": 55.4,
+        "major_len": 29.0,
+        "minor_len": 4.4,
+        "aspect": 6.61
+       },
+       "shadow_px": 144,
+       "weapon_body_gap": 13.42
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -2.0,
+         -18.5
+        ],
+        "bbox": [
+         -17,
+         -41,
+         11,
+         5
+        ],
+        "size": [
+         28,
+         46
+        ],
+        "px": 649,
+        "axis_deg": 103.5,
+        "major_len": 45.4,
+        "minor_len": 23.8,
+        "aspect": 1.91
+       },
+       "weapon": {
+        "centroid": [
+         30.7,
+         -47.9
+        ],
+        "bbox": [
+         16,
+         -60,
+         38,
+         -40
+        ],
+        "size": [
+         22,
+         20
+        ],
+        "px": 70,
+        "axis_deg": 38.2,
+        "major_len": 25.1,
+        "minor_len": 5.7,
+        "aspect": 4.42
+       },
+       "shadow_px": 111,
+       "weapon_body_gap": 19.8
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -5.7,
+         -19.1
+        ],
+        "bbox": [
+         -23,
+         -44,
+         5,
+         5
+        ],
+        "size": [
+         28,
+         49
+        ],
+        "px": 655,
+        "axis_deg": 84.4,
+        "major_len": 46.0,
+        "minor_len": 22.9,
+        "aspect": 2.01
+       },
+       "weapon": {
+        "centroid": [
+         17.0,
+         -66.6
+        ],
+        "bbox": [
+         0,
+         -71,
+         25,
+         -63
+        ],
+        "size": [
+         25,
+         8
+        ],
+        "px": 87,
+        "axis_deg": 174.1,
+        "major_len": 24.1,
+        "minor_len": 8.1,
+        "aspect": 2.96
+       },
+       "shadow_px": 112,
+       "weapon_body_gap": 22.8
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -8.2,
+         -15.8
+        ],
+        "bbox": [
+         -26,
+         -32,
+         4,
+         5
+        ],
+        "size": [
+         30,
+         37
+        ],
+        "px": 571,
+        "axis_deg": 64.9,
+        "major_len": 39.8,
+        "minor_len": 22.0,
+        "aspect": 1.81
+       },
+       "weapon": {
+        "centroid": [
+         -30.7,
+         -31.1
+        ],
+        "bbox": [
+         -35,
+         -35,
+         -24,
+         -28
+        ],
+        "size": [
+         11,
+         7
+        ],
+        "px": 17,
+        "axis_deg": 2.3,
+        "major_len": 10.9,
+        "minor_len": 6.6,
+        "aspect": 1.66
+       },
+       "shadow_px": 145,
+       "weapon_body_gap": 5.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -8.8,
+         -14.5
+        ],
+        "bbox": [
+         -27,
+         -30,
+         3,
+         5
+        ],
+        "size": [
+         30,
+         35
+        ],
+        "px": 542,
+        "axis_deg": 59.5,
+        "major_len": 37.2,
+        "minor_len": 22.3,
+        "aspect": 1.67
+       },
+       "weapon": null,
+       "shadow_px": 141,
+       "weapon_body_gap": null
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -8.4,
+         -14.2
+        ],
+        "bbox": [
+         -26,
+         -29,
+         3,
+         5
+        ],
+        "size": [
+         29,
+         34
+        ],
+        "px": 515,
+        "axis_deg": 60.8,
+        "major_len": 37.4,
+        "minor_len": 21.2,
+        "aspect": 1.76
+       },
+       "weapon": {
+        "centroid": [
+         8.6,
+         -26.4
+        ],
+        "bbox": [
+         2,
+         -34,
+         14,
+         -20
+        ],
+        "size": [
+         12,
+         14
+        ],
+        "px": 20,
+        "axis_deg": 50.2,
+        "major_len": 20.8,
+        "minor_len": 1.5,
+        "aspect": 14.22
+       },
+       "shadow_px": 121,
+       "weapon_body_gap": 9.22
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -7.0,
+         -15.7
+        ],
+        "bbox": [
+         -24,
+         -32,
+         8,
+         5
+        ],
+        "size": [
+         32,
+         37
+        ],
+        "px": 581,
+        "axis_deg": 70.6,
+        "major_len": 37.9,
+        "minor_len": 24.2,
+        "aspect": 1.56
+       },
+       "weapon": {
+        "centroid": [
+         16.9,
+         -35.8
+        ],
+        "bbox": [
+         7,
+         -43,
+         25,
+         -30
+        ],
+        "size": [
+         18,
+         13
+        ],
+        "px": 29,
+        "axis_deg": 34.9,
+        "major_len": 25.0,
+        "minor_len": 2.0,
+        "aspect": 12.69
+       },
+       "shadow_px": 125,
+       "weapon_body_gap": 16.4
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -5.5,
+         -16.9
+        ],
+        "bbox": [
+         -23,
+         -34,
+         14,
+         5
+        ],
+        "size": [
+         37,
+         39
+        ],
+        "px": 619,
+        "axis_deg": 87.3,
+        "major_len": 39.3,
+        "minor_len": 27.5,
+        "aspect": 1.43
+       },
+       "weapon": {
+        "centroid": [
+         22.6,
+         -33.8
+        ],
+        "bbox": [
+         13,
+         -39,
+         28,
+         -29
+        ],
+        "size": [
+         15,
+         10
+        ],
+        "px": 36,
+        "axis_deg": 31.4,
+        "major_len": 18.8,
+        "minor_len": 4.2,
+        "aspect": 4.49
+       },
+       "shadow_px": 141,
+       "weapon_body_gap": 10.2
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -3.8,
+         -17.4
+        ],
+        "bbox": [
+         -20,
+         -35,
+         17,
+         5
+        ],
+        "size": [
+         37,
+         40
+        ],
+        "px": 630,
+        "axis_deg": 101.7,
+        "major_len": 41.0,
+        "minor_len": 27.2,
+        "aspect": 1.51
+       },
+       "weapon": {
+        "centroid": [
+         23.4,
+         -30.5
+        ],
+        "bbox": [
+         17,
+         -35,
+         27,
+         -26
+        ],
+        "size": [
+         10,
+         9
+        ],
+        "px": 32,
+        "axis_deg": 150.8,
+        "major_len": 11.4,
+        "minor_len": 6.3,
+        "aspect": 1.81
+       },
+       "shadow_px": 143,
+       "weapon_body_gap": 2.0
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         -2.3,
+         -16.6
+        ],
+        "bbox": [
+         -19,
+         -35,
+         18,
+         5
+        ],
+        "size": [
+         37,
+         40
+        ],
+        "px": 638,
+        "axis_deg": 108.0,
+        "major_len": 39.5,
+        "minor_len": 27.7,
+        "aspect": 1.43
+       },
+       "weapon": {
+        "centroid": [
+         17.5,
+         -29.7
+        ],
+        "bbox": [
+         16,
+         -35,
+         20,
+         -23
+        ],
+        "size": [
+         4,
+         12
+        ],
+        "px": 9,
+        "axis_deg": 77.1,
+        "major_len": 17.5,
+        "minor_len": 1.7,
+        "aspect": 10.54
+       },
+       "shadow_px": 147,
+       "weapon_body_gap": 2.24
+      }
+     ]
+    },
+    {
+     "dir": 7,
+     "compass": "NNW",
+     "bounds_anchor_rel": [
+      -26,
+      -69,
+      34,
+      11
+     ],
+     "canvas_size": [
+      60,
+      80
+     ],
+     "anchor_in_canvas": [
+      26,
+      69
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.9,
+         -16.1
+        ],
+        "bbox": [
+         -14,
+         -36,
+         15,
+         3
+        ],
+        "size": [
+         29,
+         39
+        ],
+        "px": 598,
+        "axis_deg": 100.7,
+        "major_len": 36.5,
+        "minor_len": 24.5,
+        "aspect": 1.49
+       },
+       "weapon": {
+        "centroid": [
+         12.4,
+         -34.8
+        ],
+        "bbox": [
+         11,
+         -42,
+         14,
+         -24
+        ],
+        "size": [
+         3,
+         18
+        ],
+        "px": 19,
+        "axis_deg": 86.4,
+        "major_len": 23.3,
+        "minor_len": 1.6,
+        "aspect": 14.1
+       },
+       "shadow_px": 142,
+       "weapon_body_gap": 2.24
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         -0.1,
+         -16.3
+        ],
+        "bbox": [
+         -12,
+         -36,
+         15,
+         3
+        ],
+        "size": [
+         27,
+         39
+        ],
+        "px": 587,
+        "axis_deg": 106.3,
+        "major_len": 38.0,
+        "minor_len": 22.7,
+        "aspect": 1.68
+       },
+       "weapon": {
+        "centroid": [
+         11.9,
+         -56.4
+        ],
+        "bbox": [
+         9,
+         -66,
+         14,
+         -43
+        ],
+        "size": [
+         5,
+         23
+        ],
+        "px": 40,
+        "axis_deg": 96.4,
+        "major_len": 22.7,
+        "minor_len": 2.7,
+        "aspect": 8.48
+       },
+       "shadow_px": 139,
+       "weapon_body_gap": 10.63
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         1.6,
+         -16.8
+        ],
+        "bbox": [
+         -12,
+         -33,
+         19,
+         3
+        ],
+        "size": [
+         31,
+         36
+        ],
+        "px": 599,
+        "axis_deg": 114.1,
+        "major_len": 40.1,
+        "minor_len": 22.5,
+        "aspect": 1.78
+       },
+       "weapon": {
+        "centroid": [
+         17.9,
+         -48.3
+        ],
+        "bbox": [
+         9,
+         -57,
+         23,
+         -41
+        ],
+        "size": [
+         14,
+         16
+        ],
+        "px": 47,
+        "axis_deg": 45.2,
+        "major_len": 16.5,
+        "minor_len": 5.2,
+        "aspect": 3.19
+       },
+       "shadow_px": 151,
+       "weapon_body_gap": 12.08
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         2.1,
+         -17.5
+        ],
+        "bbox": [
+         -12,
+         -35,
+         20,
+         3
+        ],
+        "size": [
+         32,
+         38
+        ],
+        "px": 602,
+        "axis_deg": 115.0,
+        "major_len": 41.1,
+        "minor_len": 22.9,
+        "aspect": 1.8
+       },
+       "weapon": {
+        "centroid": [
+         19.1,
+         -38.2
+        ],
+        "bbox": [
+         15,
+         -53,
+         22,
+         -24
+        ],
+        "size": [
+         7,
+         29
+        ],
+        "px": 47,
+        "axis_deg": 78.8,
+        "major_len": 32.3,
+        "minor_len": 2.3,
+        "aspect": 14.19
+       },
+       "shadow_px": 156,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.9,
+         -18.6
+        ],
+        "bbox": [
+         -12,
+         -37,
+         17,
+         3
+        ],
+        "size": [
+         29,
+         40
+        ],
+        "px": 647,
+        "axis_deg": 110.1,
+        "major_len": 43.1,
+        "minor_len": 23.8,
+        "aspect": 1.81
+       },
+       "weapon": {
+        "centroid": [
+         22.9,
+         -39.1
+        ],
+        "bbox": [
+         18,
+         -55,
+         27,
+         -27
+        ],
+        "size": [
+         9,
+         28
+        ],
+        "px": 49,
+        "axis_deg": 75.3,
+        "major_len": 31.4,
+        "minor_len": 2.4,
+        "aspect": 12.86
+       },
+       "shadow_px": 132,
+       "weapon_body_gap": 6.71
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -1.3,
+         -18.9
+        ],
+        "bbox": [
+         -14,
+         -39,
+         12,
+         3
+        ],
+        "size": [
+         26,
+         42
+        ],
+        "px": 648,
+        "axis_deg": 102.7,
+        "major_len": 42.7,
+        "minor_len": 24.5,
+        "aspect": 1.75
+       },
+       "weapon": {
+        "centroid": [
+         26.5,
+         -41.9
+        ],
+        "bbox": [
+         17,
+         -57,
+         32,
+         -32
+        ],
+        "size": [
+         15,
+         25
+        ],
+        "px": 64,
+        "axis_deg": 59.6,
+        "major_len": 26.7,
+        "minor_len": 4.6,
+        "aspect": 5.84
+       },
+       "shadow_px": 112,
+       "weapon_body_gap": 15.26
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -3.8,
+         -20.0
+        ],
+        "bbox": [
+         -19,
+         -45,
+         7,
+         3
+        ],
+        "size": [
+         26,
+         48
+        ],
+        "px": 668,
+        "axis_deg": 88.9,
+        "major_len": 45.8,
+        "minor_len": 23.7,
+        "aspect": 1.93
+       },
+       "weapon": {
+        "centroid": [
+         22.3,
+         -62.7
+        ],
+        "bbox": [
+         8,
+         -67,
+         29,
+         -58
+        ],
+        "size": [
+         21,
+         9
+        ],
+        "px": 76,
+        "axis_deg": 5.3,
+        "major_len": 18.3,
+        "minor_len": 8.3,
+        "aspect": 2.2
+       },
+       "shadow_px": 110,
+       "weapon_body_gap": 22.36
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -6.1,
+         -17.3
+        ],
+        "bbox": [
+         -23,
+         -35,
+         6,
+         3
+        ],
+        "size": [
+         29,
+         38
+        ],
+        "px": 585,
+        "axis_deg": 69.5,
+        "major_len": 40.9,
+        "minor_len": 22.9,
+        "aspect": 1.78
+       },
+       "weapon": {
+        "centroid": [
+         -18.7,
+         -38.9
+        ],
+        "bbox": [
+         -21,
+         -42,
+         -16,
+         -37
+        ],
+        "size": [
+         5,
+         5
+        ],
+        "px": 13,
+        "axis_deg": 58.2,
+        "major_len": 5.6,
+        "minor_len": 3.5,
+        "aspect": 1.59
+       },
+       "shadow_px": 110,
+       "weapon_body_gap": 5.0
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -6.7,
+         -16.2
+        ],
+        "bbox": [
+         -24,
+         -32,
+         6,
+         3
+        ],
+        "size": [
+         30,
+         35
+        ],
+        "px": 564,
+        "axis_deg": 63.2,
+        "major_len": 38.8,
+        "minor_len": 23.0,
+        "aspect": 1.68
+       },
+       "weapon": null,
+       "shadow_px": 114,
+       "weapon_body_gap": null
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -6.4,
+         -16.1
+        ],
+        "bbox": [
+         -23,
+         -32,
+         6,
+         3
+        ],
+        "size": [
+         29,
+         35
+        ],
+        "px": 540,
+        "axis_deg": 64.2,
+        "major_len": 39.0,
+        "minor_len": 22.0,
+        "aspect": 1.77
+       },
+       "weapon": {
+        "centroid": [
+         13.5,
+         -24.3
+        ],
+        "bbox": [
+         7,
+         -33,
+         19,
+         -16
+        ],
+        "size": [
+         12,
+         17
+        ],
+        "px": 25,
+        "axis_deg": 55.2,
+        "major_len": 23.5,
+        "minor_len": 1.7,
+        "aspect": 13.91
+       },
+       "shadow_px": 114,
+       "weapon_body_gap": 9.85
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -4.8,
+         -17.0
+        ],
+        "bbox": [
+         -21,
+         -35,
+         12,
+         3
+        ],
+        "size": [
+         33,
+         38
+        ],
+        "px": 607,
+        "axis_deg": 72.7,
+        "major_len": 38.5,
+        "minor_len": 25.2,
+        "aspect": 1.53
+       },
+       "weapon": {
+        "centroid": [
+         22.3,
+         -30.4
+        ],
+        "bbox": [
+         11,
+         -41,
+         29,
+         -23
+        ],
+        "size": [
+         18,
+         18
+        ],
+        "px": 43,
+        "axis_deg": 43.4,
+        "major_len": 26.8,
+        "minor_len": 3.1,
+        "aspect": 8.63
+       },
+       "shadow_px": 118,
+       "weapon_body_gap": 14.87
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -3.4,
+         -17.6
+        ],
+        "bbox": [
+         -19,
+         -36,
+         17,
+         3
+        ],
+        "size": [
+         36,
+         39
+        ],
+        "px": 630,
+        "axis_deg": 88.9,
+        "major_len": 39.0,
+        "minor_len": 27.9,
+        "aspect": 1.39
+       },
+       "weapon": {
+        "centroid": [
+         25.6,
+         -27.9
+        ],
+        "bbox": [
+         13,
+         -36,
+         32,
+         -22
+        ],
+        "size": [
+         19,
+         14
+        ],
+        "px": 57,
+        "axis_deg": 35.0,
+        "major_len": 23.1,
+        "minor_len": 5.6,
+        "aspect": 4.09
+       },
+       "shadow_px": 133,
+       "weapon_body_gap": 7.21
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -2.2,
+         -17.7
+        ],
+        "bbox": [
+         -16,
+         -37,
+         18,
+         3
+        ],
+        "size": [
+         34,
+         40
+        ],
+        "px": 626,
+        "axis_deg": 102.0,
+        "major_len": 39.2,
+        "minor_len": 27.6,
+        "aspect": 1.42
+       },
+       "weapon": {
+        "centroid": [
+         26.8,
+         -24.7
+        ],
+        "bbox": [
+         16,
+         -29,
+         32,
+         -21
+        ],
+        "size": [
+         16,
+         8
+        ],
+        "px": 49,
+        "axis_deg": 173.8,
+        "major_len": 16.3,
+        "minor_len": 7.7,
+        "aspect": 2.12
+       },
+       "shadow_px": 147,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         -1.0,
+         -16.8
+        ],
+        "bbox": [
+         -15,
+         -36,
+         19,
+         3
+        ],
+        "size": [
+         34,
+         39
+        ],
+        "px": 628,
+        "axis_deg": 104.8,
+        "major_len": 37.0,
+        "minor_len": 28.4,
+        "aspect": 1.3
+       },
+       "weapon": {
+        "centroid": [
+         21.5,
+         -24.2
+        ],
+        "bbox": [
+         16,
+         -30,
+         25,
+         -18
+        ],
+        "size": [
+         9,
+         12
+        ],
+        "px": 31,
+        "axis_deg": 123.2,
+        "major_len": 13.7,
+        "minor_len": 4.8,
+        "aspect": 2.84
+       },
+       "shadow_px": 159,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    },
+    {
+     "dir": 8,
+     "compass": "N",
+     "bounds_anchor_rel": [
+      -20,
+      -66,
+      35,
+      13
+     ],
+     "canvas_size": [
+      55,
+      79
+     ],
+     "anchor_in_canvas": [
+      20,
+      66
+     ],
+     "frames": [
+      {
+       "frame": 0,
+       "body": {
+        "centroid": [
+         -0.0,
+         -16.0
+        ],
+        "bbox": [
+         -13,
+         -36,
+         15,
+         2
+        ],
+        "size": [
+         28,
+         38
+        ],
+        "px": 588,
+        "axis_deg": 90.6,
+        "major_len": 34.7,
+        "minor_len": 24.9,
+        "aspect": 1.39
+       },
+       "weapon": {
+        "centroid": [
+         18.1,
+         -30.9
+        ],
+        "bbox": [
+         13,
+         -39,
+         22,
+         -20
+        ],
+        "size": [
+         9,
+         19
+        ],
+        "px": 37,
+        "axis_deg": 113.9,
+        "major_len": 21.7,
+        "minor_len": 3.0,
+        "aspect": 7.3
+       },
+       "shadow_px": 138,
+       "weapon_body_gap": 2.24
+      },
+      {
+       "frame": 1,
+       "body": {
+        "centroid": [
+         0.6,
+         -16.0
+        ],
+        "bbox": [
+         -11,
+         -35,
+         18,
+         2
+        ],
+        "size": [
+         29,
+         37
+        ],
+        "px": 572,
+        "axis_deg": 101.7,
+        "major_len": 35.0,
+        "minor_len": 24.1,
+        "aspect": 1.45
+       },
+       "weapon": {
+        "centroid": [
+         17.6,
+         -52.3
+        ],
+        "bbox": [
+         15,
+         -62,
+         20,
+         -43
+        ],
+        "size": [
+         5,
+         19
+        ],
+        "px": 34,
+        "axis_deg": 97.4,
+        "major_len": 22.6,
+        "minor_len": 2.2,
+        "aspect": 10.52
+       },
+       "shadow_px": 151,
+       "weapon_body_gap": 15.56
+      },
+      {
+       "frame": 2,
+       "body": {
+        "centroid": [
+         1.5,
+         -15.9
+        ],
+        "bbox": [
+         -11,
+         -33,
+         20,
+         2
+        ],
+        "size": [
+         31,
+         35
+        ],
+        "px": 541,
+        "axis_deg": 111.6,
+        "major_len": 35.5,
+        "minor_len": 23.9,
+        "aspect": 1.49
+       },
+       "weapon": {
+        "centroid": [
+         11.2,
+         -44.9
+        ],
+        "bbox": [
+         9,
+         -52,
+         13,
+         -37
+        ],
+        "size": [
+         4,
+         15
+        ],
+        "px": 30,
+        "axis_deg": 82.3,
+        "major_len": 16.8,
+        "minor_len": 2.4,
+        "aspect": 6.93
+       },
+       "shadow_px": 162,
+       "weapon_body_gap": 9.9
+      },
+      {
+       "frame": 3,
+       "body": {
+        "centroid": [
+         1.2,
+         -16.1
+        ],
+        "bbox": [
+         -11,
+         -35,
+         18,
+         2
+        ],
+        "size": [
+         29,
+         37
+        ],
+        "px": 518,
+        "axis_deg": 107.1,
+        "major_len": 37.0,
+        "minor_len": 23.0,
+        "aspect": 1.6
+       },
+       "weapon": {
+        "centroid": [
+         7.5,
+         -32.1
+        ],
+        "bbox": [
+         4,
+         -50,
+         12,
+         -21
+        ],
+        "size": [
+         8,
+         29
+        ],
+        "px": 75,
+        "axis_deg": 102.3,
+        "major_len": 29.8,
+        "minor_len": 4.4,
+        "aspect": 6.7
+       },
+       "shadow_px": 163,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 4,
+       "body": {
+        "centroid": [
+         0.3,
+         -17.5
+        ],
+        "bbox": [
+         -11,
+         -38,
+         15,
+         2
+        ],
+        "size": [
+         26,
+         40
+        ],
+        "px": 566,
+        "axis_deg": 100.5,
+        "major_len": 39.1,
+        "minor_len": 21.4,
+        "aspect": 1.82
+       },
+       "weapon": {
+        "centroid": [
+         12.5,
+         -33.6
+        ],
+        "bbox": [
+         10,
+         -51,
+         16,
+         -22
+        ],
+        "size": [
+         6,
+         29
+        ],
+        "px": 63,
+        "axis_deg": 97.8,
+        "major_len": 29.8,
+        "minor_len": 3.3,
+        "aspect": 9.04
+       },
+       "shadow_px": 146,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 5,
+       "body": {
+        "centroid": [
+         -0.4,
+         -18.8
+        ],
+        "bbox": [
+         -11,
+         -39,
+         12,
+         2
+        ],
+        "size": [
+         23,
+         41
+        ],
+        "px": 623,
+        "axis_deg": 97.5,
+        "major_len": 40.6,
+        "minor_len": 23.1,
+        "aspect": 1.76
+       },
+       "weapon": {
+        "centroid": [
+         18.2,
+         -38.7
+        ],
+        "bbox": [
+         16,
+         -53,
+         20,
+         -26
+        ],
+        "size": [
+         4,
+         27
+        ],
+        "px": 50,
+        "axis_deg": 84.7,
+        "major_len": 28.6,
+        "minor_len": 2.5,
+        "aspect": 11.66
+       },
+       "shadow_px": 107,
+       "weapon_body_gap": 7.0
+      },
+      {
+       "frame": 6,
+       "body": {
+        "centroid": [
+         -1.4,
+         -20.5
+        ],
+        "bbox": [
+         -14,
+         -44,
+         10,
+         2
+        ],
+        "size": [
+         24,
+         46
+        ],
+        "px": 668,
+        "axis_deg": 92.3,
+        "major_len": 45.3,
+        "minor_len": 23.3,
+        "aspect": 1.95
+       },
+       "weapon": {
+        "centroid": [
+         23.9,
+         -57.9
+        ],
+        "bbox": [
+         14,
+         -64,
+         28,
+         -52
+        ],
+        "size": [
+         14,
+         12
+        ],
+        "px": 55,
+        "axis_deg": 36.7,
+        "major_len": 13.1,
+        "minor_len": 8.3,
+        "aspect": 1.58
+       },
+       "shadow_px": 105,
+       "weapon_body_gap": 20.62
+      },
+      {
+       "frame": 7,
+       "body": {
+        "centroid": [
+         -3.1,
+         -18.5
+        ],
+        "bbox": [
+         -17,
+         -37,
+         9,
+         1
+        ],
+        "size": [
+         26,
+         38
+        ],
+        "px": 594,
+        "axis_deg": 75.0,
+        "major_len": 41.0,
+        "minor_len": 22.5,
+        "aspect": 1.82
+       },
+       "weapon": null,
+       "shadow_px": 108,
+       "weapon_body_gap": null
+      },
+      {
+       "frame": 8,
+       "body": {
+        "centroid": [
+         -3.8,
+         -17.6
+        ],
+        "bbox": [
+         -18,
+         -35,
+         9,
+         1
+        ],
+        "size": [
+         27,
+         36
+        ],
+        "px": 566,
+        "axis_deg": 69.1,
+        "major_len": 39.6,
+        "minor_len": 22.3,
+        "aspect": 1.77
+       },
+       "weapon": {
+        "centroid": [
+         6.8,
+         -16.2
+        ],
+        "bbox": [
+         6,
+         -20,
+         8,
+         -13
+        ],
+        "size": [
+         2,
+         7
+        ],
+        "px": 8,
+        "axis_deg": 81.7,
+        "major_len": 8.0,
+        "minor_len": 1.3,
+        "aspect": 6.19
+       },
+       "shadow_px": 106,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 9,
+       "body": {
+        "centroid": [
+         -3.4,
+         -17.4
+        ],
+        "bbox": [
+         -17,
+         -35,
+         9,
+         1
+        ],
+        "size": [
+         26,
+         36
+        ],
+        "px": 558,
+        "axis_deg": 70.0,
+        "major_len": 39.4,
+        "minor_len": 21.7,
+        "aspect": 1.82
+       },
+       "weapon": {
+        "centroid": [
+         18.0,
+         -18.4
+        ],
+        "bbox": [
+         11,
+         -31,
+         22,
+         -10
+        ],
+        "size": [
+         11,
+         21
+        ],
+        "px": 39,
+        "axis_deg": 63.1,
+        "major_len": 24.3,
+        "minor_len": 2.8,
+        "aspect": 8.52
+       },
+       "shadow_px": 105,
+       "weapon_body_gap": 8.06
+      },
+      {
+       "frame": 10,
+       "body": {
+        "centroid": [
+         -1.8,
+         -18.0
+        ],
+        "bbox": [
+         -15,
+         -37,
+         14,
+         1
+        ],
+        "size": [
+         29,
+         38
+        ],
+        "px": 613,
+        "axis_deg": 75.6,
+        "major_len": 38.6,
+        "minor_len": 24.8,
+        "aspect": 1.56
+       },
+       "weapon": {
+        "centroid": [
+         23.8,
+         -24.0
+        ],
+        "bbox": [
+         13,
+         -38,
+         30,
+         -16
+        ],
+        "size": [
+         17,
+         22
+        ],
+        "px": 56,
+        "axis_deg": 55.0,
+        "major_len": 27.8,
+        "minor_len": 4.8,
+        "aspect": 5.75
+       },
+       "shadow_px": 119,
+       "weapon_body_gap": 10.3
+      },
+      {
+       "frame": 11,
+       "body": {
+        "centroid": [
+         -0.8,
+         -18.0
+        ],
+        "bbox": [
+         -14,
+         -37,
+         17,
+         1
+        ],
+        "size": [
+         31,
+         38
+        ],
+        "px": 629,
+        "axis_deg": 87.1,
+        "major_len": 37.4,
+        "minor_len": 27.4,
+        "aspect": 1.37
+       },
+       "weapon": {
+        "centroid": [
+         24.8,
+         -21.3
+        ],
+        "bbox": [
+         11,
+         -33,
+         32,
+         -14
+        ],
+        "size": [
+         21,
+         19
+        ],
+        "px": 73,
+        "axis_deg": 43.0,
+        "major_len": 26.4,
+        "minor_len": 6.8,
+        "aspect": 3.86
+       },
+       "shadow_px": 130,
+       "weapon_body_gap": 4.24
+      },
+      {
+       "frame": 12,
+       "body": {
+        "centroid": [
+         -0.3,
+         -17.8
+        ],
+        "bbox": [
+         -13,
+         -37,
+         18,
+         2
+        ],
+        "size": [
+         31,
+         39
+        ],
+        "px": 629,
+        "axis_deg": 95.5,
+        "major_len": 37.4,
+        "minor_len": 27.2,
+        "aspect": 1.37
+       },
+       "weapon": {
+        "centroid": [
+         25.1,
+         -18.1
+        ],
+        "bbox": [
+         10,
+         -21,
+         33,
+         -13
+        ],
+        "size": [
+         23,
+         8
+        ],
+        "px": 77,
+        "axis_deg": 9.9,
+        "major_len": 23.4,
+        "minor_len": 7.6,
+        "aspect": 3.09
+       },
+       "shadow_px": 136,
+       "weapon_body_gap": 1.0
+      },
+      {
+       "frame": 13,
+       "body": {
+        "centroid": [
+         0.2,
+         -16.6
+        ],
+        "bbox": [
+         -13,
+         -37,
+         17,
+         2
+        ],
+        "size": [
+         30,
+         39
+        ],
+        "px": 618,
+        "axis_deg": 90.5,
+        "major_len": 35.5,
+        "minor_len": 26.8,
+        "aspect": 1.32
+       },
+       "weapon": {
+        "centroid": [
+         23.1,
+         -18.8
+        ],
+        "bbox": [
+         12,
+         -24,
+         29,
+         -14
+        ],
+        "size": [
+         17,
+         10
+        ],
+        "px": 49,
+        "axis_deg": 157.6,
+        "major_len": 17.2,
+        "minor_len": 6.6,
+        "aspect": 2.59
+       },
+       "shadow_px": 148,
+       "weapon_body_gap": 1.0
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

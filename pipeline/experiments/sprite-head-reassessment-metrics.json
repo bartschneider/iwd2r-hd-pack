@@ -1,0 +1,2591 @@
+{
+ "meta": {
+  "date": "2026-12-21",
+  "issue": "thierbig/iwd2r-hd-pack#6",
+  "policy": "pipeline/fidelity.md",
+  "creature": "human_fighter_axe",
+  "script": "pipeline/sprite_head_reassessment.py",
+  "inputs": {
+   "root": "/Users/bartschneider/hd-exp/sprite-pilot",
+   "game": "/Users/bartschneider/.local/share/iwd2r/game",
+   "canonical_assets_source": "PR #14 in-memory reconstruction from samples/human_fighter_axe + seqvsframe + head-canon/seedvr2_canon"
+  },
+  "elapsed_s": 2.7
+ },
+ "runtime_palette": {
+  "master_palette": {
+   "resource": "MPALETTE.BMP",
+   "source": "key:data/ARTpal.bif",
+   "size": [
+    12,
+    120
+   ],
+   "bit_count": 24,
+   "sha256": "9e65c15e6504ddc44fd0b40a2e426c40600efdb24b767862371a9464936e1f3c",
+   "layout": "row = range value 0..119 (top-down), column = 0..11 = ramp light->dark; SetRange writes m_pPalette[4+12*r + column] = master[value, column]"
+  },
+  "portcolr": {
+   "resource": "PORTCOLR (2DA, key type 1012)",
+   "sha256": "6424facc2c1b0ab4ec93a12649bf18231735b3f7c8f5d9ec24716d3b30a45a7e",
+   "columns": [
+    "SKIN",
+    "HAIR",
+    "MAJOR",
+    "MINOR"
+   ],
+   "hmf_l": {
+    "SKIN": 84,
+    "HAIR": 0,
+    "MAJOR": 66,
+    "MINOR": 27
+   },
+   "rows": 83
+  },
+  "key_palette": {
+   "path": "/Users/bartschneider/hd-exp/sprite-pilot/samples/human_fighter_axe/palettes/CDMB1G11.pal",
+   "sha256": "959dff6f9f27810a60fb201059132c04db54bc6b6ec06d02ffbce55d3acc79a3"
+  },
+  "source_anchors": {
+   "master_palette": "CInfGame.cpp:729 m_rgbMasterBitmap(CResRef(\"MPALETTE\"), FALSE, 24); CInfGame.cpp:12224 GetMasterBitmap()",
+   "set_range": "CVidPalette.cpp:841 CVidPalette::SetRange(nRange, nValue, bmpMasterPalette): RGBQUAD* pTmpPalette = m_pPalette + 12 * nRange + 4; 12 entries from master.GetPixelColor(nIndex=0..11, nValue)",
+   "sub_ranges": "CVidPalette.cpp:617 CalculateSubRanges(): entries 88..255 are pairwise averages of runtime range columns (regenerated in RealizeRange when !m_bSubRangesCalculated or effects are active)",
+   "char_palette": "CGameAnimationTypeCharacter.cpp:491-503 SetRange for 7 ranges when m_falseColor; CVidPalette.h:10-17 range order METAL 0, MINOR_CLOTH 1, MAIN_CLOTH 2, SKIN 3, LEATHER 4, ARMOR 5, HAIR 6",
+   "char_defaults": "CScreenCreateChar.cpp:4431-4437 m_colors = {30, 39, 41, 12, 23, 30, 0}; CScreenCreateChar.cpp:1545-1600 ResetColorsPanel: metal=30, minor=portcolr MINOR, main=portcolr MAJOR, skin=portcolr SKIN, leather=23, armor=30, hair=portcolr HAIR; fallback without portrait match = {30,39,41,12,23,30,0}"
+  },
+  "subrange_engine_vs_raw_bam_palette": {
+   "raw_bam_subrange_entries": 168,
+   "exact_entries": 78,
+   "within_1_per_channel_entries": 168,
+   "max_abs_channel_diff": 1
+  },
+  "palettes": {
+   "hmf_l": {
+    "label": "runtime palette for male human fighter with HMF_L portrait (portcolr row + CScreenCreateChar defaults)",
+    "values": [
+     30,
+     27,
+     66,
+     84,
+     23,
+     30,
+     0
+    ],
+    "range_values": {
+     "metal": {
+      "value": 30,
+      "constant": "METAL_IRON",
+      "ramp_light_to_dark_rgb": [
+       [
+        252,
+        253,
+        253
+       ],
+       [
+        234,
+        236,
+        236
+       ],
+       [
+        201,
+        203,
+        203
+       ],
+       [
+        160,
+        162,
+        164
+       ],
+       [
+        123,
+        127,
+        130
+       ],
+       [
+        101,
+        103,
+        103
+       ],
+       [
+        87,
+        89,
+        86
+       ],
+       [
+        73,
+        75,
+        74
+       ],
+       [
+        61,
+        61,
+        64
+       ],
+       [
+        51,
+        52,
+        55
+       ],
+       [
+        39,
+        40,
+        46
+       ],
+       [
+        30,
+        33,
+        34
+       ]
+      ]
+     },
+     "minor_cloth": {
+      "value": 27,
+      "constant": "METAL_SILVER",
+      "ramp_light_to_dark_rgb": [
+       [
+        252,
+        253,
+        253
+       ],
+       [
+        239,
+        237,
+        239
+       ],
+       [
+        220,
+        219,
+        221
+       ],
+       [
+        199,
+        200,
+        202
+       ],
+       [
+        171,
+        171,
+        175
+       ],
+       [
+        135,
+        134,
+        139
+       ],
+       [
+        98,
+        97,
+        102
+       ],
+       [
+        74,
+        75,
+        75
+       ],
+       [
+        56,
+        55,
+        57
+       ],
+       [
+        41,
+        43,
+        43
+       ],
+       [
+        30,
+        32,
+        29
+       ],
+       [
+        19,
+        19,
+        19
+       ]
+      ]
+     },
+     "main_cloth": {
+      "value": 66,
+      "constant": "CLOTH_BLACK",
+      "ramp_light_to_dark_rgb": [
+       [
+        92,
+        95,
+        92
+       ],
+       [
+        84,
+        85,
+        81
+       ],
+       [
+        76,
+        77,
+        75
+       ],
+       [
+        67,
+        71,
+        69
+       ],
+       [
+        61,
+        62,
+        61
+       ],
+       [
+        54,
+        53,
+        56
+       ],
+       [
+        49,
+        49,
+        48
+       ],
+       [
+        41,
+        42,
+        42
+       ],
+       [
+        33,
+        33,
+        33
+       ],
+       [
+        23,
+        24,
+        22
+       ],
+       [
+        12,
+        15,
+        8
+       ],
+       [
+        3,
+        5,
+        1
+       ]
+      ]
+     },
+     "skin": {
+      "value": 84,
+      "constant": "SKIN_HARDY",
+      "ramp_light_to_dark_rgb": [
+       [
+        242,
+        213,
+        197
+       ],
+       [
+        239,
+        204,
+        173
+       ],
+       [
+        235,
+        195,
+        153
+       ],
+       [
+        229,
+        174,
+        128
+       ],
+       [
+        216,
+        153,
+        105
+       ],
+       [
+        198,
+        132,
+        89
+       ],
+       [
+        178,
+        114,
+        70
+       ],
+       [
+        152,
+        94,
+        55
+       ],
+       [
+        126,
+        77,
+        44
+       ],
+       [
+        102,
+        65,
+        33
+       ],
+       [
+        83,
+        52,
+        29
+       ],
+       [
+        63,
+        40,
+        26
+       ]
+      ]
+     },
+     "leather": {
+      "value": 23,
+      "constant": "LEATHER_DK_BROWN",
+      "ramp_light_to_dark_rgb": [
+       [
+        241,
+        224,
+        217
+       ],
+       [
+        223,
+        202,
+        188
+       ],
+       [
+        203,
+        176,
+        160
+       ],
+       [
+        180,
+        146,
+        130
+       ],
+       [
+        150,
+        117,
+        102
+       ],
+       [
+        120,
+        92,
+        77
+       ],
+       [
+        100,
+        74,
+        58
+       ],
+       [
+        80,
+        55,
+        42
+       ],
+       [
+        66,
+        42,
+        27
+       ],
+       [
+        53,
+        33,
+        20
+       ],
+       [
+        44,
+        22,
+        11
+       ],
+       [
+        46,
+        18,
+        8
+       ]
+      ]
+     },
+     "armor": {
+      "value": 30,
+      "constant": "METAL_IRON",
+      "ramp_light_to_dark_rgb": [
+       [
+        252,
+        253,
+        253
+       ],
+       [
+        234,
+        236,
+        236
+       ],
+       [
+        201,
+        203,
+        203
+       ],
+       [
+        160,
+        162,
+        164
+       ],
+       [
+        123,
+        127,
+        130
+       ],
+       [
+        101,
+        103,
+        103
+       ],
+       [
+        87,
+        89,
+        86
+       ],
+       [
+        73,
+        75,
+        74
+       ],
+       [
+        61,
+        61,
+        64
+       ],
+       [
+        51,
+        52,
+        55
+       ],
+       [
+        39,
+        40,
+        46
+       ],
+       [
+        30,
+        33,
+        34
+       ]
+      ]
+     },
+     "hair": {
+      "value": 0,
+      "constant": "HAIR_BLACK",
+      "ramp_light_to_dark_rgb": [
+       [
+        217,
+        216,
+        216
+       ],
+       [
+        189,
+        185,
+        182
+       ],
+       [
+        151,
+        152,
+        148
+       ],
+       [
+        125,
+        120,
+        116
+       ],
+       [
+        102,
+        92,
+        85
+       ],
+       [
+        80,
+        68,
+        61
+       ],
+       [
+        66,
+        52,
+        42
+       ],
+       [
+        52,
+        34,
+        25
+       ],
+       [
+        41,
+        20,
+        10
+       ],
+       [
+        33,
+        10,
+        0
+       ],
+       [
+        24,
+        3,
+        0
+       ],
+       [
+        22,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    "derived_subranges_sample_224_231_rgb": [
+     [
+      193,
+      173,
+      150
+     ],
+     [
+      177,
+      147,
+      122
+     ],
+     [
+      159,
+      122,
+      95
+     ],
+     [
+      139,
+      100,
+      75
+     ],
+     [
+      122,
+      83,
+      56
+     ],
+     [
+      102,
+      64,
+      40
+     ],
+     [
+      83,
+      48,
+      27
+     ],
+     [
+      67,
+      37,
+      16
+     ]
+    ]
+   },
+   "default_fallback": {
+    "label": "runtime palette fallback when no PORTCOLR row matches (CScreenCreateChar reset defaults)",
+    "values": [
+     30,
+     39,
+     41,
+     12,
+     23,
+     30,
+     0
+    ],
+    "range_values": {
+     "metal": {
+      "value": 30,
+      "constant": "METAL_IRON",
+      "ramp_light_to_dark_rgb": [
+       [
+        252,
+        253,
+        253
+       ],
+       [
+        234,
+        236,
+        236
+       ],
+       [
+        201,
+        203,
+        203
+       ],
+       [
+        160,
+        162,
+        164
+       ],
+       [
+        123,
+        127,
+        130
+       ],
+       [
+        101,
+        103,
+        103
+       ],
+       [
+        87,
+        89,
+        86
+       ],
+       [
+        73,
+        75,
+        74
+       ],
+       [
+        61,
+        61,
+        64
+       ],
+       [
+        51,
+        52,
+        55
+       ],
+       [
+        39,
+        40,
+        46
+       ],
+       [
+        30,
+        33,
+        34
+       ]
+      ]
+     },
+     "minor_cloth": {
+      "value": 39,
+      "constant": "CLOTH_DK_BROWN_1",
+      "ramp_light_to_dark_rgb": [
+       [
+        175,
+        132,
+        110
+       ],
+       [
+        159,
+        117,
+        99
+       ],
+       [
+        145,
+        109,
+        89
+       ],
+       [
+        135,
+        100,
+        81
+       ],
+       [
+        123,
+        93,
+        73
+       ],
+       [
+        112,
+        83,
+        66
+       ],
+       [
+        97,
+        74,
+        54
+       ],
+       [
+        83,
+        63,
+        46
+       ],
+       [
+        73,
+        55,
+        37
+       ],
+       [
+        63,
+        46,
+        31
+       ],
+       [
+        52,
+        37,
+        24
+       ],
+       [
+        42,
+        29,
+        17
+       ]
+      ]
+     },
+     "main_cloth": {
+      "value": 41,
+      "constant": "CLOTH_DK_BROWN_2",
+      "ramp_light_to_dark_rgb": [
+       [
+        179,
+        123,
+        75
+       ],
+       [
+        170,
+        110,
+        64
+       ],
+       [
+        157,
+        100,
+        53
+       ],
+       [
+        147,
+        90,
+        49
+       ],
+       [
+        135,
+        81,
+        44
+       ],
+       [
+        118,
+        71,
+        36
+       ],
+       [
+        105,
+        60,
+        24
+       ],
+       [
+        90,
+        53,
+        21
+       ],
+       [
+        78,
+        48,
+        15
+       ],
+       [
+        68,
+        40,
+        12
+       ],
+       [
+        56,
+        33,
+        5
+       ],
+       [
+        39,
+        22,
+        4
+       ]
+      ]
+     },
+     "skin": {
+      "value": 12,
+      "constant": "SKIN_PINK",
+      "ramp_light_to_dark_rgb": [
+       [
+        242,
+        217,
+        217
+       ],
+       [
+        240,
+        212,
+        210
+       ],
+       [
+        238,
+        203,
+        196
+       ],
+       [
+        235,
+        193,
+        182
+       ],
+       [
+        227,
+        179,
+        165
+       ],
+       [
+        211,
+        161,
+        142
+       ],
+       [
+        192,
+        141,
+        117
+       ],
+       [
+        166,
+        118,
+        98
+       ],
+       [
+        138,
+        96,
+        73
+       ],
+       [
+        113,
+        75,
+        56
+       ],
+       [
+        93,
+        60,
+        42
+       ],
+       [
+        80,
+        47,
+        32
+       ]
+      ]
+     },
+     "leather": {
+      "value": 23,
+      "constant": "LEATHER_DK_BROWN",
+      "ramp_light_to_dark_rgb": [
+       [
+        241,
+        224,
+        217
+       ],
+       [
+        223,
+        202,
+        188
+       ],
+       [
+        203,
+        176,
+        160
+       ],
+       [
+        180,
+        146,
+        130
+       ],
+       [
+        150,
+        117,
+        102
+       ],
+       [
+        120,
+        92,
+        77
+       ],
+       [
+        100,
+        74,
+        58
+       ],
+       [
+        80,
+        55,
+        42
+       ],
+       [
+        66,
+        42,
+        27
+       ],
+       [
+        53,
+        33,
+        20
+       ],
+       [
+        44,
+        22,
+        11
+       ],
+       [
+        46,
+        18,
+        8
+       ]
+      ]
+     },
+     "armor": {
+      "value": 30,
+      "constant": "METAL_IRON",
+      "ramp_light_to_dark_rgb": [
+       [
+        252,
+        253,
+        253
+       ],
+       [
+        234,
+        236,
+        236
+       ],
+       [
+        201,
+        203,
+        203
+       ],
+       [
+        160,
+        162,
+        164
+       ],
+       [
+        123,
+        127,
+        130
+       ],
+       [
+        101,
+        103,
+        103
+       ],
+       [
+        87,
+        89,
+        86
+       ],
+       [
+        73,
+        75,
+        74
+       ],
+       [
+        61,
+        61,
+        64
+       ],
+       [
+        51,
+        52,
+        55
+       ],
+       [
+        39,
+        40,
+        46
+       ],
+       [
+        30,
+        33,
+        34
+       ]
+      ]
+     },
+     "hair": {
+      "value": 0,
+      "constant": "HAIR_BLACK",
+      "ramp_light_to_dark_rgb": [
+       [
+        217,
+        216,
+        216
+       ],
+       [
+        189,
+        185,
+        182
+       ],
+       [
+        151,
+        152,
+        148
+       ],
+       [
+        125,
+        120,
+        116
+       ],
+       [
+        102,
+        92,
+        85
+       ],
+       [
+        80,
+        68,
+        61
+       ],
+       [
+        66,
+        52,
+        42
+       ],
+       [
+        52,
+        34,
+        25
+       ],
+       [
+        41,
+        20,
+        10
+       ],
+       [
+        33,
+        10,
+        0
+       ],
+       [
+        24,
+        3,
+        0
+       ],
+       [
+        22,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    "derived_subranges_sample_224_231_rgb": [
+     [
+      194,
+      177,
+      172
+     ],
+     [
+      180,
+      156,
+      149
+     ],
+     [
+      164,
+      135,
+      125
+     ],
+     [
+      145,
+      114,
+      101
+     ],
+     [
+      129,
+      96,
+      79
+     ],
+     [
+      109,
+      76,
+      61
+     ],
+     [
+      89,
+      58,
+      41
+     ],
+     [
+      73,
+      42,
+      28
+     ]
+    ]
+   }
+  }
+ },
+ "canonical_asset_reconstruction": {
+  "summary": {
+   "assets_checked": 36,
+   "alpha_matches": 36,
+   "indexed_colour_matches": 36
+  },
+  "by_asset": {
+   "lanczos/walk/dir0": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir1": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir2": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir3": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir4": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir5": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir6": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir7": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/walk/dir8": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir0": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir1": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir2": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir3": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir4": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir5": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir6": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir7": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "lanczos/attack/dir8": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir0": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir1": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir2": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir3": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir4": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir5": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir6": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir7": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/walk/dir8": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir0": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir1": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir2": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir3": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir4": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir5": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir6": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir7": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   },
+   "seedvr2/attack/dir8": {
+    "alpha_matches": true,
+    "indexed_colour_matches": true
+   }
+  },
+  "canonical_frames": {
+   "walk/dir0": 7,
+   "walk/dir1": 6,
+   "walk/dir2": 6,
+   "walk/dir3": 5,
+   "walk/dir4": 3,
+   "walk/dir5": 3,
+   "walk/dir6": 2,
+   "walk/dir7": 0,
+   "walk/dir8": 3,
+   "attack/dir0": 10,
+   "attack/dir1": 13,
+   "attack/dir2": 1,
+   "attack/dir3": 13,
+   "attack/dir4": 11,
+   "attack/dir5": 0,
+   "attack/dir6": 13,
+   "attack/dir7": 12,
+   "attack/dir8": 0
+  }
+ },
+ "source_head_audit": {
+  "summary": {
+   "n_heads": 18,
+   "head_core_px_1x": {
+    "min": 55,
+    "max": 119,
+    "mean": 90.8
+   },
+   "head_bbox_w_1x": {
+    "min": 7,
+    "max": 13,
+    "mean": 11.1
+   },
+   "head_bbox_h_1x": {
+    "min": 9,
+    "max": 17,
+    "mean": 13.2
+   },
+   "skin_range_px": {
+    "min": 1,
+    "max": 14,
+    "mean": 7.4
+   },
+   "hair_range_px": {
+    "min": 48,
+    "max": 60,
+    "mean": 52.6
+   },
+   "derived_subrange_px": {
+    "min": 1,
+    "max": 60,
+    "mean": 30.8
+   },
+   "distinct_palette_indices": {
+    "min": 14,
+    "max": 46,
+    "mean": 31.2
+   },
+   "distinct_runtime_rgb_hmf_l": {
+    "min": 14,
+    "max": 46,
+    "mean": 31.2
+   },
+   "front_walk_d0_note": {
+    "canonical_frame": 7,
+    "head_core_px_1x": 109,
+    "head_bbox_xyxy_1x": [
+     12,
+     3,
+     20,
+     19
+    ],
+    "head_bbox_w_h_1x": [
+     9,
+     17
+    ],
+    "skin_range_px": 14,
+    "hair_range_px": 48,
+    "derived_subrange_px": 47,
+    "distinct_palette_indices": 38,
+    "distinct_key_rgb": 38,
+    "distinct_runtime_rgb_hmf_l": 38,
+    "palette_indices": [
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     116,
+     117,
+     119,
+     138,
+     142,
+     143,
+     157,
+     179,
+     181,
+     188,
+     189,
+     203,
+     204,
+     205,
+     206,
+     207,
+     213,
+     227,
+     228,
+     229,
+     230,
+     244,
+     245,
+     246
+    ]
+   }
+  },
+  "by_sequence": {
+   "human_fighter_axe/walk/dir0": {
+    "canonical_frame": 7,
+    "head_core_px_1x": 109,
+    "head_bbox_xyxy_1x": [
+     12,
+     3,
+     20,
+     19
+    ],
+    "head_bbox_w_h_1x": [
+     9,
+     17
+    ],
+    "skin_range_px": 14,
+    "hair_range_px": 48,
+    "derived_subrange_px": 47,
+    "distinct_palette_indices": 38,
+    "distinct_key_rgb": 38,
+    "distinct_runtime_rgb_hmf_l": 38,
+    "palette_indices": [
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     116,
+     117,
+     119,
+     138,
+     142,
+     143,
+     157,
+     179,
+     181,
+     188,
+     189,
+     203,
+     204,
+     205,
+     206,
+     207,
+     213,
+     227,
+     228,
+     229,
+     230,
+     244,
+     245,
+     246
+    ]
+   },
+   "human_fighter_axe/walk/dir1": {
+    "canonical_frame": 6,
+    "head_core_px_1x": 118,
+    "head_bbox_xyxy_1x": [
+     14,
+     1,
+     25,
+     17
+    ],
+    "head_bbox_w_h_1x": [
+     12,
+     17
+    ],
+    "skin_range_px": 11,
+    "hair_range_px": 50,
+    "derived_subrange_px": 57,
+    "distinct_palette_indices": 40,
+    "distinct_key_rgb": 40,
+    "distinct_runtime_rgb_hmf_l": 40,
+    "palette_indices": [
+     42,
+     43,
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     117,
+     138,
+     139,
+     141,
+     142,
+     143,
+     157,
+     172,
+     183,
+     189,
+     202,
+     203,
+     205,
+     206,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     243,
+     244,
+     245,
+     247
+    ]
+   },
+   "human_fighter_axe/walk/dir2": {
+    "canonical_frame": 6,
+    "head_core_px_1x": 110,
+    "head_bbox_xyxy_1x": [
+     18,
+     1,
+     30,
+     16
+    ],
+    "head_bbox_w_h_1x": [
+     13,
+     16
+    ],
+    "skin_range_px": 12,
+    "hair_range_px": 52,
+    "derived_subrange_px": 46,
+    "distinct_palette_indices": 43,
+    "distinct_key_rgb": 43,
+    "distinct_runtime_rgb_hmf_l": 43,
+    "palette_indices": [
+     43,
+     45,
+     46,
+     47,
+     48,
+     49,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     115,
+     118,
+     134,
+     138,
+     139,
+     143,
+     169,
+     171,
+     172,
+     174,
+     182,
+     183,
+     187,
+     189,
+     206,
+     207,
+     224,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     244,
+     245,
+     246,
+     247
+    ]
+   },
+   "human_fighter_axe/walk/dir3": {
+    "canonical_frame": 5,
+    "head_core_px_1x": 111,
+    "head_bbox_xyxy_1x": [
+     20,
+     0,
+     32,
+     15
+    ],
+    "head_bbox_w_h_1x": [
+     13,
+     16
+    ],
+    "skin_range_px": 9,
+    "hair_range_px": 54,
+    "derived_subrange_px": 48,
+    "distinct_palette_indices": 38,
+    "distinct_key_rgb": 38,
+    "distinct_runtime_rgb_hmf_l": 38,
+    "palette_indices": [
+     43,
+     45,
+     46,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     114,
+     116,
+     119,
+     131,
+     133,
+     135,
+     138,
+     141,
+     181,
+     182,
+     183,
+     189,
+     191,
+     205,
+     206,
+     225,
+     226,
+     228,
+     229,
+     230,
+     231,
+     243,
+     246,
+     247
+    ]
+   },
+   "human_fighter_axe/walk/dir4": {
+    "canonical_frame": 3,
+    "head_core_px_1x": 96,
+    "head_bbox_xyxy_1x": [
+     16,
+     1,
+     28,
+     14
+    ],
+    "head_bbox_w_h_1x": [
+     13,
+     14
+    ],
+    "skin_range_px": 9,
+    "hair_range_px": 57,
+    "derived_subrange_px": 30,
+    "distinct_palette_indices": 30,
+    "distinct_key_rgb": 30,
+    "distinct_runtime_rgb_hmf_l": 30,
+    "palette_indices": [
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     138,
+     179,
+     181,
+     183,
+     203,
+     205,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     241,
+     243,
+     246,
+     247
+    ]
+   },
+   "human_fighter_axe/walk/dir5": {
+    "canonical_frame": 3,
+    "head_core_px_1x": 85,
+    "head_bbox_xyxy_1x": [
+     11,
+     4,
+     23,
+     14
+    ],
+    "head_bbox_w_h_1x": [
+     13,
+     11
+    ],
+    "skin_range_px": 5,
+    "hair_range_px": 56,
+    "derived_subrange_px": 24,
+    "distinct_palette_indices": 31,
+    "distinct_key_rgb": 31,
+    "distinct_runtime_rgb_hmf_l": 31,
+    "palette_indices": [
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     171,
+     172,
+     173,
+     179,
+     181,
+     182,
+     183,
+     206,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     243,
+     244
+    ]
+   },
+   "human_fighter_axe/walk/dir6": {
+    "canonical_frame": 2,
+    "head_core_px_1x": 73,
+    "head_bbox_xyxy_1x": [
+     6,
+     6,
+     17,
+     15
+    ],
+    "head_bbox_w_h_1x": [
+     12,
+     10
+    ],
+    "skin_range_px": 4,
+    "hair_range_px": 57,
+    "derived_subrange_px": 12,
+    "distinct_palette_indices": 21,
+    "distinct_key_rgb": 21,
+    "distinct_runtime_rgb_hmf_l": 21,
+    "palette_indices": [
+     45,
+     46,
+     47,
+     50,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     140,
+     183,
+     206,
+     207,
+     227,
+     228,
+     229,
+     230
+    ]
+   },
+   "human_fighter_axe/walk/dir7": {
+    "canonical_frame": 0,
+    "head_core_px_1x": 63,
+    "head_bbox_xyxy_1x": [
+     10,
+     0,
+     20,
+     8
+    ],
+    "head_bbox_w_h_1x": [
+     11,
+     9
+    ],
+    "skin_range_px": 1,
+    "hair_range_px": 51,
+    "derived_subrange_px": 11,
+    "distinct_palette_indices": 16,
+    "distinct_key_rgb": 16,
+    "distinct_runtime_rgb_hmf_l": 16,
+    "palette_indices": [
+     50,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     141,
+     205,
+     207,
+     229,
+     230,
+     231,
+     245
+    ]
+   },
+   "human_fighter_axe/walk/dir8": {
+    "canonical_frame": 3,
+    "head_core_px_1x": 58,
+    "head_bbox_xyxy_1x": [
+     13,
+     4,
+     19,
+     13
+    ],
+    "head_bbox_w_h_1x": [
+     7,
+     10
+    ],
+    "skin_range_px": 4,
+    "hair_range_px": 51,
+    "derived_subrange_px": 3,
+    "distinct_palette_indices": 16,
+    "distinct_key_rgb": 16,
+    "distinct_runtime_rgb_hmf_l": 16,
+    "palette_indices": [
+     46,
+     48,
+     49,
+     51,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     180,
+     182,
+     230
+    ]
+   },
+   "human_fighter_axe/attack/dir0": {
+    "canonical_frame": 10,
+    "head_core_px_1x": 107,
+    "head_bbox_xyxy_1x": [
+     33,
+     50,
+     41,
+     66
+    ],
+    "head_bbox_w_h_1x": [
+     9,
+     17
+    ],
+    "skin_range_px": 8,
+    "hair_range_px": 48,
+    "derived_subrange_px": 51,
+    "distinct_palette_indices": 40,
+    "distinct_key_rgb": 40,
+    "distinct_runtime_rgb_hmf_l": 40,
+    "palette_indices": [
+     44,
+     45,
+     47,
+     48,
+     49,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     111,
+     139,
+     142,
+     172,
+     182,
+     185,
+     186,
+     188,
+     189,
+     190,
+     202,
+     204,
+     205,
+     206,
+     207,
+     213,
+     214,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     243,
+     244,
+     246
+    ]
+   },
+   "human_fighter_axe/attack/dir1": {
+    "canonical_frame": 13,
+    "head_core_px_1x": 119,
+    "head_bbox_xyxy_1x": [
+     22,
+     43,
+     33,
+     59
+    ],
+    "head_bbox_w_h_1x": [
+     12,
+     17
+    ],
+    "skin_range_px": 8,
+    "hair_range_px": 51,
+    "derived_subrange_px": 60,
+    "distinct_palette_indices": 46,
+    "distinct_key_rgb": 46,
+    "distinct_runtime_rgb_hmf_l": 46,
+    "palette_indices": [
+     43,
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     100,
+     117,
+     138,
+     139,
+     140,
+     142,
+     143,
+     157,
+     171,
+     179,
+     182,
+     183,
+     187,
+     188,
+     189,
+     191,
+     202,
+     203,
+     204,
+     205,
+     206,
+     207,
+     225,
+     227,
+     229,
+     230,
+     231,
+     243,
+     244,
+     245,
+     246
+    ]
+   },
+   "human_fighter_axe/attack/dir2": {
+    "canonical_frame": 1,
+    "head_core_px_1x": 109,
+    "head_bbox_xyxy_1x": [
+     27,
+     39,
+     39,
+     54
+    ],
+    "head_bbox_w_h_1x": [
+     13,
+     16
+    ],
+    "skin_range_px": 11,
+    "hair_range_px": 49,
+    "derived_subrange_px": 49,
+    "distinct_palette_indices": 41,
+    "distinct_key_rgb": 41,
+    "distinct_runtime_rgb_hmf_l": 41,
+    "palette_indices": [
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     111,
+     117,
+     131,
+     132,
+     133,
+     134,
+     135,
+     138,
+     139,
+     182,
+     191,
+     205,
+     207,
+     224,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     242,
+     244,
+     246,
+     247
+    ]
+   },
+   "human_fighter_axe/attack/dir3": {
+    "canonical_frame": 13,
+    "head_core_px_1x": 105,
+    "head_bbox_xyxy_1x": [
+     35,
+     44,
+     46,
+     59
+    ],
+    "head_bbox_w_h_1x": [
+     12,
+     16
+    ],
+    "skin_range_px": 8,
+    "hair_range_px": 56,
+    "derived_subrange_px": 41,
+    "distinct_palette_indices": 40,
+    "distinct_key_rgb": 40,
+    "distinct_runtime_rgb_hmf_l": 40,
+    "palette_indices": [
+     43,
+     46,
+     47,
+     48,
+     49,
+     50,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     118,
+     119,
+     138,
+     139,
+     140,
+     172,
+     181,
+     182,
+     187,
+     189,
+     190,
+     203,
+     204,
+     205,
+     207,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     244,
+     245
+    ]
+   },
+   "human_fighter_axe/attack/dir4": {
+    "canonical_frame": 11,
+    "head_core_px_1x": 100,
+    "head_bbox_xyxy_1x": [
+     31,
+     48,
+     42,
+     59
+    ],
+    "head_bbox_w_h_1x": [
+     12,
+     12
+    ],
+    "skin_range_px": 11,
+    "hair_range_px": 53,
+    "derived_subrange_px": 36,
+    "distinct_palette_indices": 40,
+    "distinct_key_rgb": 40,
+    "distinct_runtime_rgb_hmf_l": 40,
+    "palette_indices": [
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     50,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     110,
+     173,
+     181,
+     182,
+     183,
+     187,
+     188,
+     189,
+     190,
+     203,
+     204,
+     205,
+     207,
+     212,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     246,
+     247
+    ]
+   },
+   "human_fighter_axe/attack/dir5": {
+    "canonical_frame": 0,
+    "head_core_px_1x": 85,
+    "head_bbox_xyxy_1x": [
+     34,
+     40,
+     45,
+     51
+    ],
+    "head_bbox_w_h_1x": [
+     12,
+     12
+    ],
+    "skin_range_px": 4,
+    "hair_range_px": 60,
+    "derived_subrange_px": 21,
+    "distinct_palette_indices": 25,
+    "distinct_key_rgb": 25,
+    "distinct_runtime_rgb_hmf_l": 25,
+    "palette_indices": [
+     46,
+     47,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     138,
+     139,
+     179,
+     182,
+     205,
+     225,
+     228,
+     229,
+     230,
+     231,
+     243,
+     244,
+     245
+    ]
+   },
+   "human_fighter_axe/attack/dir6": {
+    "canonical_frame": 13,
+    "head_core_px_1x": 70,
+    "head_bbox_xyxy_1x": [
+     24,
+     36,
+     34,
+     44
+    ],
+    "head_bbox_w_h_1x": [
+     11,
+     9
+    ],
+    "skin_range_px": 5,
+    "hair_range_px": 56,
+    "derived_subrange_px": 9,
+    "distinct_palette_indices": 21,
+    "distinct_key_rgb": 21,
+    "distinct_runtime_rgb_hmf_l": 21,
+    "palette_indices": [
+     45,
+     46,
+     47,
+     50,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     182,
+     183,
+     229,
+     230,
+     231,
+     245,
+     246
+    ]
+   },
+   "human_fighter_axe/attack/dir7": {
+    "canonical_frame": 12,
+    "head_core_px_1x": 61,
+    "head_bbox_xyxy_1x": [
+     15,
+     30,
+     23,
+     39
+    ],
+    "head_bbox_w_h_1x": [
+     9,
+     10
+    ],
+    "skin_range_px": 4,
+    "hair_range_px": 48,
+    "derived_subrange_px": 9,
+    "distinct_palette_indices": 21,
+    "distinct_key_rgb": 21,
+    "distinct_runtime_rgb_hmf_l": 21,
+    "palette_indices": [
+     45,
+     47,
+     50,
+     51,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     143,
+     182,
+     229,
+     230,
+     231,
+     245,
+     246
+    ]
+   },
+   "human_fighter_axe/attack/dir8": {
+    "canonical_frame": 0,
+    "head_core_px_1x": 55,
+    "head_bbox_xyxy_1x": [
+     14,
+     28,
+     20,
+     36
+    ],
+    "head_bbox_w_h_1x": [
+     7,
+     9
+    ],
+    "skin_range_px": 5,
+    "hair_range_px": 49,
+    "derived_subrange_px": 1,
+    "distinct_palette_indices": 14,
+    "distinct_key_rgb": 14,
+    "distinct_runtime_rgb_hmf_l": 14,
+    "palette_indices": [
+     45,
+     46,
+     47,
+     48,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     231
+    ]
+   }
+  }
+ },
+ "neon_colour_stats": {
+  "key_palette": {
+   "px": 26144,
+   "neon_fraction": 0.5973,
+   "mean_saturation": 0.8501,
+   "mean_value": 0.7314
+  },
+  "runtime_hmf_l": {
+   "px": 26144,
+   "neon_fraction": 0.0317,
+   "mean_saturation": 0.4143,
+   "mean_value": 0.3506
+  }
+ },
+ "portrait_test": {
+  "ports": {
+   "HMF_L.BMP": {
+    "size": [
+     210,
+     330
+    ],
+    "bit_count": 24,
+    "sha256": "ce9b3684544097a9d379c724330dcba6fba78c3e716b8ef8d75e2efde255e628",
+    "face_crop_xyxy": [
+     90,
+     5,
+     139,
+     60
+    ],
+    "face_crop_w_h": [
+     49,
+     55
+    ]
+   },
+   "HMF_S.BMP": {
+    "size": [
+     42,
+     42
+    ],
+    "bit_count": 24,
+    "sha256": "217945b76ed958378905b01b517e489d932b32f104ff6ad7d671c8b4a78170b0",
+    "head_crop_xyxy": [
+     6,
+     2,
+     34,
+     28
+    ],
+    "head_crop_w_h": [
+     28,
+     26
+    ]
+   }
+  },
+  "method": {
+   "cand1_hmf_l": "HMF_L crop resized LANCZOS to the facing's head-core bbox at x4 (80x80 canonical window), quantised to nearest runtime-palette colour within the source pixel's own block (skin 40-51 / hair 76-87 / derived 88-255), rendered with runtime HMF_L palette",
+   "cand2_hmf_s": "same with the 42x42 HMF_S thumbnail head crop",
+   "cand3_tone": "HMF_S head crop tone-compressed 0.5 around its mean before semantic warm/hair palette mapping (palette repaint attempt)",
+   "ai_route": "not used: existing local ComfyUI route is SeedVR2 restoration/upscale (no portrait-identity conditioning); no workable local img2img-with-portrait-reference route was available"
+  },
+  "by_sequence": {
+   "human_fighter_axe/walk/dir0": {
+    "canonical_frame": 7,
+    "core_bbox_x4_px": [
+     36,
+     68
+    ],
+    "core_bbox_1x_px": [
+     9.0,
+     17.0
+    ],
+    "downscale_rgb_vs_source_runtime": {
+     "mae_pct": 20.441,
+     "luma_corr": 0.4504
+    },
+    "cand1_hmf_l_palette_error_vs_downscale": {
+     "de00_mean": 9.283,
+     "de00_p95": 16.876
+    },
+    "cand1_hmf_l_vs_source_runtime": {
+     "mae_pct": 17.923,
+     "luma_corr": 0.4591
+    },
+    "cand2_hmf_s_palette_error_vs_downscale": {
+     "de00_mean": 8.865,
+     "de00_p95": 17.328
+    },
+    "cand2_hmf_s_vs_source_runtime": {
+     "mae_pct": 18.343,
+     "luma_corr": 0.2397
+    },
+    "cand3_tone_palette_error_vs_downscale": {
+     "de00_mean": 11.273,
+     "de00_p95": 18.254
+    },
+    "cand3_tone_vs_source_runtime": {
+     "mae_pct": 20.681,
+     "luma_corr": 0.218
+    },
+    "distinct_runtime_colours": {
+     "source": 38,
+     "cand1": 53,
+     "cand2": 57,
+     "cand3": 9
+    }
+   },
+   "human_fighter_axe/walk/dir2": {
+    "canonical_frame": 6,
+    "core_bbox_x4_px": [
+     52,
+     64
+    ],
+    "core_bbox_1x_px": [
+     13.0,
+     16.0
+    ],
+    "downscale_rgb_vs_source_runtime": {
+     "mae_pct": 19.768,
+     "luma_corr": 0.3446
+    },
+    "cand1_hmf_l_palette_error_vs_downscale": {
+     "de00_mean": 9.254,
+     "de00_p95": 17.144
+    },
+    "cand1_hmf_l_vs_source_runtime": {
+     "mae_pct": 17.762,
+     "luma_corr": 0.3638
+    },
+    "cand2_hmf_s_palette_error_vs_downscale": {
+     "de00_mean": 8.703,
+     "de00_p95": 18.608
+    },
+    "cand2_hmf_s_vs_source_runtime": {
+     "mae_pct": 17.999,
+     "luma_corr": 0.2275
+    },
+    "cand3_tone_palette_error_vs_downscale": {
+     "de00_mean": 11.549,
+     "de00_p95": 19.271
+    },
+    "cand3_tone_vs_source_runtime": {
+     "mae_pct": 19.691,
+     "luma_corr": 0.1292
+    },
+    "distinct_runtime_colours": {
+     "source": 43,
+     "cand1": 68,
+     "cand2": 59,
+     "cand3": 9
+    }
+   },
+   "human_fighter_axe/attack/dir0": {
+    "canonical_frame": 10,
+    "core_bbox_x4_px": [
+     36,
+     68
+    ],
+    "core_bbox_1x_px": [
+     9.0,
+     17.0
+    ],
+    "downscale_rgb_vs_source_runtime": {
+     "mae_pct": 19.042,
+     "luma_corr": 0.3849
+    },
+    "cand1_hmf_l_palette_error_vs_downscale": {
+     "de00_mean": 8.607,
+     "de00_p95": 15.375
+    },
+    "cand1_hmf_l_vs_source_runtime": {
+     "mae_pct": 16.774,
+     "luma_corr": 0.3595
+    },
+    "cand2_hmf_s_palette_error_vs_downscale": {
+     "de00_mean": 8.407,
+     "de00_p95": 15.706
+    },
+    "cand2_hmf_s_vs_source_runtime": {
+     "mae_pct": 16.686,
+     "luma_corr": 0.2517
+    },
+    "cand3_tone_palette_error_vs_downscale": {
+     "de00_mean": 11.437,
+     "de00_p95": 18.466
+    },
+    "cand3_tone_vs_source_runtime": {
+     "mae_pct": 18.945,
+     "luma_corr": 0.1977
+    },
+    "distinct_runtime_colours": {
+     "source": 40,
+     "cand1": 52,
+     "cand2": 53,
+     "cand3": 9
+    }
+   },
+   "human_fighter_axe/walk/dir4": {
+    "canonical_frame": 3,
+    "core_bbox_x4_px": [
+     52,
+     56
+    ],
+    "core_bbox_1x_px": [
+     13.0,
+     14.0
+    ],
+    "downscale_rgb_vs_source_runtime": {
+     "mae_pct": 19.569,
+     "luma_corr": 0.342
+    },
+    "cand1_hmf_l_palette_error_vs_downscale": {
+     "de00_mean": 9.426,
+     "de00_p95": 16.939
+    },
+    "cand1_hmf_l_vs_source_runtime": {
+     "mae_pct": 18.113,
+     "luma_corr": 0.4138
+    },
+    "cand2_hmf_s_palette_error_vs_downscale": {
+     "de00_mean": 9.309,
+     "de00_p95": 17.622
+    },
+    "cand2_hmf_s_vs_source_runtime": {
+     "mae_pct": 17.354,
+     "luma_corr": 0.3296
+    },
+    "cand3_tone_palette_error_vs_downscale": {
+     "de00_mean": 11.613,
+     "de00_p95": 19.896
+    },
+    "cand3_tone_vs_source_runtime": {
+     "mae_pct": 19.608,
+     "luma_corr": 0.1333
+    },
+    "distinct_runtime_colours": {
+     "source": 30,
+     "cand1": 62,
+     "cand2": 52,
+     "cand3": 9
+    }
+   }
+  }
+ },
+ "review_sheets": {
+  "canonical_head_sheet_runtime.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/canonical_head_sheet_runtime.png",
+  "canonical_head_sheet_runtime_seedvr2.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/canonical_head_sheet_runtime_seedvr2.png",
+  "canonical_head_key_vs_runtime.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/canonical_head_key_vs_runtime.png",
+  "source_head_sheet_runtime.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/source_head_sheet_runtime.png",
+  "canonical_head_recolour_runtime.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/canonical_head_recolour_runtime.png",
+  "runtime_palette_swatches.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/runtime_palette_swatches.png",
+  "head_contact_walk_runtime.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/head_contact_walk_runtime.png",
+  "head_contact_attack_runtime.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/head_contact_attack_runtime.png",
+  "portrait_head_test.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/portrait_head_test.png",
+  "portrait_head_fit.png": "/Users/bartschneider/hd-exp/sprite-pilot/head-reassessment/sheets/portrait_head_fit.png"
+ }
+}

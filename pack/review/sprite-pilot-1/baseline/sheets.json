@@ -1,0 +1,30 @@
+{
+ "generated_by": "pipeline/sprite_baseline_review.py",
+ "seed": 20261224,
+ "sheets": [
+  "random_sample_4x_baseline.png",
+  "sheet_1p5x_baseline.png",
+  "sheet_1x_baseline.png",
+  "sheet_4x_baseline.png"
+ ],
+ "rows": [
+  "human fighter + axe\nwalk d0 f04 (CDMB1G11+WQLAXG1)",
+  "human fighter + axe\nattack d0 f07 (CDMB1A1+WQLAXA1)",
+  "beetle walk d0 f08 (MBETWK)",
+  "iron golem walk d0 f05 (MGIRWK)",
+  "fire elemental walk d0 f05 (MELFWK)",
+  "skeleton walk d0 f05 (MSKAAWK)",
+  "dragon layer G1 block d0 f02 (MDR24100)"
+ ],
+ "random_sample_rows": [
+  "random sample: MTICA1 (anmtrol)\nseq attack_1 dir0 f07",
+  "random sample: MYU1CSL (anmyuan)\nseq sleep dir0 f08",
+  "random sample: MSNKG23 (anmanim)\nseq stand_2_block00 dir0 f09",
+  "random sample: MCRDSCE (anmuni2)\nseq ready dir5 f06",
+  "random sample: MDR24805 (anmdrg2)\nseq seq_05_block00 dir0 f03",
+  "random sample: MDR23306 (anmdrg2)\nseq seq_06_block00 dir0 f06",
+  "random sample: MCYCSLE (anmcycl)\nseq sleep dir5 f08",
+  "random sample: MSKTASL (anmskel)\nseq sleep dir0 f08"
+ ],
+ "palette_note": "human rows rendered in runtime hmf_l palette (ranges 4..87 substituted; indexed baseline indices unchanged); other rows in their fixed BAM palette; index 0 transparent, index 1 shadow opaque black."
+}

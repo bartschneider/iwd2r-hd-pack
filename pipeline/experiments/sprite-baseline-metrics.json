@@ -1,0 +1,1006 @@
+{
+ "schema_version": 1,
+ "generated_utc": "2026-12-24T00:00:00+00:00",
+ "task": "iwd2r HD-pack sprite baseline: all-creature palette-exact EPX/Scale2x x4 (issue #6 route item 1)",
+ "issue": "thierbig/iwd2r-hd-pack#6",
+ "branch": "sprite/baseline-all-creatures",
+ "generator": "pipeline/sprite_baseline.py",
+ "review_generator": "pipeline/sprite_baseline_review.py",
+ "output_root_scratch": "~/hd-exp/sprite-baseline",
+ "method": "two Scale2x/EPX passes on the BAM palette-index map; x4 uint8 indexed output; source BAM palette copied byte-identical",
+ "run": {
+  "first_pass_wall_clock_s": 1001.2,
+  "jobs": 8,
+  "per_bif_wall_clock_sum_s": 999.2,
+  "resume_manifest_rebuild_wall_clock_s": 11.05,
+  "bams_failed": 0,
+  "bams_processed": 8042
+ },
+ "inventory": {
+  "anm_bifs_total": 29,
+  "bifs_by_category": {
+   "creature_animation": 27,
+   "weapon_layer": 1,
+   "other": 1
+  },
+  "bams_by_category": {
+   "creature_animation": 5790,
+   "weapon_layer": 2252,
+   "other": 55
+  },
+  "anm_file_bytes_total": 565235907,
+  "creature_inventory": {
+   "creature_files": 1659,
+   "override_creature_files": 37,
+   "distinct_animation_ids": 220,
+   "animation_id_class_counts": {
+    "0x1000": 8,
+    "0x2000": 5,
+    "0x4000": 8,
+    "0x5000": 11,
+    "0x6000": 476,
+    "0x7000": 202,
+    "0x8000": 12,
+    "0x9000": 11,
+    "0xA000": 14,
+    "0xB000": 6,
+    "0xC000": 71,
+    "0xE000": 767,
+    "0xF000": 68
+   },
+   "animation_id_top": [
+    {
+     "animation_id": "0x6100",
+     "creature_files": 108
+    },
+    {
+     "animation_id": "0x6200",
+     "creature_files": 41
+    },
+    {
+     "animation_id": "0x6105",
+     "creature_files": 36
+    },
+    {
+     "animation_id": "0x6102",
+     "creature_files": 34
+    },
+    {
+     "animation_id": "0x6101",
+     "creature_files": 33
+    },
+    {
+     "animation_id": "0xE408",
+     "creature_files": 31
+    },
+    {
+     "animation_id": "0x6000",
+     "creature_files": 31
+    },
+    {
+     "animation_id": "0xE8D9",
+     "creature_files": 30
+    },
+    {
+     "animation_id": "0x6500",
+     "creature_files": 28
+    },
+    {
+     "animation_id": "0xE8B9",
+     "creature_files": 23
+    },
+    {
+     "animation_id": "0x6403",
+     "creature_files": 20
+    },
+    {
+     "animation_id": "0xED28",
+     "creature_files": 20
+    },
+    {
+     "animation_id": "0xE62C",
+     "creature_files": 19
+    },
+    {
+     "animation_id": "0xE868",
+     "creature_files": 18
+    },
+    {
+     "animation_id": "0xC910",
+     "creature_files": 18
+    },
+    {
+     "animation_id": "0xED19",
+     "creature_files": 18
+    },
+    {
+     "animation_id": "0xE7C9",
+     "creature_files": 18
+    },
+    {
+     "animation_id": "0xE878",
+     "creature_files": 17
+    },
+    {
+     "animation_id": "0x7B00",
+     "creature_files": 17
+    },
+    {
+     "animation_id": "0x6510",
+     "creature_files": 17
+    },
+    {
+     "animation_id": "0xE818",
+     "creature_files": 16
+    },
+    {
+     "animation_id": "0x6210",
+     "creature_files": 16
+    },
+    {
+     "animation_id": "0xE888",
+     "creature_files": 15
+    },
+    {
+     "animation_id": "0x7A03",
+     "creature_files": 15
+    },
+    {
+     "animation_id": "0xE338",
+     "creature_files": 15
+    },
+    {
+     "animation_id": "0x6402",
+     "creature_files": 15
+    },
+    {
+     "animation_id": "0xE218",
+     "creature_files": 14
+    },
+    {
+     "animation_id": "0xEFB3",
+     "creature_files": 14
+    },
+    {
+     "animation_id": "0xED09",
+     "creature_files": 14
+    },
+    {
+     "animation_id": "0xE76C",
+     "creature_files": 14
+    }
+   ],
+   "parse_failures": 0,
+   "source_note": "IWD2 CRE animationType at offset 0x28 (verified against CCreatureFileHeader / CGameSprite::Unmarshal)"
+  },
+  "distinct_creature_family_stems": 354,
+  "distinct_weapon_family_stems": 267,
+  "weapon_layer_projectile_bams": 9
+ },
+ "production": {
+  "resources_exported": 8042,
+  "resources_by_category": {
+   "creature_animation": 5790,
+   "weapon_layer": 2252
+  },
+  "frames_slots_exported": 1985604,
+  "unique_frame_entries_exported": 924130,
+  "duplicate_frame_entry_slots_hardlinked": 1061474,
+  "cycles_exported": 119149,
+  "cycles_skipped": 86741,
+  "cycles_skipped_reasons": {
+   "empty_cycle": 12945,
+   "all_lut_entries_null": 4298,
+   "unused_sequence_slot_in_character_g1_variant": 69498
+  },
+  "oddities": {
+   "placeholder_1x1_frames": 372787,
+   "all_transparent_frames": 8784,
+   "zero_dimension_frames": 4
+  },
+  "resources_with_extension_bams": 1689,
+  "resources_with_skipped_cycles": 3063,
+  "palette_models": {
+   "fixed": 3808,
+   "false_color_ranges": 4234
+  },
+  "direction_models": {
+   "eight_slot_block": 2670,
+   "five_direction": 1432,
+   "nine_direction_block": 3883,
+   "linear_cycles": 57
+  },
+  "categories": {
+   "creature_animation": {
+    "resources": 5790,
+    "frames_slots": 1239073,
+    "unique_entries": 610481,
+    "duplicate_slots": 628592,
+    "x4_px": 53733413136,
+    "unique_idx_bytes": 31776451440,
+    "cycles_exported": 75523,
+    "cycles_skipped": 78750,
+    "cycles_total": 154273,
+    "palette_models:fixed": 3801,
+    "direction_models:eight_slot_block": 1697,
+    "direction_models:five_direction": 1425,
+    "extension_bams": 1444,
+    "direction_models:nine_direction_block": 2658,
+    "palette_models:false_color_ranges": 1989,
+    "direction_models:linear_cycles": 10
+   },
+   "weapon_layer": {
+    "resources": 2252,
+    "frames_slots": 746531,
+    "unique_entries": 313649,
+    "duplicate_slots": 432882,
+    "x4_px": 3370007664,
+    "unique_idx_bytes": 1396349824,
+    "cycles_exported": 43626,
+    "cycles_skipped": 7991,
+    "cycles_total": 51617,
+    "palette_models:false_color_ranges": 2245,
+    "direction_models:five_direction": 7,
+    "direction_models:linear_cycles": 47,
+    "palette_models:fixed": 7,
+    "direction_models:nine_direction_block": 1225,
+    "direction_models:eight_slot_block": 973,
+    "extension_bams": 245
+   }
+  },
+  "logical_idx_bytes": 57103420800,
+  "unique_idx_bytes": 33172801264,
+  "source_px_slots": 3568963800,
+  "x4_px_slots": 57103420800,
+  "manifest_bytes": 2233659739,
+  "palette_bytes": 8235008,
+  "files_total": 2001718,
+  "dirs_total": 142644,
+  "disk_usage_physical_gb": 35
+ },
+ "verification": {
+  "frames_checked": 1985604,
+  "palette_membership_violations": 0,
+  "new_colours": 0,
+  "semi_transparent_px": 0,
+  "source_index_missing_in_4x4_blocks": 0,
+  "transparent_index_all_ok_resources": 8042,
+  "shadow_index_all_ok_resources": 8042,
+  "box_alpha_violations_px": 62002,
+  "box_alpha_iou_min": 0.933333,
+  "box_roundtrip_rgb_mae_sampled_frames": 116997,
+  "box_roundtrip_rgb_mae_mean": 3.613705666811958,
+  "box_roundtrip_rgb_mae_max": 32.1803,
+  "note": "exact checks are palette membership (0 violations/0 new colours/0 semi-alpha), source index present in every 4x4 block (0 missing), transparent/shadow index checks; BOX average RGB is not bit-identical for EPX corner smoothing by construction; metrics sampled every 64th frame + first frame per cycle"
+ },
+ "bifs": {
+  "ANMANIM": {
+   "category": "creature_animation",
+   "key_name": "data/ANManim.bif",
+   "file_bytes": 15053068,
+   "bams": 143,
+   "bams_with_exported_cycles": 143,
+   "cycles_total": 4475,
+   "cycles_exported": 4240,
+   "cycles_skipped": 235,
+   "frames_exported": 47630,
+   "source_px": 125318418,
+   "x4_px": 2005094688,
+   "idx_bytes_logical": 2005094688,
+   "unique_idx_bytes": 891325024,
+   "wall_clock_s": 24.15,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 1607,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMBARB": {
+   "category": "creature_animation",
+   "key_name": "data/ANMbarb.bif",
+   "file_bytes": 7927106,
+   "bams": 162,
+   "bams_with_exported_cycles": 162,
+   "cycles_total": 1053,
+   "cycles_exported": 648,
+   "cycles_skipped": 405,
+   "frames_exported": 11480,
+   "source_px": 37428258,
+   "x4_px": 598852128,
+   "idx_bytes_logical": 598852128,
+   "unique_idx_bytes": 538001056,
+   "wall_clock_s": 5.546,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 221,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMBEET": {
+   "category": "creature_animation",
+   "key_name": "data/ANMbeet.bif",
+   "file_bytes": 11724950,
+   "bams": 98,
+   "bams_with_exported_cycles": 98,
+   "cycles_total": 637,
+   "cycles_exported": 392,
+   "cycles_skipped": 245,
+   "frames_exported": 5328,
+   "source_px": 60257651,
+   "x4_px": 964122416,
+   "idx_bytes_logical": 964122416,
+   "unique_idx_bytes": 719281856,
+   "wall_clock_s": 0.044,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 1604,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMCHAR": {
+   "category": "creature_animation",
+   "key_name": "data/ANMchar.bif",
+   "file_bytes": 113988470,
+   "bams": 1849,
+   "bams_with_exported_cycles": 1849,
+   "cycles_total": 92338,
+   "cycles_exported": 22442,
+   "cycles_skipped": 69896,
+   "frames_exported": 468404,
+   "source_px": 722728302,
+   "x4_px": 11563652832,
+   "idx_bytes_logical": 11563652832,
+   "unique_idx_bytes": 5296445376,
+   "wall_clock_s": 239.137,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 15969,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMCRE": {
+   "category": "creature_animation",
+   "key_name": "data/ANMcre.bif",
+   "file_bytes": 685963,
+   "bams": 30,
+   "bams_with_exported_cycles": 30,
+   "cycles_total": 1459,
+   "cycles_exported": 1275,
+   "cycles_skipped": 184,
+   "frames_exported": 13025,
+   "source_px": 15412526,
+   "x4_px": 246600416,
+   "idx_bytes_logical": 246600416,
+   "unique_idx_bytes": 37210608,
+   "wall_clock_s": 7.242,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 241,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMCYCL": {
+   "category": "creature_animation",
+   "key_name": "data/ANMcycl.bif",
+   "file_bytes": 10386979,
+   "bams": 20,
+   "bams_with_exported_cycles": 20,
+   "cycles_total": 130,
+   "cycles_exported": 80,
+   "cycles_skipped": 50,
+   "frames_exported": 2040,
+   "source_px": 37535169,
+   "x4_px": 600562704,
+   "idx_bytes_logical": 600562704,
+   "unique_idx_bytes": 500354640,
+   "wall_clock_s": 2.757,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 178,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMDEMN": {
+   "category": "creature_animation",
+   "key_name": "data/ANMdemn.bif",
+   "file_bytes": 26442165,
+   "bams": 131,
+   "bams_with_exported_cycles": 131,
+   "cycles_total": 2893,
+   "cycles_exported": 2663,
+   "cycles_skipped": 230,
+   "frames_exported": 52179,
+   "source_px": 224852607,
+   "x4_px": 3597641712,
+   "idx_bytes_logical": 3597641712,
+   "unique_idx_bytes": 1826630768,
+   "wall_clock_s": 29.05,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 11258,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMDRG2": {
+   "category": "creature_animation",
+   "key_name": "data/ANMdrg2.bif",
+   "file_bytes": 21687376,
+   "bams": 567,
+   "bams_with_exported_cycles": 567,
+   "cycles_total": 17496,
+   "cycles_exported": 17496,
+   "cycles_skipped": 0,
+   "frames_exported": 186624,
+   "source_px": 344416311,
+   "x4_px": 5510660976,
+   "idx_bytes_logical": 5510660976,
+   "unique_idx_bytes": 1617937488,
+   "wall_clock_s": 95.796,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 554,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMELEM": {
+   "category": "creature_animation",
+   "key_name": "data/ANMelem.bif",
+   "file_bytes": 34174767,
+   "bams": 132,
+   "bams_with_exported_cycles": 132,
+   "cycles_total": 3517,
+   "cycles_exported": 3317,
+   "cycles_skipped": 200,
+   "frames_exported": 52848,
+   "source_px": 128439182,
+   "x4_px": 2055026912,
+   "idx_bytes_logical": 2055026912,
+   "unique_idx_bytes": 1399577184,
+   "wall_clock_s": 27.781,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 846,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMGEN": {
+   "category": "other",
+   "key_name": "data/ANMgen.bif",
+   "file_bytes": 1223314,
+   "bams": 55,
+   "bams_with_exported_cycles": null,
+   "cycles_total": null,
+   "cycles_exported": null,
+   "cycles_skipped": null,
+   "frames_exported": null,
+   "source_px": null,
+   "x4_px": null,
+   "idx_bytes_logical": null,
+   "unique_idx_bytes": null,
+   "wall_clock_s": null,
+   "verification": {}
+  },
+  "ANMGIAN": {
+   "category": "creature_animation",
+   "key_name": "data/ANMgian.bif",
+   "file_bytes": 36662980,
+   "bams": 114,
+   "bams_with_exported_cycles": 114,
+   "cycles_total": 741,
+   "cycles_exported": 456,
+   "cycles_skipped": 285,
+   "frames_exported": 8792,
+   "source_px": 154159663,
+   "x4_px": 2466554608,
+   "idx_bytes_logical": 2466554608,
+   "unique_idx_bytes": 2308122224,
+   "wall_clock_s": 12.304,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 523,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMGOBL": {
+   "category": "creature_animation",
+   "key_name": "data/ANMgobl.bif",
+   "file_bytes": 45534805,
+   "bams": 468,
+   "bams_with_exported_cycles": 468,
+   "cycles_total": 3855,
+   "cycles_exported": 2437,
+   "cycles_skipped": 1418,
+   "frames_exported": 41111,
+   "source_px": 189551172,
+   "x4_px": 3032818752,
+   "idx_bytes_logical": 3032818752,
+   "unique_idx_bytes": 2369384528,
+   "wall_clock_s": 23.542,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 3474,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMGOLM": {
+   "category": "creature_animation",
+   "key_name": "data/ANMgolm.bif",
+   "file_bytes": 23805857,
+   "bams": 92,
+   "bams_with_exported_cycles": 92,
+   "cycles_total": 1826,
+   "cycles_exported": 1605,
+   "cycles_skipped": 221,
+   "frames_exported": 20949,
+   "source_px": 87950128,
+   "x4_px": 1407202048,
+   "idx_bytes_logical": 1407202048,
+   "unique_idx_bytes": 1192985728,
+   "wall_clock_s": 12.164,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 465,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMKEG": {
+   "category": "creature_animation",
+   "key_name": "data/ANMkeg.bif",
+   "file_bytes": 132837,
+   "bams": 54,
+   "bams_with_exported_cycles": 54,
+   "cycles_total": 351,
+   "cycles_exported": 216,
+   "cycles_skipped": 135,
+   "frames_exported": 528,
+   "source_px": 1331568,
+   "x4_px": 21305088,
+   "idx_bytes_logical": 21305088,
+   "unique_idx_bytes": 12867232,
+   "wall_clock_s": 0.04,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 160,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMLIZD": {
+   "category": "creature_animation",
+   "key_name": "data/ANMlizd.bif",
+   "file_bytes": 10321186,
+   "bams": 152,
+   "bams_with_exported_cycles": 152,
+   "cycles_total": 988,
+   "cycles_exported": 608,
+   "cycles_skipped": 380,
+   "frames_exported": 14672,
+   "source_px": 84582003,
+   "x4_px": 1353312048,
+   "idx_bytes_logical": 1353312048,
+   "unique_idx_bytes": 1098123312,
+   "wall_clock_s": 8.088,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 866,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMLYCN": {
+   "category": "creature_animation",
+   "key_name": "data/ANMlycn.bif",
+   "file_bytes": 2908170,
+   "bams": 28,
+   "bams_with_exported_cycles": 28,
+   "cycles_total": 418,
+   "cycles_exported": 368,
+   "cycles_skipped": 50,
+   "frames_exported": 4628,
+   "source_px": 19925548,
+   "x4_px": 318808768,
+   "idx_bytes_logical": 318808768,
+   "unique_idx_bytes": 149133648,
+   "wall_clock_s": 2.956,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 463,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMNPC": {
+   "category": "creature_animation",
+   "key_name": "data/ANMnpc.bif",
+   "file_bytes": 2335351,
+   "bams": 61,
+   "bams_with_exported_cycles": 61,
+   "cycles_total": 3295,
+   "cycles_exported": 2745,
+   "cycles_skipped": 550,
+   "frames_exported": 49089,
+   "source_px": 83552691,
+   "x4_px": 1336843056,
+   "idx_bytes_logical": 1336843056,
+   "unique_idx_bytes": 120062592,
+   "wall_clock_s": 25.741,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 1359,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMSKEL": {
+   "category": "creature_animation",
+   "key_name": "data/ANMskel.bif",
+   "file_bytes": 10065994,
+   "bams": 178,
+   "bams_with_exported_cycles": 178,
+   "cycles_total": 1575,
+   "cycles_exported": 1036,
+   "cycles_skipped": 539,
+   "frames_exported": 21890,
+   "source_px": 63940548,
+   "x4_px": 1023048768,
+   "idx_bytes_logical": 1023048768,
+   "unique_idx_bytes": 708770128,
+   "wall_clock_s": 11.241,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 1562,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMSPID": {
+   "category": "creature_animation",
+   "key_name": "data/ANMspid.bif",
+   "file_bytes": 609626,
+   "bams": 17,
+   "bams_with_exported_cycles": 17,
+   "cycles_total": 767,
+   "cycles_exported": 727,
+   "cycles_skipped": 40,
+   "frames_exported": 7078,
+   "source_px": 5081811,
+   "x4_px": 81308976,
+   "idx_bytes_logical": 81308976,
+   "unique_idx_bytes": 43573536,
+   "wall_clock_s": 3.791,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 571,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMTROL": {
+   "category": "creature_animation",
+   "key_name": "data/ANMtrol.bif",
+   "file_bytes": 10213425,
+   "bams": 80,
+   "bams_with_exported_cycles": 80,
+   "cycles_total": 520,
+   "cycles_exported": 320,
+   "cycles_skipped": 200,
+   "frames_exported": 6384,
+   "source_px": 37716096,
+   "x4_px": 603457536,
+   "idx_bytes_logical": 603457536,
+   "unique_idx_bytes": 521333824,
+   "wall_clock_s": 3.582,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 1074,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMUNDD": {
+   "category": "creature_animation",
+   "key_name": "data/ANMundd.bif",
+   "file_bytes": 12643786,
+   "bams": 216,
+   "bams_with_exported_cycles": 216,
+   "cycles_total": 1811,
+   "cycles_exported": 1204,
+   "cycles_skipped": 607,
+   "frames_exported": 20614,
+   "source_px": 59659878,
+   "x4_px": 954558048,
+   "idx_bytes_logical": 954558048,
+   "unique_idx_bytes": 687676784,
+   "wall_clock_s": 11.221,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 1697,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMUNDR": {
+   "category": "creature_animation",
+   "key_name": "data/ANMundr.bif",
+   "file_bytes": 26920736,
+   "bams": 313,
+   "bams_with_exported_cycles": 313,
+   "cycles_total": 4076,
+   "cycles_exported": 3391,
+   "cycles_skipped": 685,
+   "frames_exported": 65317,
+   "source_px": 168867023,
+   "x4_px": 2701872368,
+   "idx_bytes_logical": 2701872368,
+   "unique_idx_bytes": 1887736992,
+   "wall_clock_s": 31.063,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 6196,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMUNI1": {
+   "category": "creature_animation",
+   "key_name": "data/ANMuni1.bif",
+   "file_bytes": 25803788,
+   "bams": 102,
+   "bams_with_exported_cycles": 102,
+   "cycles_total": 663,
+   "cycles_exported": 408,
+   "cycles_skipped": 255,
+   "frames_exported": 9104,
+   "source_px": 149673575,
+   "x4_px": 2394777200,
+   "idx_bytes_logical": 2394777200,
+   "unique_idx_bytes": 1886913872,
+   "wall_clock_s": 11.344,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 1965,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMUNI2": {
+   "category": "creature_animation",
+   "key_name": "data/ANMuni2.bif",
+   "file_bytes": 22472672,
+   "bams": 171,
+   "bams_with_exported_cycles": 171,
+   "cycles_total": 3622,
+   "cycles_exported": 3229,
+   "cycles_skipped": 393,
+   "frames_exported": 58296,
+   "source_px": 229102755,
+   "x4_px": 3665644080,
+   "idx_bytes_logical": 3665644080,
+   "unique_idx_bytes": 1655625088,
+   "wall_clock_s": 32.094,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 2314,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMWDRG": {
+   "category": "creature_animation",
+   "key_name": "data/ANMwdrg.bif",
+   "file_bytes": 10315060,
+   "bams": 26,
+   "bams_with_exported_cycles": 26,
+   "cycles_total": 169,
+   "cycles_exported": 104,
+   "cycles_skipped": 65,
+   "frames_exported": 1064,
+   "source_px": 33874886,
+   "x4_px": 541998176,
+   "idx_bytes_logical": 541998176,
+   "unique_idx_bytes": 541998176,
+   "wall_clock_s": 2.682,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 212,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMWEAP": {
+   "category": "weapon_layer",
+   "key_name": "data/ANMweap.bif",
+   "file_bytes": 26149980,
+   "bams": 2252,
+   "bams_with_exported_cycles": 2252,
+   "cycles_total": 51617,
+   "cycles_exported": 43626,
+   "cycles_skipped": 7991,
+   "frames_exported": 746531,
+   "source_px": 210625479,
+   "x4_px": 3370007664,
+   "idx_bytes_logical": 3370007664,
+   "unique_idx_bytes": 1396349824,
+   "wall_clock_s": 339.124,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 2017,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMWIGT": {
+   "category": "creature_animation",
+   "key_name": "data/ANMwigt.bif",
+   "file_bytes": 3836297,
+   "bams": 92,
+   "bams_with_exported_cycles": 92,
+   "cycles_total": 598,
+   "cycles_exported": 368,
+   "cycles_skipped": 230,
+   "frames_exported": 7176,
+   "source_px": 19542310,
+   "x4_px": 312676960,
+   "idx_bytes_logical": 312676960,
+   "unique_idx_bytes": 254342112,
+   "wall_clock_s": 3.464,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 193,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMWIRD": {
+   "category": "creature_animation",
+   "key_name": "data/ANMwird.bif",
+   "file_bytes": 41094944,
+   "bams": 280,
+   "bams_with_exported_cycles": 280,
+   "cycles_total": 3609,
+   "cycles_exported": 2892,
+   "cycles_skipped": 717,
+   "frames_exported": 42927,
+   "source_px": 190866034,
+   "x4_px": 3053856544,
+   "idx_bytes_logical": 3053856544,
+   "unique_idx_bytes": 2491544512,
+   "wall_clock_s": 22.942,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 4074,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  },
+  "ANMYUAN": {
+   "category": "creature_animation",
+   "key_name": "data/ANMyuan.bif",
+   "file_bytes": 10114255,
+   "bams": 214,
+   "bams_with_exported_cycles": 214,
+   "cycles_total": 1391,
+   "cycles_exported": 856,
+   "cycles_skipped": 535,
+   "frames_exported": 19896,
+   "source_px": 82572208,
+   "x4_px": 1321155328,
+   "idx_bytes_logical": 1321155328,
+   "unique_idx_bytes": 1019493152,
+   "wall_clock_s": 10.285,
+   "verification": {
+    "palette_membership_violations": 0,
+    "new_colours": 0,
+    "semi_transparent_px": 0,
+    "source_index_missing_in_4x4_blocks": 0,
+    "box_alpha_violations": 339,
+    "shadow_index_all_ok": true,
+    "transparent_index_all_ok": true
+   }
+  }
+ },
+ "review_sheets": {
+  "repo_dir": "pack/review/sprite-pilot-1/baseline",
+  "files": [
+   "sheet_1x_baseline.png",
+   "sheet_1p5x_baseline.png",
+   "sheet_4x_baseline.png",
+   "random_sample_4x_baseline.png",
+   "sheets.json"
+  ],
+  "seed": 20261224
+ }
+}

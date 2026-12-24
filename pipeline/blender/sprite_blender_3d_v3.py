@@ -41,7 +41,8 @@ HERE = Path(__file__).resolve()
 REPO = HERE.parent.parent.parent
 TRAJ_PATH = REPO / 'pipeline' / 'experiments' / 'sprite-anim-study-trajectory.json'
 COMPASS = ['S', 'SSW', 'SW', 'SWW', 'W', 'NWW', 'NW', 'NNW', 'N']
-ACTIONS = [('walk', 10), ('attack', 14)]
+ACTIONS = [('walk', 10), ('attack', 14), ('ready', 12)]
+LIVE_ACTIONS = [('walk', 10), ('attack', 14)]
 DIR_STEP_DEG = 22.5
 
 # ---------------------------------------------------------------- materials
@@ -1283,6 +1284,46 @@ def attack_pose(k):
     return ATTACK_TABLE[k]
 
 
+# READY (CGAMESPRITE_SEQ_READY 7 -> CDMB1G1 block 1; 12 frame LUT = six
+# breathing poses played there and back, source CDMB1G1 cycle LUT
+# [11,12,13,14,15,16,16,15,14,13,12,11]).  Honest hand-keyed idle from the
+# source frames: a standing guard stance (arms slightly out/forward, legs
+# apart, axe low in the right hand) with a chest/shoulder breathing curve
+# taken from the measured source body area per frame.  The source draws the
+# axe mostly hidden behind the body (only an 11x14 px blade peeks out at the
+# shoulder), so the held 3D axe reads larger; see the replacement report.
+READY_BREATH = [0.0, 0.08, 0.08, 0.42, 0.83, 1.0, 1.0, 0.83, 0.42, 0.08, 0.08, 0.0]
+
+
+def ready_pose(k):
+    """Standing ready/idle stance: 12 frames (6 breathing keys, palindrome)."""
+    b = READY_BREATH[k % 12]
+    return {
+        'loc': (0.0, 0.002 * b, -0.020 + 0.008 * b),
+        'bones': {
+            'hips': (2.0 - 1.0 * b, 0.0, 0.0),
+            'spine': (3.0 + 2.5 * b, 0.0, 0.0),
+            'chest': (1.0 + 2.5 * b, 0.0, 0.0),
+            'neck': (-2.0 - 1.0 * b, 0.0, 0.0),
+            'head': (-1.0 - 1.5 * b, 0.0, 0.0),
+            'shoulder.R': (0.0, -2.0 * b, 0.0),
+            'upper_arm.R': (-14.0 - 2.0 * b, 20.0 + 3.0 * b, 0.0),
+            'forearm.R': (-26.0 - 4.0 * b, 0.0, 0.0),
+            'hand.R': (10.0, 0.0, 0.0),
+            'shoulder.L': (0.0, 2.0 * b, 0.0),
+            'upper_arm.L': (-10.0 - 2.0 * b, -20.0 - 3.0 * b, 0.0),
+            'forearm.L': (-28.0 - 4.0 * b, 0.0, 0.0),
+            'hand.L': (0.0, 0.0, 0.0),
+            'thigh.R': (-7.0, 7.0, 0.0),
+            'shin.R': (14.0, 0.0, 0.0),
+            'foot.R': (-5.0, 0.0, 0.0),
+            'thigh.L': (-7.0, -7.0, 0.0),
+            'shin.L': (14.0, 0.0, 0.0),
+            'foot.L': (-5.0, 0.0, 0.0),
+        },
+    }
+
+
 # ---------------------------------------------------------------- camera
 CAM_PITCH_DEG = 48.0
 CAM_LENS_MM = 50.0
@@ -1550,7 +1591,11 @@ def axe_checks_for_frame(scene, cam, frame, action, d, k, hand_obj, body_objs, a
 
 # ---------------------------------------------------------------- build actions / render
 def _pose_loc(action, k):
-    return walk_pose(k)['loc'] if action == 'walk' else attack_pose(k)['loc']
+    if action == 'walk':
+        return walk_pose(k)['loc']
+    if action == 'ready':
+        return ready_pose(k)['loc']
+    return attack_pose(k)['loc']
 
 
 def _bind_armature(parts_built, arm):
@@ -1711,7 +1756,8 @@ def build_and_render(sc, arm, rig_root, parts_built, axe_obj, axe_outline, axe_c
         arm.animation_data.action = act
         for k in range(n):
             f = k + 1
-            pose = walk_pose(k) if action == 'walk' else attack_pose(k)
+            pose = (walk_pose(k) if action == 'walk'
+                    else (ready_pose(k) if action == 'ready' else attack_pose(k)))
             for bone, rot in pose['bones'].items():
                 if bone in arm.pose.bones:
                     set_bone_rot(arm, bone, rot)
@@ -1734,8 +1780,12 @@ def build_and_render(sc, arm, rig_root, parts_built, axe_obj, axe_outline, axe_c
             axe_action = bpy.data.actions.new(f'{action}_axe_dir{d}_v3')
             axe_obj.animation_data_create()
             axe_obj.animation_data.action = axe_action
-            dkey = 'attack' if action == 'attack' else 'walk'
-            frames_traj = traj['actions'][dkey]['dirs'][d]['frames']
+            dkey = 'attack' if action == 'attack' else ('walk' if action == 'walk' else None)
+            if dkey is None:
+                # ready/idle: axe stays gripped in hand.R (no trajectory data)
+                frames_traj = [{} for _ in range(n)]
+            else:
+                frames_traj = traj['actions'][dkey]['dirs'][d]['frames']
             nsrc = len(frames_traj)
             frame_info = []
             prev_q = None
@@ -1981,7 +2031,7 @@ def build_live_scene(outline=True, outline_thick=0.017, align_json=None, bbox_on
     # actions walk_v3 / attack_v3
     arm.animation_data_create()
     acts = {}
-    for action, n in ACTIONS:
+    for action, n in LIVE_ACTIONS:
         act = bpy.data.actions.new(f'{action}_v3')
         arm.animation_data.action = act
         for k in range(n):
@@ -2012,7 +2062,7 @@ def build_live_scene(outline=True, outline_thick=0.017, align_json=None, bbox_on
     axe_obj = s['axe_obj']
     axe_obj.rotation_mode = 'QUATERNION'
     axe_acts = {}
-    for action, n in ACTIONS:
+    for action, n in LIVE_ACTIONS:
         aact = bpy.data.actions.new(f'{action}_axe_dir0_v3')
         aact.use_fake_user = True
         axe_obj.animation_data_create()

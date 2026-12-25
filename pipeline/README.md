@@ -38,8 +38,10 @@ pipeline/
   run_arms.py        run controls + Real-ESRGAN general x4 on the samples
   evaluate.py        downscale metrics, temporal + seam diagnostics, contact sheets
   verify_inventory.py  BAMC round-trip over every BAM in CHITIN.KEY
+  sprite_baseline.py  EPX/Scale2x x4 of every creature and equipment BAM, with manifests and checks
+  pack_creatures.py  the creature pack iwd2r loads: one compressed .I2C per BAM (format in the file)
   portrait_inventory.py  IWD2 portrait ledger -> experiments/portraits.{json,md}
-  tests/test_roundtrip.py  unit tests against the installed game data
+  tests/  unit tests against the installed game data
 ```
 
 ## Environment (pilot 1)

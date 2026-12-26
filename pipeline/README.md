@@ -42,6 +42,7 @@ pipeline/
   pack_creatures.py  the creature pack iwd2r loads: one compressed .I2C per BAM (format in the file)
   pack_areas.py      an area map out of the game to upscale, and back at 4x into the .HDT iwd2r loads (format in the file)
   portrait_inventory.py  IWD2 portrait ledger -> experiments/portraits.{json,md}
+  portrait_pack.py   all 83 portrait pack (IWD:EE/artist sources + SeedVR2 fall-throughs) -> pack/portraits/
   tests/  unit tests against the installed game data
 ```
 

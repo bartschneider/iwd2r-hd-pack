@@ -1,0 +1,4087 @@
+{
+ "generated_by": "pipeline/portrait_pack.py",
+ "date": "2026-12-26",
+ "sources_dir": "/Users/bartschneider/hd-exp/portraits/sources/higher_resolution",
+ "portraits": {
+  "2FBAR1": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.452,
+    "psnr": 36.16,
+    "ssim": 0.9559,
+    "corr": 0.9966,
+    "mean_rgb_out": [
+     83.45,
+     55.76,
+     17.97
+    ],
+    "mean_rgb_game": [
+     82.8,
+     55.06,
+     16.92
+    ],
+    "mean_abs_rgb_delta": 0.8
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 638,
+     "inliers": 633,
+     "scale": 1.00002,
+     "tx": 0.35,
+     "ty": -0.01,
+     "rotation_deg": -0.004
+    }
+   },
+   "sha256_L": "e86d06c9091d32e68ed70ab0bb3a1f331382d86a121350a2d569b45f823f976e",
+   "sha256_S": "d82620d5b23f6a81481e8a03d62c7aa30e56e3b37f575c79328bb66351cae3a4"
+  },
+  "2FDEF1": {
+   "source": "artist",
+   "source_group": "justin_sweet_site",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 0.689471,
+    "translate_out_px": [
+     -481.814,
+     -13.43
+    ],
+    "source_crop_box_px": [
+     698.817,
+     19.479,
+     1307.98,
+     976.734
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 9.055,
+    "psnr": 27.72,
+    "ssim": 0.8599,
+    "corr": 0.9968,
+    "mean_rgb_out": [
+     73.08,
+     46.67,
+     34.0
+    ],
+    "mean_rgb_game": [
+     74.04,
+     51.46,
+     38.39
+    ],
+    "mean_abs_rgb_delta": 3.38
+   },
+   "verification_extra": {
+    "note": "right half of the combined artist sheet; the artist file is slightly contrastier/redder than the game cut"
+   },
+   "sha256_L": "71474c6b70d9b9a93cdc130608d9cb9110ed7d72e1e4d37f449532715475dcb8",
+   "sha256_S": "ac40b0236b72b9c7eab1f7028b6d05cd29f25263c0ad8a49470ea4cd636f1aab"
+  },
+  "2FELF1": {
+   "source": "artist",
+   "source_group": "gog_artworks",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 1.000104,
+    "translate_out_px": [
+     -0.068,
+     0.052
+    ],
+    "source_crop_box_px": [
+     0.068,
+     -0.052,
+     420.024,
+     659.879
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.338,
+    "psnr": 42.31,
+    "ssim": 0.9772,
+    "corr": 0.9991,
+    "mean_rgb_out": [
+     55.67,
+     63.6,
+     71.76
+    ],
+    "mean_rgb_game": [
+     55.25,
+     63.34,
+     71.36
+    ],
+    "mean_abs_rgb_delta": 0.36
+   },
+   "verification_extra": {
+    "note": ""
+   },
+   "sha256_L": "4e7d20a9e92d7538d3b8a0470d8e1cb59830d1c770248b9b8775f6fc73f0db1e",
+   "sha256_S": "9e0487e4437d5b31acbb98a722b011fae4a040f57d077ef5336ba997773e6b09"
+  },
+  "2FELF2": {
+   "source": "artist",
+   "source_group": "gog_artworks",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 1.345072,
+    "translate_out_px": [
+     -43.653,
+     -42.992
+    ],
+    "source_crop_box_px": [
+     32.454,
+     31.963,
+     344.705,
+     522.643
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.273,
+    "psnr": 43.51,
+    "ssim": 0.982,
+    "corr": 0.999,
+    "mean_rgb_out": [
+     44.26,
+     61.31,
+     57.94
+    ],
+    "mean_rgb_game": [
+     43.58,
+     61.0,
+     57.58
+    ],
+    "mean_abs_rgb_delta": 0.46
+   },
+   "verification_extra": {
+    "note": "GOG source is 400x600; its crop needs a 1.345x Lanczos scale to the game's 210x330 framing"
+   },
+   "sha256_L": "e06fda96401efa79b794d94a4f0c997786ebcbf8db9df8a6be337484f4f6e600",
+   "sha256_S": "554679bbdfadb5478fad28ddea838605becc556cae40d7c730fe51b322f6377f"
+  },
+  "2FELF3": {
+   "source": "artist",
+   "source_group": "justin_sweet_old_gallery",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 1.138194,
+    "translate_out_px": [
+     -9.715,
+     0.0
+    ],
+    "source_crop_box_px": [
+     8.535,
+     -0.0,
+     377.541,
+     579.866
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.575,
+    "psnr": 37.14,
+    "ssim": 0.9642,
+    "corr": 0.9992,
+    "mean_rgb_out": [
+     165.77,
+     151.14,
+     121.57
+    ],
+    "mean_rgb_game": [
+     167.1,
+     152.5,
+     122.66
+    ],
+    "mean_abs_rgb_delta": 1.26
+   },
+   "verification_extra": {
+    "note": "old-gallery source is 386x580; Lanczos upscaled 1.138x to 420x660"
+   },
+   "sha256_L": "a685e8edb482faac11e0acae290c60b521ba6e27e405257e5487df59201858ef",
+   "sha256_S": "c442c87b165001cb57cf16edc55e376413abfb9ccb061ddf4aeb82bab20a9dd0"
+  },
+  "2FGNM1": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.956,
+    "psnr": 37.35,
+    "ssim": 0.9753,
+    "corr": 0.9986,
+    "mean_rgb_out": [
+     173.21,
+     161.13,
+     129.75
+    ],
+    "mean_rgb_game": [
+     172.22,
+     160.15,
+     128.76
+    ],
+    "mean_abs_rgb_delta": 0.99
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.956,
+     "psnr": 37.35,
+     "ssim": 0.9753,
+     "corr": 0.9986,
+     "mean_rgb_out": [
+      173.21,
+      161.13,
+      129.75
+     ],
+     "mean_rgb_game": [
+      172.22,
+      160.15,
+      128.76
+     ],
+     "mean_abs_rgb_delta": 0.99
+    }
+   },
+   "sha256_L": "681f85e044cb4f938401be49f8c5b7bcf556dbf173e625894a853225f453ada6",
+   "sha256_S": "26549154047be933a9936e201b579aa2e68effea0e6987cbebc5dcd41e6d7b96"
+  },
+  "2FHUM1": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.746,
+    "psnr": 34.64,
+    "ssim": 0.9654,
+    "corr": 0.9928,
+    "mean_rgb_out": [
+     79.46,
+     59.61,
+     38.19
+    ],
+    "mean_rgb_game": [
+     78.48,
+     58.64,
+     37.23
+    ],
+    "mean_abs_rgb_delta": 0.97
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 2.746,
+     "psnr": 34.64,
+     "ssim": 0.9654,
+     "corr": 0.9928,
+     "mean_rgb_out": [
+      79.46,
+      59.61,
+      38.19
+     ],
+     "mean_rgb_game": [
+      78.48,
+      58.64,
+      37.23
+     ],
+     "mean_abs_rgb_delta": 0.97
+    }
+   },
+   "sha256_L": "8020781fad88d65ad924256b7958b0f527d06e7d2dbc0a178763b593b7daddda",
+   "sha256_S": "d3f8e67b15f2ce63b6f00f36b49971182b27a238bcd400ad205b611dcc0b8e0a"
+  },
+  "2FHUM2": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.984,
+    "psnr": 37.46,
+    "ssim": 0.9723,
+    "corr": 0.9926,
+    "mean_rgb_out": [
+     55.35,
+     31.33,
+     17.28
+    ],
+    "mean_rgb_game": [
+     54.42,
+     30.46,
+     16.37
+    ],
+    "mean_abs_rgb_delta": 0.9
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.984,
+     "psnr": 37.46,
+     "ssim": 0.9723,
+     "corr": 0.9926,
+     "mean_rgb_out": [
+      55.35,
+      31.33,
+      17.28
+     ],
+     "mean_rgb_game": [
+      54.42,
+      30.46,
+      16.37
+     ],
+     "mean_abs_rgb_delta": 0.9
+    }
+   },
+   "sha256_L": "db86ed6cede41d26535b5ca1e30227c309b6e11470a7b30fc0e0d826e54fc399",
+   "sha256_S": "e4f25aab6b3bc14c126d3b9f26a44b516b9b08eb4f4fd373cb2c2fe9e03d0bb3"
+  },
+  "2FHUM3": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.704,
+    "psnr": 35.37,
+    "ssim": 0.9604,
+    "corr": 0.9972,
+    "mean_rgb_out": [
+     140.38,
+     109.26,
+     65.54
+    ],
+    "mean_rgb_game": [
+     139.41,
+     108.3,
+     64.56
+    ],
+    "mean_abs_rgb_delta": 0.97
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 2.704,
+     "psnr": 35.37,
+     "ssim": 0.9604,
+     "corr": 0.9972,
+     "mean_rgb_out": [
+      140.38,
+      109.26,
+      65.54
+     ],
+     "mean_rgb_game": [
+      139.41,
+      108.3,
+      64.56
+     ],
+     "mean_abs_rgb_delta": 0.97
+    }
+   },
+   "sha256_L": "c390e6929bde20938a2a696b3142fe12d0096a57c2864cdcdf4c3c07664a7aa8",
+   "sha256_S": "483ca6cdbf07731c55dc722a34e1087a9774d3113acedd69c6b203ddb77fc397"
+  },
+  "2FHUM4": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.537,
+    "psnr": 39.56,
+    "ssim": 0.9789,
+    "corr": 0.9966,
+    "mean_rgb_out": [
+     50.22,
+     29.09,
+     14.34
+    ],
+    "mean_rgb_game": [
+     50.58,
+     29.45,
+     14.71
+    ],
+    "mean_abs_rgb_delta": 0.36
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 283,
+     "inliers": 276,
+     "scale": 0.99817,
+     "tx": 0.6,
+     "ty": 0.52,
+     "rotation_deg": 0.041
+    }
+   },
+   "sha256_L": "76ce8ce0ff25fa79c25a64ed9c83e7fc4939abb42db5e17fcf588f82bd476598",
+   "sha256_S": "82a49ebb71623539f8715d99e55c139dce0d37b72ba61fe233590bbafc231a58"
+  },
+  "2FORC1": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 6.194,
+    "psnr": 25.81,
+    "ssim": 0.8322,
+    "corr": 0.9843,
+    "mean_rgb_out": [
+     134.63,
+     96.66,
+     64.42
+    ],
+    "mean_rgb_game": [
+     134.09,
+     96.67,
+     63.77
+    ],
+    "mean_abs_rgb_delta": 0.4
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 427,
+     "inliers": 419,
+     "scale": 1.00041,
+     "tx": 2.22,
+     "ty": -0.07,
+     "rotation_deg": -0.01
+    }
+   },
+   "sha256_L": "a17e9dc6811311333fe8c60f22c1e53d7f94c0e26d6ff4c6e224438bb60f8f61",
+   "sha256_S": "6ed016962cfd202544306b328c18ea7fd41e0fcafd118c1dc89ac83a398fe204"
+  },
+  "2FTIF1": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.879,
+    "psnr": 37.99,
+    "ssim": 0.9729,
+    "corr": 0.9988,
+    "mean_rgb_out": [
+     80.73,
+     75.5,
+     70.85
+    ],
+    "mean_rgb_game": [
+     79.82,
+     74.61,
+     69.99
+    ],
+    "mean_abs_rgb_delta": 0.89
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.879,
+     "psnr": 37.99,
+     "ssim": 0.9729,
+     "corr": 0.9988,
+     "mean_rgb_out": [
+      80.73,
+      75.5,
+      70.85
+     ],
+     "mean_rgb_game": [
+      79.82,
+      74.61,
+      69.99
+     ],
+     "mean_abs_rgb_delta": 0.89
+    }
+   },
+   "sha256_L": "6b66a55ec5e2212d9bd86c2378d126a5e684abe754743279530df306025a0d30",
+   "sha256_S": "b9aed0f9434aa772a915f0c9b01de420d6c1c1ab0117788319d4ddd95db8ac9d"
+  },
+  "2MAAS1": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.177,
+    "psnr": 36.69,
+    "ssim": 0.9705,
+    "corr": 0.9963,
+    "mean_rgb_out": [
+     62.81,
+     47.79,
+     20.67
+    ],
+    "mean_rgb_game": [
+     61.83,
+     46.82,
+     19.81
+    ],
+    "mean_abs_rgb_delta": 0.94
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 2.177,
+     "psnr": 36.69,
+     "ssim": 0.9705,
+     "corr": 0.9963,
+     "mean_rgb_out": [
+      62.81,
+      47.79,
+      20.67
+     ],
+     "mean_rgb_game": [
+      61.83,
+      46.82,
+      19.81
+     ],
+     "mean_abs_rgb_delta": 0.94
+    }
+   },
+   "sha256_L": "2933892f528209deec3a9e3e59ef9241ee1b8d3d9b7bdce2858988f81aba6c85",
+   "sha256_S": "2f04619d45711f882424586338c25f8b590767be77c28c6972a91a87e6828f41"
+  },
+  "2MBAR1": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.925,
+    "psnr": 32.14,
+    "ssim": 0.9622,
+    "corr": 0.9967,
+    "mean_rgb_out": [
+     123.15,
+     120.51,
+     112.61
+    ],
+    "mean_rgb_game": [
+     122.61,
+     120.03,
+     112.2
+    ],
+    "mean_abs_rgb_delta": 0.48
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 356,
+     "inliers": 347,
+     "scale": 0.99934,
+     "tx": -0.62,
+     "ty": 0.25,
+     "rotation_deg": -0.013
+    }
+   },
+   "sha256_L": "6781c22f6d029afb6b139148bbf825a423013dae42f1660fb830c334b161e4dd",
+   "sha256_S": "3fd87d014980bdbe96b539241ce865ec9ec770f7d9a5a7c2f0e7276c82426fe5"
+  },
+  "2MDEF1": {
+   "source": "artist",
+   "source_group": "justin_sweet_site",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 0.686694,
+    "translate_out_px": [
+     -26.323,
+     -11.248
+    ],
+    "source_crop_box_px": [
+     38.333,
+     16.38,
+     649.959,
+     977.507
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 8.168,
+    "psnr": 28.38,
+    "ssim": 0.9359,
+    "corr": 0.9993,
+    "mean_rgb_out": [
+     122.74,
+     106.25,
+     79.83
+    ],
+    "mean_rgb_game": [
+     127.48,
+     112.58,
+     88.22
+    ],
+    "mean_abs_rgb_delta": 6.49
+   },
+   "verification_extra": {
+    "note": "left half of the combined artist sheet; slightly contrastier than the game cut"
+   },
+   "sha256_L": "d02c6701955918c2b22cca2f45616a3ef57cd40ed5d2e0b9a052098bc5e23c4d",
+   "sha256_S": "d2dfea33667672188fa89eb6116c052101d540d605d8898523b5c3ae762f76bf"
+  },
+  "2MDEF2": {
+   "source": "artist",
+   "source_group": "justin_sweet_site",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 0.786423,
+    "translate_out_px": [
+     -60.107,
+     -125.979
+    ],
+    "source_crop_box_px": [
+     76.431,
+     160.192,
+     610.495,
+     999.435
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.717,
+    "psnr": 39.55,
+    "ssim": 0.9893,
+    "corr": 0.9992,
+    "mean_rgb_out": [
+     82.62,
+     81.55,
+     75.8
+    ],
+    "mean_rgb_game": [
+     83.53,
+     82.33,
+     76.53
+    ],
+    "mean_abs_rgb_delta": 0.8
+   },
+   "verification_extra": {
+    "note": ""
+   },
+   "sha256_L": "899ffba0d536dea0eacf8ca9b10fbf2a9c09f8c6691843647efa920d3c73fa1a",
+   "sha256_S": "b5ab2844f04b0225353102b0779a0a2dc3d03178e561ee9c551e4428006c42d5"
+  },
+  "2MDWF1": {
+   "source": "artist",
+   "source_group": "justin_sweet_site",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 0.695804,
+    "translate_out_px": [
+     -0.263,
+     -15.58
+    ],
+    "source_crop_box_px": [
+     0.378,
+     22.391,
+     603.996,
+     970.934
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.153,
+    "psnr": 42.6,
+    "ssim": 0.9874,
+    "corr": 0.9967,
+    "mean_rgb_out": [
+     40.33,
+     31.91,
+     20.86
+    ],
+    "mean_rgb_game": [
+     41.08,
+     32.71,
+     21.19
+    ],
+    "mean_abs_rgb_delta": 0.63
+   },
+   "verification_extra": {
+    "note": ""
+   },
+   "sha256_L": "05b1fddad96763bb104cb41a95b1be323d6db90c65a86fcce2bb11aa65e9ba20",
+   "sha256_S": "2308b1d7e802947d6fefc85f756e611e1499fca0560e5ec24bc6632c475dda98"
+  },
+  "2MDWF2": {
+   "source": "artist",
+   "source_group": "justin_sweet_old_gallery",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 1.138211,
+    "translate_out_px": [
+     -9.416,
+     0.255
+    ],
+    "source_crop_box_px": [
+     8.273,
+     -0.224,
+     377.273,
+     579.633
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.977,
+    "psnr": 39.47,
+    "ssim": 0.9601,
+    "corr": 0.9936,
+    "mean_rgb_out": [
+     30.84,
+     23.04,
+     12.98
+    ],
+    "mean_rgb_game": [
+     32.27,
+     24.33,
+     13.88
+    ],
+    "mean_abs_rgb_delta": 1.21
+   },
+   "verification_extra": {
+    "note": "old-gallery source is 386x580; Lanczos upscaled 1.138x to 420x660"
+   },
+   "sha256_L": "0abb2524570aa02822d73f037a5439d8f866bb5b4ed5e63c45a88d8e89942141",
+   "sha256_S": "7cad64358a8c15720ec7e879bc21eaf70357f218eff17847bf2eee63a4858078"
+  },
+  "2MELF1": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.923,
+    "psnr": 38.3,
+    "ssim": 0.9651,
+    "corr": 0.9988,
+    "mean_rgb_out": [
+     55.75,
+     50.13,
+     52.84
+    ],
+    "mean_rgb_game": [
+     54.8,
+     49.22,
+     51.96
+    ],
+    "mean_abs_rgb_delta": 0.91
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.923,
+     "psnr": 38.3,
+     "ssim": 0.9651,
+     "corr": 0.9988,
+     "mean_rgb_out": [
+      55.75,
+      50.13,
+      52.84
+     ],
+     "mean_rgb_game": [
+      54.8,
+      49.22,
+      51.96
+     ],
+     "mean_abs_rgb_delta": 0.91
+    }
+   },
+   "sha256_L": "75ff37690f42c9f96dd9cb0c8d83361e46694f5de9c9afd293e0568f5916bf3c",
+   "sha256_S": "458d9f2da5abddccd4c5edb7d7d705fa42ed6f2ec74f5a98ff927f58b8faeae5"
+  },
+  "2MGNM1": {
+   "source": "artist",
+   "source_group": "gog_artworks",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 1.100066,
+    "translate_out_px": [
+     -19.949,
+     0.062
+    ],
+    "source_crop_box_px": [
+     18.134,
+     -0.056,
+     399.93,
+     599.908
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.507,
+    "psnr": 41.38,
+    "ssim": 0.9773,
+    "corr": 0.9988,
+    "mean_rgb_out": [
+     73.61,
+     65.4,
+     41.94
+    ],
+    "mean_rgb_game": [
+     73.02,
+     64.92,
+     41.34
+    ],
+    "mean_abs_rgb_delta": 0.56
+   },
+   "verification_extra": {
+    "note": "GOG source is 400x600; 1.100x Lanczos scale to target"
+   },
+   "sha256_L": "8ed1b81a3ab14f005db4b644a3d365d8f252492b8dd8b08f8bd46ad641429e9d",
+   "sha256_S": "09b67faabd4fe6451cd16280ef7e79a743e5d807ff799cbc49a189a355ccc9c1"
+  },
+  "2MHAF1": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.953,
+    "psnr": 38.21,
+    "ssim": 0.9793,
+    "corr": 0.999,
+    "mean_rgb_out": [
+     80.48,
+     75.88,
+     77.11
+    ],
+    "mean_rgb_game": [
+     79.5,
+     74.91,
+     76.12
+    ],
+    "mean_abs_rgb_delta": 0.98
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.953,
+     "psnr": 38.21,
+     "ssim": 0.9793,
+     "corr": 0.999,
+     "mean_rgb_out": [
+      80.48,
+      75.88,
+      77.11
+     ],
+     "mean_rgb_game": [
+      79.5,
+      74.91,
+      76.12
+     ],
+     "mean_abs_rgb_delta": 0.98
+    }
+   },
+   "sha256_L": "f8c693bfe96b3e8b05bd685c36e929c229280b4114d080c5c7de251327400218",
+   "sha256_S": "171db56d748c4f9759b16a902d04611ea0e981a9c6aea4f02cfddee1002671b7"
+  },
+  "2MHUM1": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.499,
+    "psnr": 49.9,
+    "ssim": 0.9953,
+    "corr": 0.9997,
+    "mean_rgb_out": [
+     38.82,
+     25.88,
+     20.29
+    ],
+    "mean_rgb_game": [
+     38.42,
+     25.48,
+     19.9
+    ],
+    "mean_abs_rgb_delta": 0.4
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 128,
+     "inliers": 127,
+     "scale": 0.99968,
+     "tx": 0.02,
+     "ty": 0.06,
+     "rotation_deg": -0.006
+    }
+   },
+   "sha256_L": "1de1985cc883aabfc059b3f2792b1109d75cbdbb12779e7334c2a2d0e54665d0",
+   "sha256_S": "473bb2ddd60a8dcd630a7dde9e919a395253ae1e4667e3f2d84a20a40467b4f4"
+  },
+  "2MHUM2": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.566,
+    "psnr": 40.84,
+    "ssim": 0.9782,
+    "corr": 0.9994,
+    "mean_rgb_out": [
+     85.54,
+     75.37,
+     51.15
+    ],
+    "mean_rgb_game": [
+     84.58,
+     74.43,
+     50.18
+    ],
+    "mean_abs_rgb_delta": 0.95
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.566,
+     "psnr": 40.84,
+     "ssim": 0.9782,
+     "corr": 0.9994,
+     "mean_rgb_out": [
+      85.54,
+      75.37,
+      51.15
+     ],
+     "mean_rgb_game": [
+      84.58,
+      74.43,
+      50.18
+     ],
+     "mean_abs_rgb_delta": 0.95
+    }
+   },
+   "sha256_L": "803a712e1a810831083a41f9dfd40ad1fe08bb77c109923d2117639ba0520979",
+   "sha256_S": "8335e76ff9d7d2b53551462abc5819e420f2430593ad5e258ff08647844196c4"
+  },
+  "2MHUM3": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.581,
+    "psnr": 37.99,
+    "ssim": 0.9739,
+    "corr": 0.9919,
+    "mean_rgb_out": [
+     47.16,
+     28.87,
+     11.26
+    ],
+    "mean_rgb_game": [
+     46.34,
+     28.12,
+     10.45
+    ],
+    "mean_abs_rgb_delta": 0.79
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.581,
+     "psnr": 37.99,
+     "ssim": 0.9739,
+     "corr": 0.9919,
+     "mean_rgb_out": [
+      47.16,
+      28.87,
+      11.26
+     ],
+     "mean_rgb_game": [
+      46.34,
+      28.12,
+      10.45
+     ],
+     "mean_abs_rgb_delta": 0.79
+    }
+   },
+   "sha256_L": "92d60d3075f2eceed02f643b347ffbbe617c8d2074acfedf2d23c0f2365a3f03",
+   "sha256_S": "08fb07c4131f13bd3748cdc72f5ca4a61e363914d104b2b08b854c6a90bb9621"
+  },
+  "2MHUM4": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.077,
+    "psnr": 37.82,
+    "ssim": 0.9606,
+    "corr": 0.9947,
+    "mean_rgb_out": [
+     54.7,
+     44.55,
+     22.94
+    ],
+    "mean_rgb_game": [
+     53.74,
+     43.6,
+     21.98
+    ],
+    "mean_abs_rgb_delta": 0.96
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 2.077,
+     "psnr": 37.82,
+     "ssim": 0.9606,
+     "corr": 0.9947,
+     "mean_rgb_out": [
+      54.7,
+      44.55,
+      22.94
+     ],
+     "mean_rgb_game": [
+      53.74,
+      43.6,
+      21.98
+     ],
+     "mean_abs_rgb_delta": 0.96
+    }
+   },
+   "sha256_L": "a26f8576e280e78b4afc925e583d25379c87d0241bf0905e6967956a4c615248",
+   "sha256_S": "2ba17b8b60bf89ea3f0e17e680e111b91d9ede129d5fec6e24290f61c0f896b0"
+  },
+  "2MHUM5": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.819,
+    "psnr": 38.3,
+    "ssim": 0.9767,
+    "corr": 0.9992,
+    "mean_rgb_out": [
+     122.6,
+     111.77,
+     99.07
+    ],
+    "mean_rgb_game": [
+     121.69,
+     110.87,
+     98.14
+    ],
+    "mean_abs_rgb_delta": 0.92
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 1.819,
+     "psnr": 38.3,
+     "ssim": 0.9767,
+     "corr": 0.9992,
+     "mean_rgb_out": [
+      122.6,
+      111.77,
+      99.07
+     ],
+     "mean_rgb_game": [
+      121.69,
+      110.87,
+      98.14
+     ],
+     "mean_abs_rgb_delta": 0.92
+    }
+   },
+   "sha256_L": "548737df8339a10f143396d392d7fc4d2233d397538d69baa9775f1af4b4691d",
+   "sha256_S": "0336c0e722bfb031f1f334e72d19c8ded928e76aee3afeb7c2741f9e472a6652"
+  },
+  "2MHUM6": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 3.017,
+    "psnr": 35.32,
+    "ssim": 0.9589,
+    "corr": 0.9977,
+    "mean_rgb_out": [
+     82.2,
+     116.18,
+     103.51
+    ],
+    "mean_rgb_game": [
+     81.2,
+     115.18,
+     102.49
+    ],
+    "mean_abs_rgb_delta": 1.0
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 3.017,
+     "psnr": 35.32,
+     "ssim": 0.9589,
+     "corr": 0.9977,
+     "mean_rgb_out": [
+      82.2,
+      116.18,
+      103.51
+     ],
+     "mean_rgb_game": [
+      81.2,
+      115.18,
+      102.49
+     ],
+     "mean_abs_rgb_delta": 1.0
+    }
+   },
+   "sha256_L": "691cca343dfb2db329b95652b2eb5cf6dca3d1615e78c5496946043158efc83e",
+   "sha256_S": "5bc783c8e706ec5a4b3e6eacd12f459afb5afa050dd4c201f892d39b375dab2f"
+  },
+  "2MHUM7": {
+   "source": "seedvr2",
+   "source_group": "seedvr2",
+   "transform": {
+    "type": "seedvr2_pst_box",
+    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "scale_out_per_source_px": 2.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     210.0,
+     330.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.215,
+    "psnr": 36.88,
+    "ssim": 0.9738,
+    "corr": 0.9978,
+    "mean_rgb_out": [
+     75.78,
+     70.08,
+     61.24
+    ],
+    "mean_rgb_game": [
+     74.86,
+     69.18,
+     60.31
+    ],
+    "mean_abs_rgb_delta": 0.92
+   },
+   "verification_extra": {
+    "seedvr2_metrics": {
+     "mae": 2.215,
+     "psnr": 36.88,
+     "ssim": 0.9738,
+     "corr": 0.9978,
+     "mean_rgb_out": [
+      75.78,
+      70.08,
+      61.24
+     ],
+     "mean_rgb_game": [
+      74.86,
+      69.18,
+      60.31
+     ],
+     "mean_abs_rgb_delta": 0.92
+    }
+   },
+   "sha256_L": "689ea849da0488967db6c247d751a730ee0b2bdf0671d1372904a8455376e4e4",
+   "sha256_S": "efb927258d9e9cfb90f131e091d4dcbae9d894a3394a57fc6503377c3cad6d7e"
+  },
+  "2MORC1": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.623,
+    "psnr": 47.99,
+    "ssim": 0.9949,
+    "corr": 0.9992,
+    "mean_rgb_out": [
+     34.41,
+     19.37,
+     16.38
+    ],
+    "mean_rgb_game": [
+     33.96,
+     18.92,
+     15.94
+    ],
+    "mean_abs_rgb_delta": 0.45
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 298,
+     "inliers": 296,
+     "scale": 0.9999,
+     "tx": 0.05,
+     "ty": 0.02,
+     "rotation_deg": 0.007
+    }
+   },
+   "sha256_L": "8b6846260b1773d1098192590a62f153d2546d2630dea67db0775ced77abcd61",
+   "sha256_S": "0732a2051495a3c085ac5eece5c32cf985b415df62a3c5993f1276814471f327"
+  },
+  "2MPAL1": {
+   "source": "artist",
+   "source_group": "press_icewinddale",
+   "transform": {
+    "type": "affine_uniform_crop_scale",
+    "detail": "Pillow Lanczos resize of the source crop box to 420x660; x_out = s*x_src + tx, y_out = s*y_src + ty",
+    "scale_out_per_source_px": 0.144273,
+    "translate_out_px": [
+     -29.733,
+     -32.355
+    ],
+    "source_crop_box_px": [
+     206.088,
+     224.262,
+     3117.236,
+     4798.923
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.176,
+    "psnr": 40.81,
+    "ssim": 0.9934,
+    "corr": 0.9995,
+    "mean_rgb_out": [
+     116.33,
+     120.89,
+     114.19
+    ],
+    "mean_rgb_game": [
+     115.86,
+     120.42,
+     113.72
+    ],
+    "mean_abs_rgb_delta": 0.47
+   },
+   "verification_extra": {
+    "note": "press PNG is 3200x4800; downscaled to 420x660"
+   },
+   "sha256_L": "6f8a4a732fdf5200b58b1a2b76734a2c65f25863c897f27baf5a02995c8f4447",
+   "sha256_S": "915e982d0cf096e62816b9d1b37a354dabe46782ac8d38ebd01e9bdd4b8cdc7c"
+  },
+  "DFF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.54,
+    "psnr": 38.61,
+    "ssim": 0.9866,
+    "corr": 0.998,
+    "mean_rgb_out": [
+     86.22,
+     76.04,
+     78.11
+    ],
+    "mean_rgb_game": [
+     86.7,
+     76.52,
+     78.58
+    ],
+    "mean_abs_rgb_delta": 0.48
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 297,
+     "inliers": 286,
+     "scale": 0.99792,
+     "tx": 0.33,
+     "ty": 0.68,
+     "rotation_deg": -0.012
+    }
+   },
+   "sha256_L": "e3d35faac03f7ff0faef105886c8094e8bcc99e0bd30cb084c9f5c5c745750a5",
+   "sha256_S": "727d23ec4b20fd7a45b108da798beb38749e545e4ea19eec3a818ad0384f4876"
+  },
+  "DMC": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.448,
+    "psnr": 32.5,
+    "ssim": 0.9578,
+    "corr": 0.9956,
+    "mean_rgb_out": [
+     92.83,
+     66.24,
+     45.8
+    ],
+    "mean_rgb_game": [
+     92.42,
+     65.84,
+     45.32
+    ],
+    "mean_abs_rgb_delta": 0.43
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 282,
+     "inliers": 279,
+     "scale": 1.00029,
+     "tx": 0.79,
+     "ty": 0.68,
+     "rotation_deg": -0.01
+    }
+   },
+   "sha256_L": "2f56c856e8efdc94192b532d6e51605410b40dd2a8a9192e5ab5c5dfe56de959",
+   "sha256_S": "a0ae87f285ca4b00ca991fff79528c2a21550dc29466506c066ef7170dd91c62"
+  },
+  "DMF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.365,
+    "psnr": 38.76,
+    "ssim": 0.9875,
+    "corr": 0.9972,
+    "mean_rgb_out": [
+     47.94,
+     38.29,
+     48.72
+    ],
+    "mean_rgb_game": [
+     47.46,
+     37.82,
+     48.22
+    ],
+    "mean_abs_rgb_delta": 0.48
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 464,
+     "inliers": 460,
+     "scale": 1.00103,
+     "tx": 0.08,
+     "ty": -0.75,
+     "rotation_deg": 0.008
+    }
+   },
+   "sha256_L": "5b1c8a3b69953d0ce7a176d45a0076ec8dfeee145d2947d29488de8384fa533d",
+   "sha256_S": "3653b83121788d58c3558f9302687ec150b6be28987c56d71c623d5b46f517df"
+  },
+  "DMF2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.264,
+    "psnr": 40.89,
+    "ssim": 0.9925,
+    "corr": 0.9991,
+    "mean_rgb_out": [
+     67.76,
+     57.6,
+     70.48
+    ],
+    "mean_rgb_game": [
+     67.37,
+     57.21,
+     70.09
+    ],
+    "mean_abs_rgb_delta": 0.39
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 664,
+     "inliers": 656,
+     "scale": 1.00027,
+     "tx": 0.17,
+     "ty": 0.0,
+     "rotation_deg": -0.001
+    }
+   },
+   "sha256_L": "a0c298044a2e162003b6b2daf19717d317083685ef16cc7f6bc2b90edb02b741",
+   "sha256_S": "a555978eacba2717d415836e19d9889eadb83549ab2a3411d0ae7de07b86fa00"
+  },
+  "DMT": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.488,
+    "psnr": 34.26,
+    "ssim": 0.9487,
+    "corr": 0.9877,
+    "mean_rgb_out": [
+     42.84,
+     26.66,
+     19.13
+    ],
+    "mean_rgb_game": [
+     42.42,
+     26.24,
+     18.72
+    ],
+    "mean_abs_rgb_delta": 0.42
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 291,
+     "inliers": 288,
+     "scale": 1.00038,
+     "tx": 0.79,
+     "ty": 0.6,
+     "rotation_deg": 0.001
+    }
+   },
+   "sha256_L": "92526e4e2d9e3d2c46f95bd6a3a7a697744130e258cea0c81f6cefe8fb75e887",
+   "sha256_S": "ae4be080c6afa8f0a756d1e2137bfe846357b47256433bf9910e4099af285df2"
+  },
+  "EFC": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.56,
+    "psnr": 45.34,
+    "ssim": 0.9947,
+    "corr": 0.9994,
+    "mean_rgb_out": [
+     38.55,
+     15.99,
+     27.87
+    ],
+    "mean_rgb_game": [
+     38.47,
+     15.94,
+     27.8
+    ],
+    "mean_abs_rgb_delta": 0.07
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 163,
+     "inliers": 162,
+     "scale": 1.00014,
+     "tx": 0.24,
+     "ty": 0.0,
+     "rotation_deg": 0.007
+    }
+   },
+   "sha256_L": "468ae19b2a59cc43b1987b414180dbf9698a9c577a9be09aa17f8e9627fb6c9a",
+   "sha256_S": "b7bc627685e5ee91257a3bc17d25e8ebe873deb3b14ab7c7cf10e9cdd0373297"
+  },
+  "EFF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.809,
+    "psnr": 42.35,
+    "ssim": 0.9948,
+    "corr": 0.9995,
+    "mean_rgb_out": [
+     71.23,
+     60.92,
+     50.97
+    ],
+    "mean_rgb_game": [
+     70.93,
+     60.61,
+     50.65
+    ],
+    "mean_abs_rgb_delta": 0.31
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 267,
+     "inliers": 265,
+     "scale": 1.00042,
+     "tx": 0.14,
+     "ty": -0.03,
+     "rotation_deg": -0.01
+    }
+   },
+   "sha256_L": "84b7b49b12d429bf7b9ecd1ca7a12f1b3cc34781a935030b18e4e5ee7cab95e5",
+   "sha256_S": "84de8ffeaf1aea35c0d6122b1466e7f32a167a2076e98a41904f57d5e57808c2"
+  },
+  "EFW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.642,
+    "psnr": 45.39,
+    "ssim": 0.9943,
+    "corr": 0.999,
+    "mean_rgb_out": [
+     24.54,
+     32.04,
+     21.84
+    ],
+    "mean_rgb_game": [
+     24.2,
+     31.69,
+     21.51
+    ],
+    "mean_abs_rgb_delta": 0.34
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 175,
+     "inliers": 174,
+     "scale": 1.00074,
+     "tx": 0.13,
+     "ty": -0.16,
+     "rotation_deg": 0.015
+    }
+   },
+   "sha256_L": "ff7bc4682ed932fb25f1443ec4bd3b22f2a439898337d48019927ca65a535ca1",
+   "sha256_S": "b895069c8aa6348e0cee605b2202e5a9d75aa41a7f8db552db9af8478307cbe9"
+  },
+  "EFW2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 16.108,
+    "psnr": 17.21,
+    "ssim": 0.494,
+    "corr": 0.8784,
+    "mean_rgb_out": [
+     66.88,
+     45.09,
+     44.46
+    ],
+    "mean_rgb_game": [
+     66.06,
+     44.14,
+     43.52
+    ],
+    "mean_abs_rgb_delta": 0.91
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 288,
+     "inliers": 277,
+     "scale": 1.01226,
+     "tx": 10.03,
+     "ty": 0.47,
+     "rotation_deg": 0.021
+    }
+   },
+   "sha256_L": "cd90168ca45acb0770c33a1db75a299fb44bcaa352c657baf1662925d413e871",
+   "sha256_S": "2fab737e351b5bdb226ea067400078ef72e77741dbe2e03af4cc81090e2ea746"
+  },
+  "EMC": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.841,
+    "psnr": 44.29,
+    "ssim": 0.9924,
+    "corr": 0.999,
+    "mean_rgb_out": [
+     45.71,
+     28.16,
+     32.76
+    ],
+    "mean_rgb_game": [
+     45.29,
+     27.74,
+     32.33
+    ],
+    "mean_abs_rgb_delta": 0.42
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 180,
+     "inliers": 177,
+     "scale": 1.00056,
+     "tx": 0.17,
+     "ty": -0.25,
+     "rotation_deg": 0.002
+    }
+   },
+   "sha256_L": "0371fe024fe63b49c3dcf6d0d477398549e8e63c4ab369a66e1a48330142c88d",
+   "sha256_S": "fd7f829e3d9940bde3c90c664b8a5d0f2008d7ebaf58738901009e3af133a7c6"
+  },
+  "EMF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.647,
+    "psnr": 33.5,
+    "ssim": 0.9644,
+    "corr": 0.9963,
+    "mean_rgb_out": [
+     89.87,
+     72.4,
+     67.06
+    ],
+    "mean_rgb_game": [
+     89.39,
+     71.92,
+     66.62
+    ],
+    "mean_abs_rgb_delta": 0.47
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 266,
+     "inliers": 264,
+     "scale": 1.00057,
+     "tx": 0.72,
+     "ty": 0.37,
+     "rotation_deg": 0.009
+    }
+   },
+   "sha256_L": "aff1dac574f567c4dcb2ce2e39e5579aafc102f8775c066944cc80055d30c1f1",
+   "sha256_S": "1948f758885ae56be52686d8c789c1551c40249658e5bed07dbd9b6bc4c09e9e"
+  },
+  "EMF2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 6.645,
+    "psnr": 27.37,
+    "ssim": 0.9458,
+    "corr": 0.9808,
+    "mean_rgb_out": [
+     56.47,
+     44.02,
+     32.77
+    ],
+    "mean_rgb_game": [
+     52.46,
+     38.5,
+     25.88
+    ],
+    "mean_abs_rgb_delta": 5.47
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 286,
+     "inliers": 277,
+     "scale": 1.00054,
+     "tx": 0.13,
+     "ty": -0.0,
+     "rotation_deg": -0.001
+    }
+   },
+   "sha256_L": "e9270bf8602a85a9490a3c31672102c5d0c538f0cd54579ea198f47f241de5ab",
+   "sha256_S": "cf04f84918d190f4089215db547fa36e9121c8441f46d1d678178aaf08fce7f1"
+  },
+  "EMT": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 3.365,
+    "psnr": 27.77,
+    "ssim": 0.9154,
+    "corr": 0.9894,
+    "mean_rgb_out": [
+     68.12,
+     60.44,
+     56.95
+    ],
+    "mean_rgb_game": [
+     66.42,
+     59.07,
+     55.77
+    ],
+    "mean_abs_rgb_delta": 1.42
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 78,
+     "inliers": 68,
+     "scale": 1.00117,
+     "tx": -0.28,
+     "ty": 0.23,
+     "rotation_deg": -0.031
+    }
+   },
+   "sha256_L": "5ed2a563515e597cf96a1209b78e81b70ab63d4f1f7a3d9794ee10e42c011088",
+   "sha256_S": "e7116b9d4eb424c5971d592a30faf08955d452a0f5e99c288a0b445281c2a068"
+  },
+  "EMW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.031,
+    "psnr": 34.5,
+    "ssim": 0.9655,
+    "corr": 0.9924,
+    "mean_rgb_out": [
+     54.04,
+     36.31,
+     15.61
+    ],
+    "mean_rgb_game": [
+     53.61,
+     35.9,
+     15.3
+    ],
+    "mean_abs_rgb_delta": 0.38
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 244,
+     "inliers": 239,
+     "scale": 1.00015,
+     "tx": 0.89,
+     "ty": 0.67,
+     "rotation_deg": -0.002
+    }
+   },
+   "sha256_L": "df91c57c7447ab9a3676cacfe0a5f6260ecdc04932380d13bf7ae56f677d74bf",
+   "sha256_S": "518a3ebb3fe7298a98db1b3dedec5672fda557304aeca7f0035f1e7bdfc29c06"
+  },
+  "GFW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.728,
+    "psnr": 37.22,
+    "ssim": 0.9887,
+    "corr": 0.9975,
+    "mean_rgb_out": [
+     76.54,
+     52.49,
+     60.11
+    ],
+    "mean_rgb_game": [
+     75.9,
+     51.78,
+     59.42
+    ],
+    "mean_abs_rgb_delta": 0.68
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 557,
+     "inliers": 531,
+     "scale": 1.00015,
+     "tx": -0.01,
+     "ty": -0.03,
+     "rotation_deg": -0.0
+    }
+   },
+   "sha256_L": "1f07702e52925c7a4ed18c5944e4ea83936e5758c9f9f3c674a7e152e96601c8",
+   "sha256_S": "a0587f55a60f51329028dad415b0297ed2d100131a179cb9ab9444e8bbc2858d"
+  },
+  "GMT": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.346,
+    "psnr": 32.88,
+    "ssim": 0.9622,
+    "corr": 0.9938,
+    "mean_rgb_out": [
+     83.67,
+     73.47,
+     79.82
+    ],
+    "mean_rgb_game": [
+     83.36,
+     73.13,
+     79.49
+    ],
+    "mean_abs_rgb_delta": 0.32
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 240,
+     "inliers": 236,
+     "scale": 1.00062,
+     "tx": 0.78,
+     "ty": 0.54,
+     "rotation_deg": 0.002
+    }
+   },
+   "sha256_L": "f84c61054bb7c39e4626391a255f2043104475a97d181607f2b0acd866197537",
+   "sha256_S": "2f0a874572837c8a6fd6d5b60286e7cb4abba909d1f8ec89a22248a060106ff6"
+  },
+  "GMW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.521,
+    "psnr": 39.0,
+    "ssim": 0.9828,
+    "corr": 0.9978,
+    "mean_rgb_out": [
+     61.06,
+     48.72,
+     38.53
+    ],
+    "mean_rgb_game": [
+     60.43,
+     48.07,
+     37.88
+    ],
+    "mean_abs_rgb_delta": 0.65
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 315,
+     "inliers": 305,
+     "scale": 1.00025,
+     "tx": -0.08,
+     "ty": -0.04,
+     "rotation_deg": 0.001
+    }
+   },
+   "sha256_L": "d441c27e35d7d9825c68460725cdfe7bddbe869d8efee4a972cda504ce489015",
+   "sha256_S": "6cde40218a2940d194417b65aa199d9c5d0041c19c141190d30706bc89f03e44"
+  },
+  "HAFF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.911,
+    "psnr": 40.2,
+    "ssim": 0.9919,
+    "corr": 0.9983,
+    "mean_rgb_out": [
+     65.16,
+     42.97,
+     33.59
+    ],
+    "mean_rgb_game": [
+     64.72,
+     42.52,
+     33.18
+    ],
+    "mean_abs_rgb_delta": 0.43
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 272,
+     "inliers": 270,
+     "scale": 1.00054,
+     "tx": 0.15,
+     "ty": -0.09,
+     "rotation_deg": 0.008
+    }
+   },
+   "sha256_L": "db41a983226b16ecab310becb3fb158b33fc2a44cb429665ffabe24b18bde701",
+   "sha256_S": "c682dae66280287297065679a25bb9ddcc25878b697ee1cf1d3179e2c9e22984"
+  },
+  "HAFT": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.711,
+    "psnr": 43.64,
+    "ssim": 0.9941,
+    "corr": 0.9992,
+    "mean_rgb_out": [
+     49.94,
+     43.74,
+     42.64
+    ],
+    "mean_rgb_game": [
+     49.75,
+     43.57,
+     42.45
+    ],
+    "mean_abs_rgb_delta": 0.19
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 159,
+     "inliers": 158,
+     "scale": 1.00047,
+     "tx": 0.18,
+     "ty": 0.03,
+     "rotation_deg": -0.005
+    }
+   },
+   "sha256_L": "b13e2eb8d9a6f740a5484cb1e3e57136a783d2432ad804e37cde047374311199",
+   "sha256_S": "8a599251b96cc1c4c122e284383c18787126dc16f3c9e8b15ea435372eeb6a3f"
+  },
+  "HAMF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.115,
+    "psnr": 32.72,
+    "ssim": 0.9653,
+    "corr": 0.9897,
+    "mean_rgb_out": [
+     51.15,
+     39.54,
+     29.95
+    ],
+    "mean_rgb_game": [
+     50.81,
+     39.23,
+     29.69
+    ],
+    "mean_abs_rgb_delta": 0.31
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 285,
+     "inliers": 281,
+     "scale": 1.00032,
+     "tx": 0.88,
+     "ty": 0.58,
+     "rotation_deg": 0.007
+    }
+   },
+   "sha256_L": "9fec590a44e0f6c0c6edb61e53a3fe5049628998b2903d8c6fc726f16302a483",
+   "sha256_S": "05c7247abe10553d031b16ced58c582535f2b669587db1596174a646c3eee4de"
+  },
+  "HAMT": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.592,
+    "psnr": 46.49,
+    "ssim": 0.9941,
+    "corr": 0.9986,
+    "mean_rgb_out": [
+     26.86,
+     19.34,
+     11.0
+    ],
+    "mean_rgb_game": [
+     26.72,
+     19.22,
+     10.91
+    ],
+    "mean_abs_rgb_delta": 0.11
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 187,
+     "inliers": 185,
+     "scale": 1.00023,
+     "tx": 0.19,
+     "ty": 0.03,
+     "rotation_deg": -0.001
+    }
+   },
+   "sha256_L": "85f1a86925b150b2f1609e8ca352d87059674246a80234d9d230056ad918ffce",
+   "sha256_S": "b71b34cb0b9be01f4fc3eee39918c5db00dfdc9e7724c85daa052e4cd20c9781"
+  },
+  "HEFB": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.555,
+    "psnr": 39.27,
+    "ssim": 0.9825,
+    "corr": 0.9991,
+    "mean_rgb_out": [
+     94.92,
+     71.26,
+     72.98
+    ],
+    "mean_rgb_game": [
+     94.27,
+     70.61,
+     72.3
+    ],
+    "mean_abs_rgb_delta": 0.66
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 155,
+     "inliers": 147,
+     "scale": 1.00024,
+     "tx": -0.1,
+     "ty": -0.04,
+     "rotation_deg": 0.002
+    }
+   },
+   "sha256_L": "17db514b53553015cab9adfa459bffc35e2b2b0c03a3ad5253b5b54a72a8768a",
+   "sha256_S": "8a54f0f39769a321b4ca5dc9685712948b5de9fe286bfaa8099c18b29b34d02f"
+  },
+  "HEFC": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.729,
+    "psnr": 46.75,
+    "ssim": 0.9965,
+    "corr": 0.9999,
+    "mean_rgb_out": [
+     94.22,
+     92.49,
+     116.74
+    ],
+    "mean_rgb_game": [
+     93.71,
+     91.98,
+     116.23
+    ],
+    "mean_abs_rgb_delta": 0.51
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 254,
+     "inliers": 249,
+     "scale": 0.9999,
+     "tx": 0.06,
+     "ty": 0.08,
+     "rotation_deg": -0.003
+    }
+   },
+   "sha256_L": "ee9f8c68b65c994af5261baf79d8d1e36674c2e0517a3941ccc0a56045de99ee",
+   "sha256_S": "d065b9a5d8dd276ffe346381a110002ee8b46f3340cc1de69170ce47396b1129"
+  },
+  "HEFF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.858,
+    "psnr": 35.4,
+    "ssim": 0.9732,
+    "corr": 0.996,
+    "mean_rgb_out": [
+     49.42,
+     41.66,
+     64.3
+    ],
+    "mean_rgb_game": [
+     49.0,
+     41.22,
+     63.92
+    ],
+    "mean_abs_rgb_delta": 0.41
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 211,
+     "inliers": 206,
+     "scale": 1.00043,
+     "tx": 0.68,
+     "ty": 0.49,
+     "rotation_deg": 0.002
+    }
+   },
+   "sha256_L": "7672e8b0a598577066e9ce9138cb1a5375ec4cc6f6eae67f83e6927e26115fd4",
+   "sha256_S": "d3e3355f2378feea5b58057af54be4d6a34cd7978b15ad0dea262695a5b6a5f6"
+  },
+  "HEFW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.484,
+    "psnr": 50.7,
+    "ssim": 0.9951,
+    "corr": 0.9996,
+    "mean_rgb_out": [
+     34.38,
+     18.75,
+     13.93
+    ],
+    "mean_rgb_game": [
+     33.86,
+     18.28,
+     13.56
+    ],
+    "mean_abs_rgb_delta": 0.45
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 90,
+     "inliers": 88,
+     "scale": 0.99988,
+     "tx": 0.13,
+     "ty": -0.25,
+     "rotation_deg": 0.032
+    }
+   },
+   "sha256_L": "57ac2c47bb05392859ca1aa4f7efb77e36889b0f5979a5bdbe78b722fa4b88be",
+   "sha256_S": "8cf31d87c62b8f25a2b3c73c82d3e655f5d2bc8809a9921543be64400a07486b"
+  },
+  "HEMF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.907,
+    "psnr": 33.66,
+    "ssim": 0.9661,
+    "corr": 0.9814,
+    "mean_rgb_out": [
+     31.61,
+     22.42,
+     23.25
+    ],
+    "mean_rgb_game": [
+     31.44,
+     22.27,
+     23.09
+    ],
+    "mean_abs_rgb_delta": 0.16
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 291,
+     "inliers": 287,
+     "scale": 1.00042,
+     "tx": 0.51,
+     "ty": 0.54,
+     "rotation_deg": -0.039
+    }
+   },
+   "sha256_L": "9bd93134c8674cc2567af06700f0c353c53ab1fd920f44f123705f04d990d6ab",
+   "sha256_S": "1ffa9cda5f898ac7a79a905c0f71515e1d206b3f7bd95dadecc4e8832235fda1"
+  },
+  "HEMT": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 3.178,
+    "psnr": 32.05,
+    "ssim": 0.9366,
+    "corr": 0.9898,
+    "mean_rgb_out": [
+     31.67,
+     43.98,
+     36.09
+    ],
+    "mean_rgb_game": [
+     31.21,
+     43.5,
+     35.64
+    ],
+    "mean_abs_rgb_delta": 0.46
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 423,
+     "inliers": 416,
+     "scale": 1.00046,
+     "tx": 0.84,
+     "ty": 0.6,
+     "rotation_deg": 0.001
+    }
+   },
+   "sha256_L": "517f30eaa8420ae3e50177b8a08bad87938c417149930e2603076221576924a8",
+   "sha256_S": "5bd79c6f4c899e9cb197102a2736e640a410f6382a3a2d8a311e4f4dcfd8f3de"
+  },
+  "HEMW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.164,
+    "psnr": 39.33,
+    "ssim": 0.9859,
+    "corr": 0.9955,
+    "mean_rgb_out": [
+     53.62,
+     36.88,
+     32.26
+    ],
+    "mean_rgb_game": [
+     53.56,
+     36.83,
+     32.08
+    ],
+    "mean_abs_rgb_delta": 0.1
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 304,
+     "inliers": 304,
+     "scale": 1.00021,
+     "tx": 0.27,
+     "ty": 0.1,
+     "rotation_deg": 0.002
+    }
+   },
+   "sha256_L": "1e3a891e072eeb351e361c4e1b7733bbb09ad2caebbef71250f168e5add7894b",
+   "sha256_S": "b20570682a03e275f742eff4532b7562eedfc5e6f141ebc058f80c1189ea0179"
+  },
+  "HFD": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.416,
+    "psnr": 33.45,
+    "ssim": 0.9741,
+    "corr": 0.9849,
+    "mean_rgb_out": [
+     40.24,
+     17.57,
+     7.44
+    ],
+    "mean_rgb_game": [
+     40.6,
+     17.46,
+     7.38
+    ],
+    "mean_abs_rgb_delta": 0.18
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 335,
+     "inliers": 335,
+     "scale": 1.00218,
+     "tx": -0.25,
+     "ty": -0.56,
+     "rotation_deg": 0.018
+    }
+   },
+   "sha256_L": "c9c29fbf39642fe74596576e62fa5c885b6c36b769b77bdf3b83683df9e01613",
+   "sha256_S": "7498ed2624c236e0e7df591020c68d4f57e832b2f460cfa2135535e45b316013"
+  },
+  "HFF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.249,
+    "psnr": 32.82,
+    "ssim": 0.9589,
+    "corr": 0.9929,
+    "mean_rgb_out": [
+     66.27,
+     57.82,
+     56.39
+    ],
+    "mean_rgb_game": [
+     65.88,
+     57.41,
+     55.96
+    ],
+    "mean_abs_rgb_delta": 0.41
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 232,
+     "inliers": 226,
+     "scale": 1.0003,
+     "tx": 0.93,
+     "ty": 0.63,
+     "rotation_deg": 0.018
+    }
+   },
+   "sha256_L": "ec2db5549ff27998b5b87e3ff80fd5d1cbc311ced4f52895ac36ec4a0d9d25ff",
+   "sha256_S": "73ea9cdb44a6deea64ae8005272d1ef0f6af5b880e69cffc0ee51c0cfc64e3cc"
+  },
+  "HFF2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.622,
+    "psnr": 48.45,
+    "ssim": 0.9956,
+    "corr": 0.9998,
+    "mean_rgb_out": [
+     63.48,
+     41.92,
+     29.94
+    ],
+    "mean_rgb_game": [
+     63.05,
+     41.48,
+     29.51
+    ],
+    "mean_abs_rgb_delta": 0.44
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 364,
+     "inliers": 362,
+     "scale": 1.00001,
+     "tx": 0.01,
+     "ty": 0.01,
+     "rotation_deg": -0.001
+    }
+   },
+   "sha256_L": "279c1bf008f5e0516dc93f417fd5d9988171cad74ac959c9c5a392b684b12979",
+   "sha256_S": "32951f1f6ca86dce70442d80023cf7089efa2dcee54e3d5b05a11b7ad0ea2650"
+  },
+  "HFT": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.433,
+    "psnr": 38.76,
+    "ssim": 0.9918,
+    "corr": 0.9992,
+    "mean_rgb_out": [
+     129.12,
+     122.85,
+     107.65
+    ],
+    "mean_rgb_game": [
+     128.92,
+     122.65,
+     107.44
+    ],
+    "mean_abs_rgb_delta": 0.21
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 400,
+     "inliers": 394,
+     "scale": 1.00019,
+     "tx": 0.22,
+     "ty": 0.1,
+     "rotation_deg": -0.003
+    }
+   },
+   "sha256_L": "79ca786d7e874ba47941c3ef4efd5ded4392990627d4077e20c436c1055ef243",
+   "sha256_S": "45894e8333a30d5b0a1ef22a2bb8a1884cac1ec14efef294dec3018dfb4c1f22"
+  },
+  "HFT2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.192,
+    "psnr": 40.35,
+    "ssim": 0.9913,
+    "corr": 0.9995,
+    "mean_rgb_out": [
+     96.15,
+     84.26,
+     74.4
+    ],
+    "mean_rgb_game": [
+     95.82,
+     83.95,
+     74.1
+    ],
+    "mean_abs_rgb_delta": 0.32
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 522,
+     "inliers": 518,
+     "scale": 1.00048,
+     "tx": 0.14,
+     "ty": -0.03,
+     "rotation_deg": -0.007
+    }
+   },
+   "sha256_L": "50f3e165bee97bb3c6afaa9d4066f1a708169e5a679eab380ecf5fdd794cb344",
+   "sha256_S": "a49d178bd22f2b8f4a915d739724a36c5a260bb6ddae891293e48cb5303c9e87"
+  },
+  "HFW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.633,
+    "psnr": 32.77,
+    "ssim": 0.9561,
+    "corr": 0.9949,
+    "mean_rgb_out": [
+     68.51,
+     46.57,
+     81.67
+    ],
+    "mean_rgb_game": [
+     68.12,
+     46.21,
+     81.34
+    ],
+    "mean_abs_rgb_delta": 0.36
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 266,
+     "inliers": 263,
+     "scale": 1.00048,
+     "tx": 0.81,
+     "ty": 0.56,
+     "rotation_deg": 0.005
+    }
+   },
+   "sha256_L": "6850408e46257daf7c60054effec12ad37d2e6432b0192445113c0bc1cb1f97b",
+   "sha256_S": "7701c583a9640d05829c266a3e29c2edd7e030d61821e06b4af8010a2ebc635a"
+  },
+  "HFW2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.919,
+    "psnr": 36.34,
+    "ssim": 0.9797,
+    "corr": 0.9989,
+    "mean_rgb_out": [
+     82.13,
+     75.89,
+     93.91
+    ],
+    "mean_rgb_game": [
+     81.38,
+     75.15,
+     93.22
+    ],
+    "mean_abs_rgb_delta": 0.72
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 305,
+     "inliers": 276,
+     "scale": 0.9997,
+     "tx": 0.0,
+     "ty": 0.21,
+     "rotation_deg": -0.015
+    }
+   },
+   "sha256_L": "ac94f5ebaa4d9decba6a99800bf52f3c2c4a513f883e311776ccd9a707756f8a",
+   "sha256_S": "e0083dbedcd517910a6f0070c7079b10c0f8decf6cda1a02b5d2637752ea6d28"
+  },
+  "HFW3": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 10.883,
+    "psnr": 19.87,
+    "ssim": 0.654,
+    "corr": 0.9308,
+    "mean_rgb_out": [
+     74.97,
+     65.22,
+     71.8
+    ],
+    "mean_rgb_game": [
+     76.91,
+     67.06,
+     73.74
+    ],
+    "mean_abs_rgb_delta": 1.91
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 401,
+     "inliers": 331,
+     "scale": 0.98608,
+     "tx": -2.24,
+     "ty": 7.41,
+     "rotation_deg": -0.867
+    }
+   },
+   "sha256_L": "07476ffcbd1692f8419e8b2ac04e94d793ad3e127329b162b73e505d821a8d4d",
+   "sha256_S": "c5b622e79c2b95705a0624c7322ea2ad7db2deb82698dd0733c6d9cbedbd2263"
+  },
+  "HMB": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 2.175,
+    "psnr": 35.21,
+    "ssim": 0.9764,
+    "corr": 0.9986,
+    "mean_rgb_out": [
+     75.23,
+     67.68,
+     95.55
+    ],
+    "mean_rgb_game": [
+     74.55,
+     66.83,
+     94.72
+    ],
+    "mean_abs_rgb_delta": 0.79
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 384,
+     "inliers": 359,
+     "scale": 0.99999,
+     "tx": -0.0,
+     "ty": -0.02,
+     "rotation_deg": -0.004
+    }
+   },
+   "sha256_L": "59436dad3f0c3f7ce3b790027e375dfef1c9de2f678cdeac38f4c58221a938d4",
+   "sha256_S": "0f282cee04a9fc399c0a3c6e62c8c393bf8af4ea0822e3cdadd1919efd9f28e8"
+  },
+  "HMB2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.221,
+    "psnr": 41.01,
+    "ssim": 0.992,
+    "corr": 0.9987,
+    "mean_rgb_out": [
+     86.49,
+     74.11,
+     65.91
+    ],
+    "mean_rgb_game": [
+     86.01,
+     73.62,
+     65.41
+    ],
+    "mean_abs_rgb_delta": 0.49
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 598,
+     "inliers": 597,
+     "scale": 1.00082,
+     "tx": 0.15,
+     "ty": -0.36,
+     "rotation_deg": 0.004
+    }
+   },
+   "sha256_L": "ca0f84b1582e2f607d239c082ad556e2236ddc0f0fbe94629e3ddb8e0a931ae7",
+   "sha256_S": "92dfac7eb8759b410764fb13a7c8924ef342bbb808b9232b9fc81905c15f37bf"
+  },
+  "HMC": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.501,
+    "psnr": 38.87,
+    "ssim": 0.9801,
+    "corr": 0.9987,
+    "mean_rgb_out": [
+     67.72,
+     43.13,
+     21.12
+    ],
+    "mean_rgb_game": [
+     67.08,
+     42.52,
+     20.62
+    ],
+    "mean_abs_rgb_delta": 0.58
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 207,
+     "inliers": 201,
+     "scale": 1.00017,
+     "tx": 0.02,
+     "ty": 0.02,
+     "rotation_deg": -0.002
+    }
+   },
+   "sha256_L": "d9948b880637b77e5240d8d3ca2ed13269665a1f23620db41493eab88cb3e128",
+   "sha256_S": "4d45bdec191ef37b69c30631616317a25046e1d37c8dc79226df34b3f9a868b0"
+  },
+  "HMC2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 3.519,
+    "psnr": 25.13,
+    "ssim": 0.9375,
+    "corr": 0.9827,
+    "mean_rgb_out": [
+     91.57,
+     94.8,
+     108.09
+    ],
+    "mean_rgb_game": [
+     90.9,
+     93.92,
+     107.15
+    ],
+    "mean_abs_rgb_delta": 0.83
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 476,
+     "inliers": 468,
+     "scale": 1.00143,
+     "tx": 1.88,
+     "ty": -1.27,
+     "rotation_deg": 0.243
+    }
+   },
+   "sha256_L": "7c4a0025354187faec3f0c6d2216cc538a053ea2643a979365e217ee3504d10a",
+   "sha256_S": "96b6cdf1dc69e4398a08eb87c082a9f4dc9168dcfd774bdda8ed6f00eec5b9e7"
+  },
+  "HMC3": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 7.534,
+    "psnr": 24.03,
+    "ssim": 0.689,
+    "corr": 0.9441,
+    "mean_rgb_out": [
+     54.13,
+     38.41,
+     39.03
+    ],
+    "mean_rgb_game": [
+     54.1,
+     38.41,
+     38.99
+    ],
+    "mean_abs_rgb_delta": 0.03
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 464,
+     "inliers": 443,
+     "scale": 0.97871,
+     "tx": 3.43,
+     "ty": 5.46,
+     "rotation_deg": -0.32
+    }
+   },
+   "sha256_L": "04c19e67b4ebbd08245341c4587370399a6c47e6e8ce3bc44eb805f1f4298b29",
+   "sha256_S": "58aef30368b0e8838f972c6a0ae3e3787eb26ee27cd40e5414468927cf9eb20a"
+  },
+  "HMC4": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.973,
+    "psnr": 34.91,
+    "ssim": 0.9603,
+    "corr": 0.9932,
+    "mean_rgb_out": [
+     42.66,
+     27.78,
+     20.2
+    ],
+    "mean_rgb_game": [
+     42.6,
+     27.71,
+     20.1
+    ],
+    "mean_abs_rgb_delta": 0.08
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 257,
+     "inliers": 256,
+     "scale": 1.00006,
+     "tx": -0.88,
+     "ty": 0.2,
+     "rotation_deg": 0.004
+    }
+   },
+   "sha256_L": "8dd18fe83356d41fe8a4b83551a586063a706324b317664827ae1be9a1d38062",
+   "sha256_S": "b4eb98bd9d29f6c3c618c6f3c64928af364c06bde0dbdb044e050b8aa4da5356"
+  },
+  "HMF": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.625,
+    "psnr": 47.12,
+    "ssim": 0.995,
+    "corr": 0.9992,
+    "mean_rgb_out": [
+     19.32,
+     29.26,
+     26.1
+    ],
+    "mean_rgb_game": [
+     19.01,
+     28.83,
+     25.68
+    ],
+    "mean_abs_rgb_delta": 0.39
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 185,
+     "inliers": 183,
+     "scale": 1.00031,
+     "tx": -0.04,
+     "ty": -0.14,
+     "rotation_deg": -0.007
+    }
+   },
+   "sha256_L": "601367bdca42cee5c7154dcfba199d28d97bddc74eff21634943ff4192abe074",
+   "sha256_S": "217945b76ed958378905b01b517e489d932b32f104ff6ad7d671c8b4a78170b0"
+  },
+  "HMF2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.765,
+    "psnr": 35.0,
+    "ssim": 0.9697,
+    "corr": 0.9885,
+    "mean_rgb_out": [
+     31.83,
+     26.82,
+     16.55
+    ],
+    "mean_rgb_game": [
+     31.57,
+     26.4,
+     16.35
+    ],
+    "mean_abs_rgb_delta": 0.29
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 198,
+     "inliers": 196,
+     "scale": 1.00004,
+     "tx": 0.84,
+     "ty": 0.73,
+     "rotation_deg": -0.005
+    }
+   },
+   "sha256_L": "d2b09cdae3acf048ba0d2c1d7ad87b927ca0b89b27d792b0a5346aa6b51a7fe5",
+   "sha256_S": "951e66a2cb0296a9c4fb13bfca72ec5c7f956c76214e2c2d9ff3c26faafb1501"
+  },
+  "HMF3": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.337,
+    "psnr": 40.03,
+    "ssim": 0.9905,
+    "corr": 0.9989,
+    "mean_rgb_out": [
+     40.19,
+     49.0,
+     57.56
+    ],
+    "mean_rgb_game": [
+     39.83,
+     48.64,
+     57.19
+    ],
+    "mean_abs_rgb_delta": 0.37
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 602,
+     "inliers": 595,
+     "scale": 1.00035,
+     "tx": 0.14,
+     "ty": -0.0,
+     "rotation_deg": -0.002
+    }
+   },
+   "sha256_L": "33199ad4b27724a7302256621411ca6168763ceff68236ab121d9923b80236a6",
+   "sha256_S": "f42b321aa4599e9b687bb81e7c0589956ad1d170caf063b41619864c3a86e868"
+  },
+  "HMF4": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 9.807,
+    "psnr": 21.3,
+    "ssim": 0.6436,
+    "corr": 0.8335,
+    "mean_rgb_out": [
+     39.96,
+     32.99,
+     39.48
+    ],
+    "mean_rgb_game": [
+     40.62,
+     33.58,
+     40.21
+    ],
+    "mean_abs_rgb_delta": 0.66
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 360,
+     "inliers": 332,
+     "scale": 0.9887,
+     "tx": 9.25,
+     "ty": 3.66,
+     "rotation_deg": -0.097
+    }
+   },
+   "sha256_L": "70ef28417e0142ed558af4cfa2d3769e807c41a1e594f8919907a1c780721942",
+   "sha256_S": "7055533b43a17e8d19eff09d189b1a5d8f384817e6eb5d3c826f8b53ae4f7046"
+  },
+  "HMF5": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.453,
+    "psnr": 39.7,
+    "ssim": 0.9919,
+    "corr": 0.9993,
+    "mean_rgb_out": [
+     80.46,
+     70.04,
+     90.21
+    ],
+    "mean_rgb_game": [
+     80.01,
+     69.6,
+     89.75
+    ],
+    "mean_abs_rgb_delta": 0.45
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 830,
+     "inliers": 826,
+     "scale": 1.00059,
+     "tx": 0.14,
+     "ty": -0.19,
+     "rotation_deg": 0.001
+    }
+   },
+   "sha256_L": "d53d9838c9645752dfe1c89d26a992811ebf72d3b14bd28de6ae24b5a58d8cad",
+   "sha256_S": "e2fd1f0edce3b5cfc6d9418a2f0e9f78e47f02c37fe02a610805ff8764544aea"
+  },
+  "HMF6": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 6.345,
+    "psnr": 24.49,
+    "ssim": 0.8406,
+    "corr": 0.9283,
+    "mean_rgb_out": [
+     32.64,
+     30.29,
+     23.21
+    ],
+    "mean_rgb_game": [
+     32.29,
+     29.95,
+     22.89
+    ],
+    "mean_abs_rgb_delta": 0.33
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 546,
+     "inliers": 543,
+     "scale": 1.00063,
+     "tx": -1.87,
+     "ty": -2.01,
+     "rotation_deg": -0.005
+    }
+   },
+   "sha256_L": "c94561a77a37b9ab9f0cabe69c130927dbc8d28c27635427c7bc8b07a98c033d",
+   "sha256_S": "9441371e9318bb9657a7648281068ccd8bbad264b03b1151e5b470179dbbb5e2"
+  },
+  "HMF7": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 5.309,
+    "psnr": 26.08,
+    "ssim": 0.6974,
+    "corr": 0.6913,
+    "mean_rgb_out": [
+     19.72,
+     7.58,
+     4.9
+    ],
+    "mean_rgb_game": [
+     19.56,
+     7.75,
+     5.68
+    ],
+    "mean_abs_rgb_delta": 0.37
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 132,
+     "inliers": 132,
+     "scale": 1.0,
+     "tx": -8.1,
+     "ty": 0.3,
+     "rotation_deg": 0.005
+    }
+   },
+   "sha256_L": "759cd862596eb3e572b2eec3a215e8b13c84f68f488b63e9c0ef159bc565e4c9",
+   "sha256_S": "0728c98cee1d86267fd35973d3283d8604f24250eca20d61e7f84c29e7f3dfc6"
+  },
+  "HMW": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.531,
+    "psnr": 47.57,
+    "ssim": 0.9959,
+    "corr": 0.9994,
+    "mean_rgb_out": [
+     23.9,
+     11.58,
+     26.48
+    ],
+    "mean_rgb_game": [
+     23.62,
+     11.41,
+     26.22
+    ],
+    "mean_abs_rgb_delta": 0.23
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 184,
+     "inliers": 182,
+     "scale": 1.00054,
+     "tx": -0.14,
+     "ty": -0.22,
+     "rotation_deg": -0.017
+    }
+   },
+   "sha256_L": "3f86f435602242111cc656d2986dd6ebecbf69adee1a740b6394f1e6050dcde2",
+   "sha256_S": "3b0d8b64f5d82d4e2f3d62a2bb47e645f9b26ab32dd49f8e0754d2469208022a"
+  },
+  "HMW2": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 1.06,
+    "psnr": 41.78,
+    "ssim": 0.9934,
+    "corr": 0.9996,
+    "mean_rgb_out": [
+     74.79,
+     69.48,
+     83.17
+    ],
+    "mean_rgb_game": [
+     74.44,
+     69.16,
+     82.87
+    ],
+    "mean_abs_rgb_delta": 0.32
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 349,
+     "inliers": 344,
+     "scale": 0.99978,
+     "tx": 0.21,
+     "ty": 0.27,
+     "rotation_deg": -0.006
+    }
+   },
+   "sha256_L": "3e5eec54c4819aa33c442676ecc77a0a97e1d6d34d21e9417b8ea8f0e250e8c7",
+   "sha256_S": "7b9e8e2385282e4dae3a37a348984bf42effd1ce390a3a59ef52163f94e506a0"
+  },
+  "HMW3": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 0.906,
+    "psnr": 43.43,
+    "ssim": 0.9931,
+    "corr": 0.9997,
+    "mean_rgb_out": [
+     88.53,
+     54.76,
+     51.09
+    ],
+    "mean_rgb_game": [
+     88.13,
+     54.35,
+     50.68
+    ],
+    "mean_abs_rgb_delta": 0.4
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 208,
+     "inliers": 208,
+     "scale": 1.00021,
+     "tx": 0.21,
+     "ty": -0.0,
+     "rotation_deg": 0.001
+    }
+   },
+   "sha256_L": "b3cd35189da995ac6d5213b9db39e705183d75e6b6143bd7acf7acc5b6f84836",
+   "sha256_S": "dc1997336e5a9b83ae2dca9fe84aba765bdfbfc3f9bc01ecb865c15119e81947"
+  },
+  "HMW4": {
+   "source": "beamdog",
+   "source_group": "beamdog",
+   "transform": {
+    "type": "identity",
+    "detail": "native 420x660 24-bit BMP from IWD:EE copied byte-for-byte (no resampling)",
+    "scale_out_per_source_px": 1.0,
+    "translate_out_px": [
+     0.0,
+     0.0
+    ],
+    "source_crop_box_px": [
+     0.0,
+     0.0,
+     420.0,
+     660.0
+    ]
+   },
+   "metrics_vs_game_L_1x_box": {
+    "mae": 8.629,
+    "psnr": 22.45,
+    "ssim": 0.7176,
+    "corr": 0.8082,
+    "mean_rgb_out": [
+     40.03,
+     36.8,
+     46.69
+    ],
+    "mean_rgb_game": [
+     40.67,
+     38.07,
+     47.69
+    ],
+    "mean_abs_rgb_delta": 0.97
+   },
+   "verification_extra": {
+    "sift_alignment_vs_game_L": {
+     "good": 249,
+     "inliers": 241,
+     "scale": 0.98995,
+     "tx": 3.09,
+     "ty": 7.12,
+     "rotation_deg": 0.023
+    }
+   },
+   "sha256_L": "53b050a2c798fb68a9e6e80ece291a51b9c9eae29d52ce9ec477c52e56a5ebd2",
+   "sha256_S": "e24f8ae0096326310fc4d5a139a0bd99d0e714edc15202cf4fa7980d70859a3b"
+  }
+ },
+ "summary": {
+  "total": 83,
+  "L_files": 83,
+  "S_files": 83,
+  "by_source": {
+   "beamdog": 59,
+   "artist": 10,
+   "seedvr2": 14
+  },
+  "by_group": {
+   "beamdog": 59,
+   "gog_artworks": 3,
+   "justin_sweet_old_gallery": 2,
+   "justin_sweet_site": 4,
+   "press_icewinddale": 1,
+   "seedvr2": 14
+  },
+  "fallthroughs_to_seedvr2": [
+   "2MHUM4"
+  ],
+  "not_done": {
+   "will_scarlett_ohara_extras": {
+    "count": 6,
+    "status": "not done",
+    "note": "optional later: six new-character portraits by Will Scarlett Ohara (permission with credit); add beside originals, never replace; the 83 come first"
+   }
+  }
+ },
+ "rejected_sources": [
+  {
+   "id": "2MHUM4",
+   "group": "justin_sweet_site",
+   "file": "from_justinsweet.com/2MHUM4.jpg",
+   "url": "http://justinsweet.com/?page_id=515",
+   "reason": "different version of the painting: two extra helmets (top-left hanging helmet, bottom-right golden helmet) absent from the game portrait, different crop and strongly different tone/contrast; SIFT/template correlation 0.84-0.91 vs >0.99 for the accepted artist files, SSIM 0.512 (0.595 after a per-channel colour fit)",
+   "fit_scale": 0.707771,
+   "fit_tx": -24.684,
+   "fit_ty": -21.216
+  }
+ ]
+}

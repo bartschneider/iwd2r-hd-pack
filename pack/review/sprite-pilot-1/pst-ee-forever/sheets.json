@@ -1,0 +1,27 @@
+{
+ "generated_by": "iwd2r-hd-pack pipeline/pst_ee_forever.py",
+ "creature": "MCYC cyclops",
+ "columns": [
+  "game 1x\n(nearest display)",
+  "EPX/Scale2x x4\nbaseline",
+  "PST:EE HDS x4\nraw DXT5, no shadow",
+  "PST:EE HDS \u2192 I2C\npalette x4 + shadow"
+ ],
+ "background_rgb": [
+  84,
+  84,
+  84
+ ],
+ "palette_note": "HDS raw decoded from DXT5 RGBA; I2C column = nearest palette index of the resource's own BAM palette + source shadow index 1 restored; EPX/Scale2x x4 from ~/hd-exp/sprite-baseline.",
+ "sheets": [
+  "sheet_walk_dir0_4x.png",
+  "sheet_attack_1_dir0_4x.png",
+  "sheet_walk_all_dirs_1p5x.png",
+  "sheet_attack_1_all_dirs_1p5x.png",
+  "detail_walk_f00_8x.png",
+  "detail_attack_f07_8x.png",
+  "frames_walk_dir0_all30.png",
+  "frames_attack_1_dir0_all30.png",
+  "sheet_over_tiles_ar1000_4x.png"
+ ]
+}

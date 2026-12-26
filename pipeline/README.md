@@ -41,6 +41,8 @@ pipeline/
   sprite_baseline.py  EPX/Scale2x x4 of every creature and equipment BAM, with manifests and checks
   pack_creatures.py  the creature pack iwd2r loads: one compressed .I2C per BAM (format in the file)
   pack_areas.py      an area map out of the game to upscale, and back at 4x into the .HDT iwd2r loads (format in the file)
+  area_upscale_seedvr2.py  overlapping-crop SeedVR2 7B INT8 + PST upscale of an exported area map to 4x
+  area_review_sheets.py    old-vs-new review sheets for an upscaled area map (1x/2x/4x spots)
   portrait_inventory.py  IWD2 portrait ledger -> experiments/portraits.{json,md}
   tests/  unit tests against the installed game data
 ```

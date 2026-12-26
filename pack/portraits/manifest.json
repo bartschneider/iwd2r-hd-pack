@@ -12,7 +12,7 @@
   "dir": "pack/portraits",
   "keys": "original ARTport.bif resource names <ID>_L, <ID>_S",
   "L": "420x660 24-bit uncompressed BMP",
-  "S": "42x42 24-bit uncompressed BMP (original IWD2 sidebar crop carried unchanged)"
+  "S": "168x168 24-bit uncompressed BMP, cut from the L picture (pipeline/portrait_small.py)"
  },
  "summary": {
   "total": 83,
@@ -131,12 +131,20 @@
     },
     "S": {
      "file": "2FBAR1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "d82620d5b23f6a81481e8a03d62c7aa30e56e3b37f575c79328bb66351cae3a4",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "2e9d075801d46956b877404e47b503efd507ee3cf72603a8dda8af33746ef94b",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      137.36,
+      3.8,
+      163.81,
+      163.32
+     ],
+     "correlation_with_game_S": 0.9971,
+     "mae_vs_game_S_1x_box": 2.26
     }
    },
    "verification": {
@@ -204,12 +212,20 @@
     },
     "S": {
      "file": "2FDEF1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "ac40b0236b72b9c7eab1f7028b6d05cd29f25263c0ad8a49470ea4cd636f1aab",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "c0afc499afbb67a8df6f629aaafe155634f1c658986f5e0085dac850ac64d59b",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      122.41,
+      15.22,
+      163.52,
+      163.27
+     ],
+     "correlation_with_game_S": 0.9964,
+     "mae_vs_game_S_1x_box": 3.36
     }
    },
    "verification": {
@@ -270,12 +286,20 @@
     },
     "S": {
      "file": "2FELF1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "9e0487e4437d5b31acbb98a722b011fae4a040f57d077ef5336ba997773e6b09",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "ebc7b8e1b6eec0aaed16b12e2ffdfaa8f2a5298e86cef7e213908e762fa920ef",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      198.07,
+      41.61,
+      160.42,
+      159.99
+     ],
+     "correlation_with_game_S": 0.9982,
+     "mae_vs_game_S_1x_box": 1.99
     }
    },
    "verification": {
@@ -336,12 +360,20 @@
     },
     "S": {
      "file": "2FELF2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "554679bbdfadb5478fad28ddea838605becc556cae40d7c730fe51b322f6377f",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "612730232c934829b85ff938a99627cfe255d79b86dd81079677d1dd1d3aeb2a",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      133.9,
+      23.24,
+      163.91,
+      163.1
+     ],
+     "correlation_with_game_S": 0.9981,
+     "mae_vs_game_S_1x_box": 1.44
     }
    },
    "verification": {
@@ -402,12 +434,20 @@
     },
     "S": {
      "file": "2FELF3_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "c442c87b165001cb57cf16edc55e376413abfb9ccb061ddf4aeb82bab20a9dd0",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "a9c8302fcd140d59eaf4affd579bb938fad476e45862d979a86a26a1ae939882",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      73.05,
+      6.78,
+      145.0,
+      144.88
+     ],
+     "correlation_with_game_S": 0.9973,
+     "mae_vs_game_S_1x_box": 3.41
     }
    },
    "verification": {
@@ -468,12 +508,20 @@
     },
     "S": {
      "file": "2FGNM1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "26549154047be933a9936e201b579aa2e68effea0e6987cbebc5dcd41e6d7b96",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "631f17903abd413c257b39daaed1fba9f841c6aff6b260c94b3d63e6ad433d8d",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      149.57,
+      62.03,
+      163.54,
+      163.1
+     ],
+     "correlation_with_game_S": 0.9977,
+     "mae_vs_game_S_1x_box": 2.56
     }
    },
    "verification": {
@@ -550,12 +598,20 @@
     },
     "S": {
      "file": "2FHUM1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "d3f8e67b15f2ce63b6f00f36b49971182b27a238bcd400ad205b611dcc0b8e0a",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "5e4d2e9eb442ecccbcc3efdb0f740611bc2cf3aa21a3f4b95e4cd8b118210632",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      121.06,
+      3.87,
+      165.85,
+      163.98
+     ],
+     "correlation_with_game_S": 0.9927,
+     "mae_vs_game_S_1x_box": 3.21
     }
    },
    "verification": {
@@ -632,12 +688,20 @@
     },
     "S": {
      "file": "2FHUM2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "e4f25aab6b3bc14c126d3b9f26a44b516b9b08eb4f4fd373cb2c2fe9e03d0bb3",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "0fd8129c23731c9b8b29a1f3a4e932dd956b451fc6ea551d04dcd35218ec45fe",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      83.52,
+      4.71,
+      193.93,
+      195.29
+     ],
+     "correlation_with_game_S": 0.9932,
+     "mae_vs_game_S_1x_box": 2.43
     }
    },
    "verification": {
@@ -714,12 +778,20 @@
     },
     "S": {
      "file": "2FHUM3_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "483ca6cdbf07731c55dc722a34e1087a9774d3113acedd69c6b203ddb77fc397",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "71715520354fb5c16dc576767bdedc7f7e86a6b0fe237c1e67ad7e275d97190e",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      97.76,
+      11.81,
+      184.29,
+      183.75
+     ],
+     "correlation_with_game_S": 0.9977,
+     "mae_vs_game_S_1x_box": 2.35
     }
    },
    "verification": {
@@ -796,12 +868,20 @@
     },
     "S": {
      "file": "2FHUM4_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "82a49ebb71623539f8715d99e55c139dce0d37b72ba61fe233590bbafc231a58",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "45cb888b7437bb9641fb769845a181ba86580da86654933a9028f8357ad6bc67",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      147.61,
+      56.91,
+      154.37,
+      154.5
+     ],
+     "correlation_with_game_S": 0.9945,
+     "mae_vs_game_S_1x_box": 1.88
     }
    },
    "verification": {
@@ -869,12 +949,20 @@
     },
     "S": {
      "file": "2FORC1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "6ed016962cfd202544306b328c18ea7fd41e0fcafd118c1dc89ac83a398fe204",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "dcb0ac336004fe058c76bf3cf35b8c6af399a62baf7ad9e5a632df93466f8f27",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      147.73,
+      8.98,
+      124.18,
+      124.47
+     ],
+     "correlation_with_game_S": 0.996,
+     "mae_vs_game_S_1x_box": 1.82
     }
    },
    "verification": {
@@ -942,12 +1030,20 @@
     },
     "S": {
      "file": "2FTIF1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "b9aed0f9434aa772a915f0c9b01de420d6c1c1ab0117788319d4ddd95db8ac9d",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "cf8904e6ab3a50990ff781c57b739ab5f947f61bebdd9fa6115aaab0e8f3aab9",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      98.75,
+      53.01,
+      160.42,
+      160.05
+     ],
+     "correlation_with_game_S": 0.998,
+     "mae_vs_game_S_1x_box": 2.82
     }
    },
    "verification": {
@@ -1024,12 +1120,20 @@
     },
     "S": {
      "file": "2MAAS1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "2f04619d45711f882424586338c25f8b590767be77c28c6972a91a87e6828f41",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "c3505d5a1b310a31bf5e046602dbab98c74eedb082d1cf81c9a0345e44895f66",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      121.64,
+      41.46,
+      160.49,
+      160.25
+     ],
+     "correlation_with_game_S": 0.9955,
+     "mae_vs_game_S_1x_box": 3.96
     }
    },
    "verification": {
@@ -1106,12 +1210,20 @@
     },
     "S": {
      "file": "2MBAR1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "3fd87d014980bdbe96b539241ce865ec9ec770f7d9a5a7c2f0e7276c82426fe5",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "6ba1784d1e6b7dbcce6a4a64f64f3e0273d42cd2e06ace7b9ec2ec4f2a886f30",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      157.31,
+      12.14,
+      104.29,
+      104.93
+     ],
+     "correlation_with_game_S": 0.9989,
+     "mae_vs_game_S_1x_box": 2.06
     }
    },
    "verification": {
@@ -1179,12 +1291,20 @@
     },
     "S": {
      "file": "2MDEF1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "d2dfea33667672188fa89eb6116c052101d540d605d8898523b5c3ae762f76bf",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "852e5ef26649808b6fbe59412d6ca176616a710bc5e9da04fcdc48a697d48680",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      118.47,
+      0.0,
+      163.45,
+      162.94
+     ],
+     "correlation_with_game_S": 0.9966,
+     "mae_vs_game_S_1x_box": 1.71
     }
    },
    "verification": {
@@ -1245,12 +1365,20 @@
     },
     "S": {
      "file": "2MDEF2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "b5ab2844f04b0225353102b0779a0a2dc3d03178e561ee9c551e4428006c42d5",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "c62cbf786558e4fd78ce0b5bb356b9eb7fbca54417890217be6654ffd0cf5916",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      115.84,
+      21.48,
+      188.33,
+      188.01
+     ],
+     "correlation_with_game_S": 0.9989,
+     "mae_vs_game_S_1x_box": 1.67
     }
    },
    "verification": {
@@ -1311,12 +1439,20 @@
     },
     "S": {
      "file": "2MDWF1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "2308b1d7e802947d6fefc85f756e611e1499fca0560e5ec24bc6632c475dda98",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "46eba533273fc0c71d4900ead53acfa8416fe14702e518c98b43c30930544737",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      146.51,
+      35.42,
+      147.84,
+      147.34
+     ],
+     "correlation_with_game_S": 0.9945,
+     "mae_vs_game_S_1x_box": 1.75
     }
    },
    "verification": {
@@ -1377,12 +1513,20 @@
     },
     "S": {
      "file": "2MDWF2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "7cad64358a8c15720ec7e879bc21eaf70357f218eff17847bf2eee63a4858078",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "f83bbfe51f576cc04be937d4bb5a313380f8197d62bfe853f19e76c3badccdf9",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      129.67,
+      59.29,
+      139.35,
+      139.38
+     ],
+     "correlation_with_game_S": 0.9943,
+     "mae_vs_game_S_1x_box": 2.35
     }
    },
    "verification": {
@@ -1443,12 +1587,20 @@
     },
     "S": {
      "file": "2MELF1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "458d9f2da5abddccd4c5edb7d7d705fa42ed6f2ec74f5a98ff927f58b8faeae5",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "abb271791c89d7b5ec6359d23f2348a521d35fd2164754e0ca323a0bfb34d597",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      110.15,
+      26.18,
+      160.46,
+      160.3
+     ],
+     "correlation_with_game_S": 0.9976,
+     "mae_vs_game_S_1x_box": 2.97
     }
    },
    "verification": {
@@ -1525,12 +1677,20 @@
     },
     "S": {
      "file": "2MGNM1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "09b67faabd4fe6451cd16280ef7e79a743e5d807ff799cbc49a189a355ccc9c1",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "f712fe2477bfa1e941a19879c819938e581beb9b7d6c1a3c5eb3428a436b9c74",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      159.08,
+      124.29,
+      163.66,
+      162.85
+     ],
+     "correlation_with_game_S": 0.9972,
+     "mae_vs_game_S_1x_box": 1.5
     }
    },
    "verification": {
@@ -1591,12 +1751,20 @@
     },
     "S": {
      "file": "2MHAF1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "171db56d748c4f9759b16a902d04611ea0e981a9c6aea4f02cfddee1002671b7",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "ec66a44b910c0f203ca2342afd627fa8f3c3145fb463ac71bed665c368b22111",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      146.37,
+      37.13,
+      127.31,
+      126.64
+     ],
+     "correlation_with_game_S": 0.9976,
+     "mae_vs_game_S_1x_box": 2.28
     }
    },
    "verification": {
@@ -1673,12 +1841,20 @@
     },
     "S": {
      "file": "2MHUM1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "473bb2ddd60a8dcd630a7dde9e919a395253ae1e4667e3f2d84a20a40467b4f4",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "efe9db26d31af1dcc7c0b300dfb0525cb7b3f984dae85b02a05e99f4bd271e34",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      110.33,
+      30.05,
+      160.27,
+      160.19
+     ],
+     "correlation_with_game_S": 0.9993,
+     "mae_vs_game_S_1x_box": 1.4
     }
    },
    "verification": {
@@ -1746,12 +1922,20 @@
     },
     "S": {
      "file": "2MHUM2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "8335e76ff9d7d2b53551462abc5819e420f2430593ad5e258ff08647844196c4",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "488bf51abe096728100700e6aa91944f74b2b3e762da5217e1fe0d79c849f323",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      130.95,
+      7.33,
+      167.43,
+      165.03
+     ],
+     "correlation_with_game_S": 0.9981,
+     "mae_vs_game_S_1x_box": 2.28
     }
    },
    "verification": {
@@ -1828,12 +2012,20 @@
     },
     "S": {
      "file": "2MHUM3_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "08fb07c4131f13bd3748cdc72f5ca4a61e363914d104b2b08b854c6a90bb9621",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "1d9098998edbd99bb76ff75cd91f19786f9b0685763f4d26c7d05c8b386fa687",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      213.41,
+      13.57,
+      120.44,
+      120.06
+     ],
+     "correlation_with_game_S": 0.99,
+     "mae_vs_game_S_1x_box": 3.04
     }
    },
    "verification": {
@@ -1910,12 +2102,20 @@
     },
     "S": {
      "file": "2MHUM4_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "2ba17b8b60bf89ea3f0e17e680e111b91d9ede129d5fec6e24290f61c0f896b0",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "d66c049f2e18f8bb226fe25d860bd639c5fa719e07d9cea7c893f65e08768a32",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      149.26,
+      15.15,
+      116.29,
+      115.72
+     ],
+     "correlation_with_game_S": 0.9914,
+     "mae_vs_game_S_1x_box": 2.94
     }
    },
    "verification": {
@@ -1992,12 +2192,20 @@
     },
     "S": {
      "file": "2MHUM5_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "0336c0e722bfb031f1f334e72d19c8ded928e76aee3afeb7c2741f9e472a6652",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "dd122bb37292987477111a7393c637ca011bc80cda76de2541f4958900d8262e",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      144.36,
+      0.0,
+      128.97,
+      129.3
+     ],
+     "correlation_with_game_S": 0.9983,
+     "mae_vs_game_S_1x_box": 2.56
     }
    },
    "verification": {
@@ -2074,12 +2282,20 @@
     },
     "S": {
      "file": "2MHUM6_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "5bc783c8e706ec5a4b3e6eacd12f459afb5afa050dd4c201f892d39b375dab2f",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "02885cdf709342950eba9929d22f941dff148b1287e4dc01c4508141114c6099",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      161.36,
+      51.45,
+      111.86,
+      112.24
+     ],
+     "correlation_with_game_S": 0.9966,
+     "mae_vs_game_S_1x_box": 3.16
     }
    },
    "verification": {
@@ -2156,12 +2372,20 @@
     },
     "S": {
      "file": "2MHUM7_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "efb927258d9e9cfb90f131e091d4dcbae9d894a3394a57fc6503377c3cad6d7e",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "79dcd9f3ef97e3669c6d0b5ac4f784ebd10b401535e2ad0c31a073ea1337da2d",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      142.45,
+      12.4,
+      117.68,
+      118.75
+     ],
+     "correlation_with_game_S": 0.9933,
+     "mae_vs_game_S_1x_box": 4.29
     }
    },
    "verification": {
@@ -2238,12 +2462,20 @@
     },
     "S": {
      "file": "2MORC1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "0732a2051495a3c085ac5eece5c32cf985b415df62a3c5993f1276814471f327",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "640b86a13b89a37382d94e4f31d82e3ff830d77076eb77deb5998f413b450aeb",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      120.38,
+      4.78,
+      195.82,
+      195.38
+     ],
+     "correlation_with_game_S": 0.9908,
+     "mae_vs_game_S_1x_box": 2.94
     }
    },
    "verification": {
@@ -2311,12 +2543,20 @@
     },
     "S": {
      "file": "2MPAL1_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "915e982d0cf096e62816b9d1b37a354dabe46782ac8d38ebd01e9bdd4b8cdc7c",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "26f2c2b5de9b88e68e89780fb558757cdd512e56ffb7c0d9e0dd4148fb642c92",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      145.9,
+      21.77,
+      171.83,
+      172.41
+     ],
+     "correlation_with_game_S": 0.9983,
+     "mae_vs_game_S_1x_box": 1.64
     }
    },
    "verification": {
@@ -2377,12 +2617,20 @@
     },
     "S": {
      "file": "DFF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "727d23ec4b20fd7a45b108da798beb38749e545e4ea19eec3a818ad0384f4876",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "2ea33af187a2152435008be7f3b5a8cb356c110e9bd02e0fe74f0cdbfddef12b",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      155.57,
+      72.22,
+      160.72,
+      163.52
+     ],
+     "correlation_with_game_S": 0.9914,
+     "mae_vs_game_S_1x_box": 3.59
     }
    },
    "verification": {
@@ -2450,12 +2698,20 @@
     },
     "S": {
      "file": "DMC_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "a0ae87f285ca4b00ca991fff79528c2a21550dc29466506c066ef7170dd91c62",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "47242429883db2445dad4f1ea83905e8759a21f85432c6888cfbb1eb6da8db6a",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      128.18,
+      52.76,
+      160.1,
+      163.17
+     ],
+     "correlation_with_game_S": 0.9984,
+     "mae_vs_game_S_1x_box": 1.93
     }
    },
    "verification": {
@@ -2523,12 +2779,20 @@
     },
     "S": {
      "file": "DMF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "3653b83121788d58c3558f9302687ec150b6be28987c56d71c623d5b46f517df",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "a741004914e28d20932504b3bee1e9f46fbd45bd5b68558d4afb53161ba8736a",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      129.7,
+      60.35,
+      195.96,
+      196.64
+     ],
+     "correlation_with_game_S": 0.9937,
+     "mae_vs_game_S_1x_box": 2.86
     }
    },
    "verification": {
@@ -2596,12 +2860,20 @@
     },
     "S": {
      "file": "DMF2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "a555978eacba2717d415836e19d9889eadb83549ab2a3411d0ae7de07b86fa00",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "9d4b5c1b843d8f6d912fd9a71be8c8078486828f23cf048379aa9ef80ed37f88",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      111.11,
+      0.0,
+      195.82,
+      195.44
+     ],
+     "correlation_with_game_S": 0.9955,
+     "mae_vs_game_S_1x_box": 4.0
     }
    },
    "verification": {
@@ -2669,12 +2941,20 @@
     },
     "S": {
      "file": "DMT_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "ae4be080c6afa8f0a756d1e2137bfe846357b47256433bf9910e4099af285df2",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "518712dae31b5542e3283afc1731276b452743a834c6a7d5676c6224529daa99",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      162.48,
+      10.09,
+      160.26,
+      162.98
+     ],
+     "correlation_with_game_S": 0.9969,
+     "mae_vs_game_S_1x_box": 1.7
     }
    },
    "verification": {
@@ -2742,12 +3022,20 @@
     },
     "S": {
      "file": "EFC_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "b7bc627685e5ee91257a3bc17d25e8ebe873deb3b14ab7c7cf10e9cdd0373297",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "d0fd3a1cc0af138940bf0c4ebf87b5ec57a6e5df554186a34a8b96c874a26f2e",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      171.61,
+      53.55,
+      160.29,
+      160.06
+     ],
+     "correlation_with_game_S": 0.9954,
+     "mae_vs_game_S_1x_box": 1.6
     }
    },
    "verification": {
@@ -2815,12 +3103,20 @@
     },
     "S": {
      "file": "EFF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "84de8ffeaf1aea35c0d6122b1466e7f32a167a2076e98a41904f57d5e57808c2",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "f9ae6ae77a5fc0465d219f7cb6824e5dd30495e423d0cdefeb56de57fcff99c2",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      152.55,
+      23.24,
+      160.33,
+      163.0
+     ],
+     "correlation_with_game_S": 0.9987,
+     "mae_vs_game_S_1x_box": 1.54
     }
    },
    "verification": {
@@ -2888,12 +3184,20 @@
     },
     "S": {
      "file": "EFW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "b895069c8aa6348e0cee605b2202e5a9d75aa41a7f8db552db9af8478307cbe9",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "2de48c3011ffb9a1eb3c71f4a1559d6607e0e35158a9640c4691dbf09e3bfb5a",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      72.3,
+      41.84,
+      160.53,
+      160.4
+     ],
+     "correlation_with_game_S": 0.9978,
+     "mae_vs_game_S_1x_box": 1.8
     }
    },
    "verification": {
@@ -2961,12 +3265,20 @@
     },
     "S": {
      "file": "EFW2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "2fab737e351b5bdb226ea067400078ef72e77741dbe2e03af4cc81090e2ea746",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "cca4357809139bb2d3b9bacf9c26a772cbb530131788bc32556367e804e814ee",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      114.53,
+      7.36,
+      158.47,
+      157.8
+     ],
+     "correlation_with_game_S": 0.9972,
+     "mae_vs_game_S_1x_box": 3.28
     }
    },
    "verification": {
@@ -3034,12 +3346,20 @@
     },
     "S": {
      "file": "EMC_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "fd7f829e3d9940bde3c90c664b8a5d0f2008d7ebaf58738901009e3af133a7c6",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "f12071206a7d82ac1150c1ec942e1687058f342c468e303f65469fb5130925a1",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      144.84,
+      30.61,
+      160.22,
+      160.27
+     ],
+     "correlation_with_game_S": 0.9971,
+     "mae_vs_game_S_1x_box": 0.77
     }
    },
    "verification": {
@@ -3107,12 +3427,20 @@
     },
     "S": {
      "file": "EMF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "1948f758885ae56be52686d8c789c1551c40249658e5bed07dbd9b6bc4c09e9e",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "faa0e02c0db3f6c376ef0ef0eb6d6b580a28ab91688ec74a345daaa8d616cf52",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      109.14,
+      14.25,
+      159.98,
+      162.68
+     ],
+     "correlation_with_game_S": 0.9985,
+     "mae_vs_game_S_1x_box": 1.46
     }
    },
    "verification": {
@@ -3180,12 +3508,20 @@
     },
     "S": {
      "file": "EMF2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "cf04f84918d190f4089215db547fa36e9121c8441f46d1d678178aaf08fce7f1",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "1eaf96b44ef6e28d5995bd0b751a2ba9dedb4830515f84739e20b4d82fc83eaa",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      152.7,
+      30.78,
+      159.91,
+      159.83
+     ],
+     "correlation_with_game_S": 0.9753,
+     "mae_vs_game_S_1x_box": 4.84
     }
    },
    "verification": {
@@ -3253,12 +3589,20 @@
     },
     "S": {
      "file": "EMT_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "e7116b9d4eb424c5971d592a30faf08955d452a0f5e99c288a0b445281c2a068",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "8047548a1013b285418e131c7a99567365c2c368456e7b6f343978a6b2be639b",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      126.48,
+      45.41,
+      158.75,
+      160.57
+     ],
+     "correlation_with_game_S": 0.9864,
+     "mae_vs_game_S_1x_box": 6.27
     }
    },
    "verification": {
@@ -3326,12 +3670,20 @@
     },
     "S": {
      "file": "EMW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "518a3ebb3fe7298a98db1b3dedec5672fda557304aeca7f0035f1e7bdfc29c06",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "0fd606d2364387f9aaed7dcb54be6a765579f134040e4bb64ec0878b51f07997",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      166.15,
+      49.29,
+      160.43,
+      162.36
+     ],
+     "correlation_with_game_S": 0.9971,
+     "mae_vs_game_S_1x_box": 1.5
     }
    },
    "verification": {
@@ -3399,12 +3751,20 @@
     },
     "S": {
      "file": "GFW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "a0587f55a60f51329028dad415b0297ed2d100131a179cb9ab9444e8bbc2858d",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "b000bda484c8f40761f58db96a5136013ac38d0f183e5abab3a45d34eec457b1",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      152.7,
+      30.48,
+      160.27,
+      160.12
+     ],
+     "correlation_with_game_S": 0.9859,
+     "mae_vs_game_S_1x_box": 3.45
     }
    },
    "verification": {
@@ -3472,12 +3832,20 @@
     },
     "S": {
      "file": "GMT_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "2f0a874572837c8a6fd6d5b60286e7cb4abba909d1f8ec89a22248a060106ff6",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "1098e2f76714fb530db567fff226696a65593ef41a63e9aea18f37f28b462669",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      173.79,
+      44.91,
+      160.27,
+      163.07
+     ],
+     "correlation_with_game_S": 0.9964,
+     "mae_vs_game_S_1x_box": 2.17
     }
    },
    "verification": {
@@ -3545,12 +3913,20 @@
     },
     "S": {
      "file": "GMW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "6cde40218a2940d194417b65aa199d9c5d0041c19c141190d30706bc89f03e44",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "d4174ac36057cb80676a1cb37d13851716ff4c8f74ca244b9703fcb6824d25c4",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      151.66,
+      104.33,
+      160.61,
+      162.22
+     ],
+     "correlation_with_game_S": 0.9905,
+     "mae_vs_game_S_1x_box": 3.49
     }
    },
    "verification": {
@@ -3618,12 +3994,20 @@
     },
     "S": {
      "file": "HAFF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "c682dae66280287297065679a25bb9ddcc25878b697ee1cf1d3179e2c9e22984",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "0d2e680442b3c170eeff9830ed86cdb10bd61d53ad087ef89674b7c5f1c765f5",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      167.68,
+      23.01,
+      160.29,
+      160.04
+     ],
+     "correlation_with_game_S": 0.9987,
+     "mae_vs_game_S_1x_box": 1.55
     }
    },
    "verification": {
@@ -3691,12 +4075,20 @@
     },
     "S": {
      "file": "HAFT_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "8a599251b96cc1c4c122e284383c18787126dc16f3c9e8b15ea435372eeb6a3f",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "d35ac5c611b5afb0277b137a8fe9c7d181f380432601b6643b9c6f64d69b7b01",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      144.78,
+      72.47,
+      160.32,
+      160.27
+     ],
+     "correlation_with_game_S": 0.9985,
+     "mae_vs_game_S_1x_box": 1.31
     }
    },
    "verification": {
@@ -3764,12 +4156,20 @@
     },
     "S": {
      "file": "HAMF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "05c7247abe10553d031b16ced58c582535f2b669587db1596174a646c3eee4de",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "3475a5fd263b1f241e34a0c9177ae50a3fb7518ed2e78a7bdba6c8891f9ee182",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      109.04,
+      56.88,
+      160.16,
+      162.57
+     ],
+     "correlation_with_game_S": 0.9968,
+     "mae_vs_game_S_1x_box": 2.18
     }
    },
    "verification": {
@@ -3837,12 +4237,20 @@
     },
     "S": {
      "file": "HAMT_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "b71b34cb0b9be01f4fc3eee39918c5db00dfdc9e7724c85daa052e4cd20c9781",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "3642f6f7aa896e6e4300de250e0d5411f5be73390241949cff50fc3d2258d701",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      129.94,
+      49.31,
+      159.8,
+      160.4
+     ],
+     "correlation_with_game_S": 0.9971,
+     "mae_vs_game_S_1x_box": 1.16
     }
    },
    "verification": {
@@ -3910,12 +4318,20 @@
     },
     "S": {
      "file": "HEFB_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "8a54f0f39769a321b4ca5dc9685712948b5de9fe286bfaa8099c18b29b34d02f",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "0eb6d95a72527d023b03fd0e0aa1200c252f2547d73a00d69e31fd42b78f25ae",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      80.15,
+      68.7,
+      160.57,
+      160.1
+     ],
+     "correlation_with_game_S": 0.9965,
+     "mae_vs_game_S_1x_box": 2.87
     }
    },
    "verification": {
@@ -3983,12 +4399,20 @@
     },
     "S": {
      "file": "HEFC_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "d065b9a5d8dd276ffe346381a110002ee8b46f3340cc1de69170ce47396b1129",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "2a8f6cd7a6f3e31bacab28dbcd3a8bd41203ed81f170f87971782f97cc14c3cf",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      158.81,
+      17.72,
+      160.25,
+      163.05
+     ],
+     "correlation_with_game_S": 0.9986,
+     "mae_vs_game_S_1x_box": 1.58
     }
    },
    "verification": {
@@ -4056,12 +4480,20 @@
     },
     "S": {
      "file": "HEFF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "d3e3355f2378feea5b58057af54be4d6a34cd7978b15ad0dea262695a5b6a5f6",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "e8114ff3cf8f8c2ada3780a40abaed75bdae62aea583658c2b93328bae9600e8",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      132.05,
+      33.59,
+      159.85,
+      162.92
+     ],
+     "correlation_with_game_S": 0.9975,
+     "mae_vs_game_S_1x_box": 1.55
     }
    },
    "verification": {
@@ -4129,12 +4561,20 @@
     },
     "S": {
      "file": "HEFW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "8cf31d87c62b8f25a2b3c73c82d3e655f5d2bc8809a9921543be64400a07486b",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "cf40c80d3ddfedc8aede83d151b3ab57344cb6efbf826aee1268403cb092d3b5",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      60.87,
+      26.76,
+      160.56,
+      160.28
+     ],
+     "correlation_with_game_S": 0.9975,
+     "mae_vs_game_S_1x_box": 0.88
     }
    },
    "verification": {
@@ -4202,12 +4642,20 @@
     },
     "S": {
      "file": "HEMF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "1ffa9cda5f898ac7a79a905c0f71515e1d206b3f7bd95dadecc4e8832235fda1",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "4bf9a82c8d2dbfc5274132278e3e2ae507ba694e38615b02ec23100611733e35",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      132.41,
+      18.08,
+      159.71,
+      162.89
+     ],
+     "correlation_with_game_S": 0.9585,
+     "mae_vs_game_S_1x_box": 3.73
     }
    },
    "verification": {
@@ -4275,12 +4723,20 @@
     },
     "S": {
      "file": "HEMT_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "5bd79c6f4c899e9cb197102a2736e640a410f6382a3a2d8a311e4f4dcfd8f3de",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "52a080e00ac92ce860a181502e77c021e40dd72914c7b6791ef09802f4d03420",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      112.94,
+      29.42,
+      160.01,
+      163.03
+     ],
+     "correlation_with_game_S": 0.9957,
+     "mae_vs_game_S_1x_box": 1.35
     }
    },
    "verification": {
@@ -4348,12 +4804,20 @@
     },
     "S": {
      "file": "HEMW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "b20570682a03e275f742eff4532b7562eedfc5e6f141ebc058f80c1189ea0179",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "5e6b63bbcb1a33e417f6977465aa23a67ec1fcbd6b1513f228e91815f1d5054d",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      102.73,
+      77.5,
+      160.38,
+      162.97
+     ],
+     "correlation_with_game_S": 0.9974,
+     "mae_vs_game_S_1x_box": 1.2
     }
    },
    "verification": {
@@ -4421,12 +4885,20 @@
     },
     "S": {
      "file": "HFD_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "7498ed2624c236e0e7df591020c68d4f57e832b2f460cfa2135535e45b316013",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "ff674d351047bdec67a9fa215ffbfa07847adc6ad1d4d3b568bf2c833be2da54",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      117.57,
+      64.27,
+      160.9,
+      160.3
+     ],
+     "correlation_with_game_S": 0.9749,
+     "mae_vs_game_S_1x_box": 5.39
     }
    },
    "verification": {
@@ -4494,12 +4966,20 @@
     },
     "S": {
      "file": "HFF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "73ea9cdb44a6deea64ae8005272d1ef0f6af5b880e69cffc0ee51c0cfc64e3cc",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "7e2be984ef42d05f6557a63440f62fcfa237c4dd82fa82424d80728756dceba1",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      146.93,
+      56.64,
+      160.63,
+      162.91
+     ],
+     "correlation_with_game_S": 0.9966,
+     "mae_vs_game_S_1x_box": 1.56
     }
    },
    "verification": {
@@ -4567,12 +5047,20 @@
     },
     "S": {
      "file": "HFF2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "32951f1f6ca86dce70442d80023cf7089efa2dcee54e3d5b05a11b7ad0ea2650",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "487d709f3f44bb6c753b838851bb58516d14048690b7df16073824a0ce1dc957",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      137.54,
+      22.84,
+      160.35,
+      160.41
+     ],
+     "correlation_with_game_S": 0.9979,
+     "mae_vs_game_S_1x_box": 1.36
     }
    },
    "verification": {
@@ -4640,12 +5128,20 @@
     },
     "S": {
      "file": "HFT_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "45894e8333a30d5b0a1ef22a2bb8a1884cac1ec14efef294dec3018dfb4c1f22",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "530c925ade52d7baa9e82fdfc70902f9f3d3a6dc8f110e42b3df7cd6ef84c2c3",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      137.24,
+      15.49,
+      160.17,
+      159.61
+     ],
+     "correlation_with_game_S": 0.9992,
+     "mae_vs_game_S_1x_box": 1.68
     }
    },
    "verification": {
@@ -4713,12 +5209,20 @@
     },
     "S": {
      "file": "HFT2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "a49d178bd22f2b8f4a915d739724a36c5a260bb6ddae891293e48cb5303c9e87",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "ae20426a3018e081b522a87db40660519ce2516158cc3e4c805cf1a533f7af5c",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      106.66,
+      42.05,
+      160.31,
+      160.05
+     ],
+     "correlation_with_game_S": 0.9983,
+     "mae_vs_game_S_1x_box": 2.14
     }
    },
    "verification": {
@@ -4786,12 +5290,20 @@
     },
     "S": {
      "file": "HFW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "7701c583a9640d05829c266a3e29c2edd7e030d61821e06b4af8010a2ebc635a",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "08df383e7d8015d9b1d22d6f35ef32ec661e85b4023e02afddca79e3aa9cd147",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      139.52,
+      25.63,
+      160.24,
+      163.01
+     ],
+     "correlation_with_game_S": 0.9985,
+     "mae_vs_game_S_1x_box": 1.16
     }
    },
    "verification": {
@@ -4859,12 +5371,20 @@
     },
     "S": {
      "file": "HFW2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "e0083dbedcd517910a6f0070c7079b10c0f8decf6cda1a02b5d2637752ea6d28",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "39c43680bd22022c980f0351c32e6cb3a6e33424739b0af1eaf35a2151f89000",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      104.12,
+      30.51,
+      220.34,
+      220.02
+     ],
+     "correlation_with_game_S": 0.9962,
+     "mae_vs_game_S_1x_box": 3.77
     }
    },
    "verification": {
@@ -4932,12 +5452,20 @@
     },
     "S": {
      "file": "HFW3_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "c5b622e79c2b95705a0624c7322ea2ad7db2deb82698dd0733c6d9cbedbd2263",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "936c93dfe18669665fc13cd97534bc92858018fc5ac2422f2a12f606485a3b03",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      171.27,
+      23.01,
+      167.64,
+      163.23
+     ],
+     "correlation_with_game_S": 0.9971,
+     "mae_vs_game_S_1x_box": 2.61
     }
    },
    "verification": {
@@ -5005,12 +5533,20 @@
     },
     "S": {
      "file": "HMB_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "0f282cee04a9fc399c0a3c6e62c8c393bf8af4ea0822e3cdadd1919efd9f28e8",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "5acc805ffbf27af90002ffbb3cbe39274459364c975b4a5b9f22c592811f6705",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      141.52,
+      38.04,
+      160.05,
+      160.29
+     ],
+     "correlation_with_game_S": 0.9932,
+     "mae_vs_game_S_1x_box": 4.54
     }
    },
    "verification": {
@@ -5078,12 +5614,20 @@
     },
     "S": {
      "file": "HMB2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "92dfac7eb8759b410764fb13a7c8924ef342bbb808b9232b9fc81905c15f37bf",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "110f6b7abf245c42d649275b42796232a5f979b52df3f46af75656063400e8a2",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      148.64,
+      0.36,
+      160.11,
+      160.06
+     ],
+     "correlation_with_game_S": 0.9983,
+     "mae_vs_game_S_1x_box": 1.7
     }
    },
    "verification": {
@@ -5151,12 +5695,20 @@
     },
     "S": {
      "file": "HMC_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "4d45bdec191ef37b69c30631616317a25046e1d37c8dc79226df34b3f9a868b0",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "b5c90545878dbe0cd6ac74a7d024a690d742c5f882aaa343bcac3ae272c3ff28",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      118.63,
+      28.97,
+      169.73,
+      171.08
+     ],
+     "correlation_with_game_S": 0.9946,
+     "mae_vs_game_S_1x_box": 3.9
     }
    },
    "verification": {
@@ -5224,12 +5776,20 @@
     },
     "S": {
      "file": "HMC2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "96b6cdf1dc69e4398a08eb87c082a9f4dc9168dcfd774bdda8ed6f00eec5b9e7",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "405717100ae41d25ed1b9f303bc564504a8b21d06c5d9b3a47f02e9f0172f2b4",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      138.51,
+      42.09,
+      149.34,
+      155.48
+     ],
+     "correlation_with_game_S": 0.9605,
+     "mae_vs_game_S_1x_box": 10.8
     }
    },
    "verification": {
@@ -5297,12 +5857,20 @@
     },
     "S": {
      "file": "HMC3_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "58aef30368b0e8838f972c6a0ae3e3787eb26ee27cd40e5414468927cf9eb20a",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "0655a9233a9f5d7f07bbe963db6e13bf50c365c2394064553a77e0130e027bd4",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      122.18,
+      38.66,
+      168.05,
+      163.13
+     ],
+     "correlation_with_game_S": 0.9942,
+     "mae_vs_game_S_1x_box": 3.63
     }
    },
    "verification": {
@@ -5370,12 +5938,20 @@
     },
     "S": {
      "file": "HMC4_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "b4eb98bd9d29f6c3c618c6f3c64928af364c06bde0dbdb044e050b8aa4da5356",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "a7d7c9bdda7782467811b86408aca9a23b6b56303b589b61f8212ddfb888ddbb",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      143.73,
+      68.6,
+      160.81,
+      160.02
+     ],
+     "correlation_with_game_S": 0.9966,
+     "mae_vs_game_S_1x_box": 2.06
     }
    },
    "verification": {
@@ -5443,12 +6019,20 @@
     },
     "S": {
      "file": "HMF_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "217945b76ed958378905b01b517e489d932b32f104ff6ad7d671c8b4a78170b0",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "f6bba9a3c61f589c3aaec7d672921bbcc1ebf3b9a4d825ecf8308c6937ceee5f",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      137.5,
+      7.79,
+      159.94,
+      163.03
+     ],
+     "correlation_with_game_S": 0.9983,
+     "mae_vs_game_S_1x_box": 0.99
     }
    },
    "verification": {
@@ -5516,12 +6100,20 @@
     },
     "S": {
      "file": "HMF2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "951e66a2cb0296a9c4fb13bfca72ec5c7f956c76214e2c2d9ff3c26faafb1501",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "5dc4d0e207970e9fc99fd9fc759a2df3c99fa8d1a9ea86980bf698010425ed75",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      63.48,
+      60.81,
+      159.8,
+      162.65
+     ],
+     "correlation_with_game_S": 0.9973,
+     "mae_vs_game_S_1x_box": 0.94
     }
    },
    "verification": {
@@ -5589,12 +6181,20 @@
     },
     "S": {
      "file": "HMF3_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "f42b321aa4599e9b687bb81e7c0589956ad1d170caf063b41619864c3a86e868",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "27a6b8b2b931be7b99db21faf5b53302567bdaa89a4d4f262ee0534d0b6a3c2c",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      152.66,
+      38.19,
+      160.13,
+      160.04
+     ],
+     "correlation_with_game_S": 0.9968,
+     "mae_vs_game_S_1x_box": 1.7
     }
    },
    "verification": {
@@ -5662,12 +6262,20 @@
     },
     "S": {
      "file": "HMF4_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "7055533b43a17e8d19eff09d189b1a5d8f384817e6eb5d3c826f8b53ae4f7046",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "afbd71dd72b0b793a261d24de61f0926821385608b682fad996d31133a521b72",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      143.17,
+      31.41,
+      168.36,
+      162.3
+     ],
+     "correlation_with_game_S": 0.994,
+     "mae_vs_game_S_1x_box": 1.6
     }
    },
    "verification": {
@@ -5735,12 +6343,20 @@
     },
     "S": {
      "file": "HMF5_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "e2fd1f0edce3b5cfc6d9418a2f0e9f78e47f02c37fe02a610805ff8764544aea",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "1d23fe05dec41da35bebdb5f461f17d12a3f262adb1b82f39b61034a0d42e25a",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      114.31,
+      26.96,
+      160.14,
+      160.15
+     ],
+     "correlation_with_game_S": 0.998,
+     "mae_vs_game_S_1x_box": 2.43
     }
    },
    "verification": {
@@ -5808,12 +6424,20 @@
     },
     "S": {
      "file": "HMF6_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "9441371e9318bb9657a7648281068ccd8bbad264b03b1151e5b470179dbbb5e2",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "69409bfe4a3a9caee39f70ca909f81bf48c47cc3c147c56446658766081ec0af",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      118.2,
+      51.53,
+      160.32,
+      160.25
+     ],
+     "correlation_with_game_S": 0.9951,
+     "mae_vs_game_S_1x_box": 3.61
     }
    },
    "verification": {
@@ -5881,12 +6505,20 @@
     },
     "S": {
      "file": "HMF7_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "0728c98cee1d86267fd35973d3283d8604f24250eca20d61e7f84c29e7f3dfc6",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "3a5ea6f43ac19f85d0777e138d7391b5d2ca59b2f35ca2d9aca4cd7222e0d508",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      155.35,
+      41.93,
+      160.03,
+      159.78
+     ],
+     "correlation_with_game_S": 0.9913,
+     "mae_vs_game_S_1x_box": 2.02
     }
    },
    "verification": {
@@ -5954,12 +6586,20 @@
     },
     "S": {
      "file": "HMW_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "3b0d8b64f5d82d4e2f3d62a2bb47e645f9b26ab32dd49f8e0754d2469208022a",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "4a8be7bf497a314d517ee35c8ab6b5e69de2a26e63494329193024647d6b8005",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      129.71,
+      66.19,
+      160.29,
+      162.93
+     ],
+     "correlation_with_game_S": 0.9962,
+     "mae_vs_game_S_1x_box": 1.23
     }
    },
    "verification": {
@@ -6027,12 +6667,20 @@
     },
     "S": {
      "file": "HMW2_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "7b9e8e2385282e4dae3a37a348984bf42effd1ce390a3a59ef52163f94e506a0",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "70f0d881498ce59fba3b838a14968b04a39557e008bf233b2c5abaee66f2201b",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      102.87,
+      22.53,
+      160.26,
+      160.49
+     ],
+     "correlation_with_game_S": 0.9992,
+     "mae_vs_game_S_1x_box": 1.69
     }
    },
    "verification": {
@@ -6100,12 +6748,20 @@
     },
     "S": {
      "file": "HMW3_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "dc1997336e5a9b83ae2dca9fe84aba765bdfbfc3f9bc01ecb865c15119e81947",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "2f1f0d9d13b071b7a25ed7755e6072bfe420eead75831fd6f13f47af44cb38be",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      140.91,
+      38.25,
+      160.35,
+      160.13
+     ],
+     "correlation_with_game_S": 0.9989,
+     "mae_vs_game_S_1x_box": 1.71
     }
    },
    "verification": {
@@ -6173,12 +6829,20 @@
     },
     "S": {
      "file": "HMW4_S.BMP",
-     "width": 42,
-     "height": 42,
+     "width": 168,
+     "height": 168,
      "bit_count": 24,
-     "bytes": 5432,
-     "sha256": "e24f8ae0096326310fc4d5a139a0bd99d0e714edc15202cf4fa7980d70859a3b",
-     "note": "original IWD2 sidebar crop, byte-identical (unchanged)"
+     "bytes": 84726,
+     "sha256": "70da30888e366cab3516826db966027fcc64649dcb1220b8ab7848e854518493",
+     "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
+     "crop_box_px_in_L": [
+      110.11,
+      55.23,
+      162.95,
+      160.99
+     ],
+     "correlation_with_game_S": 0.9437,
+     "mae_vs_game_S_1x_box": 8.28
     }
    },
    "verification": {

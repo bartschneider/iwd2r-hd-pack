@@ -11,4 +11,4 @@
 
 Community collection mirror: https://forums.beamdog.com/discussion/62178/original-portraits-from-icewind-dale-2 — https://yadi.sk/d/gX6aN2iWy7ak8
 
-`_S.BMP` (42x42) files are the original IWD2 sidebar portraits, unchanged.
+`_S.BMP` (168x168) files are cut from the `_L.BMP` of the same name; the credit is that picture's.

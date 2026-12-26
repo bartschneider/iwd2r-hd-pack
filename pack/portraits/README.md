@@ -5,8 +5,8 @@ Derived from Icewind Dale II's own portrait art (fan work, non-commercial, free,
 ## Layout
 
 - `<ID>_L.BMP` — 420x660, 24-bit uncompressed BMP (large / character-record portrait).
-- `<ID>_S.BMP` — 42x42, 24-bit uncompressed BMP (side-bar portrait). The original IWD2 `_S` crop is carried unchanged: the IWD2 L and S crops differ, 42x42 is already native, and no higher-resolution side-bar source exists; the ledger procedure says to keep the original S when no candidate improves readability.
-- Keys are the original `ARTport.bif` resource names (`<ID>_L`, `<ID>_S`), so the files can replace the game resources one-for-one.
+- `<ID>_S.BMP` — 168x168, 24-bit uncompressed BMP (the party's portrait beside the action bar). Four times the game's 42x42. The game's small picture is a close-up of the large one, so this is the same close-up cut from `<ID>_L.BMP`, with the small one's mean colour and contrast (`pipeline/portrait_small.py`).
+- Keys are the original `ARTport.bif` resource names (`<ID>_L`, `<ID>_S`), so iwd2r finds them by name. They are not the size the original game reads: use them with iwd2r's `HD Pack` option, not as game files.
 
 ## Summary
 

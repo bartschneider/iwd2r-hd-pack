@@ -1,7 +1,7 @@
 # HD portrait pack — all 83 (Beamdog IWD:EE 59, artist 10, SeedVR2 14)
 
 **Date:** 2026-12-26 · **Issue:** thierbig/iwd2r-hd-pack#31
-**Branch:** `portraits/all-83` (off upstream/main `a9cf601`) · **PR target:** `thierbig/iwd2r-hd-pack` `main`
+**Branch:** `portraits/all-83` (off upstream/main `a9cf601`) · **PR:** [thierbig/iwd2r-hd-pack#41](https://github.com/thierbig/iwd2r-hd-pack/pull/41)
 **Script (repo):** `pipeline/portrait_pack.py` (`upscale`, `build`, `sheets`)
 **Metrics (repo):** `pipeline/experiments/portraits-pack-metrics.json`
 **Manifest (repo):** `pack/portraits/manifest.json` (per-portrait id, source, url, transform, sha256)

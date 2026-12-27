@@ -1,7 +1,7 @@
 # HD interface — first batch: 18 panels, 2 button sets at 4x (SeedVR2 7B INT8 + `pst`)
 
 **Date:** 2026-12-27 · **Issue:** thierbig/iwd2r-hd-pack#46 · **Policy:** [`pipeline/fidelity.md`](../fidelity.md) (UI chrome row)
-**Branch:** `ui/interface-first-batch` (off upstream/main `7072bf7`, `pack_ui.py` / #46 / #47 / #48 merged) · **PR target:** `thierbig/iwd2r-hd-pack` `main`
+**Branch:** `ui/interface-first-batch` (off upstream/main `7072bf7`, `pack_ui.py` / #46 / #47 / #48 merged) · **PR:** [thierbig/iwd2r-hd-pack#49](https://github.com/thierbig/iwd2r-hd-pack/pull/49)
 **Script (repo):** `pipeline/ui_upscale_seedvr2.py` (`upscale`, `sheets`)
 **Metrics (repo):** `pipeline/experiments/ui-first-batch-metrics.json` (scratch copy: `~/hd-exp/ui/work/metrics.json`)
 **Pack assets (repo):** `pack/ui/` — 18 `.HDM` panels/screens + 2 `.HDB` button sets (112 MB, 162 pictures) + `README.md`

@@ -1,0 +1,1247 @@
+{
+ "issue": "thierbig/iwd2r-hd-pack#43",
+ "branch": "areas/targos-rest",
+ "recipe": {
+  "model": "seedvr2_7b_int8_convrot.safetensors",
+  "vae": "seedvr2_ema_vae_fp16.safetensors",
+  "scale": 4,
+  "seed": 959948902156062,
+  "steps": 1,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "denoise": 1.0,
+  "pre_resize": "lanczos x4",
+  "vae_tile": 512,
+  "vae_overlap": 128,
+  "color_correction": "pst true_colours sigma=2.0",
+  "sigma": 2.0,
+  "weight_dtype": "default (INT8 convrot, bf16 manual cast)",
+  "device": "mps"
+ },
+ "grid": {
+  "crop": 1024,
+  "overlap": 128
+ },
+ "totals": {
+  "areas": 17,
+  "maps": 25,
+  "grid_slots": 101,
+  "unique_crops_run": 94,
+  "inference_fresh_s": 11939.3,
+  "sum_area_wall_s": 12135.6,
+  "batch_wall_s": 12192.0,
+  "source_px_per_s": 8256.0
+ },
+ "areas": {
+  "AR1001": {
+   "size_1x": [
+    1408,
+    1088
+   ],
+   "size_4x": [
+    5632,
+    4352
+   ],
+   "tiles": [
+    22,
+    17
+   ],
+   "grid_xs": [
+    0,
+    384
+   ],
+   "grid_ys": [
+    0,
+    64
+   ],
+   "crops_per_map": 4,
+   "maps": 1,
+   "grid_runs": 4,
+   "unique_crops_run": 4,
+   "inference_fresh_s": 1665.1,
+   "mean_crop_s": 416.3,
+   "median_crop_s": 123.2,
+   "total_wall_s": 1673.0,
+   "base_diff_1x_mean_abs": 1.556,
+   "base_1x_box_mae": 1.556,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     29.23,
+     23.13,
+     15.15
+    ],
+    "std": 35.13,
+    "pct_near_black": 0.28,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1001.png": {
+     "bytes": 23988287,
+     "sha256": "0c00be9180f640d955c2b9e2cc93a31c3a699769832ca432c26f6983fae91d9b"
+    }
+   },
+   "inputs": {
+    "AR1001.png": {
+     "bytes": 1097782,
+     "sha256": "1ed35a14ccdbb9280c9a39b0e99e37fd3e87bb0ca9821720a582e89cffc2fc2a"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1001/pack/AR1001.HDT: 374 of 374 tiles, 23 MB; differs from the original by 1.56 levels at 1x"
+  },
+  "AR1002": {
+   "size_1x": [
+    1408,
+    1088
+   ],
+   "size_4x": [
+    5632,
+    4352
+   ],
+   "tiles": [
+    22,
+    17
+   ],
+   "grid_xs": [
+    0,
+    384
+   ],
+   "grid_ys": [
+    0,
+    64
+   ],
+   "crops_per_map": 4,
+   "maps": 2,
+   "grid_runs": 8,
+   "unique_crops_run": 8,
+   "inference_fresh_s": 985.2,
+   "mean_crop_s": 123.2,
+   "median_crop_s": 124.7,
+   "total_wall_s": 997.6,
+   "base_diff_1x_mean_abs": 1.386,
+   "base_1x_box_mae": 1.386,
+   "alt_diff_1x_mean_abs": 1.393,
+   "alt_1x_box_mae": 1.393,
+   "alt_cells": 6,
+   "alt_cells_changed_1x": 6,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     17.7,
+     14.31,
+     10.41
+    ],
+    "std": 19.91,
+    "pct_near_black": 0.36,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     17.75,
+     14.36,
+     10.46
+    ],
+    "std": 20.01,
+    "pct_near_black": 0.36,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR1002.png": {
+     "bytes": 23196171,
+     "sha256": "3d261089600388896a0982de027e8f0e650dbe691c21a7a8e7b0df4bb06678a4"
+    },
+    "AR1002-alt.png": {
+     "bytes": 23218977,
+     "sha256": "ddaf16cfd5afdc0f28beb2507cbbf364bc2cfeca45ece96706fd6b594539670f"
+    }
+   },
+   "inputs": {
+    "AR1002.png": {
+     "bytes": 899935,
+     "sha256": "7bdf67108bef139eef85019d7d05ed1798f7915e97d718e0ef310bbc7fe26f96"
+    },
+    "AR1002-alt.png": {
+     "bytes": 900943,
+     "sha256": "7865cd8a17448c54e884d06fe63cdeef716a7534f0f8c3177d69283373078d15"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1002/pack/AR1002.HDT: 380 of 380 tiles, 23 MB; differs from the original by 1.39 levels at 1x"
+  },
+  "AR1003": {
+   "size_1x": [
+    1024,
+    576
+   ],
+   "size_4x": [
+    4096,
+    2304
+   ],
+   "tiles": [
+    16,
+    9
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 2,
+   "grid_runs": 2,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 63.4,
+   "mean_crop_s": 63.4,
+   "median_crop_s": 63.4,
+   "total_wall_s": 66.5,
+   "base_diff_1x_mean_abs": 1.308,
+   "base_1x_box_mae": 1.308,
+   "alt_diff_1x_mean_abs": 1.308,
+   "alt_1x_box_mae": 1.308,
+   "alt_cells": 1,
+   "alt_cells_changed_1x": 0,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     18.21,
+     15.11,
+     9.22
+    ],
+    "std": 24.86,
+    "pct_near_black": 0.21,
+    "pct_white": 0.01,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     18.21,
+     15.11,
+     9.22
+    ],
+    "std": 24.86,
+    "pct_near_black": 0.21,
+    "pct_white": 0.01,
+    "ok": true
+   },
+   "outputs": {
+    "AR1003.png": {
+     "bytes": 7824159,
+     "sha256": "231c6b7b3213acd38cf34389f54866d1380e12d02c055d2b58be0050eac69ac5"
+    },
+    "AR1003-alt.png": {
+     "bytes": 7824159,
+     "sha256": "231c6b7b3213acd38cf34389f54866d1380e12d02c055d2b58be0050eac69ac5"
+    }
+   },
+   "inputs": {
+    "AR1003.png": {
+     "bytes": 335976,
+     "sha256": "ec7d015f135f3bb77816736487a214f445def1ef7d1400b0653e4b785dc3c87f"
+    },
+    "AR1003-alt.png": {
+     "bytes": 335976,
+     "sha256": "ec7d015f135f3bb77816736487a214f445def1ef7d1400b0653e4b785dc3c87f"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1003/pack/AR1003.HDT: 145 of 145 tiles, 8 MB; differs from the original by 1.31 levels at 1x"
+  },
+  "AR1004": {
+   "size_1x": [
+    640,
+    512
+   ],
+   "size_4x": [
+    2560,
+    2048
+   ],
+   "tiles": [
+    10,
+    8
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 2,
+   "grid_runs": 2,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 34.5,
+   "mean_crop_s": 34.5,
+   "median_crop_s": 34.5,
+   "total_wall_s": 36.2,
+   "base_diff_1x_mean_abs": 1.449,
+   "base_1x_box_mae": 1.449,
+   "alt_diff_1x_mean_abs": 1.449,
+   "alt_1x_box_mae": 1.449,
+   "alt_cells": 1,
+   "alt_cells_changed_1x": 0,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     18.08,
+     13.78,
+     8.86
+    ],
+    "std": 23.37,
+    "pct_near_black": 0.58,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     18.08,
+     13.78,
+     8.86
+    ],
+    "std": 23.37,
+    "pct_near_black": 0.58,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR1004.png": {
+     "bytes": 5197968,
+     "sha256": "76d463921eef46bbb96f246b686913836c5a392c6d9555db3b5b3b061adee09d"
+    },
+    "AR1004-alt.png": {
+     "bytes": 5197968,
+     "sha256": "76d463921eef46bbb96f246b686913836c5a392c6d9555db3b5b3b061adee09d"
+    }
+   },
+   "inputs": {
+    "AR1004.png": {
+     "bytes": 167443,
+     "sha256": "02d691fbdc1387586e6a26258d199f0c62f03fb9be3f250ddc865b82ee888423"
+    },
+    "AR1004-alt.png": {
+     "bytes": 167443,
+     "sha256": "02d691fbdc1387586e6a26258d199f0c62f03fb9be3f250ddc865b82ee888423"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1004/pack/AR1004.HDT: 81 of 81 tiles, 5 MB; differs from the original by 1.45 levels at 1x"
+  },
+  "AR1005": {
+   "size_1x": [
+    640,
+    512
+   ],
+   "size_4x": [
+    2560,
+    2048
+   ],
+   "tiles": [
+    10,
+    8
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 1,
+   "grid_runs": 1,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 35.7,
+   "mean_crop_s": 35.7,
+   "median_crop_s": 35.7,
+   "total_wall_s": 37.0,
+   "base_diff_1x_mean_abs": 1.259,
+   "base_1x_box_mae": 1.259,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     24.43,
+     15.58,
+     9.7
+    ],
+    "std": 30.46,
+    "pct_near_black": 0.17,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1005.png": {
+     "bytes": 3798876,
+     "sha256": "41918cf087339f44b4491f146a38aaf685257a3ebad3de07eec03029050ab1ac"
+    }
+   },
+   "inputs": {
+    "AR1005.png": {
+     "bytes": 159571,
+     "sha256": "f0485af3377a209a2884f948ff5f7614528e986b3062f025ea371dda8eb53b73"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1005/pack/AR1005.HDT: 80 of 80 tiles, 4 MB; differs from the original by 1.26 levels at 1x"
+  },
+  "AR1006": {
+   "size_1x": [
+    640,
+    512
+   ],
+   "size_4x": [
+    2560,
+    2048
+   ],
+   "tiles": [
+    10,
+    8
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 1,
+   "grid_runs": 1,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 35.9,
+   "mean_crop_s": 35.9,
+   "median_crop_s": 35.9,
+   "total_wall_s": 36.6,
+   "base_diff_1x_mean_abs": 1.14,
+   "base_1x_box_mae": 1.14,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     23.74,
+     15.84,
+     9.55
+    ],
+    "std": 29.82,
+    "pct_near_black": 0.23,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1006.png": {
+     "bytes": 3675012,
+     "sha256": "2a8af10aa5ba32759ab134c1872a8a288e34c4d9c89b1824f10e525e2dbc34db"
+    }
+   },
+   "inputs": {
+    "AR1006.png": {
+     "bytes": 154728,
+     "sha256": "dfce6fdb24b1f53cd69339898c986555739247fbe0ed2b5c135701b8f74b09be"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1006/pack/AR1006.HDT: 80 of 80 tiles, 4 MB; differs from the original by 1.14 levels at 1x"
+  },
+  "AR1007": {
+   "size_1x": [
+    2944,
+    1152
+   ],
+   "size_4x": [
+    11776,
+    4608
+   ],
+   "tiles": [
+    46,
+    18
+   ],
+   "grid_xs": [
+    0,
+    640,
+    1280,
+    1920
+   ],
+   "grid_ys": [
+    0,
+    128
+   ],
+   "crops_per_map": 8,
+   "maps": 1,
+   "grid_runs": 8,
+   "unique_crops_run": 8,
+   "inference_fresh_s": 944.1,
+   "mean_crop_s": 118.0,
+   "median_crop_s": 117.9,
+   "total_wall_s": 956.6,
+   "base_diff_1x_mean_abs": 1.405,
+   "base_1x_box_mae": 1.405,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     21.39,
+     18.54,
+     14.86
+    ],
+    "std": 27.75,
+    "pct_near_black": 0.09,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1007.png": {
+     "bytes": 40200513,
+     "sha256": "8f9a7f84cd56834dcdcef62a097d571b97e07a9e2c946ec715f6aa1ff15599d5"
+    }
+   },
+   "inputs": {
+    "AR1007.png": {
+     "bytes": 1648768,
+     "sha256": "d1b1179e6e8d0e1884c1ce6cbed11f0d74483c0fdaf1a013de3fa31645d26a1a"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1007/pack/AR1007.HDT: 828 of 828 tiles, 38 MB; differs from the original by 1.41 levels at 1x"
+  },
+  "AR1100": {
+   "size_1x": [
+    2880,
+    2112
+   ],
+   "size_4x": [
+    11520,
+    8448
+   ],
+   "tiles": [
+    45,
+    33
+   ],
+   "grid_xs": [
+    0,
+    619,
+    1237,
+    1856
+   ],
+   "grid_ys": [
+    0,
+    544,
+    1088
+   ],
+   "crops_per_map": 12,
+   "maps": 2,
+   "grid_runs": 24,
+   "unique_crops_run": 24,
+   "inference_fresh_s": 2890.5,
+   "mean_crop_s": 120.4,
+   "median_crop_s": 120.0,
+   "total_wall_s": 2935.1,
+   "base_diff_1x_mean_abs": 5.1,
+   "base_1x_box_mae": 5.1,
+   "alt_diff_1x_mean_abs": 5.164,
+   "alt_1x_box_mae": 5.164,
+   "alt_cells": 236,
+   "alt_cells_changed_1x": 230,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     100.78,
+     99.98,
+     105.03
+    ],
+    "std": 61.66,
+    "pct_near_black": 0.34,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     97.55,
+     96.16,
+     99.91
+    ],
+    "std": 61.3,
+    "pct_near_black": 0.4,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR1100.png": {
+     "bytes": 188649835,
+     "sha256": "edf627a941a2d8781c0beaad1053259d8f7bc5edb9b7dd1df7d1446e9ef80280"
+    },
+    "AR1100-alt.png": {
+     "bytes": 189624492,
+     "sha256": "34975d080d50128b64bab98921659d23fcf85ca85627875de9994951c80afeaf"
+    }
+   },
+   "inputs": {
+    "AR1100.png": {
+     "bytes": 11702457,
+     "sha256": "9acd5f8364060085d7d9438199d10f355ed69e8535b901fae83dc4adfa25c076"
+    },
+    "AR1100-alt.png": {
+     "bytes": 11908184,
+     "sha256": "df509699adb56c11691ca6c4275d25025946c5f389233f7ace3f83e3fc14af79"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1100/pack/AR1100.HDT: 1721 of 1721 tiles, 212 MB; differs from the original by 5.10 levels at 1x"
+  },
+  "AR1101": {
+   "size_1x": [
+    1024,
+    768
+   ],
+   "size_4x": [
+    4096,
+    3072
+   ],
+   "tiles": [
+    16,
+    12
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 2,
+   "grid_runs": 2,
+   "unique_crops_run": 2,
+   "inference_fresh_s": 183.0,
+   "mean_crop_s": 91.5,
+   "median_crop_s": 91.5,
+   "total_wall_s": 188.6,
+   "base_diff_1x_mean_abs": 1.902,
+   "base_1x_box_mae": 1.902,
+   "alt_diff_1x_mean_abs": 1.911,
+   "alt_1x_box_mae": 1.911,
+   "alt_cells": 16,
+   "alt_cells_changed_1x": 16,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     25.36,
+     18.9,
+     12.53
+    ],
+    "std": 28.68,
+    "pct_near_black": 0.16,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     25.47,
+     18.98,
+     12.56
+    ],
+    "std": 28.69,
+    "pct_near_black": 0.17,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR1101.png": {
+     "bytes": 12661079,
+     "sha256": "09411ce4317ac8adbe4e6e8dfa7f1d2457d89b016b60363ce6a85b1e49b06da3"
+    },
+    "AR1101-alt.png": {
+     "bytes": 12710601,
+     "sha256": "6d5fd481d4742a22213e1d10fb74b0f60a82f6db820c85080e58ced6d68a8329"
+    }
+   },
+   "inputs": {
+    "AR1101.png": {
+     "bytes": 609139,
+     "sha256": "bc7a3b61620789d56ca9cbd575c1e6e7e3ee887ec2970ddec286cec663bde563"
+    },
+    "AR1101-alt.png": {
+     "bytes": 611918,
+     "sha256": "8d87cdfeb60c93b74e13c15fb2885859105f4e9dd54b9b9bf7f635a789050aae"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1101/pack/AR1101.HDT: 208 of 208 tiles, 14 MB; differs from the original by 1.90 levels at 1x"
+  },
+  "AR1102": {
+   "size_1x": [
+    960,
+    768
+   ],
+   "size_4x": [
+    3840,
+    3072
+   ],
+   "tiles": [
+    15,
+    12
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 1,
+   "grid_runs": 1,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 126.7,
+   "mean_crop_s": 126.7,
+   "median_crop_s": 126.7,
+   "total_wall_s": 129.4,
+   "base_diff_1x_mean_abs": 1.265,
+   "base_1x_box_mae": 1.265,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     17.53,
+     12.97,
+     7.88
+    ],
+    "std": 22.68,
+    "pct_near_black": 0.13,
+    "pct_white": 0.01,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1102.png": {
+     "bytes": 9902124,
+     "sha256": "c7613b4e9ac8c76eff0c4d472bf4e3248261ecab1369c28fd6871ad90b736196"
+    }
+   },
+   "inputs": {
+    "AR1102.png": {
+     "bytes": 365537,
+     "sha256": "2d6aa9452ccde0c2bc7d621e7d10c41d30e2b3f138d58a4fab26649f90ce1d4b"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1102/pack/AR1102.HDT: 180 of 180 tiles, 10 MB; differs from the original by 1.26 levels at 1x"
+  },
+  "AR1103": {
+   "size_1x": [
+    832,
+    704
+   ],
+   "size_4x": [
+    3328,
+    2816
+   ],
+   "tiles": [
+    13,
+    11
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 1,
+   "grid_runs": 1,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 70.5,
+   "mean_crop_s": 70.5,
+   "median_crop_s": 70.5,
+   "total_wall_s": 72.7,
+   "base_diff_1x_mean_abs": 1.937,
+   "base_1x_box_mae": 1.937,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     41.72,
+     28.59,
+     15.54
+    ],
+    "std": 43.87,
+    "pct_near_black": 0.09,
+    "pct_white": 0.01,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1103.png": {
+     "bytes": 9595045,
+     "sha256": "95d8c0b951bad376c032e1e1187e3720b10ac9152cdd344171e4bbd934eb6048"
+    }
+   },
+   "inputs": {
+    "AR1103.png": {
+     "bytes": 526293,
+     "sha256": "df47f2254ee57bad920a78d425962621053c1f16f60f6515cb67aa2e4aabf100"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1103/pack/AR1103.HDT: 143 of 143 tiles, 9 MB; differs from the original by 1.94 levels at 1x"
+  },
+  "AR1104": {
+   "size_1x": [
+    896,
+    768
+   ],
+   "size_4x": [
+    3584,
+    3072
+   ],
+   "tiles": [
+    14,
+    12
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 2,
+   "grid_runs": 2,
+   "unique_crops_run": 2,
+   "inference_fresh_s": 160.6,
+   "mean_crop_s": 80.3,
+   "median_crop_s": 80.3,
+   "total_wall_s": 165.4,
+   "base_diff_1x_mean_abs": 1.468,
+   "base_1x_box_mae": 1.468,
+   "alt_diff_1x_mean_abs": 1.467,
+   "alt_1x_box_mae": 1.467,
+   "alt_cells": 16,
+   "alt_cells_changed_1x": 10,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     25.02,
+     18.48,
+     14.43
+    ],
+    "std": 28.53,
+    "pct_near_black": 0.33,
+    "pct_white": 0.01,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     25.09,
+     18.48,
+     14.4
+    ],
+    "std": 28.58,
+    "pct_near_black": 0.28,
+    "pct_white": 0.01,
+    "ok": true
+   },
+   "outputs": {
+    "AR1104.png": {
+     "bytes": 10722219,
+     "sha256": "6149b424c38131096199e99e127b76ed18e9bb6b39416af16f01007f359066b2"
+    },
+    "AR1104-alt.png": {
+     "bytes": 10708374,
+     "sha256": "01a4eaf1ec2d3b2f7bfd81f59dac8704f9d7816cd8d14f1f94c338b533e36adf"
+    }
+   },
+   "inputs": {
+    "AR1104.png": {
+     "bytes": 441771,
+     "sha256": "35375b5c3a3bd05943ffbacd9030b3d764d0b1a526a6be6755c25679fbe861f5"
+    },
+    "AR1104-alt.png": {
+     "bytes": 440922,
+     "sha256": "eda05c29841e74f29e37952f1915091985b51c9994c852e988bc1ed45e29817e"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1104/pack/AR1104.HDT: 184 of 184 tiles, 12 MB; differs from the original by 1.47 levels at 1x"
+  },
+  "AR1105": {
+   "size_1x": [
+    896,
+    832
+   ],
+   "size_4x": [
+    3584,
+    3328
+   ],
+   "tiles": [
+    14,
+    13
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 2,
+   "grid_runs": 2,
+   "unique_crops_run": 2,
+   "inference_fresh_s": 174.8,
+   "mean_crop_s": 87.4,
+   "median_crop_s": 87.4,
+   "total_wall_s": 180.0,
+   "base_diff_1x_mean_abs": 1.447,
+   "base_1x_box_mae": 1.447,
+   "alt_diff_1x_mean_abs": 1.432,
+   "alt_1x_box_mae": 1.432,
+   "alt_cells": 33,
+   "alt_cells_changed_1x": 24,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     22.49,
+     16.69,
+     13.09
+    ],
+    "std": 28.09,
+    "pct_near_black": 0.42,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     22.07,
+     16.28,
+     12.69
+    ],
+    "std": 27.92,
+    "pct_near_black": 0.43,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR1105.png": {
+     "bytes": 10988420,
+     "sha256": "26d4448a67204af528d3449a894bd6741d11427ec7845066767e84e3d689d78e"
+    },
+    "AR1105-alt.png": {
+     "bytes": 10922383,
+     "sha256": "57a9733f18e80501e854bbf139bde35226f165e7816272c3febf24fc943d3848"
+    }
+   },
+   "inputs": {
+    "AR1105.png": {
+     "bytes": 471316,
+     "sha256": "fac61df10eee07f9ba75ae3ce668638f3e52ece045e98d6ecc0f7c425f0cae78"
+    },
+    "AR1105-alt.png": {
+     "bytes": 465948,
+     "sha256": "f62806d5de5544ae74b501e1e9c2b24dd4590e0453c7ccdfc944fb9166eae253"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1105/pack/AR1105.HDT: 215 of 215 tiles, 14 MB; differs from the original by 1.45 levels at 1x"
+  },
+  "AR1106": {
+   "size_1x": [
+    832,
+    576
+   ],
+   "size_4x": [
+    3328,
+    2304
+   ],
+   "tiles": [
+    13,
+    9
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 1,
+   "grid_runs": 1,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 55.4,
+   "mean_crop_s": 55.4,
+   "median_crop_s": 55.4,
+   "total_wall_s": 57.2,
+   "base_diff_1x_mean_abs": 1.371,
+   "base_1x_box_mae": 1.371,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     19.9,
+     14.63,
+     9.12
+    ],
+    "std": 23.51,
+    "pct_near_black": 0.23,
+    "pct_white": 0.01,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1106.png": {
+     "bytes": 6346357,
+     "sha256": "9f32abfac4935b1903f9bc092e3652effc290ae18ddcaec0fb9faba85b8021e4"
+    }
+   },
+   "inputs": {
+    "AR1106.png": {
+     "bytes": 259437,
+     "sha256": "d3678800944398b0d2e0f97c105dea88695e038676b9c7987e546e0bec0dcff3"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1106/pack/AR1106.HDT: 117 of 117 tiles, 6 MB; differs from the original by 1.37 levels at 1x"
+  },
+  "AR1107": {
+   "size_1x": [
+    768,
+    576
+   ],
+   "size_4x": [
+    3072,
+    2304
+   ],
+   "tiles": [
+    12,
+    9
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 1,
+   "grid_runs": 1,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 60.3,
+   "mean_crop_s": 60.3,
+   "median_crop_s": 60.3,
+   "total_wall_s": 62.0,
+   "base_diff_1x_mean_abs": 1.591,
+   "base_1x_box_mae": 1.591,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     21.58,
+     15.74,
+     9.51
+    ],
+    "std": 25.17,
+    "pct_near_black": 0.11,
+    "pct_white": 0.02,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1107.png": {
+     "bytes": 6033988,
+     "sha256": "8dc80d182c9729b8bc3fc6837daea5fa09973ed6497b65ba922b7b3274307a84"
+    }
+   },
+   "inputs": {
+    "AR1107.png": {
+     "bytes": 243121,
+     "sha256": "45f959bd929b7a074c8913eeb1f67b25a157235fdbcebcec2b7a48d696096dcb"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1107/pack/AR1107.HDT: 108 of 108 tiles, 6 MB; differs from the original by 1.59 levels at 1x"
+  },
+  "AR1200": {
+   "size_1x": [
+    3840,
+    2880
+   ],
+   "size_4x": [
+    15360,
+    11520
+   ],
+   "tiles": [
+    60,
+    45
+   ],
+   "grid_xs": [
+    0,
+    704,
+    1408,
+    2112,
+    2816
+   ],
+   "grid_ys": [
+    0,
+    619,
+    1237,
+    1856
+   ],
+   "crops_per_map": 20,
+   "maps": 2,
+   "grid_runs": 40,
+   "unique_crops_run": 35,
+   "inference_fresh_s": 4413.2,
+   "mean_crop_s": 126.1,
+   "median_crop_s": 108.9,
+   "total_wall_s": 4499.8,
+   "base_diff_1x_mean_abs": 4.064,
+   "base_1x_box_mae": 4.064,
+   "alt_diff_1x_mean_abs": 4.074,
+   "alt_1x_box_mae": 4.074,
+   "alt_cells": 235,
+   "alt_cells_changed_1x": 231,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     85.0,
+     89.51,
+     103.94
+    ],
+    "std": 44.33,
+    "pct_near_black": 0.32,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     85.49,
+     90.02,
+     104.53
+    ],
+    "std": 44.11,
+    "pct_near_black": 0.3,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR1200.png": {
+     "bytes": 287929632,
+     "sha256": "6fb35a2c880d8304f07023d7f604ae601e998502c15041da4a303fd1d51fe2de"
+    },
+    "AR1200-alt.png": {
+     "bytes": 287850364,
+     "sha256": "5d97eaa910c1214bb9ad199c398426d360970c6c3e7852ccb830ec687e174197"
+    }
+   },
+   "inputs": {
+    "AR1200.png": {
+     "bytes": 14437459,
+     "sha256": "eaeac7df0a1d925b1cf23534e38effe8bc643eb31b2b3938cf58b38efa65ca8d"
+    },
+    "AR1200-alt.png": {
+     "bytes": 14468616,
+     "sha256": "1c2a75d69762b1472315f38bb7984f3b2e0b7469c835621bc78ac5c90fdb56b5"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1200/pack/AR1200.HDT: 2935 of 2935 tiles, 306 MB; differs from the original by 4.06 levels at 1x"
+  },
+  "AR1201": {
+   "size_1x": [
+    896,
+    640
+   ],
+   "size_4x": [
+    3584,
+    2560
+   ],
+   "tiles": [
+    14,
+    10
+   ],
+   "grid_xs": [
+    0
+   ],
+   "grid_ys": [
+    0
+   ],
+   "crops_per_map": 1,
+   "maps": 1,
+   "grid_runs": 1,
+   "unique_crops_run": 1,
+   "inference_fresh_s": 40.4,
+   "mean_crop_s": 40.4,
+   "median_crop_s": 40.4,
+   "total_wall_s": 41.9,
+   "base_diff_1x_mean_abs": 1.03,
+   "base_1x_box_mae": 1.03,
+   "alt_diff_1x_mean_abs": null,
+   "alt_1x_box_mae": null,
+   "alt_cells": null,
+   "alt_cells_changed_1x": null,
+   "alt_nonalt_cells_identical_to_base": null,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     13.86,
+     9.51,
+     7.11
+    ],
+    "std": 15.9,
+    "pct_near_black": 0.13,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "qa_alt": null,
+   "outputs": {
+    "AR1201.png": {
+     "bytes": 6081884,
+     "sha256": "80c1a3218311fe6ec6b686f65ac14a0e6478d87243aa7667dc1d2ff8e8a9f5ba"
+    }
+   },
+   "inputs": {
+    "AR1201.png": {
+     "bytes": 207921,
+     "sha256": "7fbc27381d78ece7b2a996098073a9856e7bb1bd6a10f10113dfd5c642e6c37e"
+    }
+   },
+   "pack_output": "/Users/bartschneider/hd-exp/areas/ar1201/pack/AR1201.HDT: 140 of 140 tiles, 6 MB; differs from the original by 1.03 levels at 1x"
+  }
+ }
+}

@@ -6,6 +6,7 @@
 **Clips (release on the fork):** https://github.com/bartschneider/iwd2r-hd-pack/releases/tag/intro-seedvr2-sample
 **Review sheets (repo):** `pack/review/movie/intro/` · **Metrics (repo copy):** `pipeline/experiments/intro-movie-seedvr2-metrics.json`
 **Scratch (not committed):** `~/hd-exp/movies/intro/{src,clips,out,review}`
+**Follow-up (2026-12-27):** `a1` was redone from smeagolheart's fixed `IWINTRO.wbm` — see "Follow-up: a1 redone from the fixed IWINTRO.wbm" at the end; the `a1` asset/metrics above are from the first (damaged-source) download and are superseded by the fixed run.
 
 ## Verdict
 
@@ -90,6 +91,18 @@ Use **source A** (`IWINTRO.wbm` / `MIDDLE.wbm` / `IWEND.wbm`, 720p 29.97) scaled
   --mp4 ~/hd-exp/movies/intro/out/a1_1920x1080_seedvr2.mp4
 ~/hd-exp/seedvr2/venv/bin/python pipeline/movie_review_seedvr2.py --clips a1,a2,b1,b2
 ```
+
+## Follow-up: a1 redone from the fixed IWINTRO.wbm (2026-12-27, issue #38)
+
+thierbig's #38 comment: the 720p `IWINTRO.wbm` used above (177,464,695 B, `c4810374…`) was the first version — in the villa shot its right side is damaged (the big boulder is cut off, with a ragged black hole above it) and the upscale sharpens that too. smeagolheart fixed it on 2026-12-25 (MediaFire folder `0v9papy123dc5/iwd2`, `IWINTRO.wbm`, 241,447,128 B). Redone: only `a1` (0:10–0:15), same recipe, same settings, same command.
+
+- **Source used:** fixed `IWINTRO.wbm` · `7f6890267db758b3a602aef967f9dcaac5b30da5d4e98d56d728583591c64ad6` · 241,447,128 B (size + sha256 verified) — VP8 + Vorbis, 1920×1080, 29.97 fps, 186.195 s. Scratch: `~/hd-exp/movies/intro/fixed/`.
+- **Clip:** `ffmpeg -ss 10 -t 5 -i IWINTRO.wbm -vf scale=853:480:flags=area -c:v ffv1 -an a1.mkv` → ffv1, 853×480, 150 frames, 29.97 fps, 5.005 s, 25,196,043 B.
+- **Run:** SeedVR2 7B INT8 video, width 1920, `--chunk-frames 81 --chunk-overlap 2`, PST `true_colours`, h264/yuv420p CRF 14. **Inference 1232.0 s (20.5 min), PST 53.1 s, total 1285.1 s (21.4 min)**; peak footprint 138 GB; wall including mp4 encode 1305.3 s. Normal clip rate (the 5509 s `a1` outlier above did not recur).
+- **Output:** `a1_1920x1080_seedvr2.mp4` — h264/yuv420p, 1920×1080, 150 frames, 29.97 fps, 5.005 s, no audio, 15,450,123 B, sha256 `f0beceed2876578e33d66b2177848855573890ce44db503af5eb0adda0288df2`. Release on the fork: https://github.com/bartschneider/iwd2r-hd-pack/releases/tag/intro-seedvr2-a1-fixed (asset `a1_1920x1080_seedvr2.mp4`; supersedes the old `a1` asset on `intro-seedvr2-sample`).
+- **Right side holds up — yes.** Frame 75 old vs new: the ragged black hole is gone, the big boulder is whole with tile-free rock texture and a clean edge on the grass/water; the pond bank, flowers and grass run continuously to the frame edge. Spot-checked frames 0, 37, 75, 112, 149 (the camera pans, so the right side changes content): no black holes, tearing or smearing; SeedVR2 invents only fine rock/leaf texture as elsewhere. Review: `pack/review/movie/intro/intro_a1_fixed_vs_old_right.png` (old damaged a1 vs new fixed a1, frame 75 + two right-side 1:1 crops) and `intro_a1_fixed_compare.png` (fixed clip scaled to 1080p vs new SeedVR2 PST).
+- **Metrics (fixed clip as baseline; `pipeline/experiments/intro-movie-seedvr2-a1-fixed-metrics.json`):** sharpness 3.82 → 6.99 (**1.83×**); colour mean ΔRGB −0.33, −0.33, −0.30; fidelity at source res MAE 3.69 / PSNR 31.8 dB / SSIM 0.923; temporal MAD% 3.08 → 3.96 (**1.29×**); static-pixel flicker 0.29 → 0.74 %.
+- **For the three movies:** use the fixed `IWINTRO.wbm`, `MIDDLE.wbm`, `IWEND.wbm` (same MediaFire folder) — the fixed 1080p source + 853×480 extraction + SeedVR2 recipe at ~21 min per 5 s clip gives the expected ~22–24 h for 10,880 frames, and the old `a1` damage was source-only, not a recipe problem.
 
 ## Handling
 

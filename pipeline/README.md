@@ -43,6 +43,7 @@ pipeline/
   i2c2.py  the richer creature file: soft edges and in-between shades that still take every colour effect
   enlarge.py  creature frames enlarged 2x or 4x by rule, no AI
   pack_smooth_creatures.py  a whole creature pack made with it, no new art
+  pack_effects.py    the same for effects with hard edges, the maps' animations and items on the ground; glows need no file (why: see the file)
   pack_hds_creatures.py  PST:EE Forever's upscaled monsters to creature files (credit: see the file)
   pack_painted_creatures.py  templates for painted people, and the painted PNGs to creature files
   pack_areas.py      an area map out of the game to upscale, and back at 4x into the .HDT iwd2r loads (format in the file)

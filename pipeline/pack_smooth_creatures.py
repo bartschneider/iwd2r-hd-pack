@@ -45,12 +45,17 @@ def look_palette() -> np.ndarray:
     return p.clip(0, 255)
 
 
-def pack_bam(raw: bytes, scale: int) -> bytes:
+def pack_bam(raw: bytes, scale: int, effect: bool = False) -> bytes:
+    """effect: no colour ranges, and entry 1 is a colour unless it is black."""
     data = decode_bamc(raw) if raw[:4] == b"BAMC" else raw
     bam = parse_bamc_or_bam(raw)
-    people = palette_model(bam) == "false_color_ranges"
+    people = not effect and palette_model(bam) == "false_color_ranges"
     look = look_palette()
     pairs = None if people else i2c2.Pairs(np.array(bam.palette_rgb(), np.uint8))
+    instead = None
+    if effect and any(bam.palette_rgb()[1]):
+        off = ((pairs.pal[2:] - pairs.pal[1]) ** 2).sum(1)
+        instead = 2 + int(off.argmin())
     frames, done = [], {}
     for e, f in enumerate(bam.frames):
         w, h = f.width, f.height
@@ -63,6 +68,8 @@ def pack_bam(raw: bytes, scale: int) -> bytes:
             idx = np.frombuffer(raw_idx, np.uint8).reshape(h, w)
             if bam.transparent_index != 0:
                 idx = np.where(idx == bam.transparent_index, 0, np.where(idx == 0, 2, idx))
+            if instead is not None:
+                idx = np.where(idx == 1, instead, idx)
             if not idx.any():
                 done[key] = bytes(3 * (w + 2) * (h + 2) * scale * scale)
             else:

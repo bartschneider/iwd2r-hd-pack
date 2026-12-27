@@ -32,6 +32,7 @@ from scipy import ndimage
 _HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
 
+import enlarge  # noqa: E402
 import i2c2  # noqa: E402
 from ie.bam import decode_bamc, parse_bamc_or_bam  # noqa: E402
 from ie.key import GameData  # noqa: E402
@@ -39,6 +40,8 @@ from sprite_baseline import frame_indices  # noqa: E402
 
 S = 4
 MAX_STREAM = 1 << 28
+# So many frames of a file may be missing in the .HDS.
+MAX_ODD = 4
 
 
 class Hds:
@@ -57,6 +60,8 @@ class Hds:
         """The 4x RGBA frame with its margin."""
         w, h, _cx, _cy, off, size = self.frames[i]
         w, h = (w + 2 * self.margin) * S, (h + 2 * self.margin) * S
+        if size == 0:
+            return np.zeros((h, w, 4), np.uint8)
         blob = self.raw[off:off + size]
         if blob[:4] == b"\x28\xb5\x2f\xfd":
             import zstandard
@@ -123,6 +128,22 @@ def clean_edge(rgba: np.ndarray, depth: int = 2) -> np.ndarray:
     return np.where(near[..., None], rgba[y, x, :3], rgba[..., :3])
 
 
+def near_source(rgb: np.ndarray, source: np.ndarray, palette: np.ndarray, margin: int = 12) -> np.ndarray:
+    """The colours, kept within a margin of what the original has in the 3 x 3
+    pixels there. What the upscaler makes up goes: cracks on smooth skin that
+    change from frame to frame, and specks of its light matte in small holes.
+    Edges and folds the original has stay sharp."""
+    body = (source > i2c2.SHADOW)[..., None]
+    own = palette[source].astype(np.float32)
+    size = (3, 3, 1)
+    high = ndimage.maximum_filter(np.where(body, own, -1000), size) + margin
+    low = ndimage.minimum_filter(np.where(body, own, 1000), size) - margin
+    known = high > 0
+    high, low = np.where(known, high, 255), np.where(known, low, 0)
+    grow = np.ones((S, S, 1), np.float32)
+    return np.clip(rgb, np.kron(low, grow), np.kron(high, grow))
+
+
 def half(a: np.ndarray) -> np.ndarray:
     """The means of 2 x 2 pixels."""
     return a.reshape(a.shape[0] // 2, 2, a.shape[1] // 2, 2, *a.shape[2:]).mean((1, 3))
@@ -131,7 +152,7 @@ def half(a: np.ndarray) -> np.ndarray:
 def convert(rgba: np.ndarray, source: np.ndarray, pairs: i2c2.Pairs, margin: int, scale: int) -> bytes:
     """The planes of one frame."""
     alpha = rgba[..., 3].astype(np.float32) / 255
-    rgb = clean_edge(rgba)
+    rgb = near_source(clean_edge(rgba), np.pad(source, margin), pairs.pal)
     shadow = soft_shadow(np.pad(source, margin))
     # DXT5 leaves a haze of nearly nothing around the figure.
     cover = np.clip((alpha - 0.06) / 0.88, 0, 1)
@@ -164,8 +185,14 @@ def work(task: tuple[str, str, int]) -> dict:
         bam = parse_bamc_or_bam(raw)
         hds = Hds(Path(path).read_bytes())
         found, missing = match(bam, hds)
+        sibling = {"SC": "SD", "SD": "SC", "SCE": "SDE", "SDE": "SCE"}.get(name[4:])
+        if missing > MAX_ODD and sibling and Path(path).with_name(name[:4] + sibling + ".HDS").exists():
+            # The umber hulk's two are stored under each other's name.
+            hds = Hds(Path(path).with_name(name[:4] + sibling + ".HDS").read_bytes())
+            found, missing = match(bam, hds)
+            row["from"] = name[:4] + sibling
         row |= {"frames": bam.frame_count, "theirs": len(hds.frames), "matched": len(found), "missing": missing}
-        if missing:
+        if missing > MAX_ODD:
             return row | {"skipped": f"{missing} frames without a match"}
         pairs = i2c2.Pairs(np.array(bam.palette_rgb(), np.uint8))
         frames = []
@@ -177,7 +204,10 @@ def work(task: tuple[str, str, int]) -> dict:
                 source = np.frombuffer(frame_indices(bam, data, e), np.uint8).reshape(h, w)
                 planes = convert(hds.image(found[e]), source, pairs, m, s)
                 image = ((w + 2 * m) * s, (h + 2 * m) * s, (f.center_x + m) * s, (f.center_y + m) * s, planes)
-            elif w * h > 0:  # never drawn, or blank
+            elif w * h > 1:  # one they do not have: the game's own, enlarged
+                source = np.frombuffer(frame_indices(bam, data, e), np.uint8).reshape(h, w)
+                image = ((w + 2) * s, (h + 2) * s, (f.center_x + 1) * s, (f.center_y + 1) * s, enlarge.monster(source, pairs, s))
+            elif w * h > 0:  # blank
                 image = (w * s, h * s, f.center_x * s, f.center_y * s, bytes(3 * w * h * s * s))
             frames.append((w, h, f.center_x, f.center_y, image))
         blob = i2c2.write(bam.transparent_index, s, frames)

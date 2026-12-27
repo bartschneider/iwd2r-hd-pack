@@ -1,7 +1,7 @@
 # HD interface — second batch: the rest of `1-world` and `2-screens` at 4x (SeedVR2 7B INT8 + `pst`)
 
 **Date:** 2026-12-27 · **Issue:** thierbig/iwd2r-hd-pack#46 · **Policy:** [`pipeline/fidelity.md`](../fidelity.md) (UI chrome row)
-**Branch:** `ui/interface-second-batch` (off upstream/main `d8c4dd7`) · **PR:** see below
+**Branch:** `ui/interface-second-batch` (off upstream/main `d8c4dd7`) · **PR:** [thierbig/iwd2r-hd-pack#52](https://github.com/thierbig/iwd2r-hd-pack/pull/52)
 **Script (repo):** `pipeline/ui_second_batch_seedvr2.py` (`upscale`, `sheets`), reusing helpers from `pipeline/ui_upscale_seedvr2.py`
 **Metrics (repo):** `pipeline/experiments/ui-second-batch-metrics.json` (scratch copy: `~/hd-exp/ui/work2/metrics_summary.json`)
 **Pack assets (repo):** `pack/ui/` — 173 new files (55 `.HDM` + 118 `.HDB`), 363 MB; batch 1's 20 files untouched

@@ -302,4 +302,4 @@ def monster(idx: np.ndarray, pairs: i2c2.Pairs, scale: int) -> bytes:
     out = _colours(idx, pairs.pal[idx], _guide(idx, pairs.pal), scale, 4 // scale)
     body, shade = out[..., 3], out[..., 4]
     rgb = np.rint(out[..., :3] / np.maximum(body, 1e-6)[..., None]).clip(0, 255).astype(np.uint8)
-    return i2c2.over_shadow(pairs, rgb, body, shade)
+    return i2c2.over_shadow(pairs, rgb, body, shade, 5.0)

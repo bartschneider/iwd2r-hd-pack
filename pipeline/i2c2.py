@@ -148,11 +148,11 @@ def planes(first, second, mix15, cover15) -> bytes:
     return first.tobytes() + second.tobytes() + (mix15 | cover15 << 4).tobytes()
 
 
-def over_shadow(pairs: Pairs, rgb: np.ndarray, body: np.ndarray, shadow: np.ndarray) -> bytes:
+def over_shadow(pairs: Pairs, rgb: np.ndarray, body: np.ndarray, shadow: np.ndarray, off: float = 3.0) -> bytes:
     """The planes of a true-colour figure over its shadow: what each covers of
     a pixel, 0 to 1, together at most 1."""
     seen = np.rint((body + shadow) * 15).astype(np.uint8)
-    first, second, mix = pairs.calm(rgb, (seen > 0) & (body > 0.02))
+    first, second, mix = pairs.calm(rgb, (seen > 0) & (body > 0.02), off)
     # A pixel with some of both is a mix of the shadow and the main colour.
     both = (shadow > 0.03) & (body > 0.03)
     only = (shadow > 0) & ~both & (shadow > body)

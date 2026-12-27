@@ -1,0 +1,3674 @@
+{
+ "in": "/Users/bartschneider/hd-exp/ui/1x",
+ "out": "/Users/bartschneider/hd-exp/ui/4x",
+ "work": "/Users/bartschneider/hd-exp/ui/work",
+ "recipe": {
+  "model": "seedvr2_7b_int8_convrot.safetensors",
+  "vae": "seedvr2_ema_vae_fp16.safetensors",
+  "scale": 4,
+  "seed": 959948902156062,
+  "steps": 1,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "denoise": 1.0,
+  "pre_resize": "lanczos x4",
+  "vae_tile": 512,
+  "vae_overlap": 128,
+  "color_correction": "none",
+  "post": "pst true_colours sigma=2.0",
+  "sigma": 2.0,
+  "mirror_pad_px": 16,
+  "button_mode": "sheet",
+  "button_mirror_pad_px": 8,
+  "alpha_resize": "bicubic"
+ },
+ "timing": {
+  "total_wall_s": 2543.7,
+  "inference_fresh_s": 2526.4,
+  "inference_fresh_n": 18,
+  "mean_run_s": 140.4
+ },
+ "pictures": {
+  "GACTN008": {
+   "mae_1x": 5.664,
+   "psnr_1x": 30.09,
+   "colour_drift_rgb": [
+    -0.07,
+    -0.06,
+    -0.05
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    60
+   ],
+   "size_4x": [
+    3200,
+    240
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 132.4,
+   "pack_diff": 5.664,
+   "sha256": "46ee5ef5d107db37d0d640a28c367a3041fa2ab6670852110ab7c69edfec8a1e"
+  },
+  "GACTN108": {
+   "mae_1x": 5.491,
+   "psnr_1x": 30.08,
+   "colour_drift_rgb": [
+    -0.08,
+    -0.07,
+    -0.06
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    60
+   ],
+   "size_4x": [
+    3200,
+    240
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 132.6,
+   "pack_diff": 5.491,
+   "sha256": "a8db493c8cf630470ad7d29d94e9df89701c1be3f05c9942b86dea0900457d41"
+  },
+  "GBTNMED-000": {
+   "mae_1x": 6.104,
+   "psnr_1x": 28.62,
+   "colour_drift_rgb": [
+    1.01,
+    0.91,
+    -0.15
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 6.104,
+   "sha256": "a4a843f6eb18d3dbf55a2c7c3f72cf059a053e6961f53605f74f5a8dc649b159"
+  },
+  "GBTNMED-001": {
+   "mae_1x": 3.751,
+   "psnr_1x": 34.4,
+   "colour_drift_rgb": [
+    0.15,
+    0.14,
+    0.16
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.751,
+   "sha256": "4ccdc9cac995cabf3b8d36d0c045214a291e37bf18893e0190aefab1dd252dc2"
+  },
+  "GBTNMED-002": {
+   "mae_1x": 3.752,
+   "psnr_1x": 34.2,
+   "colour_drift_rgb": [
+    0.05,
+    -0.02,
+    -0.03
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.752,
+   "sha256": "b5b2f3cbfde59ebcb104f0d83c2105a063ac7cec89ecec8adc28c8f175c9a8fd"
+  },
+  "GBTNMED-003": {
+   "mae_1x": 3.968,
+   "psnr_1x": 33.96,
+   "colour_drift_rgb": [
+    0.26,
+    0.3,
+    0.33
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.968,
+   "sha256": "d49b25ea014de7d15993089d51eca6d184d6fbd4579a3252a05cef0952a95f83"
+  },
+  "GBTNMED-004": {
+   "mae_1x": 5.448,
+   "psnr_1x": 29.44,
+   "colour_drift_rgb": [
+    0.89,
+    0.81,
+    -0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 5.448,
+   "sha256": "839b2055863238d5ebaa9c7046a16fe359d0465f1b952bb6514e0dd74e5e10ea"
+  },
+  "GBTNMED-005": {
+   "mae_1x": 3.776,
+   "psnr_1x": 34.4,
+   "colour_drift_rgb": [
+    0.0,
+    -0.02,
+    0.06
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.776,
+   "sha256": "b7291499255a88afae206b34b420edc4e8392af28c06a7bfe3213c6d7c43536d"
+  },
+  "GBTNMED-006": {
+   "mae_1x": 3.604,
+   "psnr_1x": 34.47,
+   "colour_drift_rgb": [
+    0.07,
+    -0.03,
+    -0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.604,
+   "sha256": "b926faee465ccc1e3e31ea2c77b2da2874405827f7f497b70b96ab3e8b5362ab"
+  },
+  "GBTNMED-007": {
+   "mae_1x": 3.948,
+   "psnr_1x": 33.94,
+   "colour_drift_rgb": [
+    0.15,
+    0.18,
+    0.27
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.948,
+   "sha256": "9d0a861ff1a9cb9b72f76948a4443f5288d8cef1ee4472a684ec54d9aaacd151"
+  },
+  "GBTNMED-008": {
+   "mae_1x": 5.641,
+   "psnr_1x": 29.07,
+   "colour_drift_rgb": [
+    0.95,
+    0.9,
+    -0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 5.641,
+   "sha256": "b11905f1d2ab372aa1a7c4d08ed355968e5ea022324b0011504d5a87da3e1e27"
+  },
+  "GBTNMED-009": {
+   "mae_1x": 3.757,
+   "psnr_1x": 34.24,
+   "colour_drift_rgb": [
+    0.08,
+    0.07,
+    0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.757,
+   "sha256": "02f3f0a5681546e03b647a82296c028b68deec0384780ab70d4c4b0c9f71a237"
+  },
+  "GBTNMED-010": {
+   "mae_1x": 3.937,
+   "psnr_1x": 33.52,
+   "colour_drift_rgb": [
+    0.15,
+    0.06,
+    0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.937,
+   "sha256": "05cff9fbe95b19c170d199e24ec2645706371e4319dcafb70fa91bcbb2acb311"
+  },
+  "GBTNMED-011": {
+   "mae_1x": 3.94,
+   "psnr_1x": 34.01,
+   "colour_drift_rgb": [
+    0.24,
+    0.24,
+    0.28
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.94,
+   "sha256": "aab473997d9b84fab4693c87d9b21c11f79a83e4f82241fd98b81383dbbb07b5"
+  },
+  "GBTNMED-012": {
+   "mae_1x": 5.476,
+   "psnr_1x": 29.76,
+   "colour_drift_rgb": [
+    0.89,
+    0.73,
+    -0.18
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 5.476,
+   "sha256": "ee83a450d77ddb6b8eaba0379574ec83e2d5e511fdb02b821118206d535ab388"
+  },
+  "GBTNMED-013": {
+   "mae_1x": 3.663,
+   "psnr_1x": 34.54,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.03,
+    0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.663,
+   "sha256": "3b256b757c98c1da2e2f4a58138f7d8eaa8ab97505ecbea25734dbaf8288b1c3"
+  },
+  "GBTNMED-014": {
+   "mae_1x": 4.283,
+   "psnr_1x": 32.75,
+   "colour_drift_rgb": [
+    -0.08,
+    -0.14,
+    -0.12
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 4.283,
+   "sha256": "8bced5cfb42cfb0edd85c77b645c82ee378b5cae7f2d1c9de6b862b7dcc56b32"
+  },
+  "GBTNMED-015": {
+   "mae_1x": 3.748,
+   "psnr_1x": 34.35,
+   "colour_drift_rgb": [
+    0.24,
+    0.28,
+    0.29
+   ],
+   "kind": "button",
+   "size_1x": [
+    156,
+    24
+   ],
+   "size_4x": [
+    624,
+    96
+   ],
+   "holes": false,
+   "pack_diff": 3.748,
+   "sha256": "d1fbd3ddcdcbe9c836be1788cdba598b2c566febcb5f0dbd9b38bf02b7841e1e"
+  },
+  "GCOMM008": {
+   "mae_1x": 3.885,
+   "psnr_1x": 32.32,
+   "colour_drift_rgb": [
+    -0.04,
+    -0.03,
+    -0.0
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    107
+   ],
+   "size_4x": [
+    3200,
+    428
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 136.86,
+   "pack_diff": 3.885,
+   "sha256": "017c7c798a85df857e365a3b3dce71f92bb1f847d8661552589d6e5f7d1857d1"
+  },
+  "GCOMM108": {
+   "mae_1x": 4.044,
+   "psnr_1x": 31.99,
+   "colour_drift_rgb": [
+    -0.03,
+    -0.03,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    107
+   ],
+   "size_4x": [
+    3200,
+    428
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 137.26,
+   "pack_diff": 4.044,
+   "sha256": "43a56a16bc03076e7647120a6d7aaad86a73fa2ee2ff41bef181e895f463991f"
+  },
+  "GUCONTB8": {
+   "mae_1x": 4.605,
+   "psnr_1x": 32.3,
+   "colour_drift_rgb": [
+    0.04,
+    0.05,
+    0.04
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    124
+   ],
+   "size_4x": [
+    3200,
+    496
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 139.6,
+   "pack_diff": 4.605,
+   "sha256": "cd260befda24de5e34dedccfcb699e24a6949c3c587f678415cec4615f13648f"
+  },
+  "GUIBTACT-000": {
+   "mae_1x": 4.574,
+   "psnr_1x": 32.39,
+   "colour_drift_rgb": [
+    0.03,
+    -0.03,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.574,
+   "sha256": "6c670fa081641f903c7f66a6b2033402c2cc803d098fa2cf56fe31aea814b74c"
+  },
+  "GUIBTACT-001": {
+   "mae_1x": 4.334,
+   "psnr_1x": 32.73,
+   "colour_drift_rgb": [
+    0.13,
+    0.04,
+    -0.03
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.334,
+   "sha256": "c87c1915166b285a6cf6884d831b5f7a86f87be33ec65fc6c4a88d26cf2fec07"
+  },
+  "GUIBTACT-002": {
+   "mae_1x": 3.533,
+   "psnr_1x": 34.89,
+   "colour_drift_rgb": [
+    -0.02,
+    -0.06,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.533,
+   "sha256": "4174b8a40734df9a4ce5e8c8030747e10097f244bca4212ffd27f7a000768ea5"
+  },
+  "GUIBTACT-003": {
+   "mae_1x": 5.9,
+   "psnr_1x": 29.81,
+   "colour_drift_rgb": [
+    -0.67,
+    -0.05,
+    0.14
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.9,
+   "sha256": "c82299fba26c1af6283a3167af2ffccd021604c01a81ba3b43b6a9d6ae1ddff2"
+  },
+  "GUIBTACT-004": {
+   "mae_1x": 4.111,
+   "psnr_1x": 33.36,
+   "colour_drift_rgb": [
+    -0.12,
+    -0.16,
+    -0.16
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.111,
+   "sha256": "360a973e83baabbeae8744b84d62c1edcb9c2705559a60921c1d798bc5299186"
+  },
+  "GUIBTACT-005": {
+   "mae_1x": 4.134,
+   "psnr_1x": 33.09,
+   "colour_drift_rgb": [
+    -0.05,
+    -0.1,
+    -0.1
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.134,
+   "sha256": "745c2d4d00f8425ef076b23632e623575555d092ae9f847d3be471131249471a"
+  },
+  "GUIBTACT-006": {
+   "mae_1x": 3.592,
+   "psnr_1x": 34.73,
+   "colour_drift_rgb": [
+    -0.02,
+    -0.05,
+    -0.1
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.592,
+   "sha256": "d19209c980a1f0fd8a372761f598243548943c25a802d2999f254f705fcabf42"
+  },
+  "GUIBTACT-007": {
+   "mae_1x": 5.758,
+   "psnr_1x": 29.17,
+   "colour_drift_rgb": [
+    -0.79,
+    0.06,
+    0.22
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.758,
+   "sha256": "3cec7ed9d97445cbfa640aba8751489cc8cee8a889545ebc47e2e2ac93c68076"
+  },
+  "GUIBTACT-008": {
+   "mae_1x": 4.997,
+   "psnr_1x": 30.89,
+   "colour_drift_rgb": [
+    0.05,
+    -0.01,
+    -0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.997,
+   "sha256": "522b42e4ec670f95805cbcf674ae079975844df0222be3068217ad3f6f7d2141"
+  },
+  "GUIBTACT-009": {
+   "mae_1x": 4.713,
+   "psnr_1x": 31.52,
+   "colour_drift_rgb": [
+    -0.0,
+    -0.04,
+    -0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.713,
+   "sha256": "9c2b3bb0891c180454424dca59c812e46a8f4a4fffc7605eb564f16d97c374be"
+  },
+  "GUIBTACT-010": {
+   "mae_1x": 3.744,
+   "psnr_1x": 34.44,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.05,
+    -0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.744,
+   "sha256": "2f93e1ed4cba5e370f873ec18c844dc2edb06885b5f8dd68cd1c46a3e4c8b5a0"
+  },
+  "GUIBTACT-011": {
+   "mae_1x": 6.362,
+   "psnr_1x": 28.37,
+   "colour_drift_rgb": [
+    -0.8,
+    0.03,
+    0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.362,
+   "sha256": "5301c0d0f6eba682daa425570067747ebd7d5a4701bbde3cd8d8b006e1e9fa48"
+  },
+  "GUIBTACT-012": {
+   "mae_1x": 4.038,
+   "psnr_1x": 32.76,
+   "colour_drift_rgb": [
+    0.04,
+    -0.03,
+    -0.04
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.038,
+   "sha256": "96da7875b89cab636ba265313a080fc6e87f604d67e3b710e42a96ddaf963f78"
+  },
+  "GUIBTACT-013": {
+   "mae_1x": 4.049,
+   "psnr_1x": 32.78,
+   "colour_drift_rgb": [
+    -0.03,
+    -0.04,
+    -0.06
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.049,
+   "sha256": "db0a042acff607243f1dcd68675a9f690c5a9e554239b6557893127a6d0f1ccf"
+  },
+  "GUIBTACT-014": {
+   "mae_1x": 3.541,
+   "psnr_1x": 34.7,
+   "colour_drift_rgb": [
+    0.06,
+    0.0,
+    -0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.541,
+   "sha256": "93f845d005b92884a096972c73a93f21e2c5572c0581fccb0255da8ddced85ce"
+  },
+  "GUIBTACT-015": {
+   "mae_1x": 5.431,
+   "psnr_1x": 29.92,
+   "colour_drift_rgb": [
+    -0.73,
+    -0.03,
+    0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.431,
+   "sha256": "fbc57219d7675d8e03aa863b9bf80b49c16e6f94744c5d5d0d4ede5a38e61207"
+  },
+  "GUIBTACT-016": {
+   "mae_1x": 4.038,
+   "psnr_1x": 33.61,
+   "colour_drift_rgb": [
+    0.2,
+    0.1,
+    -0.0
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.038,
+   "sha256": "4ce61248975134faa0dc40776df1a2461aeb794cae302b312690ab997ba3545f"
+  },
+  "GUIBTACT-017": {
+   "mae_1x": 3.869,
+   "psnr_1x": 33.93,
+   "colour_drift_rgb": [
+    0.13,
+    0.03,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.869,
+   "sha256": "d79687b1a7bec443930c3fa94006dc1f0c9d3c9fee02337e34c1465a49c609bd"
+  },
+  "GUIBTACT-018": {
+   "mae_1x": 3.632,
+   "psnr_1x": 34.38,
+   "colour_drift_rgb": [
+    -0.03,
+    -0.09,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.632,
+   "sha256": "1eb1b7209bb42a0413a1afc8e1a764159d1645968ca8e689b9652eea40d1ff09"
+  },
+  "GUIBTACT-019": {
+   "mae_1x": 5.674,
+   "psnr_1x": 29.51,
+   "colour_drift_rgb": [
+    -0.62,
+    0.09,
+    0.19
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.674,
+   "sha256": "a373c2c7a742b7b1f3aa8e9404893ba13de9b9af4f55ce3f2f7f3eeb3ad36904"
+  },
+  "GUIBTACT-020": {
+   "mae_1x": 5.105,
+   "psnr_1x": 31.07,
+   "colour_drift_rgb": [
+    0.08,
+    0.04,
+    -0.06
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.105,
+   "sha256": "f1dc5661769e72cdab9a82e6d8f00c57c8a0bdb90d8262a25c9f401b47758d62"
+  },
+  "GUIBTACT-021": {
+   "mae_1x": 5.076,
+   "psnr_1x": 31.06,
+   "colour_drift_rgb": [
+    0.2,
+    0.12,
+    0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.076,
+   "sha256": "cf50cfdeb58faaa912acd244f53ddb74291037d626bbad517c3d0eb9a5665189"
+  },
+  "GUIBTACT-022": {
+   "mae_1x": 4.11,
+   "psnr_1x": 33.68,
+   "colour_drift_rgb": [
+    0.08,
+    0.01,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.11,
+   "sha256": "e8c7298c0275c9966a749fffbf727248a545bfa82462a6327ff70186cf715bc7"
+  },
+  "GUIBTACT-023": {
+   "mae_1x": 7.189,
+   "psnr_1x": 27.56,
+   "colour_drift_rgb": [
+    -0.67,
+    0.08,
+    0.19
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 7.189,
+   "sha256": "67abf188459b6d7c9f9739235465ccec75a1857c916a40b5da83f4f245ad3707"
+  },
+  "GUIBTACT-024": {
+   "mae_1x": 4.1,
+   "psnr_1x": 33.36,
+   "colour_drift_rgb": [
+    0.11,
+    0.04,
+    0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.1,
+   "sha256": "eda998a9196a0f337c31f9a43cd25e0ff13e2e9ac2ed87991da36c97abbf7c9f"
+  },
+  "GUIBTACT-025": {
+   "mae_1x": 3.962,
+   "psnr_1x": 33.59,
+   "colour_drift_rgb": [
+    0.08,
+    0.04,
+    -0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.962,
+   "sha256": "1a89e0016ff4d745e1feb1bc4e8cd83546af276fc18c29bae39473759e5c292b"
+  },
+  "GUIBTACT-026": {
+   "mae_1x": 3.453,
+   "psnr_1x": 34.87,
+   "colour_drift_rgb": [
+    0.03,
+    0.0,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.453,
+   "sha256": "5cc1a147ecf4bfe663ba4f3f4a9479fbb9e021e136ace0ba440b1c6c02416bb2"
+  },
+  "GUIBTACT-027": {
+   "mae_1x": 5.763,
+   "psnr_1x": 29.29,
+   "colour_drift_rgb": [
+    -0.6,
+    0.07,
+    0.11
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.763,
+   "sha256": "cf830e1f7880e1c0b628bcf6de7ec9f99f71e3581ac0c18a77e23ab319ad976b"
+  },
+  "GUIBTACT-028": {
+   "mae_1x": 4.783,
+   "psnr_1x": 31.25,
+   "colour_drift_rgb": [
+    0.36,
+    0.28,
+    0.14
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.783,
+   "sha256": "1fb12d673d657e545fe92f39cc96837224e8c3cc92e62d99c2366a56a581d377"
+  },
+  "GUIBTACT-029": {
+   "mae_1x": 4.406,
+   "psnr_1x": 31.62,
+   "colour_drift_rgb": [
+    0.14,
+    0.09,
+    -0.03
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.406,
+   "sha256": "57713be2ba7098610ce93149a7f49b4f7f41b1b47a22ff452f1e1043fb9b9022"
+  },
+  "GUIBTACT-030": {
+   "mae_1x": 3.767,
+   "psnr_1x": 34.05,
+   "colour_drift_rgb": [
+    0.18,
+    0.07,
+    -0.0
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.767,
+   "sha256": "a45bc6363d6cc0ce5b692080672d2ad9ba0b6b7c31269ee2e04adccad4b83e0a"
+  },
+  "GUIBTACT-031": {
+   "mae_1x": 6.239,
+   "psnr_1x": 28.44,
+   "colour_drift_rgb": [
+    -0.72,
+    0.11,
+    0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.239,
+   "sha256": "be219a7e3c4aa13eafcec4219055de7ce0a57a20ce3400505b9b371fa525372b"
+  },
+  "GUIBTACT-032": {
+   "mae_1x": 4.599,
+   "psnr_1x": 32.12,
+   "colour_drift_rgb": [
+    0.05,
+    -0.05,
+    -0.15
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.599,
+   "sha256": "415a22f7ccfc94e44d23432a98f56b930fb3d598db0abc95c1ecb6bf5533a2cd"
+  },
+  "GUIBTACT-033": {
+   "mae_1x": 4.239,
+   "psnr_1x": 32.69,
+   "colour_drift_rgb": [
+    0.01,
+    -0.11,
+    -0.17
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.239,
+   "sha256": "f2f140a9e53aa1cc51eed46d3e35362fc60b60df898c8392a9e03148ae256c44"
+  },
+  "GUIBTACT-034": {
+   "mae_1x": 3.479,
+   "psnr_1x": 34.92,
+   "colour_drift_rgb": [
+    0.05,
+    -0.01,
+    -0.06
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.479,
+   "sha256": "87715657211ded2b35f241f2d0ee2a9e1fc4a98439453876c9fca5d4bb669fc1"
+  },
+  "GUIBTACT-035": {
+   "mae_1x": 6.514,
+   "psnr_1x": 28.48,
+   "colour_drift_rgb": [
+    -1.1,
+    0.08,
+    0.26
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.514,
+   "sha256": "03c34085b418f20fcf2d8e33d2f52c7ac60e97f2e2bbea7879716402b7cb1b8a"
+  },
+  "GUIBTACT-036": {
+   "mae_1x": 4.228,
+   "psnr_1x": 32.52,
+   "colour_drift_rgb": [
+    0.19,
+    0.09,
+    0.0
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.228,
+   "sha256": "a65cbd959d73545bdcf69874874c2ae294246e131e74440311c406b7601d85c4"
+  },
+  "GUIBTACT-037": {
+   "mae_1x": 3.992,
+   "psnr_1x": 33.07,
+   "colour_drift_rgb": [
+    0.15,
+    0.03,
+    -0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.992,
+   "sha256": "9d2373e2c2e0f405bf2bf127e0b3ea92af3ed871eaf333c85b8ac0f9bf2edbab"
+  },
+  "GUIBTACT-038": {
+   "mae_1x": 3.563,
+   "psnr_1x": 34.63,
+   "colour_drift_rgb": [
+    0.2,
+    0.14,
+    0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.563,
+   "sha256": "1e546636b197b6cf658282036515ec204f317b68ec0d341663ae1845afac7508"
+  },
+  "GUIBTACT-039": {
+   "mae_1x": 5.839,
+   "psnr_1x": 29.12,
+   "colour_drift_rgb": [
+    -0.95,
+    0.13,
+    0.29
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.839,
+   "sha256": "9830411a687ac9260e86c72fc365ccc3eb4adca929b0ad0933cd57e06cfa2fb7"
+  },
+  "GUIBTACT-040": {
+   "mae_1x": 3.997,
+   "psnr_1x": 33.24,
+   "colour_drift_rgb": [
+    0.19,
+    0.13,
+    0.06
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.997,
+   "sha256": "ffd52e53794e70910628ac188201fe3e562904606a4ce1d68e2f4da6a7e30ea5"
+  },
+  "GUIBTACT-041": {
+   "mae_1x": 3.851,
+   "psnr_1x": 33.44,
+   "colour_drift_rgb": [
+    0.02,
+    -0.02,
+    -0.03
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.851,
+   "sha256": "da50b3977c067c7e4bf2b544ba8baf0c08cb92c57001498f29d5e0922842f23d"
+  },
+  "GUIBTACT-042": {
+   "mae_1x": 3.499,
+   "psnr_1x": 34.97,
+   "colour_drift_rgb": [
+    0.04,
+    0.02,
+    -0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.499,
+   "sha256": "f651233c97f86dd84a22147c17f2930e7b02871fc91cd017423f0167f1a990ff"
+  },
+  "GUIBTACT-043": {
+   "mae_1x": 5.58,
+   "psnr_1x": 29.68,
+   "colour_drift_rgb": [
+    -1.12,
+    -0.07,
+    0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.58,
+   "sha256": "3e9905b5c99fb614fe1db35cbafa769a0585961f73dba625479329144d155d79"
+  },
+  "GUIBTACT-044": {
+   "mae_1x": 4.463,
+   "psnr_1x": 32.18,
+   "colour_drift_rgb": [
+    0.22,
+    0.13,
+    0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.463,
+   "sha256": "d4e44c8df09446a23658238743e85e6588dbb921fcef4eca398550eddca9ee4a"
+  },
+  "GUIBTACT-045": {
+   "mae_1x": 4.425,
+   "psnr_1x": 31.83,
+   "colour_drift_rgb": [
+    0.02,
+    -0.02,
+    -0.12
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.425,
+   "sha256": "e750e0f97b686cd1b2fe0b202ade2407544eb246c3a43cdec78196305111585b"
+  },
+  "GUIBTACT-046": {
+   "mae_1x": 3.695,
+   "psnr_1x": 34.41,
+   "colour_drift_rgb": [
+    0.13,
+    0.07,
+    -0.03
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.695,
+   "sha256": "54e0f26f3cd61a99428060e0c7ff337ba59cf663a5933d2c7ae4e63c053289df"
+  },
+  "GUIBTACT-047": {
+   "mae_1x": 5.829,
+   "psnr_1x": 29.47,
+   "colour_drift_rgb": [
+    -0.85,
+    -0.07,
+    0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.829,
+   "sha256": "862c0702fed6aece31aeb3d5b44331a4a7d72f0878c8a00ecc5fe92161e46574"
+  },
+  "GUIBTACT-048": {
+   "mae_1x": 4.083,
+   "psnr_1x": 33.21,
+   "colour_drift_rgb": [
+    0.09,
+    0.04,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.083,
+   "sha256": "9de0fcb27ac9892e4c65edf4777899238f36c950e5194666fe8feda627dfdc97"
+  },
+  "GUIBTACT-049": {
+   "mae_1x": 4.065,
+   "psnr_1x": 33.2,
+   "colour_drift_rgb": [
+    0.19,
+    0.09,
+    -0.04
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.065,
+   "sha256": "5f969d4186a5acb93629126d42f468adca7fd2dc7197834ac946b21e63c5b577"
+  },
+  "GUIBTACT-050": {
+   "mae_1x": 3.513,
+   "psnr_1x": 34.68,
+   "colour_drift_rgb": [
+    0.17,
+    0.08,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.513,
+   "sha256": "d107671746d5ceccae441d245753d7999918701acdb8cc8dcf3f270227781086"
+  },
+  "GUIBTACT-051": {
+   "mae_1x": 5.67,
+   "psnr_1x": 29.27,
+   "colour_drift_rgb": [
+    -0.6,
+    0.02,
+    0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.67,
+   "sha256": "baf3d00e7356280221c9faa3da56d6c1e773a3212042e3b70b3ea12f3dddbe18"
+  },
+  "GUIBTACT-052": {
+   "mae_1x": 4.252,
+   "psnr_1x": 32.82,
+   "colour_drift_rgb": [
+    0.12,
+    0.04,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.252,
+   "sha256": "323574bcc3cdc84a5715636ceba7487855f721f7367d3fee8f87e2189136df5b"
+  },
+  "GUIBTACT-053": {
+   "mae_1x": 4.062,
+   "psnr_1x": 33.27,
+   "colour_drift_rgb": [
+    0.28,
+    0.15,
+    0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.062,
+   "sha256": "5e76b69453d86a0f5f4289596a036405970e3d4ec61709e87bfcd28049fbe1f2"
+  },
+  "GUIBTACT-054": {
+   "mae_1x": 3.61,
+   "psnr_1x": 34.34,
+   "colour_drift_rgb": [
+    0.17,
+    0.07,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.61,
+   "sha256": "fc2c704832241d3aa48dc4486a5504f62288734b7604eb445ebb8e38517f7e8a"
+  },
+  "GUIBTACT-055": {
+   "mae_1x": 5.853,
+   "psnr_1x": 28.79,
+   "colour_drift_rgb": [
+    -0.56,
+    0.08,
+    0.13
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.853,
+   "sha256": "764bfe6a0cca156468d78e3f31b07a8524982370b069b87a8687f2243503c52b"
+  },
+  "GUIBTACT-056": {
+   "mae_1x": 4.32,
+   "psnr_1x": 32.6,
+   "colour_drift_rgb": [
+    0.29,
+    0.18,
+    -0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.32,
+   "sha256": "a2b89a7b0622fd766afb3fd1f2572020140aecec15638607050ef5089c6b7c11"
+  },
+  "GUIBTACT-057": {
+   "mae_1x": 4.062,
+   "psnr_1x": 32.95,
+   "colour_drift_rgb": [
+    0.14,
+    0.12,
+    -0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.062,
+   "sha256": "9eff1544a2c68f01f1fd0167ec79b9a7d0fcf58dcc3dd28951ada92d7fcdb954"
+  },
+  "GUIBTACT-058": {
+   "mae_1x": 3.623,
+   "psnr_1x": 34.27,
+   "colour_drift_rgb": [
+    0.11,
+    0.07,
+    -0.12
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.623,
+   "sha256": "93855579701ee0786cc1d959cfc9b9429c852cb6fb19cdf95604624c85871151"
+  },
+  "GUIBTACT-059": {
+   "mae_1x": 5.691,
+   "psnr_1x": 28.96,
+   "colour_drift_rgb": [
+    -0.56,
+    0.03,
+    0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.691,
+   "sha256": "80b8b98288b4070b01da5df08c2acaeb9e91294b97cf6de9b847fafa6ce0c1c5"
+  },
+  "GUIBTACT-060": {
+   "mae_1x": 4.163,
+   "psnr_1x": 32.97,
+   "colour_drift_rgb": [
+    0.21,
+    0.15,
+    0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.163,
+   "sha256": "10115ef3c745ed42c61216aa5c858a2962b6e5279ad32c563653d79da6a11cec"
+  },
+  "GUIBTACT-061": {
+   "mae_1x": 3.76,
+   "psnr_1x": 33.63,
+   "colour_drift_rgb": [
+    0.17,
+    0.14,
+    -0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.76,
+   "sha256": "d3096ba82dd9abac1c9c64d26c53ebd0ab2d2473dd54040c9dce63d23c436364"
+  },
+  "GUIBTACT-062": {
+   "mae_1x": 3.509,
+   "psnr_1x": 34.61,
+   "colour_drift_rgb": [
+    0.2,
+    0.12,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.509,
+   "sha256": "2de518e14627df1df0a3afd4bf7aa553b402edf5b62cd61fa86fb8b5be2ccb3d"
+  },
+  "GUIBTACT-063": {
+   "mae_1x": 5.264,
+   "psnr_1x": 30.18,
+   "colour_drift_rgb": [
+    -0.51,
+    0.02,
+    0.2
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.264,
+   "sha256": "4d945ece615729186cfdcdd2dec6d62637c8c5f21897d3941f8bf0036b208167"
+  },
+  "GUIBTACT-064": {
+   "mae_1x": 4.511,
+   "psnr_1x": 32.48,
+   "colour_drift_rgb": [
+    0.02,
+    -0.04,
+    -0.12
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.511,
+   "sha256": "eaf3e1fe14ddc201f95eb8151d6377ae9ba0fb8e15073ce2f682b7ead64b74da"
+  },
+  "GUIBTACT-065": {
+   "mae_1x": 4.37,
+   "psnr_1x": 32.57,
+   "colour_drift_rgb": [
+    0.11,
+    0.02,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.37,
+   "sha256": "7250c3f1b5c243f0a11c619ec9e96841ec968749b5ed75c6ead42bb63c7a2c11"
+  },
+  "GUIBTACT-066": {
+   "mae_1x": 3.81,
+   "psnr_1x": 34.05,
+   "colour_drift_rgb": [
+    0.15,
+    0.08,
+    -0.0
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.81,
+   "sha256": "836e3b69f70d8d1584be26179b87963c459d3cea1f8d31e7c65548bfc721c734"
+  },
+  "GUIBTACT-067": {
+   "mae_1x": 6.083,
+   "psnr_1x": 28.96,
+   "colour_drift_rgb": [
+    -0.9,
+    0.03,
+    0.13
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.083,
+   "sha256": "b45e6c5cd6be87ea8b67d3138e168b5de03a3a9f479dd142a87cc67e537694e1"
+  },
+  "GUIBTACT-068": {
+   "mae_1x": 4.28,
+   "psnr_1x": 32.82,
+   "colour_drift_rgb": [
+    0.16,
+    0.07,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.28,
+   "sha256": "8801e8c0819e621db26fd611489c9e99327f2800c383ed1692c23d8e670f3f90"
+  },
+  "GUIBTACT-069": {
+   "mae_1x": 4.349,
+   "psnr_1x": 32.33,
+   "colour_drift_rgb": [
+    0.17,
+    0.01,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.349,
+   "sha256": "617aa68aef3ecaa2141a95b76531163ab198f12db194826cd72ffa7adf2a0b30"
+  },
+  "GUIBTACT-070": {
+   "mae_1x": 3.635,
+   "psnr_1x": 34.56,
+   "colour_drift_rgb": [
+    0.19,
+    0.05,
+    -0.04
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.635,
+   "sha256": "146d94e020b89b4f281b0c90b7582dbb495c7e22f670095e704d6f0427b57a5a"
+  },
+  "GUIBTACT-071": {
+   "mae_1x": 6.052,
+   "psnr_1x": 28.63,
+   "colour_drift_rgb": [
+    -1.1,
+    0.07,
+    0.2
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.052,
+   "sha256": "7fd2bc728730923e71bcf1716df9bfa67a3950b3a28bc2f9f2d25b39692b3648"
+  },
+  "GUIBTACT-072": {
+   "mae_1x": 4.153,
+   "psnr_1x": 32.94,
+   "colour_drift_rgb": [
+    0.26,
+    0.17,
+    0.04
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.153,
+   "sha256": "104434f6a1ec3a29def4d32e833aa884b3f5a2ef4a1d59916b144b63ba96b4da"
+  },
+  "GUIBTACT-073": {
+   "mae_1x": 3.73,
+   "psnr_1x": 33.68,
+   "colour_drift_rgb": [
+    0.09,
+    0.03,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.73,
+   "sha256": "865d3fcf0a44eaf1bb4372905561e4c17ca7bfd01f440ac3288d7ea990927165"
+  },
+  "GUIBTACT-074": {
+   "mae_1x": 3.503,
+   "psnr_1x": 34.93,
+   "colour_drift_rgb": [
+    0.13,
+    0.08,
+    -0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.503,
+   "sha256": "78e97a62902357c867f9acf0d847dd67061963a3cf372d5e86e3fa6f1cc6911f"
+  },
+  "GUIBTACT-075": {
+   "mae_1x": 5.48,
+   "psnr_1x": 29.71,
+   "colour_drift_rgb": [
+    -0.83,
+    0.01,
+    0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.48,
+   "sha256": "47c36eb5f83f7763aca47715e1a13856eb59de07a9716335c21ef5028a32f821"
+  },
+  "GUIBTACT-076": {
+   "mae_1x": 4.811,
+   "psnr_1x": 31.7,
+   "colour_drift_rgb": [
+    0.21,
+    0.12,
+    0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.811,
+   "sha256": "f955307fdd02f6c8ed2eb2d9a7c8c1ea2048e39c18c7a7b8c014ef343b85aecf"
+  },
+  "GUIBTACT-077": {
+   "mae_1x": 4.841,
+   "psnr_1x": 31.64,
+   "colour_drift_rgb": [
+    0.08,
+    0.04,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.841,
+   "sha256": "533e5cf71f8dc4546f4e734c1c4e0814b6d8b9fad56951b4ede93cba55987105"
+  },
+  "GUIBTACT-078": {
+   "mae_1x": 3.727,
+   "psnr_1x": 34.16,
+   "colour_drift_rgb": [
+    0.14,
+    0.06,
+    -0.1
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.727,
+   "sha256": "bcfdffa96f7b79b0083dd89d4e3247cd116b1c5ff1af5422eb01b8b163a9caab"
+  },
+  "GUIBTACT-079": {
+   "mae_1x": 5.808,
+   "psnr_1x": 30.06,
+   "colour_drift_rgb": [
+    -0.42,
+    -0.01,
+    0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.808,
+   "sha256": "e427194366330b8626a70ad361e090f563f0818f1e204e938a74db26686149cd"
+  },
+  "GUIBTACT-080": {
+   "mae_1x": 4.676,
+   "psnr_1x": 32.6,
+   "colour_drift_rgb": [
+    0.03,
+    -0.02,
+    -0.13
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.676,
+   "sha256": "c214630ca490fb672f5f13d84a08c36742fdc0560ba588098ffa0484db9d2b43"
+  },
+  "GUIBTACT-081": {
+   "mae_1x": 4.286,
+   "psnr_1x": 33.14,
+   "colour_drift_rgb": [
+    0.11,
+    0.01,
+    -0.15
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.286,
+   "sha256": "8ddf19f1f143d685e568745e82e0130a321f99e32e73dcbee3f3ff7a21317e84"
+  },
+  "GUIBTACT-082": {
+   "mae_1x": 3.851,
+   "psnr_1x": 33.95,
+   "colour_drift_rgb": [
+    0.07,
+    -0.03,
+    -0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.851,
+   "sha256": "27e7bb029819f26693dc79c92f55e6034c4295b3c75cdd592be1b6239a68b3cb"
+  },
+  "GUIBTACT-083": {
+   "mae_1x": 6.131,
+   "psnr_1x": 28.98,
+   "colour_drift_rgb": [
+    -0.79,
+    0.1,
+    0.12
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.131,
+   "sha256": "83507621ab690891bc1183b1dfe78e9090df9f41b972b09cb21ab5451c9284de"
+  },
+  "GUIBTACT-084": {
+   "mae_1x": 5.417,
+   "psnr_1x": 30.32,
+   "colour_drift_rgb": [
+    0.15,
+    0.07,
+    -0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.417,
+   "sha256": "141d6a53c69f989b0c39113ea4d3c79ecd7fde120d42d57f3eff6667dbda3148"
+  },
+  "GUIBTACT-085": {
+   "mae_1x": 4.996,
+   "psnr_1x": 30.96,
+   "colour_drift_rgb": [
+    0.31,
+    0.15,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.996,
+   "sha256": "c934c7b56cf8d3ba99a37d50ed360c68fcb7c1a6a24bd535dbe1ae6b3575fcf1"
+  },
+  "GUIBTACT-086": {
+   "mae_1x": 4.109,
+   "psnr_1x": 33.3,
+   "colour_drift_rgb": [
+    0.19,
+    0.04,
+    -0.11
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.109,
+   "sha256": "ca443ef95c8b1d883cde5cb7f84db225fc150a20bb1ee9e40a38c776ce5dff80"
+  },
+  "GUIBTACT-087": {
+   "mae_1x": 6.731,
+   "psnr_1x": 27.72,
+   "colour_drift_rgb": [
+    -0.77,
+    0.16,
+    0.16
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.731,
+   "sha256": "b8f6625c07134ceb91826ee62258e980a7adfc3bcdccca976368dfe6763f7918"
+  },
+  "GUIBTACT-088": {
+   "mae_1x": 4.91,
+   "psnr_1x": 31.81,
+   "colour_drift_rgb": [
+    0.13,
+    0.12,
+    -0.0
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.91,
+   "sha256": "8f85a2704715d5d7874a19b1b4d9c5cf1e3862f2a6241f4664047e35a4029742"
+  },
+  "GUIBTACT-089": {
+   "mae_1x": 4.438,
+   "psnr_1x": 32.54,
+   "colour_drift_rgb": [
+    0.0,
+    0.01,
+    -0.14
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.438,
+   "sha256": "60d739d83e79d1b4ea2f04e198fe7897024aba92a9a2b568014c04235d56cabc"
+  },
+  "GUIBTACT-090": {
+   "mae_1x": 3.908,
+   "psnr_1x": 33.83,
+   "colour_drift_rgb": [
+    0.13,
+    0.1,
+    -0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.908,
+   "sha256": "40c3543c72441c69311c998d3b6173c74e8f0501fac264499a421f05db0b4e9f"
+  },
+  "GUIBTACT-091": {
+   "mae_1x": 5.731,
+   "psnr_1x": 29.59,
+   "colour_drift_rgb": [
+    -0.76,
+    0.05,
+    0.13
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.731,
+   "sha256": "22db770bec278f358390dfa1b0afad9e0db946edf666896ffd44c63dd854a396"
+  },
+  "GUIBTACT-092": {
+   "mae_1x": 4.675,
+   "psnr_1x": 32.06,
+   "colour_drift_rgb": [
+    0.09,
+    0.03,
+    -0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.675,
+   "sha256": "71671a35d374f80a3fdf6b3fc32c915090e3eb79b2dd75363337dfa2a72b4b69"
+  },
+  "GUIBTACT-093": {
+   "mae_1x": 4.451,
+   "psnr_1x": 32.34,
+   "colour_drift_rgb": [
+    0.02,
+    -0.0,
+    -0.12
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.451,
+   "sha256": "fda491895f833b0b31281eed648444e0bd0d3cd757ad3d00a4918daa05dd51c1"
+  },
+  "GUIBTACT-094": {
+   "mae_1x": 3.645,
+   "psnr_1x": 34.48,
+   "colour_drift_rgb": [
+    0.11,
+    -0.0,
+    -0.08
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.645,
+   "sha256": "ba5cd48b98354f2c790edf3484a82db490372968f51c6f442cc27c87ce606403"
+  },
+  "GUIBTACT-095": {
+   "mae_1x": 6.032,
+   "psnr_1x": 29.36,
+   "colour_drift_rgb": [
+    -0.67,
+    0.01,
+    0.21
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.032,
+   "sha256": "9682d63623f76c01581125c750a12b716e4545a534054cb8c825ab9f457a431a"
+  },
+  "GUIBTACT-096": {
+   "mae_1x": 4.392,
+   "psnr_1x": 32.86,
+   "colour_drift_rgb": [
+    0.08,
+    0.02,
+    -0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.392,
+   "sha256": "4879e577dc3ece854ed8f0adefbbc5cf0d13b2479f338af10d811c0a7c46f9e5"
+  },
+  "GUIBTACT-097": {
+   "mae_1x": 4.165,
+   "psnr_1x": 32.99,
+   "colour_drift_rgb": [
+    0.02,
+    -0.08,
+    -0.18
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.165,
+   "sha256": "25e144e4b22b9661cf7efe2abf5491abe1a13801df17b0ce17879886483ee54e"
+  },
+  "GUIBTACT-098": {
+   "mae_1x": 3.896,
+   "psnr_1x": 34.21,
+   "colour_drift_rgb": [
+    0.1,
+    0.01,
+    -0.04
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.896,
+   "sha256": "853dbf23b5ccdd96a22ecaa56bc76c2e5495e05db2a98c75566408e0ec7b4143"
+  },
+  "GUIBTACT-099": {
+   "mae_1x": 5.712,
+   "psnr_1x": 29.25,
+   "colour_drift_rgb": [
+    -1.13,
+    0.03,
+    0.15
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.712,
+   "sha256": "222950f286adf4e0c67822a46b425fe4025933cc0135cfe67b1470d6e5c91c86"
+  },
+  "GUIBTACT-100": {
+   "mae_1x": 4.653,
+   "psnr_1x": 31.48,
+   "colour_drift_rgb": [
+    0.32,
+    0.19,
+    0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.653,
+   "sha256": "a98a3b8d1a4c78c5d934f5307fede3b5f6cf88a414a21fcab8ff863444412bb5"
+  },
+  "GUIBTACT-101": {
+   "mae_1x": 3.736,
+   "psnr_1x": 34.14,
+   "colour_drift_rgb": [
+    0.07,
+    -0.08,
+    -0.18
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.736,
+   "sha256": "9f67285d40ef8d0a30434be5b9148321548431d4cd77be126322663dee6e5805"
+  },
+  "GUIBTACT-102": {
+   "mae_1x": 3.808,
+   "psnr_1x": 34.3,
+   "colour_drift_rgb": [
+    0.15,
+    -0.02,
+    -0.06
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.808,
+   "sha256": "94b380742b9e26db2626e31be5a0ea8bac6a0e3e6d096b45c87cb7e8107e8a50"
+  },
+  "GUIBTACT-103": {
+   "mae_1x": 5.793,
+   "psnr_1x": 29.22,
+   "colour_drift_rgb": [
+    -1.15,
+    0.17,
+    0.13
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.793,
+   "sha256": "0e745fa595cd461a9c75a6f21f57cd5a234f67c0bbebf5704016abc0299caf42"
+  },
+  "GUIBTACT-104": {
+   "mae_1x": 2.213,
+   "psnr_1x": 36.1,
+   "colour_drift_rgb": [
+    0.05,
+    0.09,
+    0.06
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 2.213,
+   "sha256": "60bc49aeb79e2955b35f92b13937051e0c68140255dc6415a558509a992403e1"
+  },
+  "GUIBTACT-105": {
+   "mae_1x": 1.792,
+   "psnr_1x": 37.34,
+   "colour_drift_rgb": [
+    0.06,
+    0.09,
+    -0.02
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 1.792,
+   "sha256": "d6bcbc22182aa58cc52cfbd68df24d2691724d07fcaf592bfb5a476e0c281376"
+  },
+  "GUIBTACT-106": {
+   "mae_1x": 2.049,
+   "psnr_1x": 36.53,
+   "colour_drift_rgb": [
+    0.1,
+    0.14,
+    0.05
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 2.049,
+   "sha256": "84a37427c0825f5f8cc6cf1e8ff86d7cc26827f61fcc12002e9eeabeb1d1e413"
+  },
+  "GUIBTACT-107": {
+   "mae_1x": 3.383,
+   "psnr_1x": 30.96,
+   "colour_drift_rgb": [
+    -1.21,
+    0.14,
+    0.17
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.383,
+   "sha256": "3fa6d662bca31d8b7e13724662e82b622bab01cfb87a470e43f588f0596e1564"
+  },
+  "GUIBTACT-108": {
+   "mae_1x": 3.127,
+   "psnr_1x": 35.72,
+   "colour_drift_rgb": [
+    0.14,
+    0.09,
+    0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.127,
+   "sha256": "099d1bce9111bcfb58adf9232dd57d6db3b776e9ea99cd80ce6a55f2968e4b7b"
+  },
+  "GUIBTACT-109": {
+   "mae_1x": 2.754,
+   "psnr_1x": 36.7,
+   "colour_drift_rgb": [
+    -0.06,
+    -0.14,
+    -0.19
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 2.754,
+   "sha256": "1affa2e4d6497ae055178d0933c42dce42ef8a175f11f552696bdc7fc65264d5"
+  },
+  "GUIBTACT-110": {
+   "mae_1x": 3.205,
+   "psnr_1x": 35.41,
+   "colour_drift_rgb": [
+    0.13,
+    0.01,
+    -0.04
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.205,
+   "sha256": "befb5e02d9efe4acaf09ccc8e2efec35b0e91e93a587bb375951b7cd82b4cabe"
+  },
+  "GUIBTACT-111": {
+   "mae_1x": 4.579,
+   "psnr_1x": 31.03,
+   "colour_drift_rgb": [
+    -0.86,
+    -0.01,
+    0.19
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.579,
+   "sha256": "920cff99b9ccd0a0b67e4f28ff82b512719d8b0d7e273b7acb8c5a5386d73c2d"
+  },
+  "GUIBTACT-224": {
+   "mae_1x": 4.579,
+   "psnr_1x": 32.55,
+   "colour_drift_rgb": [
+    0.07,
+    0.01,
+    -0.1
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.579,
+   "sha256": "cafd70d1bfa8fd829420bbffa5ec6d4a8590e9a4e03748b31ed9bff0c575c442"
+  },
+  "GUIBTACT-225": {
+   "mae_1x": 4.167,
+   "psnr_1x": 33.09,
+   "colour_drift_rgb": [
+    0.05,
+    -0.05,
+    -0.14
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.167,
+   "sha256": "1c03b5168ec05d0b3f58f761e74c21092098e3f1bdd8fcee1a1dd7f5275f5d83"
+  },
+  "GUIBTACT-226": {
+   "mae_1x": 3.752,
+   "psnr_1x": 34.28,
+   "colour_drift_rgb": [
+    0.04,
+    -0.05,
+    -0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.752,
+   "sha256": "2afd5ee8d8d667c846b51eb9de239a0572b44a97e889dea1a9c49787dcfe0c77"
+  },
+  "GUIBTACT-227": {
+   "mae_1x": 5.53,
+   "psnr_1x": 29.87,
+   "colour_drift_rgb": [
+    -0.41,
+    0.17,
+    0.17
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.53,
+   "sha256": "4e0cc393adb545bd7e822fdc7063c653f21293c80f6a5ee12664b4de07eaa441"
+  },
+  "GUIBTACT-228": {
+   "mae_1x": 4.9,
+   "psnr_1x": 31.75,
+   "colour_drift_rgb": [
+    0.17,
+    0.1,
+    0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.9,
+   "sha256": "9028535ecd512539cd4380826b17518690217a29c9988f7d33db26b8088c36fb"
+  },
+  "GUIBTACT-229": {
+   "mae_1x": 4.776,
+   "psnr_1x": 31.64,
+   "colour_drift_rgb": [
+    0.08,
+    -0.04,
+    -0.12
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.776,
+   "sha256": "9ec68ce30a7ef09c2adfd5b025d5eefb30e9bfcfa40f9d302d159746e0fba894"
+  },
+  "GUIBTACT-230": {
+   "mae_1x": 4.01,
+   "psnr_1x": 33.94,
+   "colour_drift_rgb": [
+    0.14,
+    0.05,
+    -0.01
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.01,
+   "sha256": "cebaa17fc5167cf4a2f7af5e96cea2a15e44bd611328c914b146d3f4f30cdb31"
+  },
+  "GUIBTACT-231": {
+   "mae_1x": 6.426,
+   "psnr_1x": 28.79,
+   "colour_drift_rgb": [
+    -0.67,
+    0.24,
+    0.21
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 6.426,
+   "sha256": "e806ee00f2fa757a2bca54a48167fd1c60be09cc8bd2528bb8e93d63cd974631"
+  },
+  "GUIBTACT-232": {
+   "mae_1x": 4.608,
+   "psnr_1x": 31.77,
+   "colour_drift_rgb": [
+    -0.0,
+    -0.02,
+    -0.04
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.608,
+   "sha256": "cb3eb2921628f8860b12344fa1524de4ff4d4f957638fbec584bbe3df25ec244"
+  },
+  "GUIBTACT-233": {
+   "mae_1x": 4.092,
+   "psnr_1x": 32.85,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.0,
+    -0.09
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.092,
+   "sha256": "8fdf737963181e8a94acfae8e2edecf48211dee0afad490742523af082d47f63"
+  },
+  "GUIBTACT-234": {
+   "mae_1x": 3.837,
+   "psnr_1x": 33.99,
+   "colour_drift_rgb": [
+    0.04,
+    0.03,
+    -0.07
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.837,
+   "sha256": "34cdb3efc0780dfea64152f0ba6020458cf05c708b302974d84b12a14e954a30"
+  },
+  "GUIBTACT-235": {
+   "mae_1x": 5.533,
+   "psnr_1x": 29.35,
+   "colour_drift_rgb": [
+    -0.41,
+    0.05,
+    0.13
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.533,
+   "sha256": "051a096e38f9b258c8fcd3133ff619d5f69df0d3cbab3bffa65dc151fac921e9"
+  },
+  "GUIBTACT-236": {
+   "mae_1x": 4.182,
+   "psnr_1x": 33.37,
+   "colour_drift_rgb": [
+    0.1,
+    0.03,
+    0.0
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 4.182,
+   "sha256": "78dedd328bd3ed7ab91542347661847e28e75db655d9c6f7921272b084ec8cab"
+  },
+  "GUIBTACT-237": {
+   "mae_1x": 3.941,
+   "psnr_1x": 33.57,
+   "colour_drift_rgb": [
+    -0.02,
+    -0.1,
+    -0.24
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.941,
+   "sha256": "e5953c4ed8a0af967a676ac4d2387f7b5f9eb7d0307302a829f4386737fffc5b"
+  },
+  "GUIBTACT-238": {
+   "mae_1x": 3.584,
+   "psnr_1x": 34.53,
+   "colour_drift_rgb": [
+    0.09,
+    -0.06,
+    -0.16
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 3.584,
+   "sha256": "6ba6fd2946562f0afa12078f55e93ce2862dcd53cc90af0f66ac8fb383a543f3"
+  },
+  "GUIBTACT-239": {
+   "mae_1x": 5.139,
+   "psnr_1x": 30.79,
+   "colour_drift_rgb": [
+    -0.25,
+    -0.02,
+    0.14
+   ],
+   "kind": "button",
+   "size_1x": [
+    38,
+    38
+   ],
+   "size_4x": [
+    152,
+    152
+   ],
+   "holes": false,
+   "pack_diff": 5.139,
+   "sha256": "1ad3b67b92eb2b8deec12d136d165d40804b8b53db43463ffb214cc603426764"
+  },
+  "GUIINV08": {
+   "mae_1x": 3.057,
+   "psnr_1x": 34.89,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.01,
+    -0.01
+   ],
+   "alpha_mae_1x": 0.0007,
+   "silhouette_iou": 1.0,
+   "alpha_coverage_drift": 0.0,
+   "kind": "panel",
+   "size_1x": [
+    800,
+    525
+   ],
+   "size_4x": [
+    3200,
+    2100
+   ],
+   "holes": true,
+   "mirror_pad_px": 16,
+   "wall_s": 181.27,
+   "pack_diff": 3.057,
+   "sha256": "f4e4bd6e6ede1e2252467d29394dc180bad0758b239d0e5310d5a9701988d38f"
+  },
+  "GUIJRNL": {
+   "mae_1x": 3.198,
+   "psnr_1x": 34.64,
+   "colour_drift_rgb": [
+    -0.0,
+    -0.0,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    433
+   ],
+   "size_4x": [
+    3200,
+    1732
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 148.11,
+   "pack_diff": 3.198,
+   "sha256": "7dc9bc09fd968e4fa5902db8aa83b177f0d457e0208c6e978480bf8015c5de06"
+  },
+  "GUIMAPAB": {
+   "mae_1x": 2.423,
+   "psnr_1x": 34.78,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.02,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    433
+   ],
+   "size_4x": [
+    3200,
+    1732
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 156.1,
+   "pack_diff": 2.423,
+   "sha256": "ccd3d39be82656154726df4d93cf3a6415813bec5d99e7e4bb574f7f9e2f3fbb"
+  },
+  "GUIREC08": {
+   "mae_1x": 3.178,
+   "psnr_1x": 34.92,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.0,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    433
+   ],
+   "size_4x": [
+    3200,
+    1732
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 168.97,
+   "pack_diff": 3.178,
+   "sha256": "c9f63bdc195281bb893526e61c6e31872223a08ce217d74f74d05287809e3e51"
+  },
+  "GUISPL08": {
+   "mae_1x": 3.835,
+   "psnr_1x": 32.86,
+   "colour_drift_rgb": [
+    -0.0,
+    -0.0,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    433
+   ],
+   "size_4x": [
+    3200,
+    1732
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 166.58,
+   "pack_diff": 3.835,
+   "sha256": "f7a6a21c313852bfcd8797642e0bdf5f7f54428b90a971b7a63b6c9b25511fb5"
+  },
+  "GUISTBSB": {
+   "mae_1x": 2.966,
+   "psnr_1x": 34.84,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.01,
+    -0.01
+   ],
+   "alpha_mae_1x": 0.0004,
+   "silhouette_iou": 1.0,
+   "alpha_coverage_drift": -0.0,
+   "kind": "panel",
+   "size_1x": [
+    800,
+    433
+   ],
+   "size_4x": [
+    3200,
+    1732
+   ],
+   "holes": true,
+   "mirror_pad_px": 16,
+   "wall_s": 161.41,
+   "pack_diff": 2.966,
+   "sha256": "3c530eb3a24292f866e2a173bbbc191776544e681720dad80162973dd431e3d0"
+  },
+  "GUWBTP38": {
+   "mae_1x": 3.393,
+   "psnr_1x": 34.14,
+   "colour_drift_rgb": [
+    0.01,
+    0.01,
+    0.0
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    284
+   ],
+   "size_4x": [
+    3200,
+    1136
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 155.86,
+   "pack_diff": 3.393,
+   "sha256": "17a81c98d206b23dfffbc57824228152af0cef3708542e49abf5094f1461a1ce"
+  },
+  "START": {
+   "mae_1x": 3.632,
+   "psnr_1x": 33.59,
+   "colour_drift_rgb": [
+    -0.0,
+    -0.02,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    600
+   ],
+   "size_4x": [
+    3200,
+    2400
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 173.15,
+   "pack_diff": 3.632,
+   "sha256": "fd5ede71bd5fba0cc42aa841eb1a8ac8aa1345141f6f70a0260798cc41bf4936"
+  },
+  "STON10B": {
+   "mae_1x": 4.508,
+   "psnr_1x": 32.23,
+   "colour_drift_rgb": [
+    -0.09,
+    -0.04,
+    -0.03
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    84
+   ],
+   "size_4x": [
+    3200,
+    336
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 135.46,
+   "pack_diff": 4.508,
+   "sha256": "328575b9f063683f01a800d9b932b54b43bad67aeb61536410ae211dbfcf697c"
+  },
+  "STON10L": {
+   "mae_1x": 3.72,
+   "psnr_1x": 33.94,
+   "colour_drift_rgb": [
+    0.0,
+    0.01,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    112,
+    768
+   ],
+   "size_4x": [
+    448,
+    3072
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 59.06,
+   "pack_diff": 3.72,
+   "sha256": "b0606c1a3d8eced0d9f189603518b35c6e7d20a60306d24a3095fdf402810e9a"
+  },
+  "STON10R": {
+   "mae_1x": 3.597,
+   "psnr_1x": 34.26,
+   "colour_drift_rgb": [
+    0.02,
+    0.01,
+    0.03
+   ],
+   "kind": "panel",
+   "size_1x": [
+    112,
+    768
+   ],
+   "size_4x": [
+    448,
+    3072
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 63.32,
+   "pack_diff": 3.597,
+   "sha256": "55783cc366dbb86108f086b5cc7cb7d78b0fa9fe56e6f4e8dc8e4027612ccbeb"
+  },
+  "STON10T": {
+   "mae_1x": 4.167,
+   "psnr_1x": 33.06,
+   "colour_drift_rgb": [
+    -0.01,
+    0.0,
+    -0.01
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    84
+   ],
+   "size_4x": [
+    3200,
+    336
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 134.06,
+   "pack_diff": 4.167,
+   "sha256": "a8ed1cd4332108555c7b5c162e8f234d8736b172bd478ee25337ede78a43053e"
+  },
+  "STONEOPT": {
+   "mae_1x": 3.806,
+   "psnr_1x": 33.85,
+   "colour_drift_rgb": [
+    -0.01,
+    -0.01,
+    -0.0
+   ],
+   "kind": "panel",
+   "size_1x": [
+    800,
+    433
+   ],
+   "size_4x": [
+    3200,
+    1732
+   ],
+   "holes": false,
+   "mirror_pad_px": 16,
+   "wall_s": 157.51,
+   "pack_diff": 3.806,
+   "sha256": "04cbf15202207820fcb95f0bb1e2c35643bbe9193697e62e17a6ec75a761320d"
+  }
+ },
+ "runs": {
+  "31b9dba07a23be718ac3": {
+   "elapsed_s": 58.63,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "ceafccbe-3479-4a5e-b9b7-8223772e4519",
+   "size": [
+    144,
+    800
+   ],
+   "sha256": "08e706a8d10f74725ca9ec6c340b28a3c5b66cd03601c34f9ed0b4ede4dcbec4"
+  },
+  "feb5b0308b528c78b7b4": {
+   "elapsed_s": 63.13,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "b694c312-298e-4893-a691-f336ec85747c",
+   "size": [
+    144,
+    800
+   ],
+   "sha256": "aedeb968c242beaa99f4791e745be5297aa8da7bb4a9c4f15cd7243ed399f3a2"
+  },
+  "d20fabbb30a8b0efea6a": {
+   "elapsed_s": 133.48,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "24ac107d-e597-4a8e-b2a0-2d5be5d406d3",
+   "size": [
+    832,
+    116
+   ],
+   "sha256": "41f62ddfdf2ae50726a34ec155e1f915db14128ff8b552ee6ba01d9d4e756a38"
+  },
+  "9a700fbae143d40617fe": {
+   "elapsed_s": 134.92,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "c3ad910c-99ca-482f-bce1-d83abf6ca571",
+   "size": [
+    832,
+    116
+   ],
+   "sha256": "b582d39fcb57574e84083293439a18b4ce70d9f5bb0b6fbc2312748ae1076c6e"
+  },
+  "43cc1a9a540757972a80": {
+   "elapsed_s": 136.14,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "1fc98c68-d0cc-4db7-bd43-71cae38ed3d4",
+   "size": [
+    832,
+    139
+   ],
+   "sha256": "50a3c078bb589ba6dc03b21066cab6118527fae475dacbb1ed1c98a93ef31b76"
+  },
+  "37f5250dbda94769aefb": {
+   "elapsed_s": 136.65,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "4bf886be-ffb8-4069-98a7-998c34c085fb",
+   "size": [
+    832,
+    139
+   ],
+   "sha256": "0aeec102f38cf45f6308d69f281c187d84a0931e0f5a3724ee132d745652441b"
+  },
+  "4bafdc88fa1e18de76df": {
+   "elapsed_s": 132.03,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "6a333df5-cd03-4d83-a4f1-2f536d045415",
+   "size": [
+    832,
+    92
+   ],
+   "sha256": "758b29436981999c86e99acfcba10b05791b1e728cc58394b3763d4936d2a92d"
+  },
+  "9de0d6a31479d379aeb3": {
+   "elapsed_s": 132.41,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "19fcfee5-baef-4a3f-a2ea-34a98185b88d",
+   "size": [
+    832,
+    92
+   ],
+   "sha256": "f324a65fd374cb2ee0664f9b86fdbb1949b39736753afa295f0966939f96815f"
+  },
+  "cd6b004f4fca23289bfb": {
+   "elapsed_s": 154.88,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "e94a489e-965b-4719-9322-54c5105d2ae8",
+   "size": [
+    832,
+    316
+   ],
+   "sha256": "9ad90e7d30ade8b21d0aa1b771a1fc99763095f8bebbf0c9d93d425f4d8457da"
+  },
+  "4cf98d5ff97d99cd696d": {
+   "elapsed_s": 139.0,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "abaa6115-e931-4e56-ab6e-6867063d2f4e",
+   "size": [
+    832,
+    156
+   ],
+   "sha256": "351c11e2a5fb5e2a9b611b1d46799f9c6718533dec849d5ddf066f874b4594c8"
+  },
+  "0fba7904aa2aba24e3ba": {
+   "elapsed_s": 179.95,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "22c73ea2-e9c7-44a7-84e4-f73b29ecb283",
+   "size": [
+    832,
+    557
+   ],
+   "sha256": "672c1bb62a3c6df90669eb8d585cc4362fba26e0dc925a67d06f4e5bcbed8c3b"
+  },
+  "d620ed3293e0b5d4156e": {
+   "elapsed_s": 168.15,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "94eafd1a-47c7-42e7-bbbe-8d5df465d89f",
+   "size": [
+    832,
+    465
+   ],
+   "sha256": "ded18fe25030064b5dd66da5dd0e0300d733e7a67b49f6942c917cae76a85bd2"
+  },
+  "0e844f09ab2c37db8bd9": {
+   "elapsed_s": 165.51,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "33d8484d-b62d-4c7a-a36b-b123abff2454",
+   "size": [
+    832,
+    465
+   ],
+   "sha256": "582541378258500b598f38e33770f8de569fc8e4c8ee33c45cabf695f1db55d0"
+  },
+  "1131d502d97bd30a61f7": {
+   "elapsed_s": 155.3,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "0a2ba823-a12f-4496-8c19-3c011750d429",
+   "size": [
+    832,
+    465
+   ],
+   "sha256": "1b6ba6667b391e8ba09719e29171c795aadc9c349b5fd914a19188c5399455c7"
+  },
+  "f5fc849d740f910d0fd5": {
+   "elapsed_s": 147.18,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "8f0d5a9a-0a90-4a29-bc9f-95123c0c4d84",
+   "size": [
+    832,
+    465
+   ],
+   "sha256": "50506f77800e5390907a80bcc81d0c8660db1f9d62cb11c704a1209e990d46d7"
+  },
+  "6578827c49434131cb9a": {
+   "elapsed_s": 156.82,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "cb2b3977-f0cc-47c9-b3cd-68786e620eff",
+   "size": [
+    832,
+    465
+   ],
+   "sha256": "366a4d47a9ba22512ced8da113257f36907eb89f54fc88a217168d1538a50453"
+  },
+  "d6f2cebc674772609a8c": {
+   "elapsed_s": 160.5,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "daae7a9d-3382-4218-b88d-b1a3304b3222",
+   "size": [
+    832,
+    465
+   ],
+   "sha256": "db2067608be540607c9a74e942202b872813f0ae91eac07116cd5ec45c813161"
+  },
+  "bbda9ee6ff9316cefb9b": {
+   "elapsed_s": 171.69,
+   "peak_footprint_gb": 138.0,
+   "prompt_id": "ae78188c-0588-4f43-a5f8-45ecb2943b48",
+   "size": [
+    832,
+    632
+   ],
+   "sha256": "7d91842cc0d4eb8aaf090eb876e8e911b92bb2b66f2a4cc86d580cd83395ae00"
+  },
+  "75e59b8e3ace23142e48": {
+   "cached_from_disk": true,
+   "size": [
+    720,
+    192
+   ]
+  },
+  "771b48b4bfd4eacd6c73": {
+   "cached_from_disk": true,
+   "size": [
+    896,
+    464
+   ]
+  }
+ }
+}

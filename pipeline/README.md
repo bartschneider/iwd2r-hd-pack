@@ -47,6 +47,7 @@ pipeline/
   pack_painted_creatures.py  templates for painted people, and the painted PNGs to creature files
   pack_areas.py      an area map out of the game to upscale, and back at 4x into the .HDT iwd2r loads (format in the file)
   pack_ui.py         the interface's art out of the game as pictures, and back at 4x into the .HDM/.HDB iwd2r loads (format in the file)
+  clean_ui.py        the packed interface art again with smooth outlines and without the mesh in glows and gold, no AI (rules in the file)
   area_upscale_seedvr2.py  overlapping-crop SeedVR2 7B INT8 + PST upscale of an exported area map to 4x
   area_review_sheets.py    old-vs-new review sheets for an upscaled area map (1x/2x/4x spots)
   portrait_inventory.py  IWD2 portrait ledger -> experiments/portraits.{json,md}

@@ -1,7 +1,7 @@
 # HD interface — third (last) batch: `3-start`, `7-loading`, `4-items`, `5-spells` + `WMAP1`–`WMAP3` at 4x (SeedVR2 7B INT8 + `pst`)
 
 **Date:** 2026-12-27 · **Issue:** thierbig/iwd2r-hd-pack#46 · **Policy:** [`pipeline/fidelity.md`](../fidelity.md) (UI chrome row)
-**Branch:** `ui/interface-third-batch` (off upstream/main `4b37d64`) · **PR:** (opening)
+**Branch:** `ui/interface-third-batch` (off upstream/main `4b37d64`) · **PR:** [thierbig/iwd2r-hd-pack#53](https://github.com/thierbig/iwd2r-hd-pack/pull/53)
 **Script (repo):** `pipeline/ui_third_batch_seedvr2.py` (`upscale`, `sheets`), reusing helpers from `pipeline/ui_upscale_seedvr2.py` and `pipeline/ui_second_batch_seedvr2.py`
 **Metrics (repo):** `pipeline/experiments/ui-third-batch-metrics.json` (scratch copy: `~/hd-exp/ui/work3/metrics_summary.json`)
 **Pack assets (repo):** `pack/ui/` — 2077 new files (81 `.HDM` + 1996 `.HDB`), 633 MB; batch 1+2's 193 files untouched

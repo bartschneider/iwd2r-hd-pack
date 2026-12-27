@@ -482,8 +482,8 @@
    "source_file": "local game ARTport.bif 2FGNM1_L (210x330)",
    "source_sha256": "860e1ea36261da4b334d0a09fbb9c887d5afd4061e8e889ef74f6ae88add907c",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -494,9 +494,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "681f85e044cb4f938401be49f8c5b7bcf556dbf173e625894a853225f453ada6",
+   "sha256": "c723b7cf3a05ce70bb60506527461c917c224b5926c57af34f9eb9336b243286",
    "files": {
     "L": {
      "file": "2FGNM1_L.BMP",
@@ -504,7 +505,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "681f85e044cb4f938401be49f8c5b7bcf556dbf173e625894a853225f453ada6"
+     "sha256": "c723b7cf3a05ce70bb60506527461c917c224b5926c57af34f9eb9336b243286"
     },
     "S": {
      "file": "2FGNM1_S.BMP",
@@ -512,52 +513,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "631f17903abd413c257b39daaed1fba9f841c6aff6b260c94b3d63e6ad433d8d",
+     "sha256": "4db08633647b983152af433fa59c6cef0610324fbcd1f6cdd42cf66197150379",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      149.57,
-      62.03,
-      163.54,
-      163.1
+      149.5,
+      62.05,
+      163.78,
+      163.09
      ],
-     "correlation_with_game_S": 0.9977,
-     "mae_vs_game_S_1x_box": 2.56
+     "correlation_with_game_S": 0.9973,
+     "mae_vs_game_S_1x_box": 2.82
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.956,
-     "psnr": 37.35,
-     "ssim": 0.9753,
-     "corr": 0.9986,
+     "mae": 1.678,
+     "psnr": 39.31,
+     "ssim": 0.9797,
+     "corr": 0.9991,
      "mean_rgb_out": [
-      173.21,
-      161.13,
-      129.75
+      173.18,
+      161.09,
+      129.73
      ],
      "mean_rgb_game": [
       172.22,
       160.15,
       128.76
      ],
-     "mean_abs_rgb_delta": 0.99
+     "mean_abs_rgb_delta": 0.96
     },
     "seedvr2_metrics": {
-     "mae": 1.956,
-     "psnr": 37.35,
-     "ssim": 0.9753,
-     "corr": 0.9986,
+     "mae": 1.678,
+     "psnr": 39.31,
+     "ssim": 0.9797,
+     "corr": 0.9991,
      "mean_rgb_out": [
-      173.21,
-      161.13,
-      129.75
+      173.18,
+      161.09,
+      129.73
      ],
      "mean_rgb_game": [
       172.22,
       160.15,
       128.76
      ],
-     "mean_abs_rgb_delta": 0.99
+     "mean_abs_rgb_delta": 0.96
     }
    }
   },
@@ -572,8 +573,8 @@
    "source_file": "local game ARTport.bif 2FHUM1_L (210x330)",
    "source_sha256": "88e57d3b27a58f321522d0e53a41b1f6447e59553ebf1ba07c1175ef9dfdf167",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -584,9 +585,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "8020781fad88d65ad924256b7958b0f527d06e7d2dbc0a178763b593b7daddda",
+   "sha256": "f854c033f1b8767b8264cf23221d366b2620da973006a1abfbb90c6c551684d0",
    "files": {
     "L": {
      "file": "2FHUM1_L.BMP",
@@ -594,7 +596,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "8020781fad88d65ad924256b7958b0f527d06e7d2dbc0a178763b593b7daddda"
+     "sha256": "f854c033f1b8767b8264cf23221d366b2620da973006a1abfbb90c6c551684d0"
     },
     "S": {
      "file": "2FHUM1_S.BMP",
@@ -602,52 +604,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "5e4d2e9eb442ecccbcc3efdb0f740611bc2cf3aa21a3f4b95e4cd8b118210632",
+     "sha256": "1718db3dabcc24dbc8d8e1c6c5018d269e491a49fde600d7b2cd0b6df2883514",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      121.06,
+      121.04,
       3.87,
-      165.85,
-      163.98
+      165.94,
+      163.86
      ],
-     "correlation_with_game_S": 0.9927,
-     "mae_vs_game_S_1x_box": 3.21
+     "correlation_with_game_S": 0.9916,
+     "mae_vs_game_S_1x_box": 3.38
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 2.746,
-     "psnr": 34.64,
-     "ssim": 0.9654,
+     "mae": 2.677,
+     "psnr": 34.57,
+     "ssim": 0.9666,
      "corr": 0.9928,
      "mean_rgb_out": [
-      79.46,
-      59.61,
-      38.19
+      79.43,
+      59.57,
+      38.16
      ],
      "mean_rgb_game": [
       78.48,
       58.64,
       37.23
      ],
-     "mean_abs_rgb_delta": 0.97
+     "mean_abs_rgb_delta": 0.94
     },
     "seedvr2_metrics": {
-     "mae": 2.746,
-     "psnr": 34.64,
-     "ssim": 0.9654,
+     "mae": 2.677,
+     "psnr": 34.57,
+     "ssim": 0.9666,
      "corr": 0.9928,
      "mean_rgb_out": [
-      79.46,
-      59.61,
-      38.19
+      79.43,
+      59.57,
+      38.16
      ],
      "mean_rgb_game": [
       78.48,
       58.64,
       37.23
      ],
-     "mean_abs_rgb_delta": 0.97
+     "mean_abs_rgb_delta": 0.94
     }
    }
   },
@@ -662,8 +664,8 @@
    "source_file": "local game ARTport.bif 2FHUM2_L (210x330)",
    "source_sha256": "9779c57c67f82a8b4617555d9333c01ced55705304a4db59d0dbabb330b2b16f",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -674,9 +676,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "db86ed6cede41d26535b5ca1e30227c309b6e11470a7b30fc0e0d826e54fc399",
+   "sha256": "aae80eb079a35f11f6f2d3bb2972cfcbf1cb76b90837aced1d34840611386e6f",
    "files": {
     "L": {
      "file": "2FHUM2_L.BMP",
@@ -684,7 +687,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "db86ed6cede41d26535b5ca1e30227c309b6e11470a7b30fc0e0d826e54fc399"
+     "sha256": "aae80eb079a35f11f6f2d3bb2972cfcbf1cb76b90837aced1d34840611386e6f"
     },
     "S": {
      "file": "2FHUM2_S.BMP",
@@ -692,52 +695,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "0fd8129c23731c9b8b29a1f3a4e932dd956b451fc6ea551d04dcd35218ec45fe",
+     "sha256": "0e0d7a103cd17818185ecbd48898855252385a1f0020b1a819deb056b941336d",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      83.52,
-      4.71,
-      193.93,
-      195.29
+      83.55,
+      4.67,
+      193.88,
+      195.33
      ],
-     "correlation_with_game_S": 0.9932,
-     "mae_vs_game_S_1x_box": 2.43
+     "correlation_with_game_S": 0.992,
+     "mae_vs_game_S_1x_box": 2.55
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.984,
-     "psnr": 37.46,
-     "ssim": 0.9723,
-     "corr": 0.9926,
+     "mae": 2.012,
+     "psnr": 36.82,
+     "ssim": 0.9707,
+     "corr": 0.9914,
      "mean_rgb_out": [
-      55.35,
-      31.33,
-      17.28
+      55.31,
+      31.29,
+      17.23
      ],
      "mean_rgb_game": [
       54.42,
       30.46,
       16.37
      ],
-     "mean_abs_rgb_delta": 0.9
+     "mean_abs_rgb_delta": 0.86
     },
     "seedvr2_metrics": {
-     "mae": 1.984,
-     "psnr": 37.46,
-     "ssim": 0.9723,
-     "corr": 0.9926,
+     "mae": 2.012,
+     "psnr": 36.82,
+     "ssim": 0.9707,
+     "corr": 0.9914,
      "mean_rgb_out": [
-      55.35,
-      31.33,
-      17.28
+      55.31,
+      31.29,
+      17.23
      ],
      "mean_rgb_game": [
       54.42,
       30.46,
       16.37
      ],
-     "mean_abs_rgb_delta": 0.9
+     "mean_abs_rgb_delta": 0.86
     }
    }
   },
@@ -752,8 +755,8 @@
    "source_file": "local game ARTport.bif 2FHUM3_L (210x330)",
    "source_sha256": "ebf0cc1a377556d635802140b0659ea1e99c417aad40b10bd9861559fd67250f",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -764,9 +767,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "c390e6929bde20938a2a696b3142fe12d0096a57c2864cdcdf4c3c07664a7aa8",
+   "sha256": "3d224a3e41c64f902aaf469f279aa2bbe4c194a7f865bdec2f31fb97264e03bb",
    "files": {
     "L": {
      "file": "2FHUM3_L.BMP",
@@ -774,7 +778,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "c390e6929bde20938a2a696b3142fe12d0096a57c2864cdcdf4c3c07664a7aa8"
+     "sha256": "3d224a3e41c64f902aaf469f279aa2bbe4c194a7f865bdec2f31fb97264e03bb"
     },
     "S": {
      "file": "2FHUM3_S.BMP",
@@ -782,52 +786,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "71715520354fb5c16dc576767bdedc7f7e86a6b0fe237c1e67ad7e275d97190e",
+     "sha256": "7e438f352305f2def8ad0a8fd4efb973490855fc9c56490203ea6fe63de8bce7",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      97.76,
-      11.81,
-      184.29,
-      183.75
+      97.54,
+      12.5,
+      184.88,
+      183.1
      ],
-     "correlation_with_game_S": 0.9977,
-     "mae_vs_game_S_1x_box": 2.35
+     "correlation_with_game_S": 0.9967,
+     "mae_vs_game_S_1x_box": 2.87
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 2.704,
-     "psnr": 35.37,
-     "ssim": 0.9604,
-     "corr": 0.9972,
+     "mae": 2.574,
+     "psnr": 35.49,
+     "ssim": 0.9611,
+     "corr": 0.9973,
      "mean_rgb_out": [
-      140.38,
-      109.26,
-      65.54
+      140.33,
+      109.2,
+      65.5
      ],
      "mean_rgb_game": [
       139.41,
       108.3,
       64.56
      ],
-     "mean_abs_rgb_delta": 0.97
+     "mean_abs_rgb_delta": 0.92
     },
     "seedvr2_metrics": {
-     "mae": 2.704,
-     "psnr": 35.37,
-     "ssim": 0.9604,
-     "corr": 0.9972,
+     "mae": 2.574,
+     "psnr": 35.49,
+     "ssim": 0.9611,
+     "corr": 0.9973,
      "mean_rgb_out": [
-      140.38,
-      109.26,
-      65.54
+      140.33,
+      109.2,
+      65.5
      ],
      "mean_rgb_game": [
       139.41,
       108.3,
       64.56
      ],
-     "mean_abs_rgb_delta": 0.97
+     "mean_abs_rgb_delta": 0.92
     }
    }
   },
@@ -1004,8 +1008,8 @@
    "source_file": "local game ARTport.bif 2FTIF1_L (210x330)",
    "source_sha256": "7ee9b592517b89877a13824f13cb3104bd1b5bd0f4ddf9695edbcced545d9fc9",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -1016,9 +1020,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "6b66a55ec5e2212d9bd86c2378d126a5e684abe754743279530df306025a0d30",
+   "sha256": "79f1f96917fa1b6e1b6135714ff976313a330f5c0c0c2f546679ca270efe0fa2",
    "files": {
     "L": {
      "file": "2FTIF1_L.BMP",
@@ -1026,7 +1031,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "6b66a55ec5e2212d9bd86c2378d126a5e684abe754743279530df306025a0d30"
+     "sha256": "79f1f96917fa1b6e1b6135714ff976313a330f5c0c0c2f546679ca270efe0fa2"
     },
     "S": {
      "file": "2FTIF1_S.BMP",
@@ -1034,52 +1039,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "cf8904e6ab3a50990ff781c57b739ab5f947f61bebdd9fa6115aaab0e8f3aab9",
+     "sha256": "4535889094bb85ed7690195aef2fbb939e6c482a65157dff7f4978a1a66f20dd",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
       98.75,
-      53.01,
-      160.42,
-      160.05
+      53.0,
+      160.46,
+      160.02
      ],
-     "correlation_with_game_S": 0.998,
-     "mae_vs_game_S_1x_box": 2.82
+     "correlation_with_game_S": 0.9981,
+     "mae_vs_game_S_1x_box": 2.85
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.879,
-     "psnr": 37.99,
-     "ssim": 0.9729,
-     "corr": 0.9988,
+     "mae": 1.711,
+     "psnr": 38.92,
+     "ssim": 0.9762,
+     "corr": 0.9991,
      "mean_rgb_out": [
-      80.73,
-      75.5,
-      70.85
+      80.71,
+      75.47,
+      70.83
      ],
      "mean_rgb_game": [
       79.82,
       74.61,
       69.99
      ],
-     "mean_abs_rgb_delta": 0.89
+     "mean_abs_rgb_delta": 0.86
     },
     "seedvr2_metrics": {
-     "mae": 1.879,
-     "psnr": 37.99,
-     "ssim": 0.9729,
-     "corr": 0.9988,
+     "mae": 1.711,
+     "psnr": 38.92,
+     "ssim": 0.9762,
+     "corr": 0.9991,
      "mean_rgb_out": [
-      80.73,
-      75.5,
-      70.85
+      80.71,
+      75.47,
+      70.83
      ],
      "mean_rgb_game": [
       79.82,
       74.61,
       69.99
      ],
-     "mean_abs_rgb_delta": 0.89
+     "mean_abs_rgb_delta": 0.86
     }
    }
   },
@@ -1094,8 +1099,8 @@
    "source_file": "local game ARTport.bif 2MAAS1_L (210x330)",
    "source_sha256": "66a92640ae9869ad5908e5e785265680e5db0392f8a096e8c4929f4a3b12ec57",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -1106,9 +1111,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "2933892f528209deec3a9e3e59ef9241ee1b8d3d9b7bdce2858988f81aba6c85",
+   "sha256": "2729960cf619dd5bb0f18b073b84f2f92bb7cca82d26f1765c493e4c8a84f06b",
    "files": {
     "L": {
      "file": "2MAAS1_L.BMP",
@@ -1116,7 +1122,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "2933892f528209deec3a9e3e59ef9241ee1b8d3d9b7bdce2858988f81aba6c85"
+     "sha256": "2729960cf619dd5bb0f18b073b84f2f92bb7cca82d26f1765c493e4c8a84f06b"
     },
     "S": {
      "file": "2MAAS1_S.BMP",
@@ -1124,52 +1130,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "c3505d5a1b310a31bf5e046602dbab98c74eedb082d1cf81c9a0345e44895f66",
+     "sha256": "c678a27f34f8953c1cd8063d42439b71e6cfac89a4233553d10965d7ead0d21a",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
       121.64,
-      41.46,
-      160.49,
-      160.25
+      41.5,
+      160.45,
+      160.14
      ],
-     "correlation_with_game_S": 0.9955,
-     "mae_vs_game_S_1x_box": 3.96
+     "correlation_with_game_S": 0.9944,
+     "mae_vs_game_S_1x_box": 4.24
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 2.177,
-     "psnr": 36.69,
-     "ssim": 0.9705,
-     "corr": 0.9963,
+     "mae": 2.174,
+     "psnr": 36.14,
+     "ssim": 0.9706,
+     "corr": 0.9958,
      "mean_rgb_out": [
-      62.81,
-      47.79,
-      20.67
+      62.77,
+      47.73,
+      20.63
      ],
      "mean_rgb_game": [
       61.83,
       46.82,
       19.81
      ],
-     "mean_abs_rgb_delta": 0.94
+     "mean_abs_rgb_delta": 0.89
     },
     "seedvr2_metrics": {
-     "mae": 2.177,
-     "psnr": 36.69,
-     "ssim": 0.9705,
-     "corr": 0.9963,
+     "mae": 2.174,
+     "psnr": 36.14,
+     "ssim": 0.9706,
+     "corr": 0.9958,
      "mean_rgb_out": [
-      62.81,
-      47.79,
-      20.67
+      62.77,
+      47.73,
+      20.63
      ],
      "mean_rgb_game": [
       61.83,
       46.82,
       19.81
      ],
-     "mean_abs_rgb_delta": 0.94
+     "mean_abs_rgb_delta": 0.89
     }
    }
   },
@@ -1561,8 +1567,8 @@
    "source_file": "local game ARTport.bif 2MELF1_L (210x330)",
    "source_sha256": "4d6852a16a3b66b349a23967927eee14478edef46d33d60ddd07ba81e3134733",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -1573,9 +1579,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "75ff37690f42c9f96dd9cb0c8d83361e46694f5de9c9afd293e0568f5916bf3c",
+   "sha256": "9db19b238c42b09f08be3c25db31fed7abdcea20d8dddc0281cebd4ba841a424",
    "files": {
     "L": {
      "file": "2MELF1_L.BMP",
@@ -1583,7 +1590,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "75ff37690f42c9f96dd9cb0c8d83361e46694f5de9c9afd293e0568f5916bf3c"
+     "sha256": "9db19b238c42b09f08be3c25db31fed7abdcea20d8dddc0281cebd4ba841a424"
     },
     "S": {
      "file": "2MELF1_S.BMP",
@@ -1591,52 +1598,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "abb271791c89d7b5ec6359d23f2348a521d35fd2164754e0ca323a0bfb34d597",
+     "sha256": "1d22603134cb0921c7da4d1bd0990194e6b9fdf6522787fa49f40bb1ac44cf45",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      110.15,
-      26.18,
-      160.46,
-      160.3
+      110.13,
+      26.16,
+      160.51,
+      160.26
      ],
      "correlation_with_game_S": 0.9976,
-     "mae_vs_game_S_1x_box": 2.97
+     "mae_vs_game_S_1x_box": 3.03
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.923,
-     "psnr": 38.3,
-     "ssim": 0.9651,
+     "mae": 1.851,
+     "psnr": 38.44,
+     "ssim": 0.9672,
      "corr": 0.9988,
      "mean_rgb_out": [
-      55.75,
-      50.13,
-      52.84
+      55.72,
+      50.1,
+      52.83
      ],
      "mean_rgb_game": [
       54.8,
       49.22,
       51.96
      ],
-     "mean_abs_rgb_delta": 0.91
+     "mean_abs_rgb_delta": 0.89
     },
     "seedvr2_metrics": {
-     "mae": 1.923,
-     "psnr": 38.3,
-     "ssim": 0.9651,
+     "mae": 1.851,
+     "psnr": 38.44,
+     "ssim": 0.9672,
      "corr": 0.9988,
      "mean_rgb_out": [
-      55.75,
-      50.13,
-      52.84
+      55.72,
+      50.1,
+      52.83
      ],
      "mean_rgb_game": [
       54.8,
       49.22,
       51.96
      ],
-     "mean_abs_rgb_delta": 0.91
+     "mean_abs_rgb_delta": 0.89
     }
    }
   },
@@ -1725,8 +1732,8 @@
    "source_file": "local game ARTport.bif 2MHAF1_L (210x330)",
    "source_sha256": "2427cd22444c65da29ed9400ac0c1613d89487feb5b7b5a1a8ed3ad766c06caf",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -1737,9 +1744,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "f8c693bfe96b3e8b05bd685c36e929c229280b4114d080c5c7de251327400218",
+   "sha256": "88bfbdbad7d044371c4ab1e2ab93bfb84ecb08a0bb38b0a388ffa0fa1c996906",
    "files": {
     "L": {
      "file": "2MHAF1_L.BMP",
@@ -1747,7 +1755,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "f8c693bfe96b3e8b05bd685c36e929c229280b4114d080c5c7de251327400218"
+     "sha256": "88bfbdbad7d044371c4ab1e2ab93bfb84ecb08a0bb38b0a388ffa0fa1c996906"
     },
     "S": {
      "file": "2MHAF1_S.BMP",
@@ -1755,52 +1763,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "ec66a44b910c0f203ca2342afd627fa8f3c3145fb463ac71bed665c368b22111",
+     "sha256": "6db44a8244e4f9b2e569be3c60a3d955b6a8d0f451fa35e5a6da2e3e14ca1b4e",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      146.37,
-      37.13,
-      127.31,
+      146.3,
+      37.18,
+      127.36,
       126.64
      ],
-     "correlation_with_game_S": 0.9976,
-     "mae_vs_game_S_1x_box": 2.28
+     "correlation_with_game_S": 0.9974,
+     "mae_vs_game_S_1x_box": 2.3
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.953,
-     "psnr": 38.21,
-     "ssim": 0.9793,
-     "corr": 0.999,
+     "mae": 1.806,
+     "psnr": 38.77,
+     "ssim": 0.9809,
+     "corr": 0.9992,
      "mean_rgb_out": [
-      80.48,
-      75.88,
-      77.11
+      80.44,
+      75.81,
+      77.06
      ],
      "mean_rgb_game": [
       79.5,
       74.91,
       76.12
      ],
-     "mean_abs_rgb_delta": 0.98
+     "mean_abs_rgb_delta": 0.93
     },
     "seedvr2_metrics": {
-     "mae": 1.953,
-     "psnr": 38.21,
-     "ssim": 0.9793,
-     "corr": 0.999,
+     "mae": 1.806,
+     "psnr": 38.77,
+     "ssim": 0.9809,
+     "corr": 0.9992,
      "mean_rgb_out": [
-      80.48,
-      75.88,
-      77.11
+      80.44,
+      75.81,
+      77.06
      ],
      "mean_rgb_game": [
       79.5,
       74.91,
       76.12
      ],
-     "mean_abs_rgb_delta": 0.98
+     "mean_abs_rgb_delta": 0.93
     }
    }
   },
@@ -1896,8 +1904,8 @@
    "source_file": "local game ARTport.bif 2MHUM2_L (210x330)",
    "source_sha256": "74090a88b1391cb72ec7cb3ea172090245727f19a6613b6409f63fc4f6f7e492",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -1908,9 +1916,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "803a712e1a810831083a41f9dfd40ad1fe08bb77c109923d2117639ba0520979",
+   "sha256": "d8d7ebb1cffa7545b6df73d8b51b107efa4e344c6087ffa1186b5ccfc57b0f88",
    "files": {
     "L": {
      "file": "2MHUM2_L.BMP",
@@ -1918,7 +1927,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "803a712e1a810831083a41f9dfd40ad1fe08bb77c109923d2117639ba0520979"
+     "sha256": "d8d7ebb1cffa7545b6df73d8b51b107efa4e344c6087ffa1186b5ccfc57b0f88"
     },
     "S": {
      "file": "2MHUM2_S.BMP",
@@ -1926,52 +1935,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "488bf51abe096728100700e6aa91944f74b2b3e762da5217e1fe0d79c849f323",
+     "sha256": "9bcb903819ed56c936ebff53538e993e2e4308c5cacb7a25f2eeb558009b4878",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      130.95,
-      7.33,
-      167.43,
-      165.03
+      131.53,
+      4.46,
+      166.06,
+      168.81
      ],
      "correlation_with_game_S": 0.9981,
-     "mae_vs_game_S_1x_box": 2.28
+     "mae_vs_game_S_1x_box": 2.68
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.566,
-     "psnr": 40.84,
+     "mae": 1.496,
+     "psnr": 40.9,
      "ssim": 0.9782,
      "corr": 0.9994,
      "mean_rgb_out": [
-      85.54,
-      75.37,
-      51.15
+      85.49,
+      75.31,
+      51.1
      ],
      "mean_rgb_game": [
       84.58,
       74.43,
       50.18
      ],
-     "mean_abs_rgb_delta": 0.95
+     "mean_abs_rgb_delta": 0.9
     },
     "seedvr2_metrics": {
-     "mae": 1.566,
-     "psnr": 40.84,
+     "mae": 1.496,
+     "psnr": 40.9,
      "ssim": 0.9782,
      "corr": 0.9994,
      "mean_rgb_out": [
-      85.54,
-      75.37,
-      51.15
+      85.49,
+      75.31,
+      51.1
      ],
      "mean_rgb_game": [
       84.58,
       74.43,
       50.18
      ],
-     "mean_abs_rgb_delta": 0.95
+     "mean_abs_rgb_delta": 0.9
     }
    }
   },
@@ -1986,8 +1995,8 @@
    "source_file": "local game ARTport.bif 2MHUM3_L (210x330)",
    "source_sha256": "c33954cb2f4a1e8578526daff5d7019dc05147ccb2b5408d54b207c6314f0ea6",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -1998,9 +2007,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "92d60d3075f2eceed02f643b347ffbbe617c8d2074acfedf2d23c0f2365a3f03",
+   "sha256": "891b604a328a8996685b003a36265ae75cff0113823165e4894f27beeedbcfb8",
    "files": {
     "L": {
      "file": "2MHUM3_L.BMP",
@@ -2008,7 +2018,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "92d60d3075f2eceed02f643b347ffbbe617c8d2074acfedf2d23c0f2365a3f03"
+     "sha256": "891b604a328a8996685b003a36265ae75cff0113823165e4894f27beeedbcfb8"
     },
     "S": {
      "file": "2MHUM3_S.BMP",
@@ -2016,52 +2026,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "1d9098998edbd99bb76ff75cd91f19786f9b0685763f4d26c7d05c8b386fa687",
+     "sha256": "a7f2bb1bb8c7481fd5fe943de071ff0bea103a68b34dd2363963d757e1f09dc9",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      213.41,
-      13.57,
-      120.44,
-      120.06
+      213.93,
+      13.87,
+      119.66,
+      119.64
      ],
-     "correlation_with_game_S": 0.99,
-     "mae_vs_game_S_1x_box": 3.04
+     "correlation_with_game_S": 0.9886,
+     "mae_vs_game_S_1x_box": 3.27
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.581,
-     "psnr": 37.99,
-     "ssim": 0.9739,
-     "corr": 0.9919,
+     "mae": 1.444,
+     "psnr": 38.32,
+     "ssim": 0.977,
+     "corr": 0.9925,
      "mean_rgb_out": [
-      47.16,
-      28.87,
-      11.26
+      47.09,
+      28.79,
+      11.19
      ],
      "mean_rgb_game": [
       46.34,
       28.12,
       10.45
      ],
-     "mean_abs_rgb_delta": 0.79
+     "mean_abs_rgb_delta": 0.72
     },
     "seedvr2_metrics": {
-     "mae": 1.581,
-     "psnr": 37.99,
-     "ssim": 0.9739,
-     "corr": 0.9919,
+     "mae": 1.444,
+     "psnr": 38.32,
+     "ssim": 0.977,
+     "corr": 0.9925,
      "mean_rgb_out": [
-      47.16,
-      28.87,
-      11.26
+      47.09,
+      28.79,
+      11.19
      ],
      "mean_rgb_game": [
       46.34,
       28.12,
       10.45
      ],
-     "mean_abs_rgb_delta": 0.79
+     "mean_abs_rgb_delta": 0.72
     }
    }
   },
@@ -2076,8 +2086,8 @@
    "source_file": "local game ARTport.bif 2MHUM4_L (210x330)",
    "source_sha256": "ed4d10638c81d4f07d358f9cb0f3c6ab0c7ac15e75afab17529df20aeb0b2d2b",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -2088,9 +2098,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "a26f8576e280e78b4afc925e583d25379c87d0241bf0905e6967956a4c615248",
+   "sha256": "4980f0e3aa750659e8d60b8d75cf04c0ca52a0caed3c6e9f983e2ec1bc900c7c",
    "files": {
     "L": {
      "file": "2MHUM4_L.BMP",
@@ -2098,7 +2109,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "a26f8576e280e78b4afc925e583d25379c87d0241bf0905e6967956a4c615248"
+     "sha256": "4980f0e3aa750659e8d60b8d75cf04c0ca52a0caed3c6e9f983e2ec1bc900c7c"
     },
     "S": {
      "file": "2MHUM4_S.BMP",
@@ -2106,52 +2117,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "d66c049f2e18f8bb226fe25d860bd639c5fa719e07d9cea7c893f65e08768a32",
+     "sha256": "da8941634c795a26f53936d7a6f70376125b71704a4c8257a1c5648d1bace95b",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
       149.26,
-      15.15,
+      15.48,
       116.29,
-      115.72
+      115.36
      ],
-     "correlation_with_game_S": 0.9914,
-     "mae_vs_game_S_1x_box": 2.94
+     "correlation_with_game_S": 0.9905,
+     "mae_vs_game_S_1x_box": 3.05
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 2.077,
-     "psnr": 37.82,
+     "mae": 2.025,
+     "psnr": 37.55,
      "ssim": 0.9606,
-     "corr": 0.9947,
+     "corr": 0.9942,
      "mean_rgb_out": [
-      54.7,
-      44.55,
-      22.94
+      54.65,
+      44.48,
+      22.89
      ],
      "mean_rgb_game": [
       53.74,
       43.6,
       21.98
      ],
-     "mean_abs_rgb_delta": 0.96
+     "mean_abs_rgb_delta": 0.9
     },
     "seedvr2_metrics": {
-     "mae": 2.077,
-     "psnr": 37.82,
+     "mae": 2.025,
+     "psnr": 37.55,
      "ssim": 0.9606,
-     "corr": 0.9947,
+     "corr": 0.9942,
      "mean_rgb_out": [
-      54.7,
-      44.55,
-      22.94
+      54.65,
+      44.48,
+      22.89
      ],
      "mean_rgb_game": [
       53.74,
       43.6,
       21.98
      ],
-     "mean_abs_rgb_delta": 0.96
+     "mean_abs_rgb_delta": 0.9
     }
    }
   },
@@ -2166,8 +2177,8 @@
    "source_file": "local game ARTport.bif 2MHUM5_L (210x330)",
    "source_sha256": "a6b1aa63772eedf0f2ea1490a393ee68fc38bc8056e18eedd25132800908037e",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -2178,9 +2189,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "548737df8339a10f143396d392d7fc4d2233d397538d69baa9775f1af4b4691d",
+   "sha256": "af61323bf9b15465666f9933f81ac73afcbeca7c8d71981d662e182369d00553",
    "files": {
     "L": {
      "file": "2MHUM5_L.BMP",
@@ -2188,7 +2200,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "548737df8339a10f143396d392d7fc4d2233d397538d69baa9775f1af4b4691d"
+     "sha256": "af61323bf9b15465666f9933f81ac73afcbeca7c8d71981d662e182369d00553"
     },
     "S": {
      "file": "2MHUM5_S.BMP",
@@ -2196,52 +2208,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "dd122bb37292987477111a7393c637ca011bc80cda76de2541f4958900d8262e",
+     "sha256": "20884e2347557adaee3d9b096a006e90fd24b24a68d3ca9e8331b42254f68881",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      144.36,
+      144.55,
       0.0,
-      128.97,
-      129.3
+      128.64,
+      129.37
      ],
-     "correlation_with_game_S": 0.9983,
-     "mae_vs_game_S_1x_box": 2.56
+     "correlation_with_game_S": 0.9981,
+     "mae_vs_game_S_1x_box": 2.68
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 1.819,
-     "psnr": 38.3,
-     "ssim": 0.9767,
-     "corr": 0.9992,
+     "mae": 1.561,
+     "psnr": 40.1,
+     "ssim": 0.9798,
+     "corr": 0.9995,
      "mean_rgb_out": [
-      122.6,
-      111.77,
-      99.07
+      122.55,
+      111.72,
+      99.03
      ],
      "mean_rgb_game": [
       121.69,
       110.87,
       98.14
      ],
-     "mean_abs_rgb_delta": 0.92
+     "mean_abs_rgb_delta": 0.86
     },
     "seedvr2_metrics": {
-     "mae": 1.819,
-     "psnr": 38.3,
-     "ssim": 0.9767,
-     "corr": 0.9992,
+     "mae": 1.561,
+     "psnr": 40.1,
+     "ssim": 0.9798,
+     "corr": 0.9995,
      "mean_rgb_out": [
-      122.6,
-      111.77,
-      99.07
+      122.55,
+      111.72,
+      99.03
      ],
      "mean_rgb_game": [
       121.69,
       110.87,
       98.14
      ],
-     "mean_abs_rgb_delta": 0.92
+     "mean_abs_rgb_delta": 0.86
     }
    }
   },
@@ -2256,8 +2268,8 @@
    "source_file": "local game ARTport.bif 2MHUM6_L (210x330)",
    "source_sha256": "2cb3c6ded6b68f5dd52ffb59b7b3e7e3e82a3cf91a5c94ed8c817b0c3fa4b9bc",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -2268,9 +2280,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "691cca343dfb2db329b95652b2eb5cf6dca3d1615e78c5496946043158efc83e",
+   "sha256": "3df1e669e022fbfbe21eb87eb1c77749c6610b5b8023f032b244d29990f11cc4",
    "files": {
     "L": {
      "file": "2MHUM6_L.BMP",
@@ -2278,7 +2291,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "691cca343dfb2db329b95652b2eb5cf6dca3d1615e78c5496946043158efc83e"
+     "sha256": "3df1e669e022fbfbe21eb87eb1c77749c6610b5b8023f032b244d29990f11cc4"
     },
     "S": {
      "file": "2MHUM6_S.BMP",
@@ -2286,52 +2299,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "02885cdf709342950eba9929d22f941dff148b1287e4dc01c4508141114c6099",
+     "sha256": "0295f9e8850ecc2b7543469655c8569ff492b7e13c72187651956babb8c22f77",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      161.36,
-      51.45,
-      111.86,
-      112.24
+      161.39,
+      51.46,
+      111.87,
+      112.23
      ],
-     "correlation_with_game_S": 0.9966,
-     "mae_vs_game_S_1x_box": 3.16
+     "correlation_with_game_S": 0.9957,
+     "mae_vs_game_S_1x_box": 3.46
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 3.017,
-     "psnr": 35.32,
-     "ssim": 0.9589,
-     "corr": 0.9977,
+     "mae": 3.061,
+     "psnr": 35.07,
+     "ssim": 0.9563,
+     "corr": 0.9976,
      "mean_rgb_out": [
-      82.2,
-      116.18,
-      103.51
+      82.18,
+      116.14,
+      103.47
      ],
      "mean_rgb_game": [
       81.2,
       115.18,
       102.49
      ],
-     "mean_abs_rgb_delta": 1.0
+     "mean_abs_rgb_delta": 0.97
     },
     "seedvr2_metrics": {
-     "mae": 3.017,
-     "psnr": 35.32,
-     "ssim": 0.9589,
-     "corr": 0.9977,
+     "mae": 3.061,
+     "psnr": 35.07,
+     "ssim": 0.9563,
+     "corr": 0.9976,
      "mean_rgb_out": [
-      82.2,
-      116.18,
-      103.51
+      82.18,
+      116.14,
+      103.47
      ],
      "mean_rgb_game": [
       81.2,
       115.18,
       102.49
      ],
-     "mean_abs_rgb_delta": 1.0
+     "mean_abs_rgb_delta": 0.97
     }
    }
   },
@@ -2346,8 +2359,8 @@
    "source_file": "local game ARTport.bif 2MHUM7_L (210x330)",
    "source_sha256": "82263b73f33228615ff64d43a55c13aafbc184c3b9743178a8760e4c794d3f3b",
    "transform": {
-    "type": "seedvr2_pst_box",
-    "detail": "SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px) -> 2x BOX downsample to 420x660",
+    "type": "seedvr2_mirrorpad_pst_box",
+    "detail": "mirror-pad the 210x330 original by 16 px on all sides (edge fix for issue #43) -> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, color_correction=none) -> PST true_colours low-frequency correction (sigma=2.0 source px, on the padded pair) -> crop the 64 px padded border at x4 -> 2x BOX downsample to 420x660",
     "scale_out_per_source_px": 2.0,
     "translate_out_px": [
      0.0,
@@ -2358,9 +2371,10 @@
      0.0,
      210.0,
      330.0
-    ]
+    ],
+    "mirror_pad_px": 16
    },
-   "sha256": "689ea849da0488967db6c247d751a730ee0b2bdf0671d1372904a8455376e4e4",
+   "sha256": "82aa6eee8a34a1a2340d2e0e5963c79970acc77ea27e01340dcd514d74871aa6",
    "files": {
     "L": {
      "file": "2MHUM7_L.BMP",
@@ -2368,7 +2382,7 @@
      "height": 660,
      "bit_count": 24,
      "bytes": 831654,
-     "sha256": "689ea849da0488967db6c247d751a730ee0b2bdf0671d1372904a8455376e4e4"
+     "sha256": "82aa6eee8a34a1a2340d2e0e5963c79970acc77ea27e01340dcd514d74871aa6"
     },
     "S": {
      "file": "2MHUM7_S.BMP",
@@ -2376,52 +2390,52 @@
      "height": 168,
      "bit_count": 24,
      "bytes": 84726,
-     "sha256": "79dcd9f3ef97e3669c6d0b5ac4f784ebd10b401535e2ad0c31a073ea1337da2d",
+     "sha256": "fe0b7b55c1a95c6c547a5a1cb6264161fc928f177a88ef5e4cae3c6c45a44b5f",
      "note": "cut from the L picture where the game's own 42x42 S shows it (pipeline/portrait_small.py)",
      "crop_box_px_in_L": [
-      142.45,
-      12.4,
-      117.68,
-      118.75
+      142.19,
+      13.49,
+      118.51,
+      117.3
      ],
      "correlation_with_game_S": 0.9933,
-     "mae_vs_game_S_1x_box": 4.29
+     "mae_vs_game_S_1x_box": 3.84
     }
    },
    "verification": {
     "metrics_vs_game_L_1x_box": {
-     "mae": 2.215,
-     "psnr": 36.88,
-     "ssim": 0.9738,
-     "corr": 0.9978,
+     "mae": 2.002,
+     "psnr": 37.44,
+     "ssim": 0.9769,
+     "corr": 0.9981,
      "mean_rgb_out": [
-      75.78,
-      70.08,
-      61.24
+      75.7,
+      69.98,
+      61.16
      ],
      "mean_rgb_game": [
       74.86,
       69.18,
       60.31
      ],
-     "mean_abs_rgb_delta": 0.92
+     "mean_abs_rgb_delta": 0.83
     },
     "seedvr2_metrics": {
-     "mae": 2.215,
-     "psnr": 36.88,
-     "ssim": 0.9738,
-     "corr": 0.9978,
+     "mae": 2.002,
+     "psnr": 37.44,
+     "ssim": 0.9769,
+     "corr": 0.9981,
      "mean_rgb_out": [
-      75.78,
-      70.08,
-      61.24
+      75.7,
+      69.98,
+      61.16
      ],
      "mean_rgb_game": [
       74.86,
       69.18,
       60.31
      ],
-     "mean_abs_rgb_delta": 0.92
+     "mean_abs_rgb_delta": 0.83
     }
    }
   },

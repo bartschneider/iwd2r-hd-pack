@@ -139,19 +139,8 @@ def convert(rgba: np.ndarray, source: np.ndarray, pairs: i2c2.Pairs, margin: int
         weight = cover[..., None] + 1e-4
         rgb = half(rgb * weight) / half(weight)
         cover, shadow = half(cover), half(shadow)
-    rgb = np.rint(rgb).astype(np.uint8)
-    first, second, mix = pairs.calm(rgb, np.rint(cover * 15) > 0)
-    # The figure over its shadow: where it is not whole, the shadow is the rest.
-    both = (shadow > cover) & (cover > 0) & (cover < 1)
-    mix = mix.astype(np.float32)
-    main = np.where(mix > 7.5, second, first)
-    only = (cover <= 0) & (shadow > 0)
-    first = np.where(both | only, i2c2.SHADOW, first)
-    second = np.where(both, main, np.where(only, i2c2.SHADOW, second))
-    share = cover / np.maximum(np.maximum(cover, shadow), 1e-6)
-    mix = np.where(both, share * 15, np.where(only, 0, mix))
-    cover = np.where(both | only, np.maximum(cover, shadow), cover)
-    return i2c2.planes(first, second, np.rint(mix).astype(np.uint8), np.rint(cover * 15).astype(np.uint8))
+    # The figure lies over its shadow: the shadow is what the figure leaves.
+    return i2c2.over_shadow(pairs, np.rint(rgb).astype(np.uint8), cover, np.minimum(shadow, 1 - cover))
 
 
 _GAME: GameData | None = None

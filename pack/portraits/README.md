@@ -29,5 +29,5 @@ Derived from Icewind Dale II's own portrait art (fan work, non-commercial, free,
 
 All 83 were obtained on 2026-12-26 from ineth's public community collection linked in the Beamdog forum thread (https://yadi.sk/d/gX6aN2iWy7ak8), which mirrors the original sources above. The original sites were checked: justinsweet.com/?page_id=515 no longer hosts the gallery images, www.justinsweet.com/GALLERY/ is 404, press.icewinddale.com does not resolve, and the GOG Artworks bonus requires a GOG purchase; the community mirror was used for all source files. Per-file URL, source file, transform and SHA-256 are in `manifest.json`.
 
-SeedVR2 outputs are derived from IWD2 game art with an Apache-2.0 model (see `pipeline/experiments/seedvr2.md`); they are generative (added fine detail is invented, not recovered) and were reviewed against the originals in `pack/review/portraits/`.
+SeedVR2 outputs are derived from IWD2 game art with an Apache-2.0 model (see `pipeline/experiments/seedvr2.md`); they are generative (added fine detail is invented, not recovered) and were reviewed against the originals in `pack/review/portraits/`. The 210x330 original is mirror-padded by 16 px on all sides before the upscale and the padding is cropped off after PST -> BOX, so the last 2 right columns / last 1-2 bottom rows have no border artefact (issue #43).
 

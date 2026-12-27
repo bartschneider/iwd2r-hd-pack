@@ -1,7 +1,8 @@
 # HD portrait pack — all 83 (Beamdog IWD:EE 59, artist 10, SeedVR2 14)
 
-**Date:** 2026-12-26 · **Issue:** thierbig/iwd2r-hd-pack#31
+**Date:** 2026-12-26 (edge fix 2026-12-27) · **Issue:** thierbig/iwd2r-hd-pack#31, #43
 **Branch:** `portraits/all-83` (off upstream/main `a9cf601`) · **PR:** [thierbig/iwd2r-hd-pack#41](https://github.com/thierbig/iwd2r-hd-pack/pull/41)
+**Edge fix branch:** `portraits/edge-fix` (off upstream/main `4515eb5`) · **PR:** [thierbig/iwd2r-hd-pack#48](https://github.com/thierbig/iwd2r-hd-pack/pull/48) (see below)
 **Script (repo):** `pipeline/portrait_pack.py` (`upscale`, `build`, `sheets`)
 **Metrics (repo):** `pipeline/experiments/portraits-pack-metrics.json`
 **Manifest (repo):** `pack/portraits/manifest.json` (per-portrait id, source, url, transform, sha256)
@@ -81,7 +82,7 @@ Transform is `x_out = s*x_src + tx`, `y_out = s*y_src + ty` (uniform scale + tra
 
 ## Step 3 — SeedVR2 7B INT8 + PST (14: 13 unresolved + 2MHUM4)
 
-Recipe identical to the pilot (`pipeline/experiments/seedvr2.md`): input is the game's 210×330 `_L` BMP as RGB PNG; ComfyUI 0.49.0 native on MPS, `seedvr2_7b_int8_convrot.safetensors` + `seedvr2_ema_vae_fp16.safetensors`; `LoadImage → ResizeImageMaskNode(lanczos x4) → SeedVR2Preprocess → VAEEncodeTiled 512/128 → SeedVR2Conditioning → KSampler(euler/simple, 1 step, cfg 1.0, denoise 1.0, seed 959948902156062) → VAEDecodeTiled 512/128 → SeedVR2PostProcessing(none) → SaveImage`; then `pst` = `postproc.true_colours(raw_4x, orig_1x, sigma=2.0)`; then BOX downsample ×2 (840×1320 → 420×660). No face enhancer, no repaint.
+Recipe (`pipeline/experiments/seedvr2.md`), with the issue #43 edge fix: input is the game's 210×330 `_L` BMP **mirror-padded by 16 px on all sides** (242×362 RGB PNG; `pipeline/portrait_pack.py upscale`, `SEEDVR2_MIRROR_PAD = 16`); ComfyUI 0.49.0 native on MPS, `seedvr2_7b_int8_convrot.safetensors` + `seedvr2_ema_vae_fp16.safetensors`; `LoadImage → ResizeImageMaskNode(lanczos x4) → SeedVR2Preprocess → VAEEncodeTiled 512/128 → SeedVR2Conditioning → KSampler(euler/simple, 1 step, cfg 1.0, denoise 1.0, seed 959948902156062) → VAEDecodeTiled 512/128 → SeedVR2PostProcessing(none) → SaveImage`; then `pst` = `postproc.true_colours(raw_4x, padded_1x, sigma=2.0)`; then crop the 64 px (16 source px × 4) padded border from each side (968×1448 → 840×1320); then BOX downsample ×2 (840×1320 → 420×660). No face enhancer, no repaint. The first run (2026-12-26, no padding) is superseded by the edge fix below.
 
 `pipeline/portrait_pack.py upscale` was run for the 14 IDs; it shares the ComfyUI queue with the other workers. All 14 raw outputs were 840×1320 RGB; per-run timings, raw paths and final PNG SHA-256 are in `~/hd-exp/portraits/seedvr2/metrics.json` (full per-portrait metrics also in `pipeline/experiments/portraits-pack-metrics.json`).
 
@@ -103,6 +104,34 @@ Recipe identical to the pilot (`pipeline/experiments/seedvr2.md`): input is the 
 | 2MHUM7 | 2.21 | 36.88 | 0.9738 | 0.9978 | 0.92 | 75.78, 70.08, 61.24 | 74.86, 69.18, 60.31 |
 
 Visual review: `pack/review/portraits/step3_seedvr2.png` (all 14, original next to new) and `step3_seedvr2_details_1.png` / `_2.png` (native 420×660 pixels, original nearest ×2 next to new). I inspected all 14 pairs: same face, expression, outfit, pose, props and framing; no repainting visible; `pst` keeps the channel means within ~1 level while sharpening armour/cloth/skin detail. Generative additions are of the pilot kind (armour engraving, cloth folds, hair strands, background texture) and still need the human identity/invention sign-off required by `pipeline/fidelity.md`.
+
+### Edge fix (issue #43, 2026-12-27)
+
+thierbig's note in #43: the last 2 right columns and last 1–2 bottom rows of the 14 SeedVR2 portraits are off (a thin bright line beside an off-by-one dark edge; visible best on `2FGNM1`, `2MHUM5`, `2FTIF1`). Cause: SeedVR2's x4 output has a border artefact in the last source pixel at the right/bottom of the canvas. Fix: mirror-pad the 210×330 original by **16 px on all sides** (`np.pad(..., mode="reflect")`), run the identical SeedVR2 recipe on the padded 242×362 input (raw 968×1448), compute PST `true_colours` on the padded pair, crop the 64 px (×4) padded border off, then BOX ×2 to 420×660. Code: `pipeline/portrait_pack.py` (`SEEDVR2_MIRROR_PAD`, `mirror_pad`, `cmd_upscale`; `--pad` defaults to 16), manifest transform type `seedvr2_mirrorpad_pst_box` with `mirror_pad_px: 16`.
+
+Edge-line metric: mean absolute luminance difference (0–255 levels) across the whole edge between the last column (or row) and its neighbour; the old artefact is a bright second-last column/row next to a dark last column/row. All 14 re-upscaled; before/after:
+
+| id | last-col vs prev | last-row vs prev | new MAE | PSNR | SSIM | r | Δcolour |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2FGNM1 | 82.48 → 0.91 | 53.38 → 1.67 | 1.68 | 39.31 | 0.9797 | 0.9991 | 0.96 |
+| 2FHUM1 | 8.72 → 4.68 | 16.93 → 1.13 | 2.68 | 34.57 | 0.9666 | 0.9928 | 0.94 |
+| 2FHUM2 | 5.46 → 1.95 | 6.90 → 1.38 | 2.01 | 36.82 | 0.9707 | 0.9914 | 0.86 |
+| 2FHUM3 | 46.36 → 1.89 | 39.82 → 0.77 | 2.57 | 35.49 | 0.9611 | 0.9973 | 0.92 |
+| 2FTIF1 | 55.18 → 0.92 | 4.65 → 1.46 | 1.71 | 38.92 | 0.9762 | 0.9991 | 0.86 |
+| 2MAAS1 | 28.72 → 10.30 | 2.68 → 1.04 | 2.17 | 36.14 | 0.9706 | 0.9958 | 0.89 |
+| 2MELF1 | 15.07 → 1.32 | 6.37 → 1.95 | 1.85 | 38.44 | 0.9672 | 0.9988 | 0.89 |
+| 2MHAF1 | 46.83 → 2.18 | 13.64 → 1.96 | 1.81 | 38.77 | 0.9809 | 0.9992 | 0.93 |
+| 2MHUM2 | 18.62 → 0.57 | 7.20 → 1.05 | 1.50 | 40.90 | 0.9782 | 0.9994 | 0.90 |
+| 2MHUM3 | 8.33 → 0.41 | 8.24 → 0.17 | 1.44 | 38.32 | 0.9770 | 0.9925 | 0.72 |
+| 2MHUM4 | 7.61 → 0.85 | 7.99 → 2.14 | 2.02 | 37.55 | 0.9606 | 0.9942 | 0.90 |
+| 2MHUM5 | 62.21 → 3.63 | 38.13 → 0.81 | 1.56 | 40.10 | 0.9798 | 0.9995 | 0.86 |
+| 2MHUM6 | 35.68 → 3.18 | 24.42 → 10.83 | 3.06 | 35.07 | 0.9563 | 0.9976 | 0.97 |
+| 2MHUM7 | 43.18 → 0.44 | 4.90 → 1.50 | 2.00 | 37.44 | 0.9769 | 0.9981 | 0.83 |
+
+- Three worst: `2FGNM1` last-column delta **82.48 → 0.91**, last-row **53.38 → 1.67**; `2MHUM5` **62.21 → 3.63** / **38.13 → 0.81**; `2FTIF1` **55.18 → 0.92** / **4.65 → 1.46**.
+- Residual new values above ~5 (2MAAS1 col 10.3, 2MHUM6 row 10.8) are real image content at the border, not artefacts: the original's own adjacent-pixel difference there is 9.8 (2MAAS1 last cols) and 15.0 (2MHUM6 last rows), and the new 1× BOX downsample matches the game original within ≤3.2 mean levels in the last 4 columns/rows (old had −11 to −24 spikes).
+- Otherwise the same pictures: same face/outfit/pose/composition and channel means (Δcolour 0.72–0.97 levels vs 0.79–1.00 before); 1× metrics vs the game original are equal or slightly better on every id (e.g. 2FGNM1 SSIM 0.9753 → 0.9797). Per-pixel generative fine detail re-rolled slightly because the canvas size changed (old-vs-new SSIM 0.94–0.96, not a regression; the upscale itself is seed-fixed but latent geometry differs with the padded canvas). Stats per id: `~/hd-exp/portraits/seedvr2/edge_fix_metrics.json`, old outputs kept in `~/hd-exp/portraits/seedvr2/pre_edgefix/`.
+- Changed files: 14 `pack/portraits/<ID>_L.BMP` (updated sha256 in manifest), their 14 `pack/portraits/<ID>_S.BMP` (168×168 cut from the new L by `pipeline/portrait_small.py`; the other 69 `_S.BMP` and all 69 other `_L.BMP` are byte-identical — only 28 BMPs differ in git), `pack/portraits/manifest.json` (14 entries: `transform`, `sha256`, `files.L`, `verification`; S entry refreshed), `pipeline/experiments/portraits-pack-metrics.json`, review sheets `step3_seedvr2.png`, `step3_seedvr2_details_1.png`, `_2.png`, `all83_original_next_to_new.png`, this report, `pipeline/portrait_pack.py`. `portrait_pack.py sheets` gained `--only` to rebuild just `step3`+`all83`.
 
 ## Pack layout and format
 

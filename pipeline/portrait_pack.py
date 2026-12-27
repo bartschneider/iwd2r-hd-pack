@@ -9,9 +9,12 @@ Order of preference per portrait:
      The 11th proposed artist file (2MHUM4, justinsweet.com) is a different
      version of the painting (two extra helmets, different crop/tone) and is
      rejected; it falls through to step 3.
-  3. seedvr2  — 14 upscales (13 unresolved + 2MHUM4 fall-through): SeedVR2 7B
-     INT8 x4 (seed 959948902156062, pilot recipe) -> PST true_colours
-     (sigma=2.0 source px) -> BOX x2 -> 420x660.
+  3. seedvr2  — 14 upscales (13 unresolved + 2MHUM4 fall-through):
+     mirror-pad 210x330 by 16 px all sides -> SeedVR2 7B INT8 x4
+     (seed 959948902156062, pilot recipe) -> PST true_colours
+     (sigma=2.0 source px) -> crop the 16 px padded border (x4) -> BOX x2
+     -> 420x660.  (The mirror padding removes the SeedVR2 border artefact on
+     the last 2 right columns / last 1-2 bottom rows — issue #43.)
 
 Deliverables written under pack/portraits/ (keyed by original resource names):
     <ID>_L.BMP   420x660 24-bit uncompressed BMP
@@ -259,11 +262,25 @@ def render_artist(src_path: Path, meta: dict, out_size=(420, 660)) -> Image.Imag
 
 
 # --- step 3: SeedVR2 -------------------------------------------------------
+# SeedVR2's 4x output has a boundary artefact in the last source pixel (the last
+# 2 columns / 1-2 rows of the 420x660 deliverable: a dark off-by-one row/column
+# plus a bright line next to it).  Mirror-pad the 210x330 original before the
+# upscale, then crop the padded part off after PST -> BOX, so the model sees a
+# mirrored continuation at the picture border (thierbig, issue #43).
+SEEDVR2_MIRROR_PAD = 16
+
+
+def mirror_pad(rgb: np.ndarray, pad: int) -> np.ndarray:
+    """Mirror-pad an HxWx3 uint8 array by `pad` pixels on all sides."""
+    return np.pad(rgb, ((pad, pad), (pad, pad), (0, 0)), mode="reflect")
+
+
 def cmd_upscale(args) -> int:
     """Extract the IWD2 originals and run SeedVR2 -> PST -> 420x660 for fall-throughs."""
     game_dir = os.path.expanduser(args.game)
     hd = Path(os.path.expanduser(args.hd))
     work = Path(os.path.expanduser(args.work))
+    pad = args.pad
     (work / "inputs").mkdir(parents=True, exist_ok=True)
     (work / "seedvr2" / "x4_raw").mkdir(parents=True, exist_ok=True)
     (work / "seedvr2" / "x4_pst").mkdir(parents=True, exist_ok=True)
@@ -289,8 +306,10 @@ def cmd_upscale(args) -> int:
             continue
         orig = read_game_rgb(gd, pid + "_L.BMP")
         assert orig.shape[:2] == (330, 210), orig.shape
+        padded = mirror_pad(orig, pad)
+        assert padded.shape[:2] == (330 + 2 * pad, 210 + 2 * pad), padded.shape
         src_png = work / "inputs" / f"{pid}_L.png"
-        Image.fromarray(orig, "RGB").save(src_png)
+        Image.fromarray(padded, "RGB").save(src_png)
         raw_path = work / "seedvr2" / "x4_raw" / f"{pid}.png"
         t0 = time.time()
         try:
@@ -304,12 +323,16 @@ def cmd_upscale(args) -> int:
             rc = 1
             continue
         raw = Image.open(raw_path)
-        if raw.size != (840, 1320):
-            print(f"[upscale] {pid}: unexpected raw size {raw.size}", flush=True)
+        want_raw = ((210 + 2 * pad) * 4, (330 + 2 * pad) * 4)
+        if raw.size != want_raw:
+            print(f"[upscale] {pid}: unexpected raw size {raw.size} (want {want_raw})", flush=True)
             rc = 1
             continue
         up_rgb = np.asarray(raw.convert("RGB"))
-        pst = postproc.true_colours(up_rgb, orig, sigma=2.0)
+        pst_padded = postproc.true_colours(up_rgb, padded, sigma=2.0)
+        cp = pad * 4
+        pst = pst_padded[cp:cp + 330 * 4, cp:cp + 210 * 4]
+        assert pst.shape[:2] == (330 * 4, 210 * 4), pst.shape
         Image.fromarray(pst, "RGB").save(work / "seedvr2" / "x4_pst" / f"{pid}.png")
         final_im = Image.fromarray(pst, "RGB").resize(L_SIZE, Image.BOX)
         final_im.save(final_path)
@@ -321,9 +344,12 @@ def cmd_upscale(args) -> int:
             "x4_pst": str(work / "seedvr2" / "x4_pst" / f"{pid}.png"),
             "final_420x660": str(final_path),
             "seed": SEEDVR2_SEED,
-            "recipe": ("SeedVR2 7B INT8, scale 4, lanczos pre-resize, euler/simple 1 step, cfg 1.0, "
-                       "denoise 1.0, tile 512/128, color_correction=none; then PST true_colours "
-                       "sigma=2.0 source px; then 2x BOX downsample to 420x660"),
+            "mirror_pad_px": pad,
+            "padded_input_size": [210 + 2 * pad, 330 + 2 * pad],
+            "recipe": (f"mirror-pad original 210x330 by {pad} px all sides -> SeedVR2 7B INT8, scale 4, "
+                       "lanczos pre-resize, euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, "
+                       f"color_correction=none -> PST true_colours sigma=2.0 source px on the padded pair -> "
+                       f"crop the {pad * 4} px padded border (x4) -> 2x BOX downsample to 420x660"),
             "raw_size": list(raw.size), "raw_mode": raw.mode,
             "run": info, "wall_s": round(time.time() - t0, 2),
             "sha256_final_png": sha256_file(final_path),
@@ -499,15 +525,19 @@ def cmd_build(args) -> int:
             verify_bytes_bmp(l_bytes, L_SIZE)
             l_path.write_bytes(l_bytes)
             sm = seed_metrics.get(pid, {})
+            pad = int(sm.get("mirror_pad_px", SEEDVR2_MIRROR_PAD))
             transform = {
-                "type": "seedvr2_pst_box",
-                "detail": ("SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, "
+                "type": "seedvr2_mirrorpad_pst_box",
+                "detail": (f"mirror-pad the 210x330 original by {pad} px on all sides (edge fix for issue #43) "
+                           "-> SeedVR2 7B INT8 x4 raw (lanczos x4 pre-resize, seed 959948902156062, "
                            "euler/simple 1 step, cfg 1.0, denoise 1.0, tile 512/128, "
                            "color_correction=none) -> PST true_colours low-frequency correction "
-                           "(sigma=2.0 source px) -> 2x BOX downsample to 420x660"),
+                           f"(sigma=2.0 source px, on the padded pair) -> crop the {pad * 4} px padded "
+                           "border at x4 -> 2x BOX downsample to 420x660"),
                 "scale_out_per_source_px": 2.0,
                 "translate_out_px": [0.0, 0.0],
                 "source_crop_box_px": [0.0, 0.0, 210.0, 330.0],
+                "mirror_pad_px": pad,
             }
             source_file = f"local game ARTport.bif {pid}_L (210x330)"
             source_sha = led["resources"]["L"]["sha256"]
@@ -695,18 +725,23 @@ def cmd_sheets(args) -> int:
             im.save(out)
             print(f"[sheets] {out.name} {im.size} {out.stat().st_size/1e6:.2f} MB", flush=True)
 
-    make_group_sheets("beamdog", "step1_beamdog", "Step 1 — Beamdog / IWD:EE 420x660 ({part}/{total}: {count} portraits, {first}..{last})",
-                      chunk=20, cols=4)
-    make_group_sheets("justin_sweet_site", "step2a_justin_sweet_site", "Step 2a — Justin Sweet site ({count} portraits)",
-                      chunk=20, cols=4)
-    make_group_sheets("justin_sweet_old_gallery", "step2b_justin_sweet_old_gallery", "Step 2b — Justin Sweet old gallery ({count} portraits)",
-                      chunk=20, cols=4)
-    make_group_sheets("gog_artworks", "step2c_gog_artworks", "Step 2c — GOG IWD2 Artworks bonus ({count} portraits)",
-                      chunk=20, cols=4)
-    make_group_sheets("press_icewinddale", "step2d_press_icewinddale", "Step 2d — press.icewinddale.com ({count} portraits)",
-                      chunk=20, cols=4)
-    make_group_sheets("seedvr2", "step3_seedvr2", "Step 3 — SeedVR2 7B INT8 + PST upscales ({part}/{total}: {count} portraits, {first}..{last})",
-                      chunk=16, cols=4)
+    only = {x.strip() for x in (args.only or "").split(",") if x.strip()}
+    want = lambda key: not only or key in only
+    if want("step1"):
+        make_group_sheets("beamdog", "step1_beamdog", "Step 1 — Beamdog / IWD:EE 420x660 ({part}/{total}: {count} portraits, {first}..{last})",
+                          chunk=20, cols=4)
+    if want("step2"):
+        make_group_sheets("justin_sweet_site", "step2a_justin_sweet_site", "Step 2a — Justin Sweet site ({count} portraits)",
+                          chunk=20, cols=4)
+        make_group_sheets("justin_sweet_old_gallery", "step2b_justin_sweet_old_gallery", "Step 2b — Justin Sweet old gallery ({count} portraits)",
+                          chunk=20, cols=4)
+        make_group_sheets("gog_artworks", "step2c_gog_artworks", "Step 2c — GOG IWD2 Artworks bonus ({count} portraits)",
+                          chunk=20, cols=4)
+        make_group_sheets("press_icewinddale", "step2d_press_icewinddale", "Step 2d — press.icewinddale.com ({count} portraits)",
+                          chunk=20, cols=4)
+    if want("step3"):
+        make_group_sheets("seedvr2", "step3_seedvr2", "Step 3 — SeedVR2 7B INT8 + PST upscales ({part}/{total}: {count} portraits, {first}..{last})",
+                          chunk=16, cols=4)
 
     # Combined all-83 overview: original next to new at 105x165, 8 columns
     all_items = []
@@ -715,25 +750,26 @@ def cmd_sheets(args) -> int:
         orig = orig_cache[pid]
         new_im = Image.fromarray(decode_bmp((pack_dir / f"{pid}_L.BMP").read_bytes()).pixels[..., :3], "RGB")
         all_items.append((e["source"], orig.resize((105, 165), Image.LANCZOS), new_im.resize((105, 165), Image.LANCZOS)))
-    cols = 8
-    pad = 10; tw, th = 105, 165; cw = tw * 2 + 4; lh = 16
-    rows = (len(all_items) + cols - 1) // cols
-    W = cols * (cw + pad) + pad; H = 34 + rows * (th + lh + pad) + pad
-    sheet = Image.new("RGB", (W, H), (22, 22, 26)); d = ImageDraw.Draw(sheet)
-    d.text((pad, 7), "All 83 portraits — original IWD2 210x330 next to new 420x660 (both shown at 105x165)", fill=(238, 238, 242), font=_font(18, True))
-    for i, (src, o, n) in enumerate(all_items):
-        r, c = divmod(i, cols)
-        x = pad + c * (cw + pad); y = 34 + r * (th + lh + pad)
-        pid = manifest["portraits"][i]["id"]
-        d.text((x, y), f"{pid} ({src})", fill=(210, 210, 216), font=_font(11))
-        sheet.paste(o, (x, y + lh)); sheet.paste(n, (x + tw + 4, y + lh))
-    out = review_dir / "all83_original_next_to_new.png"
-    sheet.save(out)
-    print(f"[sheets] {out.name} {sheet.size} {out.stat().st_size/1e6:.2f} MB", flush=True)
+    if want("all83"):
+        cols = 8
+        pad = 10; tw, th = 105, 165; cw = tw * 2 + 4; lh = 16
+        rows = (len(all_items) + cols - 1) // cols
+        W = cols * (cw + pad) + pad; H = 34 + rows * (th + lh + pad) + pad
+        sheet = Image.new("RGB", (W, H), (22, 22, 26)); d = ImageDraw.Draw(sheet)
+        d.text((pad, 7), "All 83 portraits — original IWD2 210x330 next to new 420x660 (both shown at 105x165)", fill=(238, 238, 242), font=_font(18, True))
+        for i, (src, o, n) in enumerate(all_items):
+            r, c = divmod(i, cols)
+            x = pad + c * (cw + pad); y = 34 + r * (th + lh + pad)
+            pid = manifest["portraits"][i]["id"]
+            d.text((x, y), f"{pid} ({src})", fill=(210, 210, 216), font=_font(11))
+            sheet.paste(o, (x, y + lh)); sheet.paste(n, (x + tw + 4, y + lh))
+        out = review_dir / "all83_original_next_to_new.png"
+        sheet.save(out)
+        print(f"[sheets] {out.name} {sheet.size} {out.stat().st_size/1e6:.2f} MB", flush=True)
 
     # Step 3 detail: original 210x330 shown nearest x2 (420x660) next to new 420x660, face/torso crop
     # (full-size pair in 2 columns; 14 pairs -> 2 sheets of 7)
-    items = by_group.get("seedvr2", [])
+    items = by_group.get("seedvr2", []) if want("step3") else []
     for chunk_no in range(0, len(items), 7):
         part = items[chunk_no:chunk_no + 7]
         cols = 2; cw = 420 * 2 + 8; ch = 660; lh = 18; pad = 12; title_h = 34
@@ -755,28 +791,30 @@ def cmd_sheets(args) -> int:
 
     # Sidebar S sheet (original kept) — 83 originals at 4x nearest, 10 columns
     # (included so the unchanged S choice is visible in the review directory)
-    s_items = []
-    for e in manifest["portraits"]:
-        pid = e["id"]
-        s_im = Image.fromarray(decode_bmp((pack_dir / f"{pid}_S.BMP").read_bytes()).pixels[..., :3], "RGB")
-        s_items.append((pid, s_im))
-    cols = 10; cell = 42 * 3 + 8; pad = 8; lh = 14; title_h = 32
-    rows = (len(s_items) + cols - 1) // cols
-    W = cols * (cell + pad) + pad; H = title_h + rows * (42 * 3 + lh + pad) + pad
-    sh = Image.new("RGB", (W, H), (22, 22, 26)); dr = ImageDraw.Draw(sh)
-    dr.text((pad, 7), "Sidebar _S 42x42 — original IWD2 crop kept unchanged (all 83, shown 3x nearest)", fill=(238, 238, 242), font=_font(17, True))
-    for i, (pid, s_im) in enumerate(s_items):
-        r, c = divmod(i, cols)
-        x = pad + c * (cell + pad); y = title_h + r * (42 * 3 + lh + pad)
-        dr.text((x, y), pid, fill=(210, 210, 216), font=_font(11))
-        sh.paste(s_im.resize((42 * 3, 42 * 3), Image.NEAREST), (x, y + lh))
-    out = review_dir / "s_original_kept.png"
-    sh.save(out)
-    print(f"[sheets] {out.name} {sh.size} {out.stat().st_size/1e6:.2f} MB", flush=True)
+    if want("s"):
+        s_items = []
+        for e in manifest["portraits"]:
+            pid = e["id"]
+            s_im = Image.fromarray(decode_bmp((pack_dir / f"{pid}_S.BMP").read_bytes()).pixels[..., :3], "RGB")
+            s_items.append((pid, s_im))
+        cols = 10; cell = 42 * 3 + 8; pad = 8; lh = 14; title_h = 32
+        rows = (len(s_items) + cols - 1) // cols
+        W = cols * (cell + pad) + pad; H = title_h + rows * (42 * 3 + lh + pad) + pad
+        sh = Image.new("RGB", (W, H), (22, 22, 26)); dr = ImageDraw.Draw(sh)
+        dr.text((pad, 7), "Sidebar _S 42x42 — original IWD2 crop kept unchanged (all 83, shown 3x nearest)", fill=(238, 238, 242), font=_font(17, True))
+        for i, (pid, s_im) in enumerate(s_items):
+            r, c = divmod(i, cols)
+            x = pad + c * (cell + pad); y = title_h + r * (42 * 3 + lh + pad)
+            dr.text((x, y), pid, fill=(210, 210, 216), font=_font(11))
+            sh.paste(s_im.resize((42 * 3, 42 * 3), Image.NEAREST), (x, y + lh))
+        out = review_dir / "s_original_kept.png"
+        sh.save(out)
+        print(f"[sheets] {out.name} {sh.size} {out.stat().st_size/1e6:.2f} MB", flush=True)
 
     # Rejected artist source detail (2MHUM4) so the fall-through is visible.
     sources = Path(args.sources).expanduser() if args.sources else Path(os.path.expanduser(args.hd)) / "portraits" / "sources" / "higher_resolution"
-    for pid, meta in REJECTED_ARTIST.items():
+    rejected_items = REJECTED_ARTIST.items() if want("step2") else []
+    for pid, meta in rejected_items:
         src_path = sources / meta["file"]
         if not src_path.exists():
             continue
@@ -812,6 +850,8 @@ def main(argv=None) -> int:
     up.add_argument("--only", default="")
     up.add_argument("--force", action="store_true")
     up.add_argument("--work", default=str(Path(os.path.expanduser(DEFAULT_HD)) / "portraits"))
+    up.add_argument("--pad", type=int, default=SEEDVR2_MIRROR_PAD,
+                    help="mirror padding (source px, all sides) applied before SeedVR2 and cropped after")
     up.add_argument("--timeout", type=int, default=7200)
     up.set_defaults(func=cmd_upscale)
 
@@ -828,6 +868,8 @@ def main(argv=None) -> int:
     sh.add_argument("--pack", default="")
     sh.add_argument("--review", default="")
     sh.add_argument("--sources", default="")
+    sh.add_argument("--only", default="",
+                    help="comma list of sheet groups to write: step1,step2,step3,all83,s (default: all)")
     sh.set_defaults(func=cmd_sheets)
 
     args = ap.parse_args(argv)

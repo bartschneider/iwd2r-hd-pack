@@ -1,7 +1,7 @@
 # Intro movie — full SeedVR2 1080p upscale (issue #38)
 
 **Date:** 2026-12-27 17:04 → 2026-12-28 21:39 · **Machine:** Apple M5 Max, 18 cores, 128 GB unified memory, macOS 27.3
-**Branch / PR:** `movie/intro-full` → thierbig/iwd2r-hd-pack main
+**Branch / PR:** `movie/intro-full` → https://github.com/thierbig/iwd2r-hd-pack/pull/61
 **Issue:** thierbig/iwd2r-hd-pack#38 · **Model:** SeedVR2 7B INT8 (`seedvr2_7b_int8_convrot.safetensors`) + `seedvr2_ema_vae_fp16.safetensors`, ComfyUI 0.49.0 native video path on MPS
 **Release (fork):** https://github.com/bartschneider/iwd2r-hd-pack/releases/tag/movie-intro-hd (`intro_1920x1080_seedvr2.mp4`)
 **Review sheets:** `pack/review/movie/intro/intro_full_*.png` · **Metrics:** `pipeline/experiments/intro-movie-full-metrics.json`

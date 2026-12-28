@@ -1,0 +1,716 @@
+{
+ "issue": "thierbig/iwd2r-hd-pack#43",
+ "branch": "areas/chapter1",
+ "recipe": {
+  "model": "seedvr2_7b_int8_convrot.safetensors",
+  "vae": "seedvr2_ema_vae_fp16.safetensors",
+  "scale": 4,
+  "seed": 959948902156062,
+  "steps": 1,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "denoise": 1.0,
+  "pre_resize": "lanczos x4",
+  "vae_tile": 512,
+  "vae_overlap": 128,
+  "color_correction": "pst true_colours sigma=2.0",
+  "sigma": 2.0,
+  "weight_dtype": "default (INT8 convrot, bf16 manual cast)",
+  "device": "mps"
+ },
+ "grid": {
+  "crop": 1024,
+  "overlap": 128
+ },
+ "totals": {
+  "areas": 6,
+  "maps": 11,
+  "grid_slots": 112,
+  "unique_crops_run": 89,
+  "inference_fresh_s": 65027.4,
+  "sum_area_wall_s": 65598.6
+ },
+ "areas": {
+  "AR2000": {
+   "size_1x": [
+    3328,
+    2880
+   ],
+   "size_4x": [
+    13312,
+    11520
+   ],
+   "tiles": [
+    52,
+    45
+   ],
+   "grid_xs": [
+    0,
+    768,
+    1536,
+    2304
+   ],
+   "grid_ys": [
+    0,
+    619,
+    1237,
+    1856
+   ],
+   "crops_per_map": 16,
+   "maps": 2,
+   "grid_runs": 32,
+   "unique_crops_run": 25,
+   "inference_fresh_s": 37817.4,
+   "mean_crop_s": 1512.7,
+   "median_crop_s": 1152.0,
+   "total_wall_s": 37922.6,
+   "upscale_wall_s": 37923.7,
+   "pack_raw_wall_s": 11.0,
+   "dedot_wall_s": 41.5,
+   "pack_dedot_wall_s": 11.0,
+   "sheets_wall_s": 6.1,
+   "pack_raw": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2000/pack_raw/AR2000.HDT: 2432 of 2432 tiles, 273 MB; differs from the original by 5.46 levels at 1x",
+    "tiles": [
+     2432,
+     2432
+    ],
+    "mb": 273,
+    "dist_1x_base": 5.46
+   },
+   "dedot_shares": {
+    "AR2000-alt.png": {
+     "pct_rounded": 2,
+     "pct_exact": 2.317
+    },
+    "AR2000.png": {
+     "pct_rounded": 2,
+     "pct_exact": 2.3283
+    }
+   },
+   "pack_dedot": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2000/pack_dedot/AR2000.HDT: 2432 of 2432 tiles, 273 MB; differs from the original by 5.47 levels at 1x",
+    "tiles": [
+     2432,
+     2432
+    ],
+    "mb": 273,
+    "dist_1x_base": 5.47
+   },
+   "base_diff_1x_mean_abs": 5.458,
+   "base_1x_box_mae": 5.458,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     131.63,
+     138.93,
+     158.34
+    ],
+    "std": 86.34,
+    "pct_near_black": 2.53,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR2000.png": {
+     "bytes": 268879367,
+     "sha256": "1650bbf1e1dc932ecc19255e302235b176ad20c9f589b75c717829c380724151"
+    },
+    "AR2000-alt.png": {
+     "bytes": 268981142,
+     "sha256": "55a5f331514fa195ee0ff6cc3a16e70e07bd424fe245eee3d5f6abace12fef0e"
+    }
+   },
+   "inputs": {
+    "AR2000.png": {
+     "bytes": 16778837,
+     "sha256": "3187019d39914530ee96c6b629f3e313e5cfbbada770c05bbca0f8dbe0558740"
+    },
+    "AR2000-alt.png": {
+     "bytes": 16786693,
+     "sha256": "a9c678003a37ceb539d642ae5837c9b1325c300ea74f7e034802c3ee74e160c6"
+    }
+   },
+   "alt_diff_1x_mean_abs": 5.469,
+   "alt_1x_box_mae": 5.469,
+   "alt_cells": 92,
+   "alt_cells_changed_1x": 77,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     131.46,
+     138.81,
+     158.24
+    ],
+    "std": 86.22,
+    "pct_near_black": 2.55,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "dist_raw_alt": 5.469,
+   "dist_dedot_alt": 5.478
+  },
+  "AR2001": {
+   "size_1x": [
+    3072,
+    2112
+   ],
+   "size_4x": [
+    12288,
+    8448
+   ],
+   "tiles": [
+    48,
+    33
+   ],
+   "grid_xs": [
+    0,
+    683,
+    1365,
+    2048
+   ],
+   "grid_ys": [
+    0,
+    544,
+    1088
+   ],
+   "crops_per_map": 12,
+   "maps": 2,
+   "grid_runs": 24,
+   "unique_crops_run": 14,
+   "inference_fresh_s": 13049.8,
+   "mean_crop_s": 932.1,
+   "median_crop_s": 131.3,
+   "total_wall_s": 13147.5,
+   "upscale_wall_s": 13148.2,
+   "pack_raw_wall_s": 7.3,
+   "dedot_wall_s": 22.7,
+   "pack_dedot_wall_s": 7.7,
+   "sheets_wall_s": 4.6,
+   "pack_raw": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2001/pack_raw/AR2001.HDT: 1631 of 1631 tiles, 174 MB; differs from the original by 4.25 levels at 1x",
+    "tiles": [
+     1631,
+     1631
+    ],
+    "mb": 174,
+    "dist_1x_base": 4.25
+   },
+   "dedot_shares": {
+    "AR2001-alt.png": {
+     "pct_rounded": 1,
+     "pct_exact": 1.3914
+    },
+    "AR2001.png": {
+     "pct_rounded": 1,
+     "pct_exact": 1.3921
+    }
+   },
+   "pack_dedot": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2001/pack_dedot/AR2001.HDT: 1631 of 1631 tiles, 174 MB; differs from the original by 4.26 levels at 1x",
+    "tiles": [
+     1631,
+     1631
+    ],
+    "mb": 174,
+    "dist_1x_base": 4.26
+   },
+   "base_diff_1x_mean_abs": 4.248,
+   "base_1x_box_mae": 4.248,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     148.9,
+     152.77,
+     162.82
+    ],
+    "std": 70.5,
+    "pct_near_black": 0.12,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR2001.png": {
+     "bytes": 174345693,
+     "sha256": "6f7fc8b322f1288c267e4a01f595ede9b7b3abd6f43c1dfa273d4872bacdd367"
+    },
+    "AR2001-alt.png": {
+     "bytes": 174407080,
+     "sha256": "71511f7fab2478d7d3be67160d1d3e359dd19f0e747ef70c3f52387af7d2a82c"
+    }
+   },
+   "inputs": {
+    "AR2001.png": {
+     "bytes": 11299029,
+     "sha256": "ae8832f4681de319a3905a33f96f626411fd4b52bbb870b71e84657c74c70821"
+    },
+    "AR2001-alt.png": {
+     "bytes": 11309434,
+     "sha256": "3b0933d7cb41d37698ba7c643b7dfcbe57b3451ca94a42073e1351cc5d2a05a5"
+    }
+   },
+   "alt_diff_1x_mean_abs": 4.259,
+   "alt_1x_box_mae": 4.259,
+   "alt_cells": 47,
+   "alt_cells_changed_1x": 33,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     148.38,
+     152.23,
+     162.3
+    ],
+    "std": 70.72,
+    "pct_near_black": 0.13,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "dist_raw_alt": 4.259,
+   "dist_dedot_alt": 4.269
+  },
+  "AR2002": {
+   "size_1x": [
+    3840,
+    2880
+   ],
+   "size_4x": [
+    15360,
+    11520
+   ],
+   "tiles": [
+    60,
+    45
+   ],
+   "grid_xs": [
+    0,
+    704,
+    1408,
+    2112,
+    2816
+   ],
+   "grid_ys": [
+    0,
+    619,
+    1237,
+    1856
+   ],
+   "crops_per_map": 20,
+   "maps": 1,
+   "grid_runs": 20,
+   "unique_crops_run": 20,
+   "inference_fresh_s": 2272.0,
+   "mean_crop_s": 113.6,
+   "median_crop_s": 117.0,
+   "total_wall_s": 2312.0,
+   "upscale_wall_s": 2312.4,
+   "pack_raw_wall_s": 6.9,
+   "dedot_wall_s": 16.0,
+   "pack_dedot_wall_s": 6.9,
+   "sheets_wall_s": 2.0,
+   "pack_raw": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2002/pack_raw/AR2002.HDT: 2700 of 2700 tiles, 103 MB; differs from the original by 1.04 levels at 1x",
+    "tiles": [
+     2700,
+     2700
+    ],
+    "mb": 103,
+    "dist_1x_base": 1.04
+   },
+   "dedot_shares": {
+    "AR2002.png": {
+     "pct_rounded": 0,
+     "pct_exact": 0.1502
+    }
+   },
+   "pack_dedot": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2002/pack_dedot/AR2002.HDT: 2700 of 2700 tiles, 103 MB; differs from the original by 1.04 levels at 1x",
+    "tiles": [
+     2700,
+     2700
+    ],
+    "mb": 103,
+    "dist_1x_base": 1.04
+   },
+   "base_diff_1x_mean_abs": 1.044,
+   "base_1x_box_mae": 1.044,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     15.95,
+     12.33,
+     9.38
+    ],
+    "std": 22.09,
+    "pct_near_black": 0.1,
+    "pct_white": 0.0,
+    "ok": true
+   },
+   "outputs": {
+    "AR2002.png": {
+     "bytes": 109928824,
+     "sha256": "c26482503050e2fab5bd3c696e3e770fca6260be2b26d77074b4eb40578d15ff"
+    }
+   },
+   "inputs": {
+    "AR2002.png": {
+     "bytes": 4090646,
+     "sha256": "2d6a71adc9f4a3d326a4eb296ab642f94436222bbee70e85c718d263c8a9ea83"
+    }
+   }
+  },
+  "AR2100": {
+   "size_1x": [
+    2176,
+    1600
+   ],
+   "size_4x": [
+    8704,
+    6400
+   ],
+   "tiles": [
+    34,
+    25
+   ],
+   "grid_xs": [
+    0,
+    576,
+    1152
+   ],
+   "grid_ys": [
+    0,
+    576
+   ],
+   "crops_per_map": 6,
+   "maps": 2,
+   "grid_runs": 12,
+   "unique_crops_run": 10,
+   "inference_fresh_s": 999.6,
+   "mean_crop_s": 100.0,
+   "median_crop_s": 102.8,
+   "total_wall_s": 1022.4,
+   "upscale_wall_s": 1022.8,
+   "pack_raw_wall_s": 3.6,
+   "dedot_wall_s": 10.9,
+   "pack_dedot_wall_s": 3.8,
+   "sheets_wall_s": 2.7,
+   "pack_raw": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2100/pack_raw/AR2100.HDT: 856 of 856 tiles, 100 MB; differs from the original by 5.38 levels at 1x",
+    "tiles": [
+     856,
+     856
+    ],
+    "mb": 100,
+    "dist_1x_base": 5.38
+   },
+   "dedot_shares": {
+    "AR2100-alt.png": {
+     "pct_rounded": 1,
+     "pct_exact": 0.9284
+    },
+    "AR2100.png": {
+     "pct_rounded": 1,
+     "pct_exact": 0.9279
+    }
+   },
+   "pack_dedot": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2100/pack_dedot/AR2100.HDT: 856 of 856 tiles, 100 MB; differs from the original by 5.38 levels at 1x",
+    "tiles": [
+     856,
+     856
+    ],
+    "mb": 100,
+    "dist_1x_base": 5.38
+   },
+   "base_diff_1x_mean_abs": 5.379,
+   "base_1x_box_mae": 5.379,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     138.22,
+     143.32,
+     155.73
+    ],
+    "std": 88.67,
+    "pct_near_black": 0.45,
+    "pct_white": 0.34,
+    "ok": true
+   },
+   "outputs": {
+    "AR2100.png": {
+     "bytes": 101168073,
+     "sha256": "29ad11d6fbf15c9db5111913db0324dc1c351d6c7a011bca77b5d007ded94a24"
+    },
+    "AR2100-alt.png": {
+     "bytes": 101172960,
+     "sha256": "8ebb20da7e6e47d4778971759ea5af4ff0dc28845e6e3623f7171906bbc306ab"
+    }
+   },
+   "inputs": {
+    "AR2100.png": {
+     "bytes": 6902756,
+     "sha256": "15056f4753b92ab2c1c561ecf8ff879c87c3671dc4daff0b2a21aa8466fd125b"
+    },
+    "AR2100-alt.png": {
+     "bytes": 6902951,
+     "sha256": "63f4239475318b47f22eafec808d1731b8a96bee339537f4f7c4506de22fcd6c"
+    }
+   },
+   "alt_diff_1x_mean_abs": 5.381,
+   "alt_1x_box_mae": 5.381,
+   "alt_cells": 6,
+   "alt_cells_changed_1x": 4,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     138.15,
+     143.25,
+     155.65
+    ],
+    "std": 88.69,
+    "pct_near_black": 0.45,
+    "pct_white": 0.34,
+    "ok": true
+   },
+   "dist_raw_alt": 5.381,
+   "dist_dedot_alt": 5.386
+  },
+  "AR2101": {
+   "size_1x": [
+    2624,
+    1728
+   ],
+   "size_4x": [
+    10496,
+    6912
+   ],
+   "tiles": [
+    41,
+    27
+   ],
+   "grid_xs": [
+    0,
+    800,
+    1600
+   ],
+   "grid_ys": [
+    0,
+    704
+   ],
+   "crops_per_map": 6,
+   "maps": 2,
+   "grid_runs": 12,
+   "unique_crops_run": 12,
+   "inference_fresh_s": 3536.8,
+   "mean_crop_s": 294.7,
+   "median_crop_s": 96.3,
+   "total_wall_s": 3562.2,
+   "upscale_wall_s": 3562.7,
+   "pack_raw_wall_s": 3.3,
+   "dedot_wall_s": 10.2,
+   "pack_dedot_wall_s": 3.2,
+   "sheets_wall_s": 2.2,
+   "pack_raw": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2101/pack_raw/AR2101.HDT: 1322 of 1322 tiles, 139 MB; differs from the original by 3.87 levels at 1x",
+    "tiles": [
+     1322,
+     1322
+    ],
+    "mb": 139,
+    "dist_1x_base": 3.87
+   },
+   "dedot_shares": {
+    "AR2101-alt.png": {
+     "pct_rounded": 3,
+     "pct_exact": 3.2331
+    },
+    "AR2101.png": {
+     "pct_rounded": 3,
+     "pct_exact": 3.0589
+    }
+   },
+   "pack_dedot": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2101/pack_dedot/AR2101.HDT: 1322 of 1322 tiles, 139 MB; differs from the original by 3.88 levels at 1x",
+    "tiles": [
+     1322,
+     1322
+    ],
+    "mb": 139,
+    "dist_1x_base": 3.88
+   },
+   "base_diff_1x_mean_abs": 3.873,
+   "base_1x_box_mae": 3.873,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     126.77,
+     137.28,
+     148.24
+    ],
+    "std": 89.48,
+    "pct_near_black": 0.44,
+    "pct_white": 0.56,
+    "ok": true
+   },
+   "outputs": {
+    "AR2101.png": {
+     "bytes": 120145066,
+     "sha256": "4ee41c0f7a96d3dcc0bc0154733619270ef98bc6416cd08e53d8c290c8fed331"
+    },
+    "AR2101-alt.png": {
+     "bytes": 120092275,
+     "sha256": "c198b24da80cf85904cacf269aa07a0c019630b8cedf617b21c2505ac3521c0f"
+    }
+   },
+   "inputs": {
+    "AR2101.png": {
+     "bytes": 7051494,
+     "sha256": "1a4aa54eb763dce66cb69e0efc6fab94e00a36e282dba1a2898d2a661fe97241"
+    },
+    "AR2101-alt.png": {
+     "bytes": 6984699,
+     "sha256": "941ffa5ebc9e48f7a02aea13f40afd54d6be9716271900bba26c39930c218b61"
+    }
+   },
+   "alt_diff_1x_mean_abs": 3.845,
+   "alt_1x_box_mae": 3.845,
+   "alt_cells": 215,
+   "alt_cells_changed_1x": 191,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     129.26,
+     139.95,
+     151.52
+    ],
+    "std": 89.54,
+    "pct_near_black": 0.48,
+    "pct_white": 0.58,
+    "ok": true
+   },
+   "dist_raw_alt": 3.845,
+   "dist_dedot_alt": 3.853
+  },
+  "AR2102": {
+   "size_1x": [
+    2688,
+    1728
+   ],
+   "size_4x": [
+    10752,
+    6912
+   ],
+   "tiles": [
+    42,
+    27
+   ],
+   "grid_xs": [
+    0,
+    832,
+    1664
+   ],
+   "grid_ys": [
+    0,
+    704
+   ],
+   "crops_per_map": 6,
+   "maps": 2,
+   "grid_runs": 12,
+   "unique_crops_run": 8,
+   "inference_fresh_s": 7351.8,
+   "mean_crop_s": 919.0,
+   "median_crop_s": 883.9,
+   "total_wall_s": 7391.6,
+   "upscale_wall_s": 7392.0,
+   "pack_raw_wall_s": 5.4,
+   "dedot_wall_s": 28.5,
+   "pack_dedot_wall_s": 11.2,
+   "sheets_wall_s": 8.1,
+   "pack_raw": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2102/pack_raw/AR2102.HDT: 1171 of 1171 tiles, 130 MB; differs from the original by 4.35 levels at 1x",
+    "tiles": [
+     1171,
+     1171
+    ],
+    "mb": 130,
+    "dist_1x_base": 4.35
+   },
+   "dedot_shares": {
+    "AR2102-alt.png": {
+     "pct_rounded": 1,
+     "pct_exact": 0.6971
+    },
+    "AR2102.png": {
+     "pct_rounded": 1,
+     "pct_exact": 0.6455
+    }
+   },
+   "pack_dedot": {
+    "output": "/Users/bartschneider/hd-exp/areas/ar2102/pack_dedot/AR2102.HDT: 1171 of 1171 tiles, 130 MB; differs from the original by 4.36 levels at 1x",
+    "tiles": [
+     1171,
+     1171
+    ],
+    "mb": 130,
+    "dist_1x_base": 4.36
+   },
+   "base_diff_1x_mean_abs": 4.352,
+   "base_1x_box_mae": 4.352,
+   "qa_base": {
+    "finite": true,
+    "mean": [
+     172.94,
+     184.93,
+     198.72
+    ],
+    "std": 73.36,
+    "pct_near_black": 0.04,
+    "pct_white": 0.31,
+    "ok": true
+   },
+   "outputs": {
+    "AR2102.png": {
+     "bytes": 128914683,
+     "sha256": "55c39303747ad07ded37a041fc5854de365d6254114354d14048cf08c41efd71"
+    },
+    "AR2102-alt.png": {
+     "bytes": 128808854,
+     "sha256": "6ea4cf1c28a073055d4a81972d7c60c4a1728902e43652be2bbd5bb81992a657"
+    }
+   },
+   "inputs": {
+    "AR2102.png": {
+     "bytes": 7945969,
+     "sha256": "f9e3793cd8d2944291197876127662f0a122adc247c249914bd19d3454d3dd50"
+    },
+    "AR2102-alt.png": {
+     "bytes": 7950027,
+     "sha256": "aa75f9b6de605866a94afbfc7edc49645c16efe6874509b7b8a066ab91258563"
+    }
+   },
+   "alt_diff_1x_mean_abs": 4.333,
+   "alt_1x_box_mae": 4.333,
+   "alt_cells": 37,
+   "alt_cells_changed_1x": 36,
+   "alt_nonalt_cells_identical_to_base": true,
+   "qa_alt": {
+    "finite": true,
+    "mean": [
+     172.29,
+     184.24,
+     198.07
+    ],
+    "std": 73.68,
+    "pct_near_black": 0.04,
+    "pct_white": 0.3,
+    "ok": true
+   },
+   "dist_raw_alt": 4.333,
+   "dist_dedot_alt": 4.338
+  }
+ }
+}

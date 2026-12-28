@@ -98,7 +98,7 @@ def _parse_size_gb(tok):
 
 
 def run_image(src_path, dst_path, model="7b", color_correction="none", seed=SEED, scale=4,
-              tile=512, overlap=128, prefix=None, timeout=7200):
+              tile=512, overlap=128, prefix=None, timeout=43200):
     """Queue one image through ComfyUI, wait, copy result to dst_path. Returns timing/memory dict."""
     src_path = Path(src_path); dst_path = Path(dst_path)
     name = f"sv2_{uuid.uuid4().hex[:10]}_{src_path.name}"

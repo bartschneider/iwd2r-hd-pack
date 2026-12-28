@@ -11,6 +11,12 @@ generalised to non-integer scale), and an h264/yuv420p mp4 (no audio, 29.97 fps)
 
 Frames stay temporally coupled in one video latent; the optional temporal chunk/merge
 nodes only split an over-long latent for memory with a crossfaded overlap.
+
+Edge fix (issue #38, thierbig): the model needs dimensions it accepts (16-multiples);
+padding black leaves the last columns/rows nearly black after the upscale. With
+`--edge-pad-to 864x496` the 853x480 clip is edge-replicated (smear) to 864x496 before
+the resize/upscale, then the upscaled 853x480 region is cut back out and scaled to the
+final output size (1920x1080) before PST.
 """
 import argparse
 import json
@@ -64,8 +70,11 @@ def decode_clip(clip_path, width=None, height=None):
 
 
 def write_apng(frames, path):
+    # No `duration`: Pillow >=13 merges identical consecutive APNG frames into one with a
+    # summed duration when a duration is present, and ComfyUI's video loader then sees
+    # fewer frames than the clip (e.g. black/static frames -> 121 instead of 150).
     ims = [Image.fromarray(f, "RGB") for f in frames]
-    ims[0].save(path, save_all=True, append_images=ims[1:], duration=100, loop=0,
+    ims[0].save(path, save_all=True, append_images=ims[1:], loop=0,
                 disposal=0, blend=0)
 
 
@@ -143,8 +152,18 @@ class PeakMem:
         self._t.join(timeout=2)
 
 
+def edge_pad_frames(frames, pad_to):
+    """Replicate edge pixels on the right/bottom so width/height reach pad_to (>= source)."""
+    pw, ph = pad_to
+    n, sh, sw = frames.shape[:3]
+    assert pw >= sw and ph >= sh, f"pad_to {(pw, ph)} smaller than source {(sw, sh)}"
+    if pw == sw and ph == sh:
+        return frames
+    return np.pad(frames, ((0, 0), (0, ph - sh), (0, pw - sw), (0, 0)), mode="edge")
+
+
 def run_clip(clip, out_dir, resize_width, chunk_frames=None, chunk_overlap=0,
-             timeout=72000, model="7b"):
+             timeout=72000, model="7b", pad_to=None, cleanup_intermediate=False):
     out_dir = Path(out_dir)
     raw_dir, final_dir = out_dir / "raw", out_dir / "final"
     raw_dir.mkdir(parents=True, exist_ok=True)
@@ -157,9 +176,19 @@ def run_clip(clip, out_dir, resize_width, chunk_frames=None, chunk_overlap=0,
             return prev
     frames, sw, sh, fps = decode_clip(clip)
     n = len(frames)
-    print(f"{clip}: {n} frames {sw}x{sh} fps={fps} -> width {resize_width}", flush=True)
+    if pad_to:
+        pw, ph = pad_to
+        feed = edge_pad_frames(frames, pad_to)
+        out_w, out_h = resize_width, int(round(sh * resize_width / sw))
+    else:
+        pw, ph = sw, sh
+        feed = frames
+        out_w = out_h = None
+    print(f"{clip}: {n} frames {sw}x{sh} fps={fps} -> width {resize_width}"
+          + (f" (edge-padded to {pw}x{ph}, cropped back + scaled to {out_w}x{out_h})"
+             if pad_to else ""), flush=True)
     tmp_png = out_dir / f"_seq_{uuid.uuid4().hex[:8]}.png"
-    write_apng(frames, tmp_png)
+    write_apng(feed, tmp_png)
     name = f"sv2movie_{uuid.uuid4().hex[:10]}_{n}f.png"
     shutil.copyfile(tmp_png, sc.COMFY_ROOT / "input" / name)
     tmp_png.unlink()
@@ -191,6 +220,7 @@ def run_clip(clip, out_dir, resize_width, chunk_frames=None, chunk_overlap=0,
         pass
     info = {"clip": str(clip), "n_in_frames": n, "n_out_frames": len(outs),
             "src_size": [sw, sh], "width": resize_width, "fps": fps,
+            "pad_to": list(pad_to) if pad_to else None,
             "elapsed_s": round(elapsed, 2), "peak_rss_gb": round(mem.rss, 2),
             "peak_footprint_gb": round(mem.fp, 2), "model": model,
             "seed": sc.SEED, "chunk_frames": chunk_frames,
@@ -203,8 +233,14 @@ def run_clip(clip, out_dir, resize_width, chunk_frames=None, chunk_overlap=0,
         src = sc.COMFY_ROOT / "output" / o["subfolder"] / o["filename"]
         dst = raw_dir / f"frame_{i:03d}.png"
         shutil.copyfile(src, dst)
+        if cleanup_intermediate:
+            try:
+                src.unlink()
+            except OSError:
+                pass
         raw_paths.append(str(dst))
-    info["raw_size"] = list(Image.open(raw_paths[0]).size)
+    raw_w, raw_h = Image.open(raw_paths[0]).size
+    info["raw_size"] = [raw_w, raw_h]
     info["n_out_frames"] = len(outs)
     print(f"  inference done in {elapsed:.1f}s, {info['raw_size']}, peak fp {mem.fp:.1f} GB",
           flush=True)
@@ -213,6 +249,13 @@ def run_clip(clip, out_dir, resize_width, chunk_frames=None, chunk_overlap=0,
     for i, rp in enumerate(raw_paths):
         up = np.asarray(Image.open(rp).convert("RGB"))
         src_frame = frames[i]
+        if pad_to:
+            crop_w = int(round(raw_w * sw / pw))
+            crop_h = int(round(raw_h * sh / ph))
+            info["crop_size"] = [crop_w, crop_h]
+            info["out_size"] = [out_w, out_h]
+            up = np.asarray(Image.fromarray(up[:crop_h, :crop_w], "RGB").resize(
+                (out_w, out_h), Image.LANCZOS))
         if up.shape[:2] != src_frame.shape[:2]:
             # generalise true_colours to non-integer scale via float BOX downscale
             h, w = src_frame.shape[:2]
@@ -252,11 +295,21 @@ def main():
                     help="4n+1 pixel frames per temporal chunk (omit = one pass)")
     ap.add_argument("--chunk-overlap", type=int, default=0)
     ap.add_argument("--model", default="7b", choices=["7b", "3b"])
+    ap.add_argument("--edge-pad-to", default=None, metavar="WxH",
+                    help="edge-replicate the clip up to WxH before the upscale, then crop "
+                         "the original region back out and scale it to --width (e.g. 864x496)")
+    ap.add_argument("--cleanup-intermediate", action="store_true",
+                    help="delete ComfyUI output PNGs after copying them to out_dir/raw")
     ap.add_argument("--mp4", default=None, help="encode final/frame_*.png to this mp4")
     ap.add_argument("--timeout", type=int, default=72000)
     a = ap.parse_args()
+    pad_to = None
+    if a.edge_pad_to:
+        pw, ph = a.edge_pad_to.lower().split("x")
+        pad_to = (int(pw), int(ph))
     info = run_clip(a.clip, a.out_dir, a.width, a.chunk_frames, a.chunk_overlap,
-                    timeout=a.timeout, model=a.model)
+                    timeout=a.timeout, model=a.model, pad_to=pad_to,
+                    cleanup_intermediate=a.cleanup_intermediate)
     if a.mp4:
         encode_mp4(Path(a.out_dir) / "final", info["fps"], a.mp4)
         info["mp4"] = a.mp4

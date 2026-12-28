@@ -46,7 +46,7 @@ BRIGHTEST = 2  # its flag for "the brighter of the two"
 HARD = 0.4
 # Softer ones that the game nevertheless draws as they are, as seen by casting
 # every spell in iwd2r with each drawing logged.
-DRAWN_PLAIN = {"BBARRH1", "COBONH1", "FSTRIKH", "GATEX", "SPFLMARR", "SSTONEA"}
+DRAWN_PLAIN = {"BBARRH1", "COBONH1", "FSTRIKH", "GATEX", "SHSKULL", "SPFLMARR", "SPSHADOW", "SSTONEA"}
 
 
 def names_in(exe: bytes) -> set[str]:

@@ -52,6 +52,7 @@ pipeline/
   clean_ui.py        the packed interface art again with smooth outlines and without the mesh in glows and gold, no AI (rules in the file)
   area_upscale_seedvr2.py  overlapping-crop SeedVR2 7B INT8 + PST upscale of an exported area map to 4x
   area_review_sheets.py    old-vs-new review sheets for an upscaled area map (1x/2x/4x spots)
+  pack_release.py    the finished pack cut into bundles and lists for a release, and the signed index iwd2r's launcher asks for
   portrait_inventory.py  IWD2 portrait ledger -> experiments/portraits.{json,md}
   portrait_pack.py   all 83 portrait pack (IWD:EE/artist sources + SeedVR2 fall-throughs) -> pack/portraits/
   tests/  unit tests against the installed game data

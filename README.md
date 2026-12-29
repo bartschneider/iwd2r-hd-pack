@@ -14,8 +14,8 @@ An HD art pack for [iwd2r](https://github.com/thierbig/iwd2r), the source port o
 |---|---|---|
 | **Portraits** | Done: all 83, large and small | |
 | **Chapter screens** | Done: all 7, in 16:9 | |
-| **Interface** | Done: panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | The overview maps get sharper with each HD area ([#46](https://github.com/thierbig/iwd2r-hd-pack/issues/46)) |
-| **Area maps** | 80 of about 105, at 4x: every area from Targos to the Underdark, and Kuldahar | The rest of the last chapters |
+| **Interface** | Done: panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | |
+| **Area maps** | Done: all 105 maps, at 4x, for every area of the game | |
 | **Creatures** | 18 monsters and 22 of about 110 sets of people and armour redrawn in HD; nearly all others smoother, enlarged by rule without AI | Real HD detail for the other people, armour and monsters |
 | **Movies** | Intro, middle and end play in 1080p widescreen; the intro is the new, sharper version | Sharper versions of the middle and the end ([#38](https://github.com/thierbig/iwd2r-hd-pack/issues/38)) |
 | **Spell effects** | Just started | Glows, projectiles, explosions |

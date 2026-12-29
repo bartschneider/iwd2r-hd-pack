@@ -2,11 +2,11 @@
 
 An HD art pack for [iwd2r](https://github.com/thierbig/iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game.
 
-![The Targos docks in iwd2r: the original map on the left, the HD map on the right](pack/review/readme/targos-docks-before-after.jpg)
+[![The same moment in Targos: the original look on the left of the moving line, the HD pack on the right](pack/review/readme/compare.webp)](pack/review/readme/original-vs-hd.mp4)
 
-*The Targos docks in the game: the original map on the left, the pack's on the right.*
+*The same moment in the game, the original look on the left of the line and the pack on the right. [Watch the one-minute video](pack/review/readme/original-vs-hd.mp4), or see the [pictures](#pictures) below.*
 
-## Status (27 December 2026)
+## Status (29 December 2026)
 
 **In progress, and already running in the game. There is no download yet:** the first one comes with iwd2r's first public release.
 
@@ -15,13 +15,37 @@ An HD art pack for [iwd2r](https://github.com/thierbig/iwd2r), the source port o
 | **Portraits** | Done: all 83, large and small | |
 | **Chapter screens** | Done: all 7, in 16:9 | |
 | **Interface** | Done: panels, buttons, icons, item and spell pictures, stone borders, overview maps, at 4x | The overview maps get sharper with each HD area ([#46](https://github.com/thierbig/iwd2r-hd-pack/issues/46)) |
-| **Area maps** | 18 of 105: all of Targos, at 4x | The other chapters ([#43](https://github.com/thierbig/iwd2r-hd-pack/issues/43)) |
-| **Creatures** | Nearly all of them smoother, enlarged by rule without AI; 18 monsters redrawn in HD | Real HD detail for people, armour and the other monsters |
-| **Movies** | Intro, middle and end play in 1080p widescreen | Sharper versions ([#38](https://github.com/thierbig/iwd2r-hd-pack/issues/38)) |
+| **Area maps** | 80 of about 105, at 4x: every area from Targos to the Underdark, and Kuldahar | The rest of the last chapters |
+| **Creatures** | 18 monsters and 22 of about 110 sets of people and armour redrawn in HD; nearly all others smoother, enlarged by rule without AI | Real HD detail for the other people, armour and monsters |
+| **Movies** | Intro, middle and end play in 1080p widescreen; the intro is the new, sharper version | Sharper versions of the middle and the end ([#38](https://github.com/thierbig/iwd2r-hd-pack/issues/38)) |
 | **Spell effects** | Just started | Glows, projectiles, explosions |
 | **Lighting maps, moving scenery** | Not started | See the visual target below |
 
 The first release waits for all maps, creatures, interface art and movies. The plan is in iwd2r's [docs/hd-plan.md](https://github.com/thierbig/iwd2r/blob/main/docs/hd-plan.md).
+
+## Pictures
+
+All taken in the running game at 1440p: the original look on the left, the pack on the right.
+
+![A drow camp in the Underdark, original and HD](pack/review/readme/drow-camp.jpg)
+*A drow camp in the Underdark.*
+
+![The crashed airship in the snow, original and HD](pack/review/readme/crashed-airship.jpg)
+*The crashed airship.*
+
+![The jungle of Chult, original and HD](pack/review/readme/chult.jpg)
+*Chult.*
+
+![Kuldahar, original and HD](pack/review/readme/kuldahar.jpg)
+*Kuldahar.*
+
+![The Targos docks, original and HD](pack/review/readme/targos-docks-before-after.jpg)
+*The Targos docks.*
+
+![A fight in Targos from afar and up close, original and HD](pack/review/readme/fight.webp)
+*Goblins in Targos, from afar and up close.*
+
+People, armour and most monsters are still waiting for their real HD redraw; many of the figures above are only smoothed.
 
 ## Helping
 

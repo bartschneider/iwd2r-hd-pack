@@ -2,9 +2,9 @@
 
 An HD art pack for [iwd2r](https://github.com/thierbig/iwd2r), the source port of Icewind Dale II: upscaled maps, creatures, interface, portraits and movies, made with AI upscalers and hand-written rules, and checked in the running game.
 
-[![The same moment in Targos: the original look on the left of the moving line, the HD pack on the right](pack/review/readme/compare.webp)](pack/review/readme/original-vs-hd.mp4)
+[![The same moment in Targos: the original look on the left of the moving line, the HD pack on the right](pack/review/readme/compare.webp)](pack/review/readme/original-vs-hd.mp4?raw=true)
 
-*The same moment in the game, the original look on the left of the line and the pack on the right. [Watch the one-minute video](pack/review/readme/original-vs-hd.mp4), or see the [pictures](#pictures) below.*
+*The same moment in the game, the original look on the left of the line and the pack on the right. [Download the one-minute video](pack/review/readme/original-vs-hd.mp4?raw=true) (9 MB), or see the [pictures](#pictures) below.*
 
 ## Status (29 December 2026)
 

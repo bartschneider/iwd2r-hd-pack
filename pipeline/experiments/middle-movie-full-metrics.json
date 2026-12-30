@@ -1,0 +1,707 @@
+{
+ "probe": {
+  "source_frames": 1944,
+  "output_frames": 1944,
+  "source_fps": "2997/100",
+  "output_fps": "2997/100",
+  "source_size": [
+   1920,
+   1080
+  ],
+  "output_size": [
+   1920,
+   1080
+  ],
+  "output_codec": "h264",
+  "output_pix_fmt": "yuv420p",
+  "output_duration_s": 64.864865,
+  "output_bytes": 168945750,
+  "audio_streams": 0
+ },
+ "temporal": {
+  "old_1080p_lanczos_mean_mad_pct": 2.4273,
+  "seedvr2_mean_mad_pct": 2.6181,
+  "ratio_new_over_old": 1.079,
+  "per_pair_kind": "320x180 gray full movie",
+  "seams": [
+   {
+    "seam": "0->1",
+    "overlap_frames": 12,
+    "overlap_global": [
+     138,
+     149
+    ],
+    "overlap_frame_diff": [
+     138,
+     149
+    ],
+    "seam_mad_pct_mean": 2.0996,
+    "seam_mad_pct_max": 2.5979,
+    "context_mad_pct_mean": 2.031,
+    "ratio_seam_over_context": 1.034,
+    "src_seam_mad_pct_mean": 2.0287,
+    "src_context_mad_pct_mean": 1.9451,
+    "effective_seam_ratio": 1.034
+   },
+   {
+    "seam": "1->2",
+    "overlap_frames": 12,
+    "overlap_global": [
+     276,
+     287
+    ],
+    "overlap_frame_diff": [
+     276,
+     287
+    ],
+    "seam_mad_pct_mean": 0.5597,
+    "seam_mad_pct_max": 0.9997,
+    "context_mad_pct_mean": 1.4747,
+    "ratio_seam_over_context": 0.38,
+    "src_seam_mad_pct_mean": 0.498,
+    "src_context_mad_pct_mean": 1.3809,
+    "effective_seam_ratio": 0.38
+   },
+   {
+    "seam": "2->3",
+    "overlap_frames": 12,
+    "overlap_global": [
+     414,
+     425
+    ],
+    "overlap_frame_diff": [
+     414,
+     425
+    ],
+    "seam_mad_pct_mean": 1.5283,
+    "seam_mad_pct_max": 1.7769,
+    "context_mad_pct_mean": 1.3636,
+    "ratio_seam_over_context": 1.121,
+    "src_seam_mad_pct_mean": 1.3454,
+    "src_context_mad_pct_mean": 1.2336,
+    "effective_seam_ratio": 1.121
+   },
+   {
+    "seam": "3->4",
+    "overlap_frames": 12,
+    "overlap_global": [
+     552,
+     563
+    ],
+    "overlap_frame_diff": [
+     552,
+     563
+    ],
+    "seam_mad_pct_mean": 4.0003,
+    "seam_mad_pct_max": 4.3089,
+    "context_mad_pct_mean": 3.9161,
+    "ratio_seam_over_context": 1.022,
+    "src_seam_mad_pct_mean": 3.6572,
+    "src_context_mad_pct_mean": 3.5663,
+    "effective_seam_ratio": 1.022
+   },
+   {
+    "seam": "4->5",
+    "overlap_frames": 12,
+    "overlap_global": [
+     690,
+     701
+    ],
+    "overlap_frame_diff": [
+     690,
+     701
+    ],
+    "seam_mad_pct_mean": 4.5409,
+    "seam_mad_pct_max": 4.7592,
+    "context_mad_pct_mean": 4.3923,
+    "ratio_seam_over_context": 1.034,
+    "src_seam_mad_pct_mean": 4.2219,
+    "src_context_mad_pct_mean": 4.0514,
+    "effective_seam_ratio": 1.034
+   },
+   {
+    "seam": "5->6",
+    "overlap_frames": 12,
+    "overlap_global": [
+     828,
+     839
+    ],
+    "overlap_frame_diff": [
+     828,
+     839
+    ],
+    "seam_mad_pct_mean": 6.147,
+    "seam_mad_pct_max": 6.4396,
+    "context_mad_pct_mean": 5.1681,
+    "ratio_seam_over_context": 1.189,
+    "src_seam_mad_pct_mean": 5.7978,
+    "src_context_mad_pct_mean": 4.8835,
+    "effective_seam_ratio": 1.06
+   },
+   {
+    "seam": "6->7",
+    "overlap_frames": 12,
+    "overlap_global": [
+     966,
+     977
+    ],
+    "overlap_frame_diff": [
+     966,
+     977
+    ],
+    "seam_mad_pct_mean": 5.3005,
+    "seam_mad_pct_max": 5.6415,
+    "context_mad_pct_mean": 5.7969,
+    "ratio_seam_over_context": 0.914,
+    "src_seam_mad_pct_mean": 4.9266,
+    "src_context_mad_pct_mean": 5.4364,
+    "effective_seam_ratio": 0.914
+   },
+   {
+    "seam": "7->8",
+    "overlap_frames": 12,
+    "overlap_global": [
+     1104,
+     1115
+    ],
+    "overlap_frame_diff": [
+     1104,
+     1115
+    ],
+    "seam_mad_pct_mean": 3.0976,
+    "seam_mad_pct_max": 3.5656,
+    "context_mad_pct_mean": 2.867,
+    "ratio_seam_over_context": 1.08,
+    "src_seam_mad_pct_mean": 2.8028,
+    "src_context_mad_pct_mean": 2.5723,
+    "effective_seam_ratio": 1.08
+   },
+   {
+    "seam": "8->9",
+    "overlap_frames": 12,
+    "overlap_global": [
+     1242,
+     1253
+    ],
+    "overlap_frame_diff": [
+     1242,
+     1253
+    ],
+    "seam_mad_pct_mean": 0.2891,
+    "seam_mad_pct_max": 0.8479,
+    "context_mad_pct_mean": 1.8316,
+    "ratio_seam_over_context": 0.158,
+    "src_seam_mad_pct_mean": 0.2505,
+    "src_context_mad_pct_mean": 1.6608,
+    "effective_seam_ratio": 0.158
+   },
+   {
+    "seam": "9->10",
+    "overlap_frames": 12,
+    "overlap_global": [
+     1380,
+     1391
+    ],
+    "overlap_frame_diff": [
+     1380,
+     1391
+    ],
+    "seam_mad_pct_mean": 5.689,
+    "seam_mad_pct_max": 6.1131,
+    "context_mad_pct_mean": 5.4447,
+    "ratio_seam_over_context": 1.045,
+    "src_seam_mad_pct_mean": 5.2058,
+    "src_context_mad_pct_mean": 4.9596,
+    "effective_seam_ratio": 1.045
+   },
+   {
+    "seam": "10->11",
+    "overlap_frames": 12,
+    "overlap_global": [
+     1518,
+     1529
+    ],
+    "overlap_frame_diff": [
+     1518,
+     1529
+    ],
+    "seam_mad_pct_mean": 1.5634,
+    "seam_mad_pct_max": 1.8066,
+    "context_mad_pct_mean": 1.5387,
+    "ratio_seam_over_context": 1.016,
+    "src_seam_mad_pct_mean": 1.4768,
+    "src_context_mad_pct_mean": 1.4486,
+    "effective_seam_ratio": 1.016
+   },
+   {
+    "seam": "11->12",
+    "overlap_frames": 12,
+    "overlap_global": [
+     1656,
+     1667
+    ],
+    "overlap_frame_diff": [
+     1656,
+     1667
+    ],
+    "seam_mad_pct_mean": 2.2924,
+    "seam_mad_pct_max": 2.4912,
+    "context_mad_pct_mean": 2.2109,
+    "ratio_seam_over_context": 1.037,
+    "src_seam_mad_pct_mean": 2.2138,
+    "src_context_mad_pct_mean": 2.1527,
+    "effective_seam_ratio": 1.036
+   },
+   {
+    "seam": "12->13",
+    "overlap_frames": 12,
+    "overlap_global": [
+     1794,
+     1805
+    ],
+    "overlap_frame_diff": [
+     1794,
+     1805
+    ],
+    "seam_mad_pct_mean": 0.1493,
+    "seam_mad_pct_max": 0.4969,
+    "context_mad_pct_mean": 0.4236,
+    "ratio_seam_over_context": 0.353,
+    "src_seam_mad_pct_mean": 0.1058,
+    "src_context_mad_pct_mean": 0.4107,
+    "effective_seam_ratio": 0.352
+   }
+  ],
+  "seam_ratio_max": 1.189,
+  "seam_ratio_mean": 0.876,
+  "seam_ratio_above_1_5_count": 0,
+  "seam_effective_ratio_max": 1.121,
+  "seam_effective_ratio_mean": 0.866,
+  "seam_spikes": []
+ },
+ "quality": {
+  "n_sampled_frames": 82,
+  "sample_step": 25,
+  "sharpness_luma_highpass_sigma2": {
+   "old_1080p_lanczos_mean": 6.114,
+   "seedvr2_mean": 9.157,
+   "ratio_new_over_old": 1.498
+  },
+  "colour_means_rgb_1080p": {
+   "old": [
+    109.129,
+    95.864,
+    64.665
+   ],
+   "seedvr2_pst": [
+    108.806,
+    95.543,
+    64.318
+   ],
+   "delta": [
+    -0.324,
+    -0.322,
+    -0.347
+   ]
+  },
+  "fidelity_at_source_res": {
+   "mae_mean": 4.078,
+   "psnr_mean": 33.49,
+   "ssim_mean_sampled_every4": 0.9394
+  }
+ },
+ "edges": {
+  "sample_frames": [
+   35,
+   220,
+   404,
+   589,
+   774,
+   958,
+   1143,
+   1327,
+   1512,
+   1697,
+   1882
+  ],
+  "per_frame": [
+   {
+    "frame": 35,
+    "out_right_3cols_luma": [
+     11.9,
+     11.8,
+     11.8
+    ],
+    "src_right_3cols_luma": [
+     12.1,
+     12.3,
+     12.3
+    ],
+    "out_bottom_3rows_luma": [
+     12.4,
+     12.5,
+     12.3
+    ],
+    "src_bottom_3rows_luma": [
+     12.1,
+     12.5,
+     12.4
+    ],
+    "out_left_3cols_luma": [
+     10.8,
+     11.5,
+     11.4
+    ],
+    "out_top_3rows_luma": [
+     9.2,
+     11.8,
+     11.2
+    ]
+   },
+   {
+    "frame": 220,
+    "out_right_3cols_luma": [
+     151.1,
+     151.0,
+     150.7
+    ],
+    "src_right_3cols_luma": [
+     150.3,
+     149.9,
+     149.5
+    ],
+    "out_bottom_3rows_luma": [
+     146.1,
+     146.2,
+     146.3
+    ],
+    "src_bottom_3rows_luma": [
+     146.4,
+     146.7,
+     147.0
+    ],
+    "out_left_3cols_luma": [
+     76.6,
+     76.8,
+     76.8
+    ],
+    "out_top_3rows_luma": [
+     76.8,
+     77.0,
+     77.3
+    ]
+   },
+   {
+    "frame": 404,
+    "out_right_3cols_luma": [
+     117.2,
+     117.2,
+     117.2
+    ],
+    "src_right_3cols_luma": [
+     117.2,
+     117.1,
+     117.2
+    ],
+    "out_bottom_3rows_luma": [
+     107.5,
+     106.3,
+     105.4
+    ],
+    "src_bottom_3rows_luma": [
+     107.5,
+     106.5,
+     105.6
+    ],
+    "out_left_3cols_luma": [
+     76.9,
+     77.0,
+     77.1
+    ],
+    "out_top_3rows_luma": [
+     72.3,
+     72.0,
+     72.2
+    ]
+   },
+   {
+    "frame": 589,
+    "out_right_3cols_luma": [
+     141.9,
+     142.0,
+     142.0
+    ],
+    "src_right_3cols_luma": [
+     142.6,
+     142.6,
+     142.6
+    ],
+    "out_bottom_3rows_luma": [
+     129.5,
+     129.7,
+     129.9
+    ],
+    "src_bottom_3rows_luma": [
+     129.8,
+     130.3,
+     130.5
+    ],
+    "out_left_3cols_luma": [
+     127.2,
+     126.0,
+     125.0
+    ],
+    "out_top_3rows_luma": [
+     76.8,
+     77.5,
+     78.0
+    ]
+   },
+   {
+    "frame": 774,
+    "out_right_3cols_luma": [
+     78.7,
+     78.7,
+     78.7
+    ],
+    "src_right_3cols_luma": [
+     78.9,
+     78.9,
+     78.8
+    ],
+    "out_bottom_3rows_luma": [
+     149.5,
+     150.0,
+     150.2
+    ],
+    "src_bottom_3rows_luma": [
+     149.9,
+     150.3,
+     150.3
+    ],
+    "out_left_3cols_luma": [
+     48.2,
+     48.1,
+     48.1
+    ],
+    "out_top_3rows_luma": [
+     75.2,
+     77.6,
+     79.6
+    ]
+   },
+   {
+    "frame": 958,
+    "out_right_3cols_luma": [
+     115.9,
+     116.6,
+     117.0
+    ],
+    "src_right_3cols_luma": [
+     115.6,
+     115.8,
+     115.8
+    ],
+    "out_bottom_3rows_luma": [
+     80.4,
+     80.9,
+     81.2
+    ],
+    "src_bottom_3rows_luma": [
+     80.3,
+     80.9,
+     81.1
+    ],
+    "out_left_3cols_luma": [
+     78.3,
+     78.0,
+     77.9
+    ],
+    "out_top_3rows_luma": [
+     76.9,
+     77.4,
+     78.1
+    ]
+   },
+   {
+    "frame": 1143,
+    "out_right_3cols_luma": [
+     180.0,
+     179.7,
+     180.0
+    ],
+    "src_right_3cols_luma": [
+     179.8,
+     179.4,
+     179.4
+    ],
+    "out_bottom_3rows_luma": [
+     92.4,
+     92.4,
+     92.3
+    ],
+    "src_bottom_3rows_luma": [
+     92.6,
+     92.5,
+     92.2
+    ],
+    "out_left_3cols_luma": [
+     75.6,
+     74.8,
+     74.0
+    ],
+    "out_top_3rows_luma": [
+     57.2,
+     56.4,
+     55.3
+    ]
+   },
+   {
+    "frame": 1327,
+    "out_right_3cols_luma": [
+     193.8,
+     193.4,
+     193.4
+    ],
+    "src_right_3cols_luma": [
+     194.0,
+     194.0,
+     193.7
+    ],
+    "out_bottom_3rows_luma": [
+     107.3,
+     107.0,
+     106.8
+    ],
+    "src_bottom_3rows_luma": [
+     107.2,
+     106.6,
+     106.0
+    ],
+    "out_left_3cols_luma": [
+     78.4,
+     76.0,
+     74.0
+    ],
+    "out_top_3rows_luma": [
+     63.9,
+     64.6,
+     65.9
+    ]
+   },
+   {
+    "frame": 1512,
+    "out_right_3cols_luma": [
+     77.3,
+     77.0,
+     76.9
+    ],
+    "src_right_3cols_luma": [
+     77.2,
+     77.3,
+     77.5
+    ],
+    "out_bottom_3rows_luma": [
+     153.6,
+     153.0,
+     152.7
+    ],
+    "src_bottom_3rows_luma": [
+     153.6,
+     153.0,
+     152.8
+    ],
+    "out_left_3cols_luma": [
+     73.2,
+     73.7,
+     74.3
+    ],
+    "out_top_3rows_luma": [
+     76.8,
+     78.1,
+     78.7
+    ]
+   },
+   {
+    "frame": 1697,
+    "out_right_3cols_luma": [
+     81.8,
+     81.6,
+     81.3
+    ],
+    "src_right_3cols_luma": [
+     81.9,
+     81.6,
+     81.4
+    ],
+    "out_bottom_3rows_luma": [
+     85.0,
+     84.9,
+     84.8
+    ],
+    "src_bottom_3rows_luma": [
+     85.3,
+     85.0,
+     84.6
+    ],
+    "out_left_3cols_luma": [
+     80.5,
+     80.9,
+     81.0
+    ],
+    "out_top_3rows_luma": [
+     78.5,
+     78.8,
+     78.9
+    ]
+   },
+   {
+    "frame": 1882,
+    "out_right_3cols_luma": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "src_right_3cols_luma": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "out_bottom_3rows_luma": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "src_bottom_3rows_luma": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "out_left_3cols_luma": [
+     0.2,
+     0.0,
+     0.0
+    ],
+    "out_top_3rows_luma": [
+     0.1,
+     0.1,
+     0.1
+    ]
+   }
+  ],
+  "min_out_right_3cols_luma": 0.0,
+  "min_out_bottom_3rows_luma": 0.0,
+  "min_src_right_3cols_luma": 0.0,
+  "min_src_bottom_3rows_luma": 0.0,
+  "failures": [],
+  "pass": true
+ },
+ "review_sheets": {
+  "overview": "middle_full_overview.png",
+  "edges": "middle_full_edges.png",
+  "seams": "middle_full_seams.png"
+ },
+ "chunks": 14,
+ "chunk_frames": 150,
+ "edge_pad_to": "864x496"
+}

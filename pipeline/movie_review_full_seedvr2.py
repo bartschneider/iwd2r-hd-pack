@@ -1,4 +1,4 @@
-"""Full-movie review + checks for a SeedVR2 intro upscale (issue #38).
+"""Full-movie review + checks for a SeedVR2 movie upscale (issue #38: intro, end, middle).
 
 Checks a whole-movie output mp4 against the 853x480 source clip and the original
 source movie:
@@ -96,7 +96,7 @@ class FrameStore:
         return np.clip(np.round((1.0 - w) * a.astype(np.float32) + w * b.astype(np.float32)), 0, 255).astype(np.uint8)
 
 
-def make_overview(store, full_clip, frames_idx, width, height, out_path):
+def make_overview(store, full_clip, frames_idx, width, height, out_path, label="Intro"):
     frames, sw, sh, fps = decode_clip(full_clip)
     tw, th = 426, 240
     pad, lh = 10, 18
@@ -107,7 +107,7 @@ def make_overview(store, full_clip, frames_idx, width, height, out_path):
     H = 34 + rows * cell_h + pad
     sheet = Image.new("RGB", (W, H), (22, 22, 26))
     d = ImageDraw.Draw(sheet)
-    d.text((pad, 8), f"Intro full 1920x1080 SeedVR2 7B INT8 (edge-padded) — old = 853x480 source -> 1080p lanczos, new = SeedVR2", fill=(235, 235, 240))
+    d.text((pad, 8), f"{label} full 1920x1080 SeedVR2 7B INT8 (edge-padded) — old = 853x480 source -> 1080p lanczos, new = SeedVR2", fill=(235, 235, 240))
     for n, g in enumerate(frames_idx):
         r, c = divmod(n, cols)
         x = pad + c * cell_w
@@ -177,6 +177,12 @@ def main():
     ap.add_argument("--width", type=int, default=1920)
     ap.add_argument("--height", type=int, default=1080)
     ap.add_argument("--step", type=int, default=25, help="sample every N frames for quality metrics")
+    ap.add_argument("--prefix", default="movie", help="review sheet filename prefix (<prefix>_full_*.png)")
+    ap.add_argument("--label", default="Movie", help="human label in the overview title")
+    ap.add_argument("--overview-frames", default="", help="comma-separated global frame indices for the overview sheet")
+    ap.add_argument("--edge-frames", default="", help="comma-separated global frame indices for the edge luma check")
+    ap.add_argument("--edge-sheet-frames", default="", help="comma-separated global frame indices for the edge crop sheet")
+    ap.add_argument("--seam-k", default="", help="comma-separated chunk seam indices for the seam sheet")
     a = ap.parse_args()
 
     scratch = Path(a.scratch)
@@ -224,16 +230,32 @@ def main():
         lo, hi = max(0, s1 - 1), min(len(mad_out) - 1, s0 + chunk_len - 1)
         in_seam = mad_out[lo:hi]
         ctx = np.r_[mad_out[max(0, lo - 30):lo], mad_out[hi + 1:min(len(mad_out), hi + 31)]]
+        src_seam = mad_src[lo:hi]
+        src_ctx = np.r_[mad_src[max(0, lo - 30):lo], mad_src[hi + 1:min(len(mad_src), hi + 31)]]
+        frame_diff_lo, frame_diff_hi = max(0, s1), min(len(mad_out) - 1, s0 + chunk_len - 1)
         seam_pairs.update(range(lo, hi))
         seam_checks.append({
             "seam": f"{k}->{k+1}", "overlap_frames": o,
             "overlap_global": [s1, s0 + chunk_len - 1],
+            "overlap_frame_diff": [frame_diff_lo, frame_diff_hi],
             "seam_mad_pct_mean": round(float(in_seam.mean()), 4),
             "seam_mad_pct_max": round(float(in_seam.max()), 4),
             "context_mad_pct_mean": round(float(ctx.mean()), 4) if len(ctx) else None,
             "ratio_seam_over_context": round(float(in_seam.mean() / ctx.mean()), 3) if len(ctx) and ctx.mean() > 0 else None,
+            "src_seam_mad_pct_mean": round(float(src_seam.mean()), 4),
+            "src_context_mad_pct_mean": round(float(src_ctx.mean()), 4) if len(src_ctx) else None,
         })
     seam_ratios = [s["ratio_seam_over_context"] for s in seam_checks if s["ratio_seam_over_context"]]
+    # A seam spike counts only if the output seam motion exceeds 1.5x BOTH the local
+    # output context AND the source's own motion in the same seam (a source fade to
+    # black, for example, has a real cut that the upscale merely reproduces).
+    seam_spikes = []
+    for s in seam_checks:
+        base = max(s["context_mad_pct_mean"] or 0.0, s["src_seam_mad_pct_mean"])
+        s["effective_seam_ratio"] = round(s["seam_mad_pct_mean"] / base, 3) if base > 0 else None
+        if s["effective_seam_ratio"] is not None and s["effective_seam_ratio"] > 1.5:
+            seam_spikes.append({"seam": s["seam"], "ratio": s["effective_seam_ratio"]})
+    eff_ratios = [s["effective_seam_ratio"] for s in seam_checks if s["effective_seam_ratio"]]
     temporal = {
         "old_1080p_lanczos_mean_mad_pct": round(float(mad_src.mean()), 4),
         "seedvr2_mean_mad_pct": round(float(mad_out.mean()), 4),
@@ -243,12 +265,16 @@ def main():
         "seam_ratio_max": round(float(max(seam_ratios)), 3) if seam_ratios else None,
         "seam_ratio_mean": round(float(np.mean(seam_ratios)), 3) if seam_ratios else None,
         "seam_ratio_above_1_5_count": int(sum(1 for r in seam_ratios if r > 1.5)),
+        "seam_effective_ratio_max": round(float(max(eff_ratios)), 3) if eff_ratios else None,
+        "seam_effective_ratio_mean": round(float(np.mean(eff_ratios)), 3) if eff_ratios else None,
+        "seam_spikes": seam_spikes,
     }
     print("temporal:", json.dumps({k: v for k, v in temporal.items() if k != "seams"}), flush=True)
 
     # ---- sampled quality metrics (PNG final frames vs source clip) ----
     src_frames, sw, sh, fps = decode_clip(a.full_clip)
-    sample_idx = sorted(set(list(range(0, n_frames, a.step)) + [60, 429, 806, 1792, 2601, 3282, 4031, 5400]))
+    sample_idx = sorted(set(list(range(0, n_frames, a.step))
+                            + [g for g in (60, 429, 806, 1792, 2601, 3282, 4031, 5400) if g < n_frames]))
     sharp_old, sharp_new, mae, psnr, ssimv = [], [], [], [], []
     old_sum = np.zeros(3); new_sum = np.zeros(3); px = 0
     for n, g in enumerate(sample_idx):
@@ -286,7 +312,10 @@ def main():
     print("quality:", json.dumps(quality), flush=True)
 
     # ---- edge checks on decoded output mp4 frames vs original source frames ----
-    edge_idx = [60, 429, 806, 1634, 1792, 2601, 2789, 3282, 4031, 4600, 5400]
+    if a.edge_frames:
+        edge_idx = [int(x) for x in a.edge_frames.split(",")]
+    else:
+        edge_idx = [int(round(x)) for x in np.linspace(0.018 * n_frames, 0.968 * n_frames, 11)]
     out_sel, ow, oh = decode_selected_rgb(out_mp4, edge_idx)
     src_sel, swm, shm = decode_selected_rgb(source, edge_idx)
     edge_rows = []
@@ -325,14 +354,21 @@ def main():
     print("edges:", json.dumps({k: v for k, v in edge_check.items() if k != "per_frame"}), flush=True)
 
     # ---- review sheets ----
-    overview_idx = [90, 429, 2210, 5400]  # start, building scene, book scene, end
+    overview_idx = ([int(x) for x in a.overview_frames.split(",")] if a.overview_frames
+                    else [int(round(x)) for x in np.linspace(0.02 * n_frames, 0.9 * n_frames, 4)])
+    edge_sheet_idx = ([int(x) for x in a.edge_sheet_frames.split(",")] if a.edge_sheet_frames
+                      else [int(round(x)) for x in np.linspace(0.077 * n_frames, 0.82 * n_frames, 3)])
+    sheet_prefix = f"{a.prefix}_full"
     sheets = {}
     sheets["overview"] = make_overview(store, a.full_clip, overview_idx, a.width, a.height,
-                                       review_dir / "intro_full_overview.png")
-    sheets["edges"] = make_edge_sheet(store, a.full_clip, [429, 1792, 4031], a.width, a.height,
-                                      review_dir / "intro_full_edges.png")
+                                       review_dir / f"{sheet_prefix}_overview.png", label=a.label)
+    sheets["edges"] = make_edge_sheet(store, a.full_clip, edge_sheet_idx, a.width, a.height,
+                                      review_dir / f"{sheet_prefix}_edges.png")
     # seam strips: choose 3 seams spread across the movie with visible motion
-    seam_k = [4, 14, 26]
+    if a.seam_k:
+        seam_k = [int(x) for x in a.seam_k.split(",")]
+    else:
+        seam_k = [int(round(x)) for x in np.linspace(0.15, 0.72, 3) * (len(starts) - 1)]
     seams = []
     for k in seam_k:
         if k >= len(starts) - 1:
@@ -342,7 +378,7 @@ def main():
         mid = s1 + o // 2
         seams.append((k, [mid - 2, mid, mid + 2, mid + 5]))
     sheets["seams"] = make_seam_sheet(store, a.full_clip, seams, a.width, a.height,
-                                      review_dir / "intro_full_seams.png")
+                                      review_dir / f"{sheet_prefix}_seams.png")
     print("sheets:", sheets, flush=True)
 
     result = {
@@ -363,7 +399,7 @@ def main():
     assert probe_check["output_fps"] == probe_check["source_fps"], "fps mismatch"
     assert probe_check["audio_streams"] == 0, "audio stream present"
     assert edge_check["pass"], f"edge check failures: {bad[:5]}"
-    assert temporal["seam_ratio_above_1_5_count"] == 0, "seam temporal spike >1.5x context"
+    assert not temporal["seam_spikes"], f"seam temporal spike >1.5x context and source: {temporal['seam_spikes']}"
 
 
 if __name__ == "__main__":

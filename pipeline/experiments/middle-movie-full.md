@@ -1,7 +1,7 @@
 # MIDDLE movie — full SeedVR2 1080p upscale (issue #38)
 
 **Date:** 2026-12-30 02:14 → 2026-12-30 05:51 · **Machine:** Apple M5 Max, 18 cores, 128 GB unified memory, macOS 27.3
-**Branch / PR:** `movie/middle-full` → https://github.com/thierbig/iwd2r-hd-pack/pull/PRNUMBER
+**Branch / PR:** `movie/middle-full` → https://github.com/thierbig/iwd2r-hd-pack/pull/63
 **Issue:** thierbig/iwd2r-hd-pack#38 · **Model:** SeedVR2 7B INT8 (`seedvr2_7b_int8_convrot.safetensors`) + `seedvr2_ema_vae_fp16.safetensors`, ComfyUI 0.49.0 native video path on MPS
 **Release (fork):** https://github.com/bartschneider/iwd2r-hd-pack/releases/tag/movie-middle-hd (`middle_1920x1080_seedvr2.mp4`)
 **Review sheets:** `pack/review/movie/middle/middle_full_*.png` · **Metrics:** `pipeline/experiments/middle-movie-full-metrics.json`
